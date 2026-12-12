@@ -21,3 +21,10 @@
     - name: Logos Bible Software
       description: A digital library and workspace for studying Scripture.
       guide: /blog/logos-bible-software-review/
+
+- id: communication
+  title: Conversation practice
+  tools:
+    - name: Tough Conversation Flight Simulator
+      description: Practice difficult conversations, replay a turning point and choose one move to try in real life.
+      url: /conversations/
