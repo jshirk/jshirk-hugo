@@ -1,0 +1,783 @@
+import { scenes, story, personal } from './scenes.js'
+import { goals, suggestions, identify, respond, fork, memory, review, coaching } from './engine.js'
+
+const $ = (selector) => document.querySelector(selector)
+const main = $('#main'),
+  modal = $('dialog')
+const esc = (value) =>
+  String(value ?? '')
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;')
+    .replaceAll("'", '&#39;')
+const icons = {
+  book: 'M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15',
+  log: 'M5 4a2 2 0 0 1 2-2h13v20H7a2 2 0 0 1-2-2V4m0 14h15M9 2v16m3-11h5m-5 4h3',
+  gear: 'M3 6h4m4 0h10M3 17h10m4 0h4M7 3v6h4V3zM13 14v6h4v-6z',
+  grid: 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
+  play: 'M7 4.8q0-1.6 1.4-.8l12 7q1.5 1 0 2l-12 7Q7 21 7 19z',
+  dice: 'M7 2l13 3a2 2 0 0 1 1.5 2.4l-3 13a2 2 0 0 1-2.4 1.5l-13-3a2 2 0 0 1-1.5-2.4l3-13A2 2 0 0 1 7 2M8 7h.4M16 9h.4M12 12h.4M6.5 15h.4M15 17h.4',
+  plus: 'M12 5v14M5 12h14',
+  close: 'M5 5l14 14M19 5 5 19',
+  clock: 'M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0M12 6v6l4 2',
+  people: 'M12 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0M1 21a7 7 0 0 1 14 0m1-17a4 4 0 0 1 0 8m1 2a7 7 0 0 1 6 7',
+  moon: 'M20 14A9 9 0 0 1 9 3a9 9 0 1 0 11 11M17 3v6m-3-3h6',
+  chat: 'M21 11a9 8 0 0 1-9 8H8l-5 2 1.4-5.8A9 8 0 1 1 21 11M8 10h8m-8 4h5',
+  rewind: 'M11 5 2 12l9 7zM21 5l-9 7 9 7z',
+  pause: 'M7 4h3v16H7zM15 4h3v16h-3z',
+  mic: 'M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0zM5 11a7 7 0 0 0 14 0m-7 7v4m-3 0h6',
+  check: 'm4 12 5 5L20 6',
+  edit: 'M4 16 17 3l4 4-13 13-5 1zM14 6l4 4',
+}
+const icon = (name) =>
+  `<svg aria-hidden="true" class="i ${name}" viewBox="0 0 24 24"><path d="${icons[name]}"/></svg>`
+const btn = (action, label, cls = 'plain', symbol = '') =>
+  `<button type="button" class="${cls}" data-do="${action}">${symbol ? icon(symbol) : ''}${label}</button>`
+const input = (id, label, value = '', limit = 140) =>
+  `<label for="${id}">${label}</label><input id="${id}" value="${esc(value)}" maxlength="${limit}" required>`
+const select = (id, label, options, selected) =>
+  `<label for="${id}">${label}</label><select id="${id}">${Object.entries(options)
+    .map(([v, t]) => `<option value="${esc(v)}" ${selected === v ? 'selected' : ''}>${esc(t)}</option>`)
+    .join('')}</select>`
+const group = (name, label, values, selected) =>
+  `<fieldset><legend>${label}</legend><div class="group">${values.map((v) => `<label><input type="radio" name="${name}" value="${v}" ${selected === v ? 'checked' : ''}><span>${v}</span></label>`).join('')}</div></fieldset>`
+const selected = (name) =>
+  (modal.open ? modal : main).querySelector('input[name="' + name + '"]:checked').value
+const goalNames = {
+  listen: 'Check my understanding',
+  impact: 'Check what landed',
+  focus: 'Stay with one issue',
+  limit: 'Hold a boundary',
+  repair: 'Make a repair',
+  respect: 'Respect a no',
+  custom: 'Write my own',
+}
+const key = 'jshirk.flights.v1'
+const initial = () => ({
+  log: [],
+  chapter: 0,
+  previous: '',
+  pressure: 'Medium',
+  tone: 'Gentle',
+  feedback: 'One tip',
+  mode: 'Guided',
+})
+let data = initial()
+try {
+  Object.assign(data, JSON.parse(localStorage.getItem(key)))
+} catch {
+  /* usable without persistence */
+}
+let timeout
+function notify(text) {
+  clearTimeout(timeout)
+  $('#status').textContent = text
+  timeout = setTimeout(() => ($('#status').textContent = ''), 4500)
+}
+function save() {
+  try {
+    localStorage.setItem(key, JSON.stringify(data))
+  } catch {
+    notify('Device storage unavailable. Changes last only until you reload.')
+  }
+}
+let view = 'home',
+  scene,
+  paths,
+  active,
+  goal,
+  commitment,
+  draft = '',
+  pilot = '',
+  busy = false,
+  settingsReturn,
+  declined = new Set()
+let clips = new Set(),
+  recording,
+  pendingClip = '',
+  recordingTimer
+const turns = () => paths[active]
+const free = ['friends', 'tablet', 'mentor']
+function nav() {
+  $('#nav').innerHTML =
+    `<button class="brand" data-do="home" aria-label="Tough Conversation Flight Simulator home"><img src="plane.svg" width="46" height="46" alt=""><span>Tough Conversation<small>Flight Simulator</small></span></button>
+    <nav aria-label="Practice">${btn('home', 'Scenes', 'tab ' + (view === 'log' ? '' : 'current'), 'grid')}
+    ${btn('log', 'Flight log', 'tab ' + (view === 'log' ? 'current' : ''), 'log')}
+    <button class="round" data-do="settings" aria-label="Settings">${icon('gear')}</button></nav>`
+}
+function page(name, html, anchor = '') {
+  view = name
+  nav()
+  main.innerHTML = html
+  main.focus({ preventScroll: true })
+  if (anchor) $(anchor)?.scrollIntoView({ block: 'start' })
+  else window.scrollTo(0, 0)
+}
+function popup(title, html) {
+  modal.innerHTML = `<div class="row"><h2 id="modal-heading">${title}</h2><button class="round" aria-label="Close" data-do="close">${icon('close')}</button></div>${html}`
+  if (!modal.open) modal.showModal()
+}
+function home() {
+  dispose()
+  const n = data.chapter
+  page(
+    'home',
+    `<section class="hero">
+    <img src="story.webp" alt="Two friends walking beside the Ljubljanica at sunset." fetchpriority="high">
+    <div><p class="eyebrow">${icon('book')} Story campaign <b>·</b> ${n === 4 ? 'Completed' : 'Chapter ' + (n + 1) + ' of 4'}</p>
+    <h1>Still on for<br> Thursday?</h1>
+    <p>Two old friends. One finds faith. Their Thursday walks through Ljubljana start to change.</p>
+    <div class="actions">${btn('story', n === 4 ? 'Play again' : n ? 'Continue story' : 'Start story', 'primary cream', 'play')}
+    <div class="progress" aria-hidden="true">${[0, 1, 2, 3].map((i) => `<i class="${i <= n ? 'lit' : ''}"></i>`).join('')}</div></div></div>
+  </section>
+  <div class="row section"><h2>Free play</h2><div class="actions">${btn('random', 'Surprise me', 'plain', 'dice')}${btn('create', 'Create a scene', 'primary', 'plus')}</div></div>
+  <div class="grid">${free
+    .map((k) => {
+      const s = scenes[k]
+      return `<button class="tile" data-do="scene:${k}"><img src="${s.art}.webp" alt="">
+      <span class="tilebody"><span class="eyebrow">${icon(s.icon)} ${s.category}</span>
+      <strong>${s.title}</strong><span class="row"><span class="minutes">${icon('clock')} ${s.minutes} min</span><span class="round">${icon('play')}</span></span></span></button>`
+    })
+    .join('')}</div>
+  <p class="note center">Fictional practice with optional Christian coaching. ${pilot ? 'AI pilot enabled for this tab.' : 'Scripted replies by default.'}</p>`,
+  )
+}
+function preferences() {
+  return (
+    group('pressure', 'Conversation pressure', ['Low', 'Medium', 'High'], data.pressure) +
+    group('feedback', 'After the conversation', ['No feedback', 'One tip', 'Skill grades'], data.feedback) +
+    group('tone', 'Christian coach', ['Gentle', 'Direct', 'Candid'], data.tone)
+  )
+}
+function readPrefs() {
+  for (const name of ['pressure', 'feedback', 'tone']) data[name] = selected(name)
+  save()
+}
+function settings() {
+  settingsReturn = view
+  if (view === 'setup' && !modal.open) readPrefs()
+  popup(
+    'Settings',
+    `<form id="prefs">${preferences()}
+  <details ${pilot ? 'open' : ''}><summary>Private AI pilot ${pilot ? '· On' : '· Off'}</summary>
+    <p class="note">Optional live character replies send your scene and dialogue, including prior turns on the current path, to Netlify and OpenAI. Leave out identifying details. Clips, coaching and your flight log stay here. The code only lasts in this tab.</p>
+    ${pilot ? btn('disable', 'Turn off AI', 'outline') : '<label for="code">Private pilot code</label><input id="code" type="password" maxlength="160" autocomplete="off"><p class="note">Leave blank for scripted replies. Entering a valid code and saving enables the pilot.</p>'}
+    <p id="pilot-status" role="status"></p></details>
+    <button class="primary wide">Save settings</button></form>
+    ${['log', 'home'].includes(view) ? btn('clear', 'Clear saved progress', 'plain danger') : ''}`,
+  )
+}
+function create() {
+  popup(
+    'Create a scene',
+    `<p>Fictionalize the details. Skip names and anything that could identify someone.</p>
+    <form id="custom">${select('role', 'Who are you speaking with?', { Friend: 'Friend', Colleague: 'Colleague', Relative: 'Relative', Leader: 'Leader' })}
+    ${select('style', 'Under pressure, they might…', { 'push back': 'Push back', 'go quiet': 'Go quiet', 'change the subject': 'Change the subject', 'surprise me': 'I’m not sure' })}
+    <label for="opening">What do you wish you could respond to?</label><textarea id="opening" required maxlength="350" placeholder="I thought I could count on you."></textarea>
+    <p class="note">${pilot ? 'AI pilot is on.' : 'Scripted practice uses your opening line and a few possible reactions.'} Only you can describe your side of the relationship.</p>
+    <button class="primary wide">Set up practice</button></form>`,
+  )
+}
+const engineLabel = () =>
+  pilot ? 'AI pilot · Dialogue leaves this device' : 'Scripted replies · Your dialogue stays on this device'
+function setup(s) {
+  scene = s
+  page(
+    'setup',
+    `<div class="narrow">${btn('home', 'All scenes', 'plain', 'grid')}
+    <section class="panel setup"><img class="banner" src="${s.art}.webp" alt="">
+    <div class="pad"><p class="eyebrow">${s.category} &nbsp;·&nbsp; Play as ${esc(s.you)}</p>
+    <h1>${s.title}</h1><p>${s.intro}</p>
+    ${s.reverse ? btn('scene:' + s.reverse, 'Play as ' + scenes[s.reverse].you, 'outline', 'people') : ''}
+    <form id="ready">${group('mode', 'Practice mode', ['Guided', 'Expert'], data.mode)}
+    <small>Guided offers possible replies. Expert leaves every word to you.</small>
+    ${select('goal', 'What will you practice?', goalNames, s.goal)}
+    <small id="goal-note">${goals[s.goal]}</small>
+    <div id="own" hidden><label for="custom-goal">Your commitment</label><input id="custom-goal" maxlength="160" placeholder="I’ll pause if I start repeating myself."></div>
+    <details><summary>Pressure &amp; coaching</summary>${preferences()}</details>
+    <button class="primary wide">${icon('play')}Begin conversation</button>
+    <p class="note center" id="engine">${engineLabel()}</p>
+    </form></div></section></div>`,
+  )
+}
+function start() {
+  data.mode = selected('mode')
+  readPrefs()
+  goal = $('#goal').value
+  commitment = goal === 'custom' ? $('#custom-goal').value.trim() : goals[goal]
+  paths = [[]]
+  active = 0
+  draft = ''
+  declined.clear()
+  play()
+}
+function heading() {
+  return `<div class="row heading"><div><p class="eyebrow">${scene.category} · ${data.mode}</p><h1>${scene.title}</h1></div>
+    <img src="${scene.art}.webp" alt=""></div>`
+}
+function audio(url) {
+  return url ? `<audio controls preload="metadata" src="${esc(url)}"></audio>` : ''
+}
+function transcript(list, rewindable = true) {
+  return (
+    `<div class="bubble"><small>${esc(scene.them)}</small>${esc(scene.opening)}</div>` +
+    list
+      .map(
+        (t, i) => `
+    <div class="exchange"><div class="bubble mine"><small>You · Turn ${i + 1}</small>${esc(t.line)}${audio(t.clip)}</div>
+    ${rewindable ? btn('rewind:' + i, 'Rewind here', 'plain mini', 'rewind') : ''}
+    <div class="bubble"><small>${esc(scene.them)}${t.ai ? ' · AI' : ''}</small>${esc(t.reply)}</div></div>`,
+      )
+      .join('')
+  )
+}
+function play() {
+  const list = turns()
+  const guided = data.mode === 'Guided',
+    limit = list.length >= 6
+  page(
+    'play',
+    `<div class="narrow playarea">
+    ${heading()}<div class="toolbar row"><div class="actions">${btn('pause', 'Pause', 'plain', 'pause')}
+    ${list.length ? btn('rewind:' + (list.length - 1), 'Rewind', 'plain', 'rewind') : ''}
+    ${paths.length > 1 ? btn('compare', 'Paths (' + paths.length + ')') : ''}</div>${btn('end', 'End', 'outline')}</div>
+    <div class="transcript">${transcript(list)}</div>
+    ${limit ? '<p class="center">You’ve reached the end of this short rehearsal.</p>' : ''}
+    ${list.length >= 3 ? btn('end', 'Review this path', 'primary wide', 'log') : ''}
+    ${
+      limit
+        ? ''
+        : `<div class="responses">
+      ${
+        guided
+          ? `<h2>What would you say?</h2>${suggestions(scene, list)
+              .map(([, line], i) => btn('choice:' + i, esc(line), 'choice'))
+              .join('')}`
+          : ''
+      }
+      <form id="speak"><label for="words">${guided ? 'Say it my way' : 'Your reply'}</label>
+      <textarea id="words" maxlength="600" required placeholder="Write what you’d actually say…">${esc(draft)}</textarea>
+      <div id="clip">${clipHtml()}</div>
+      <div class="row">${btn('mic', 'Record voice', 'plain', 'mic')}<button class="primary">Send reply</button></div>
+      <small><span id="engine">${engineLabel()}</span> · ${list.length} of 6 turns</small></form>
+    </div>`
+    }</div>`,
+    list.length ? '.exchange:last-child' : '',
+  )
+}
+function rememberText() {
+  if ($('#words')) draft = $('#words').value
+}
+function pause() {
+  rememberText()
+  popup(
+    'Take a breath',
+    `<p>What are you noticing in yourself? You can leave this conversation here.</p>
+    <details><summary>Ask the coach</summary><p>${scene.tip}</p><p class="note">${esc(commitment)}</p></details>
+    ${group('adjust', 'Pressure for the next turn', ['Low', 'Medium', 'High'], data.pressure)}
+    ${btn('resume', 'Resume conversation', 'primary wide') + btn('end', 'End here', 'outline wide')}`,
+  )
+}
+function rewind(index) {
+  discardClip()
+  draft = ''
+  paths = fork(paths, active, index)
+  active = paths.length - 1
+  play()
+  notify('Original saved. Try another reply at turn ' + (index + 1) + '.')
+}
+function compare() {
+  discardClip()
+  draft = ''
+  const options = paths
+    .map((_, i) => btn('path:' + i, 'Path ' + (i + 1), active === i ? 'primary' : 'outline'))
+    .join('')
+  const other = active === 0 ? paths.length - 1 : 0
+  const compareWith = paths[other]
+  const at = turns().findIndex((t, i) => t !== compareWith[i])
+  const index = at === -1 ? turns().length : at
+  const same = turns()[index]?.reply === compareWith[index]?.reply
+  page(
+    'compare',
+    `<div class="narrow widepage">${heading()}<h2>Compare paths</h2>
+    <div class="actions">${options}</div>
+    <p>${index ? 'Shared through turn ' + index + '. ' : ''}${same ? 'Their first response after the split stayed the same.' : 'See what changed at turn ' + (index + 1) + '.'} What’s still unresolved?</p>
+    <div class="paths">${[other, active]
+      .map(
+        (i) => `<section class="panel pad"><h3>Path ${i + 1}${active === i ? ' · selected' : ''}</h3>
+      ${transcript(paths[i], false)}${btn('use:' + i, 'Choose path ' + (i + 1), 'primary wide')}</section>`,
+      )
+      .join('')}</div>
+    ${btn('return', 'Back to conversation', 'outline wide')}</div>`,
+  )
+}
+function redrawDebrief() {
+  const values = [$('#when').value, $('#will').value]
+  debrief()
+  $('#when').value = values[0]
+  $('#will').value = values[1]
+}
+function debrief() {
+  const list = turns(),
+    grades = data.feedback === 'Skill grades'
+  const result = review(list, goal)
+  const moments = coaching(list, data.tone !== 'Gentle')
+  const indexes = grades ? moments.sort((a, b) => a.i - b.i) : moments.slice(0, 1)
+  const direct = data.tone === 'Candid'
+  const last = list.at(-1)
+  const next = goal === 'custom' ? commitment : goals[goal]
+  const reminder = next.replace(/^I[’']ll /i, '')
+  page(
+    'debrief',
+    `<div class="narrow">${heading()}
+    <div class="row"><h2>Flight debrief</h2>${paths.length > 1 ? btn('compare', 'Compare paths', 'outline', 'rewind') : ''}</div>
+    <p class="note">Path ${active + 1} · ${list.length} turns · One possible exchange. A real person may respond differently.</p>
+    <details><summary>Review &amp; rewind</summary>${transcript(list)}</details>
+    ${clips.size ? btn('deleteaudio', 'Delete all audio', 'plain danger') : ''}
+    ${
+      data.feedback === 'No feedback'
+        ? ''
+        : `<section class="panel pad">
+      <p class="eyebrow">${icon('chat')} ${data.tone} coaching</p>
+      <h3>${esc(commitment)}</h3>
+      ${
+        grades
+          ? `<p class="grade">${result.grade}${result.index >= 0 ? ' · Turn ' + (result.index + 1) : ''}</p>
+      ${result.index >= 0 && !indexes.some((m) => m.i === result.index) ? `<blockquote>${esc(list[result.index].line)}</blockquote>` : ''}`
+          : ''
+      }
+      ${goal === 'custom' ? '<p>Only you can assess your own commitment. When did you notice it coming into play?</p>' : ''}
+      ${indexes
+        .map(
+          ({ i, text }) => `<article><small>Turn ${i + 1} · What you said</small>
+        <blockquote>${esc(list[i].line)}</blockquote>${audio(list[i].clip)}
+        <small>${list[i].kind === 'impact' ? 'What they heard' : 'Their reply'}</small><blockquote>${esc(list[i].reply)}</blockquote>
+        ${list[i + 1] && ['repair', 'focus', 'limit'].includes(list[i + 1].kind) ? `<small>Your follow-up</small><blockquote>${esc(list[i + 1].line)}</blockquote>` : ''}
+        ${
+          declined.has(list[i])
+            ? '<p>Reading set aside. How would you describe this moment?</p>'
+            : `<p>${direct && list[i].kind === 'push' ? 'You put pressure on them. Was that fair? ' : direct ? 'Be honest with yourself. ' : ''}${text}</p>
+          ${btn('reject:' + i, 'That doesn’t fit', 'plain mini')}`
+        }
+        ${btn('rewind:' + i, 'Try this turn again', 'plain mini', 'rewind')}</article>`,
+        )
+        .join('')}
+      <div class="actions">${data.tone !== 'Gentle' ? btn('softer', 'Too direct', 'outline') : ''}${!direct ? btn('firmer', 'Give it to me straighter', 'outline') : ''}</div>
+      <details><summary>A moment with Scripture</summary><p>${list.some((t) => t.kind === 'push') ? 'Matthew 7:3–5 invites us to look at our own faults first. What could you name and make right without asking them to change?' : 'James 1:19 invites us to be quick to listen and slow to speak. Where was it hard to give the other person room?'}</p></details>
+    </section>`
+    }
+    ${last ? btn('rewind:' + (list.length - 1), 'Rewind last turn', 'outline wide', 'rewind') : ''}
+    <form class="panel pad" id="card"><p class="eyebrow">${icon('edit')} Practice card</p>
+      <h2>Take it into real life</h2>
+      ${input('when', 'Next time, when…', scene.art === 'tablet' ? 'there’s pushback at bedtime' : scene.art === 'mentor' ? 'another issue comes up' : 'the conversation gets difficult')}
+      ${input('will', 'I’ll…', reminder.replace(/\.$/, ''), 180)}
+      ${btn('rehearse', 'Rehearse once more', 'outline wide', 'chat')}
+      <p class="note">Saving keeps this card, the scene title and practice summary in this browser. You can delete them in your flight log.</p>
+      <button class="primary wide">${icon('check')}Save card &amp; finish</button>
+      ${btn('finish', scene.chapter !== undefined ? 'Finish chapter without a card' : 'Finish without saving', 'plain wide')}
+      ${scene.chapter !== undefined ? `<p class="note">Path ${active + 1} will continue in the story. Other paths disappear when you finish.</p>` : ''}</form></div>`,
+  )
+}
+function finish(card) {
+  if (card)
+    data.log.unshift({
+      title: scene.title,
+      when: $('#when').value.trim(),
+      will: $('#will').value.trim(),
+      mode: data.mode,
+      count: paths.length,
+      goal,
+      date: Date.now(),
+      tried: false,
+    })
+  if (scene.chapter !== undefined) {
+    data.chapter = scene.chapter + 1
+    data.previous = memory(turns())
+  }
+  save()
+  if (card) log()
+  else home()
+}
+function log() {
+  dispose()
+  const tried = data.log.filter((c) => c.tried).length
+  page(
+    'log',
+    `<div class="narrow"><h1>Flight log</h1>
+    <p>${data.log.length ? data.log.length + ' saved · ' + tried + ' tried in real life' : 'Your practice cards will show up here. Try a conversation and choose one move to take with you.'}</p>
+    ${data.log
+      .map(
+        (c, i) => `<article class="panel pad">
+      <p class="eyebrow">${new Date(c.date).toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' })} · ${esc(c.mode)} · ${c.count} ${c.count === 1 ? 'path' : 'paths'}</p>
+      <h2>${esc(c.title)}</h2><p>Next time, when ${esc(c.when)}, I’ll ${esc(c.will)}.</p>
+      <div class="row">${btn('tried:' + i, c.tried ? 'Tried in real life' : 'Mark as tried', c.tried ? 'primary' : 'outline', 'check')}
+      ${btn('remove:' + i, 'Delete', 'plain danger')}</div></article>`,
+      )
+      .join('')}
+    ${btn('home', 'Choose a scene', 'primary', 'grid')}
+    <p class="note">Saved on this browser only. Clearing site data removes these cards and story progress.</p></div>`,
+  )
+}
+
+function clipHtml() {
+  return pendingClip
+    ? `${audio(pendingClip)}${btn('deleteclip', 'Delete clip', 'plain mini')}<small>Type what you said so the character can reply. Only text is used.</small>`
+    : ''
+}
+function discardClip() {
+  if (pendingClip) {
+    URL.revokeObjectURL(pendingClip)
+    clips.delete(pendingClip)
+  }
+  pendingClip = ''
+}
+function dispose() {
+  for (const url of clips) URL.revokeObjectURL(url)
+  clips.clear()
+  draft = ''
+  pendingClip = ''
+  paths = null
+  scene = null
+  declined.clear()
+}
+async function record() {
+  if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) {
+    notify('Recording unavailable in this browser. Type your reply instead.')
+    return
+  }
+  let stream
+  busy = true
+  try {
+    stream = await navigator.mediaDevices.getUserMedia({ audio: true })
+    if (!modal.open) {
+      stream.getTracks().forEach((t) => t.stop())
+      return
+    }
+    const chunks = []
+    recording = new MediaRecorder(stream)
+    recording.ondataavailable = (e) => {
+      if (e.data.size) chunks.push(e.data)
+    }
+    recording.onstop = () => {
+      stream.getTracks().forEach((t) => t.stop())
+      if (chunks.length && view === 'play') {
+        discardClip()
+        pendingClip = URL.createObjectURL(new Blob(chunks, { type: recording.mimeType }))
+        clips.add(pendingClip)
+        $('#clip').innerHTML = clipHtml()
+      }
+      recording = null
+      clearTimeout(recordingTimer)
+      modal.close()
+    }
+    recording.start()
+    popup(
+      'Recording…',
+      `<p>Up to 30 seconds. Only you can replay this clip.</p>${btn('stop', 'Stop recording', 'primary wide', 'pause')}`,
+    )
+    recordingTimer = setTimeout(stop, 30000)
+  } catch {
+    stream?.getTracks().forEach((t) => t.stop())
+    modal.close()
+    notify('Microphone unavailable. Type your reply instead.')
+  } finally {
+    busy = false
+  }
+}
+function stop() {
+  if (recording?.state === 'recording') recording.stop()
+}
+modal.addEventListener('close', () => {
+  stop()
+  if (!modal.open) modal.replaceChildren()
+})
+window.addEventListener('pagehide', stop)
+
+async function api(code, payload) {
+  const res = await fetch('/api/conversations', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + code },
+    body: JSON.stringify(payload),
+    signal: AbortSignal.timeout(14000),
+    cache: 'no-store',
+    redirect: 'error',
+  })
+  if (!res.ok) throw new Error('Pilot unavailable')
+  return res.json()
+}
+async function send(line, kind, own) {
+  if (!line.trim() || busy) return
+  const list = turns()
+  let reply,
+    ai = false
+  if (pilot) {
+    busy = true
+    notify('Waiting for a reply…')
+    try {
+      const result = await api(pilot, {
+        scene: { you: scene.you, them: scene.them, intro: scene.intro, opening: scene.opening },
+        pressure: data.pressure,
+        history: list.map(({ line, reply }) => ({ line, reply })),
+        line,
+      })
+      if (!result.reply) throw new Error('No reply')
+      reply = result.reply
+      ai = true
+      notify('')
+    } catch {
+      pilot = ''
+      notify('AI unavailable. Switched to scripted replies.')
+    } finally {
+      busy = false
+    }
+  }
+  reply ||= respond(scene, list, line, kind, data.pressure)
+  if (!own) discardClip()
+  list.push({ line, kind, reply, clip: pendingClip, ai })
+  draft = ''
+  pendingClip = ''
+  play()
+}
+
+document.addEventListener('change', (e) => {
+  if (e.target.id === 'goal') {
+    $('#goal-note').textContent = e.target.value === 'custom' ? '' : goals[e.target.value]
+    $('#own').hidden = e.target.value !== 'custom'
+    $('#custom-goal').required = !$('#own').hidden
+  }
+})
+document.addEventListener('submit', async (e) => {
+  e.preventDefault()
+  if (busy) return
+  const invalid = Array.from(e.target.querySelectorAll('[required]')).find((el) => !el.value.trim())
+  if (invalid) {
+    invalid.focus()
+    notify('Add a few words to continue.')
+    return
+  }
+  switch (e.target.id) {
+    case 'prefs': {
+      const code = $('#code')?.value.trim()
+      if (code) {
+        busy = true
+        $('#pilot-status').textContent = 'Checking code…'
+        try {
+          const result = await api(code, { check: true })
+          if (!result.enabled) throw new Error()
+          if (!modal.open) return
+          pilot = code
+        } catch {
+          $('#pilot-status').textContent =
+            'Code not accepted or pilot unavailable. Clear the code to use scripted replies.'
+          return
+        } finally {
+          busy = false
+        }
+      }
+      readPrefs()
+      modal.close()
+      if (settingsReturn === 'home') home()
+      if (settingsReturn === 'setup') $('main details').innerHTML = preferences()
+      if ($('#engine')) $('#engine').textContent = engineLabel()
+      if (settingsReturn === 'debrief') redrawDebrief()
+      notify(pilot ? 'Settings saved. AI pilot on.' : 'Settings saved. Scripted replies on.')
+      break
+    }
+    case 'custom': {
+      const s = personal($('#opening').value.trim(), $('#role').value, $('#style').value)
+      modal.close()
+      setup(s)
+      break
+    }
+    case 'ready':
+      start()
+      break
+    case 'speak': {
+      const line = $('#words').value.trim()
+      await send(line, identify(line), true)
+      break
+    }
+    case 'card':
+      finish(true)
+      break
+    case 'again': {
+      const line = $('#practice').value.trim()
+      popup(
+        'One more try',
+        `<blockquote>${esc(line)}</blockquote><p>${esc(scene.them)} · ${esc(respond(scene, [], line, identify(line), data.pressure))}</p><p>What would you keep in your own words?</p>${btn('close', 'Back to my card', 'primary wide')}`,
+      )
+    }
+  }
+})
+document.addEventListener('click', (e) => {
+  const button = e.target.closest('[data-do]')
+  if (!button || busy) return
+  const [action, param] = button.dataset.do.split(':'),
+    i = Number(param)
+  if (['home', 'log'].includes(action) && paths) {
+    popup(
+      'Leave this practice?',
+      `<p>Unsaved paths and audio will be discarded.</p>${btn('leave:' + action, 'Leave practice', 'primary wide') + btn('close', 'Keep practicing', 'outline wide')}`,
+    )
+    return
+  }
+  switch (action) {
+    case 'home':
+      home()
+      break
+    case 'log':
+      log()
+      break
+    case 'leave':
+      modal.close()
+      param === 'log' ? log() : home()
+      break
+    case 'scene':
+      setup(scenes[param])
+      break
+    case 'random':
+      setup(scenes[free[Math.floor(Math.random() * free.length)]])
+      break
+    case 'story':
+      setup(story(data.chapter % 4, data.previous))
+      break
+    case 'create':
+      create()
+      break
+    case 'settings':
+      settings()
+      break
+    case 'disable':
+      pilot = ''
+      if ($('#engine')) $('#engine').textContent = engineLabel()
+      if (view === 'home') home()
+      settings()
+      break
+    case 'about':
+      popup(
+        'How it works',
+        `<p>Practice a moment you wish you could do over. Choose a role and an “I will,” try a reply, then rewind and compare. You decide which path continues.</p><p>Christian coaching is optional. A respectful no, a repair or a pause can be enough.</p><p>Scripted replies use written branches and simple word matching. The private AI pilot is optional. Neither can predict a real person’s reaction.</p><p>Cards, preferences and chapter progress stay in this browser. Your conversation and audio are discarded when you leave practice. Use fictional details.</p>${btn('close', 'Got it', 'primary wide')}`,
+      )
+      break
+    case 'choice': {
+      const [kind, line] = suggestions(scene, turns())[i]
+      send(line, kind, false)
+      break
+    }
+    case 'pause':
+      pause()
+      break
+    case 'resume':
+      data.pressure = selected('adjust')
+      save()
+      modal.close()
+      break
+    case 'end':
+      modal.close()
+      if (turns().length) {
+        discardClip()
+        debrief()
+      } else if (paths.length > 1) compare()
+      else home()
+      break
+    case 'rewind':
+      rewind(i)
+      break
+    case 'compare':
+      rememberText()
+      compare()
+      break
+    case 'path':
+      active = i
+      compare()
+      break
+    case 'use':
+      active = i
+      turns().length ? debrief() : play()
+      break
+    case 'return':
+      play()
+      break
+    case 'reject':
+      declined.add(turns()[i])
+      redrawDebrief()
+      break
+    case 'softer':
+      data.tone = data.tone === 'Candid' ? 'Direct' : 'Gentle'
+      save()
+      redrawDebrief()
+      break
+    case 'firmer':
+      data.tone = data.tone === 'Gentle' ? 'Direct' : 'Candid'
+      save()
+      redrawDebrief()
+      break
+    case 'rehearse':
+      popup(
+        'A fresh reply',
+        `<blockquote>${esc(scene.fresh)}</blockquote>
+      <form id="again"><label for="practice">Try it in your own words</label><textarea id="practice" maxlength="600" required></textarea><button class="primary wide">Rehearse</button></form>`,
+      )
+      break
+    case 'finish':
+      finish(false)
+      break
+    case 'tried':
+      data.log[i].tried = !data.log[i].tried
+      save()
+      log()
+      break
+    case 'remove':
+      popup(
+        'Delete this card?',
+        btn('delete:' + i, 'Delete card', 'primary wide') + btn('close', 'Cancel', 'outline wide'),
+      )
+      break
+    case 'delete':
+      data.log.splice(i, 1)
+      save()
+      modal.close()
+      log()
+      break
+    case 'clear':
+      popup(
+        'Clear this device?',
+        `<p>Remove your cards, settings and story progress on this browser?</p>${btn('erase', 'Clear progress', 'primary wide') + btn('close', 'Cancel', 'outline wide')}`,
+      )
+      break
+    case 'erase':
+      data = initial()
+      pilot = ''
+      save()
+      modal.close()
+      home()
+      break
+    case 'mic':
+      popup(
+        'Record a short clip',
+        `<p>Speak your reply, then type the words for the character. Audio stays in memory for replay and is never analyzed. Starting a new clip replaces any unsent clip.</p>${btn('record', 'Start recording', 'primary wide', 'mic')}`,
+      )
+      break
+    case 'record':
+      record()
+      break
+    case 'stop':
+      stop()
+      break
+    case 'deleteaudio':
+      for (const path of paths) for (const t of path) t.clip = ''
+      for (const url of clips) URL.revokeObjectURL(url)
+      clips.clear()
+      redrawDebrief()
+      break
+    case 'deleteclip':
+      discardClip()
+      $('#clip').innerHTML = ''
+      break
+    case 'close':
+      modal.close()
+      break
+  }
+})
+home()
