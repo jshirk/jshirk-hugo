@@ -316,17 +316,17 @@ function enter(){
   code=''
   scene=null
   turns=[]
-  add('h1','Rehearse with AI')
-  add('p','Practice a conversation coming up, or meet a friend for lunch.')
+  add('h1','Practice becoming the person you want to be.').style.textWrap='balance'
+  add('p','Try saying the hard part out loud. Then try it another way.')
   const label=add('label','Private pilot code')
   const key=add('input','')
   key.type='password'
-  key.placeholder='Enter your original pilot code'
+  key.placeholder='Enter your pilot code'
   key.autocomplete='off'
   key.addEventListener('keydown',event=>{if(event.key==='Enter'){event.preventDefault();main.querySelector('button').click()}})
   key.id=label.htmlFor='pilot'
-  add('small','Keep your OpenAI API key in Netlify. Netlify and OpenAI receive the scene and your dialogue. Only the coach receives your optional intention. Leave out names and private details. No recording or saved transcript in this app.')
-  if(reviewing)add('aside','Developer review · This tab keeps rewinds and flags until you clear it or reload. Sharing is manual. Export before closing.')
+  add('small','Netlify and OpenAI process your dialogue. Only the coach sees your intention. Leave out identifying details. This app doesn’t save a transcript.')
+  if(reviewing)add('aside','Review mode · Share before closing. Rewinds and flags stay in this tab until you clear or reload.')
   run(reviewing?'Start review session':'Start practice','Checking…',async()=>{
     code=key.value.trim()
     if(/^sk-/i.test(code)) {key.value='';code='';throw Error('Use your private pilot code here. API keys belong in Netlify only.')}
