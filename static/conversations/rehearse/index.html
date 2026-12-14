@@ -10,7 +10,7 @@
 *{box-sizing:border-box}
 body{margin:auto;padding:0 6vw 24px;max-width:680px;background:#f8f6ef;color:#20372e;font:17px/1.45 system-ui,sans-serif}
 header{display:flex;align-items:center;gap:10px;padding:20px 0;border-bottom:1px solid #d6dacd;font:bold italic 21px Georgia,serif}
-header img{width:34px}
+.cue{font-style:italic;color:#526357}header img{width:34px}
 main{padding-top:clamp(22px,6svh,64px);outline:none}
 h1,blockquote{font:normal clamp(27px,6vw,37px)/1.18 Georgia,serif;letter-spacing:-.02em;margin:10px 0 22px;overflow-wrap:anywhere;white-space:pre-line}
 small{display:block;color:#546256;font-size:14px}
@@ -49,7 +49,7 @@ function button(title,action,style=''){
   el.onclick=action
   return el
 }
-let line='',exampleMode=false
+let line=''
 function input(label,example,value,action,cta){
   const title=add('label',label)
   title.htmlFor='words'
@@ -72,7 +72,6 @@ function setup(){
   add('h1','What might they say to you?')
   add('p','Write it exactly as you imagine hearing it.')
   input('Their words','You’re not a good friend.',line,words=>{
-    exampleMode=false
     if (/^i(?:’m|'m| am) not a good friend[.!]?$/i.test(words)){
       show()
       line=words
@@ -86,7 +85,7 @@ function setup(){
     line=words
     practice()
   },'Practice out loud')
-  button('Try the friendship example',()=>{exampleMode=true;line='You’re not a good friend.';practice()},'link')
+  button('Try a scene · Lunch with a friend',()=>play(),'link')
   add('small','No recording. Your words stay on this page.')
 }
 function quote(words){
@@ -97,30 +96,102 @@ function aloud(next){
   add('p','Say your reply out loud, the way you actually would.')
   button('I’ve answered',next,'primary')
 }
-function friendship(){
-  return exampleMode
-}
 function practice(){
   show()
-  if(friendship()) add('aside','In this example, you missed a Tuesday coffee with a friend and didn’t text.')
   quote(line)
   aloud(()=>choose())
   button('Edit their words',setup,'link')
 }
-const friend=[
-  ['I explained what’s been going on with me.',
-   'I know you’ve had a lot going on. I just wish you’d told me you couldn’t come. I sat there for half an hour.',
-   'Try acknowledging the wait before you explain what happened.'],
-  ['I asked what made them feel that way.',
-   'Remember Tuesday? I was sitting there by myself. Then I felt stupid for even thinking you’d show up.',
-   'Try saying back what Tuesday felt like for them. Give them room to correct you.'],
-  ['I apologized or offered to fix it.',
-   'You said sorry last time too. How do I know I won’t be sitting there alone next week?',
-   'Try making one small promise you can actually keep.'],
-  ['I pushed back on being called a bad friend.',
-   'Okay. That came out wrong. But you said you’d be there on Tuesday, and you never showed.',
-   'Try owning the missed plan without accepting a label about who you are.']
+// Each turn is an observable cue, the friend's words, and possible spoken replies.
+// Each final pair supplies the friend's last line and one prompt for a second take.
+const scenes=[
+  ['They grin and pull out a chair.', 'Well, look who it is. Wasn’t sure I’d ever see you again.', [
+    ['Hey, I’m a very important guy.', 'They laugh, then look down at the menu.', 'Yeah, I know. I almost went ahead and ordered. Figured it was fifty-fifty you’d come.', [
+      ['Wait, did you really think I’d bail?', 'I mean, last time you said you’d call me back and that was… what, October?', 'Can you stay with that missed call for a moment before explaining October?'],
+      ['Come on, I’m here, aren’t I?', 'Yeah. You’re here. So what are you getting?', 'Try going back to “fifty-fifty.” How could you ask about it without making the whole joke an issue?']
+    ]],
+    ['I know. Work’s been nuts.', 'They nod.', 'Yeah, I saw the pictures from the weekend. How was the trip?', [
+      ['It was good. We booked that months ago.', 'You don’t have to explain. I just didn’t know everybody was going.', 'What could you ask about the weekend before you explain who made the plans?'],
+      ['Ah. Did you think I was blowing you off?', 'A little. You had time to go. I couldn’t even get a text back.', 'Try acknowledging the unanswered text while leaving room to enjoy the trip.']
+    ]],
+    ['I’ve missed you. Has it felt like I’ve disappeared?', 'They smile.', 'I was giving you a hard time. But yeah, I did kind of wonder if I’d done something.', [
+      ['No! Why would you think that?', 'You just stopped calling. I kept replaying that last dinner.', 'Try reassuring them first. Then ask what they remember about dinner.'],
+      ['You didn’t. I said I’d call and I didn’t. I’m sorry.', 'Okay. That’s a relief. I almost didn’t text you today.', 'What could you ask about the moment they almost didn’t text?']
+    ]]
+  ]],
+  ['You say, “Sorry it’s been so long.” They slide a menu over.', 'Oh, you’re fine. Hey, have you tried the food here?', [
+    ['No, what’s good?', 'They point to the sandwiches. You order. A few minutes pass.', 'So how long have you got? I know you’re busy.', [
+      ['I’ve got twenty minutes. Why?', 'Oh, just checking. I’ll get mine to go.', 'Try being honest about your time and making it clear you want to be here.'],
+      ['I’ve got the whole hour. I’ve missed this.', 'Me too. I was going to ask you to meet up last week, actually.', 'Leave a little silence after “last week.” What would you like to know?']
+    ]],
+    ['Are you sure? You seem upset.', 'They glance at the table next to you.', 'Seriously, can we just eat?', [
+      ['I just want to know if we’re okay.', 'I said we’re fine. I don’t want to do this here.', 'They asked to stop. How could you take that seriously even if you still feel uneasy?'],
+      ['Yeah, sorry. Pass me the menu?', 'Here. The soup’s good.', 'Try letting lunch be lunch. What could you do later to show you want to see them again?']
+    ]],
+    ['I’ve been pretty hard to get hold of. I’m sorry.', 'They fold the corner of the menu. A few seconds pass in silence.', '', [
+      ['I mean, with everything going on at home…', 'Really, you don’t have to explain. I get it.', 'Try ending after “I’m sorry.” Take a breath before deciding whether to say more.'],
+      ['I stayed quiet.', 'I did miss you. I just got tired of being the one who always asks.', 'How would you respond if they’re right about who usually asks?']
+    ]]
+  ]],
+  ['You sit down. They don’t take their coat off.', 'You know, you’re a pretty lousy friend sometimes.', [
+    ['You could’ve called me too.', 'They take out their phone.', 'You want to count? Because I can show you the last six texts.', [
+      ['Go ahead. Look at what I was dealing with that week.', 'Forget it. I’m not doing this.', 'Try backing out of the argument over the texts. What part can you own?'],
+      ['Hang on. That was a cheap shot. I know you tried.', 'I did. After a while I felt like an idiot asking again.', 'Say what you heard about asking again. Give them a chance to correct you.']
+    ]],
+    ['That hurt. What’s going on?', 'Their voice carries. Someone at the next table looks over.', 'You told me to call if I needed anything. I called you from the hospital.', [
+      ['I didn’t know you were at the hospital!', 'I know. You didn’t pick up. And then you never called back.', 'Try separating what you didn’t know from the call you didn’t return.'],
+      ['I missed that call. What happened?', 'Dad fell again. He’s home now. I just needed somebody to talk to that night.', 'What would it sound like to stay with that night before offering help today?']
+    ]],
+    ['I’ll talk about what happened. Don’t call me names.', 'They lean back.', 'So now we’re talking about how I said it?', [
+      ['Yeah. I’m not going to sit here and get insulted.', 'Fine. Maybe we should do this another day.', 'If you need to stop, how could you leave a way back into the conversation?'],
+      ['That matters too. I do want to know what happened.', 'I left three messages. You sent me a thumbs-up.', 'Can you own the thumbs-up and still keep the limit you set?']
+    ]]
+  ]]
 ]
+let active=0
+function play(i=0){
+  active=i
+  turn(scenes[i],true)
+}
+function turn(node,first=false){
+  show()
+  if(first) add('small','You used to meet every Thursday. It’s been six weeks. Your friend finally got you out for lunch.')
+  const [cue,words,choices]=node
+  add('p',cue,'cue')
+  if(words) quote(words)
+  else add('blockquote','…').setAttribute('aria-label','Silence')
+  add('p',words?'Say your reply out loud first.':'You can wait. Or say what you’d normally say to fill the silence.')
+  button('Choose my closest reply',()=>match(node,first),'primary')
+  if(first) {
+    button('Try another opening',()=>play((active+1)%scenes.length),'link')
+    button('Practice my own conversation',setup,'link')
+  }
+  else button('Start this scene over',()=>play(active),'link')
+}
+function match(node,first){
+  show()
+  add('h1','What came closest?')
+  for(const [said,...next] of node[2]){
+    button(said,()=>first?turn(next):endScene(node,...next))
+  }
+  button('I said something else',()=>{
+    show()
+    add('h1','Stay with your words.')
+    add('p',node[0],'cue')
+    if(node[1]) quote(node[1])
+    add('p','Imagine hearing your reply from their seat. What might you say or do next? Try it aloud.')
+    button('Try that moment again',()=>turn(node,first),'primary')
+    button('Finish',setup,'link')
+  },'link')
+}
+function endScene(node,reply,prompt){
+  show()
+  quote(reply)
+  add('aside',prompt)
+  button('Try that moment again',()=>turn(node),'primary')
+  button('Try another opening',()=>play((active+1)%scenes.length),'link')
+  button('Finish',setup,'link')
+}
 const general=[
   ['I explained my side.', 'What part of your explanation might be hardest for them to accept?', 'Try asking what they heard you say before explaining more.'],
   ['I asked a question.', 'What answer would be difficult for you to hear?', 'Try repeating the part you most want to argue with. Ask if you got it right.'],
@@ -130,9 +201,8 @@ const general=[
 function choose(){
   show()
   add('h1','What came closest?')
-  const options=friendship()?friend:general
-  for(const [name,reply,tip] of options){
-    button(name,()=>options===friend?second(reply,tip):imagine(reply,tip))
+  for(const [name,reply,tip] of general){
+    button(name,()=>imagine(reply,tip))
   }
   button('Something else',()=>imagine('Imagine their next sentence.','Try answering the same line again, this time in one sentence.'),'link')
 }
@@ -143,13 +213,6 @@ function imagine(prompt,tip){
   button('I’ve tried both sides',()=>finish(tip),'primary')
   button('Back to my reply',choose,'link')
 }
-function second(reply,tip){
-  show()
-  add('div','One possible reply','label')
-  add('blockquote','“'+reply+'”')
-  aloud(()=>finish(tip))
-  button('Try a different reply',choose,'link')
-}
 function finish(tip){
   show()
   add('div','One more try','label')
@@ -159,6 +222,8 @@ function finish(tip){
   button('Try another response',choose,'primary')
   button('Finish',()=>{line='';setup()},'link')
 }
-setup()
+if(location.hash==='#lunch') play()
+else setup()
 </script>
 </html>
+
