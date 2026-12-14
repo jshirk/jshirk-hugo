@@ -276,3 +276,43 @@ test('three coaching styles change the observation independently of the characte
   const styles = ['Gentle', 'Direct', 'Candid']
   assert.equal(new Set(styles.map(style => coaching([moment], style)[0].text)).size, 3)
 })
+test('familiar replies use authored lines, with constrained tone and branch context', async t=>{
+  const code='fictional-pilot-code'
+  const original=process.env
+  process.env={...original,CONVERSATION_PILOT_CODE:code,CONVERSATION_OPENAI_API_KEY:'fake'}
+  t.after(()=>{process.env=original})
+  const model=t.mock.method(globalThis,'fetch',async()=>Response.json({choices:[{message:{content:'Generated reply'}}]}))
+  const scene={you:'Me',them:'Friend',intro:'We disagree about last week.',opening:'Can we talk?',path:'usual',
+    reaction:'Apologizes but says that is not what they meant.'}
+  const line='I know you’ve apologized, but that still stings.'
+  const send=(extra={})=>handle(new Request('https://preview.example/api/conversations',{
+    method:'POST',headers:{authorization:'Bearer '+code,'content-type':'application/json'},
+    body:JSON.stringify({scene,mode:'partner',history:[],line,pressure:'Medium',...extra})
+  }))
+  const first=await (await send()).json()
+  assert.deepEqual(first,{reply:'I thought I apologized for that already.',source:'written'})
+  const variations=new Set([first.reply])
+  for(const tone of ['soft','firm','indirect','direct']){
+    variations.add((await (await send({tone})).json()).reply)
+  }
+  assert.equal(variations.size,5)
+  for(const [behavior,words] of Object.entries({
+    dispute:'Do you remember saying that?',humor:'I haven’t seen you in ages.',
+    avoid:'Are we okay?',withdraw:'Can you say something?',counter:'Do you see how that hurt me?',
+    blunt:'Can I be honest?',repair:'Can we talk?'
+  })){
+    const result=await (await send({scene:{...scene,behavior},line:words})).json()
+    assert.equal(result.source,'written',behavior)
+  }
+  assert.equal((await send({tone:'other'})).status,400)
+  assert.equal((await send({scene:{...scene,behavior:'other'}})).status,400)
+  assert.equal(model.mock.callCount(),0)
+  for(const extra of [{history:[{line,reply:first.reply}]},{line:'Please stop. '+line},
+    {scene:{...scene,path:'fear'}},{scene:{...scene,path:'hope'}},
+    {scene:{...scene,reaction:'Never apologizes.'}},{line:'How do you see me?',tone:'direct'}]){
+    assert.equal((await (await send(extra)).json()).reply,'Generated reply')
+  }
+  const prompt=JSON.parse(model.mock.calls.at(-1).arguments[1].body).messages[0].content
+  assert.match(prompt,/Make|more direct/)
+  assert.match(prompt,/disputing wording/)
+})

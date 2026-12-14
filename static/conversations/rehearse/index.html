@@ -58,12 +58,69 @@ aside{padding:14px 18px;background:#e8eee5;border-radius:14px;margin:16px 0}
 .point{transition:box-shadow .16s,background .16s}
 @keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 }
+button.tune{width:auto;min-height:44px;background:transparent;color:#476756;font-size:14px;letter-spacing:0;border:none;padding:6px 0;margin:-16px 0 8px;display:flex;align-items:center;gap:8px}
+.tune::before{content:"";flex:none;width:17px;height:17px;border-radius:50%;border:1px solid currentColor;background:linear-gradient(135deg,transparent 42%,currentColor 43% 55%,transparent 56%) center/65% 65% no-repeat}
+.compass{position:relative;isolation:isolate;display:grid;grid-template-columns:1fr 54px 1fr;grid-template-rows:52px 86px 52px;align-items:center;max-width:380px;margin:20px auto}
+.compass:before,.compass:after{content:"";position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);z-index:-1}
+.compass:before{width:148px;height:148px;border-radius:50%;border:1px solid #becdbc;background:radial-gradient(circle,#d8e6d9,#eef1e8 58%,transparent 59%),linear-gradient(#b8c2af,#b8c2af) center/1px 100% no-repeat,linear-gradient(#b8c2af,#b8c2af) center/100% 1px no-repeat}
+.compass:after{width:38px;height:38px;background:linear-gradient(135deg,#23543e 50%,#b99051 50%);clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%)}
+.compass button{font-size:15px;justify-self:center;width:100%;max-width:138px;margin:0;padding:8px 4px;border-radius:26px;text-align:center;box-shadow:0 2px 6px #213c2f0a}
+.compass .soft,.compass .firm{grid-column:1/4}
+.compass .soft{grid-row:1}
+.compass .firm{grid-row:3}
+.compass .direct{grid-area:2/3}
+.compass .indirect{grid-area:2/1}
+.compass button[aria-pressed=true]{color:white;background:#23543e}
+body:has(.room){overflow:hidden;padding:0}
+body:has(.room) header{display:none}
+main.room{position:fixed;inset:0 0 auto;margin:auto;max-width:660px;height:100dvh;padding:0 clamp(14px,4vw,25px) max(env(safe-area-inset-bottom),8px);display:flex;flex-direction:column;background:#f8f6ef}
+.roomtop{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #20372e1c}
+.roomtop img{width:38px;height:38px}
+.roomtop div{min-width:0;flex:1}
+.roomtop h1{font:600 21px/1.2 Georgia,serif;letter-spacing:-.3px;margin:0;text-overflow:ellipsis;overflow:hidden;white-space:nowrap}
+.roomtop small{font-size:13px;margin-top:3px}
+.roomtop button{width:44px;margin:0;padding:0;text-align:center;letter-spacing:2px;background:transparent;border:none}
+.thread{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;overflow-anchor:none;scrollbar-width:thin;padding:12px 3px 4px;scroll-padding-block:12px}
+.thread .cue{text-align:center;font-size:15px}
+.thread .setup{max-width:30em;margin:8vh auto 12px;text-align:center}
+.setup p{font-size:16px;color:#526357}
+.bubble,.transcript .bubble{width:fit-content;max-width:84%;font:400 17px/1.42 system-ui,sans-serif;letter-spacing:-.012em;padding:11px 16px;margin:9px auto 9px 0;border-radius:22px 22px 22px 6px;white-space:pre-wrap;overflow-wrap:anywhere;box-shadow:0 1px 2px #1a33230a;background:#e6e9e2;color:#1c3028}
+.bubble.mine,.transcript .bubble.mine{margin:9px 0 9px auto;border-radius:22px 22px 6px 22px;background:#214f40;color:#fffefa}
+.thread .tune{margin:-6px 0 3px;font-size:13px}
+.ellipsis{display:flex;gap:5px;padding:17px}
+.ellipsis i{width:7px;height:7px;background:#688375;border-radius:50%}
+.composer{display:flex;gap:6px;align-items:flex-end;border:1px solid #c8d1c6;background:#fffefa;border-radius:26px;padding:4px;box-shadow:0 3px 10px #25483308;margin-top:6px}
+.composer:focus-within{border-color:#38614e}
+.composer textarea{margin:0;border:none;resize:none;flex:1;min-width:0;min-height:44px;max-height:min(132px,24dvh);line-height:24px;padding:10px 12px;background:none;outline:none}
+.composer button{width:44px;height:44px;min-height:44px;background:#214f40;color:white;border:0;border-radius:50%;margin:0;padding:0;display:grid;place-items:center}
+.composer button:before{content:'';width:23px;height:23px;background:currentColor;clip-path:polygon(45% 99%,45% 22%,14% 54%,6% 46%,50% 2%,94% 46%,86% 54%,55% 22%,55% 99%)}
+.composer button:disabled{opacity:.42}
+.tools{display:flex;justify-content:space-evenly;align-items:center}
+.tools .link{margin:0;font:550 14px/1.2 system-ui,sans-serif;text-decoration:none;color:#37604e;padding:6px;width:auto;flex:1;letter-spacing:-.01em}
+.chaterror{color:#862d21}
+.finished{border-top:1px solid #d6dacd;text-align:center;padding:10px 0 0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-height:520px){.roomtop{padding:3px 0}.roomtop small{display:none}}
+@media(prefers-reduced-motion:no-preference){
+.bubble.arrive{animation:arrive .22s ease-out}
+@keyframes arrive{from{transform:translateY(5px);opacity:.28}to{transform:none;opacity:1}}
+.ellipsis i{animation:breathe 1s ease-in-out infinite alternate}
+.ellipsis i:nth-child(2){animation-delay:.19s}
+.ellipsis i:nth-child(3){animation-delay:.38s}
+@keyframes breathe{from{opacity:.4;transform:translateY(1px)}to{opacity:1;transform:translateY(-2px)}}
+.composer button{transition:opacity .15s,transform .15s}
+.composer button:active{transform:scale(.92)}
+}
 </style>
 <header><img alt="" src="/conversations/plane.svg">Tough Conversation</header>
 <main tabindex="-1"></main>
 <script>
 const main=document.querySelector('main')
+let leaveRoom
 function show(){
+  leaveRoom?.()
+  leaveRoom=null
+  main.className=''
   main.replaceChildren()
   window.scrollTo(0,0)
   main.focus({preventScroll:true})
@@ -247,13 +304,14 @@ function resetLog(){
 function record(kind,turn,result,start){
   if(!reviewing)return
   const ms=Math.round(performance.now()-start)
-  log.push({kind,path:scene.path,parent:turn.parent,id:turn.id,line:turn.line,reply:turn.reply,intent:turn.intent,
+  log.push({kind,source:kind==='reply'?turn.source:undefined,tone:turn.tone,path:scene.path,parent:turn.parent,id:turn.id,line:turn.line,reply:turn.reply,intent:turn.intent,
     feedback:turn.feedback,depth:turns.length,ms,usage:result.usage})
 }
 function report(){
   const rows=['Tough Conversation · Private review','Scenario: '+scene.intro,scene.userFirst?'You opened the conversation.':'Opening: '+scene.opening]
   if(scene.path)rows.push('Current rehearsal: '+paths[scene.path])
   for(const key of ['reaction','pattern','history','perspective'])if(scene[key])rows.push(key+': '+scene[key])
+  if(scene.behavior)rows.push('Usual response: '+scene.behavior)
   const ids=new Set(turns.map(t=>t.id))
   let cost=0, measured=0, requests=0
   for(const item of log){
@@ -266,6 +324,11 @@ function report(){
       rows.push('Coaching on '+ref)
       if(item.intent)rows.push('Intention: '+item.intent)
       rows.push('Coach: '+item.feedback)
+    }
+    if(item.kind==='reply'&&item.tone)rows.push('Direction: '+toneNames[item.tone])
+    if(item.source){
+      rows.push(item.source==='manual'?'Your suggested wording · No model call':'Written response · No model call')
+      continue
     }
     requests++
     let stats=item.ms+' ms'
@@ -368,7 +431,7 @@ function enter(){
   key.autocomplete='off'
   key.addEventListener('keydown',event=>{if(event.key==='Enter'){event.preventDefault();main.querySelector('button').click()}})
   key.id=label.htmlFor='pilot'
-  add('small','Netlify and OpenAI process your scenario and dialogue. Only the coach receives your private notes. Leave out identifying details. This app doesn’t save a transcript.')
+  add('small','Replies use AI and written examples. Netlify and OpenAI process your scenario and dialogue. Only the coach receives your private notes. Leave out identifying details. This app doesn’t save a transcript.')
   if(reviewing)add('aside','Review mode · Share before closing. Rewinds and flags stay in this tab until you clear or reload.')
   run(reviewing?'Start review session':'Start practice','Checking…',async()=>{
     code=key.value.trim()
@@ -449,6 +512,17 @@ function custom(){
   intro.oninput()
   both.append(who,role)
   const reaction=detail(both,'What do they tend to say or do?','Dad gets quiet, then jokes, “Guess you’ve got a new family now.”',900,profile.reaction)
+  const behaviorLabel=add('label','Their usual response')
+  const behavior=add('select','')
+  behavior.id=behaviorLabel.htmlFor='behavior'
+  for(const [key,title] of Object.entries({'':'Use my description',settled:'Thinks it’s already settled',dispute:'Disputes what was said',humor:'Makes a joke',avoid:'Acts like everything is fine',withdraw:'Goes quiet or leaves',counter:'Turns it back on me',blunt:'Says it bluntly',repair:'Tries to work it out'})){
+    const option=document.createElement('option')
+    option.value=key
+    option.textContent=title
+    behavior.append(option)
+  }
+  behavior.value=profile.behavior||''
+  both.append(behaviorLabel,behavior)
   const pattern=detail(both,'What happens between you?','I start explaining. He talks over me. We raise our voices and he walks out.',900,profile.pattern)
   const history=detail(both,'What else matters between you?','We used to be close. It goes better when we’re alone and have time.',900,profile.history)
   const opening=detail(both,'Want them to start?','Optional · Write their exact opening line to you.',350,profile.opening)
@@ -460,7 +534,7 @@ function custom(){
   const begin=button('Begin',()=>{
     if(!intro.value.trim()){intro.focus();return}
     const start=words=>{
-      profile={path:picker.select.value,perspective:perspective.value.trim(),role:role.value.trim(),intro:intro.value.trim(),reaction:reaction.value.trim(),pattern:pattern.value.trim(),history:history.value.trim(),opening:words}
+      profile={behavior:behavior.value,path:picker.select.value,perspective:perspective.value.trim(),role:role.value.trim(),intro:intro.value.trim(),reaction:reaction.value.trim(),pattern:pattern.value.trim(),history:history.value.trim(),opening:words}
       plan={reflex:reflex.value.trim(),trigger:trigger.value.trim(),action:action.value.trim()}
       scene={...profile,outcome:picker.note.value.trim(),you:'Me',them:profile.role||relationship(profile.intro)||'Conversation partner',userFirst:!words}
       turns=[]
@@ -488,7 +562,7 @@ function lunch(i){
   chat()
 }
 function payload(mode,line,history){
-  return {mode,scene,...(mode==='coach'?{plan}:{}),pressure:'Medium',history:history.map(t=>({line:t.line,reply:t.reply})),line}
+  return {mode,scene,...(mode==='coach'?{plan}:{tone:history.at(-1)?.tone}),pressure:'Medium',history:history.map(t=>({line:t.line,reply:t.reply})),line}
 }
 function branches(){
   const children=new Map()
@@ -579,7 +653,7 @@ function mapView(draft){
       nodes.set(t.id,prev)
     })
   })
-  function select(row,index,jump){
+  function select(row,index,jump,scrub=false){
     route=row
     const trail=routes[row],current=trail[index]
     caption.textContent=name(row)+' · '+(current.path?paths[current.path]+' · ':'')+(index+1)+' / '+trail.length
@@ -596,28 +670,26 @@ function mapView(draft){
     viewport.scrollLeft=focus.x-viewport.clientWidth/2
     viewport.scrollTop=focus.y-viewport.clientHeight/2
     transcript.replaceChildren()
-    const other=scene.them==='Conversation partner'?'Them':scene.them
     if(scene.opening){
-      el(transcript,'div',other,'label')
-      el(transcript,'p',scene.opening,'spoken')
+      bubble(transcript,scene.opening)
     }
     let chosen
     trail.forEach((t,i)=>{
       const card=el(transcript,'article','','exchange'+(index===i?' chosen':''))
       if(index===i)chosen=card
-      el(card,'div','Turn '+(i+1)+' · You','label')
-      el(card,'p',t.line)
-      el(card,'div',other,'label')
-      el(card,'p',t.reply,'spoken')
+      el(card,'div','Turn '+(i+1)+(t.tone?' · '+toneNames[t.tone]:'')+(t.source==='manual'?' · Your wording':''),'label')
+      bubble(card,t.line,true)
+      bubble(card,t.reply)
       const alternatives=archive.filter(a=>a.parent===t.parent&&a!==t)
       if(alternatives.length){
         const compare=el(card,'details')
         el(compare,'summary','Compare this moment ('+(alternatives.length+1)+')')
         for(const a of alternatives){
           const j=routes.findIndex(r=>r.includes(a))
-          el(compare,'div',name(j)+(a.path?' · '+paths[a.path]:''),'label')
-          el(compare,'p',a.line===t.line?'Same words from you':a.line)
-          el(compare,'p',a.reply,'spoken')
+          el(compare,'div',name(j)+(a.path?' · '+paths[a.path]:'')+(a.tone?' · '+toneNames[a.tone]:'')+(a.source==='manual'?' · Your wording':''),'label')
+          if(a.line===t.line)el(compare,'small','Same words from you')
+          else bubble(compare,a.line,true)
+          bubble(compare,a.reply)
           el(compare,'button','Follow '+name(j),'link').onclick=()=>select(j,i,true)
         }
       }
@@ -629,9 +701,9 @@ function mapView(draft){
       chat()
     }
     el(transcript,'small','Paths stay in this tab until you reload, change conversations or end practice.')
-    if(jump)window.scrollBy(0,chosen.getBoundingClientRect().top-panel.offsetHeight-10)
+    if(jump)window.scrollBy({top:chosen.getBoundingClientRect().top-panel.offsetHeight-10,behavior:scrub?'instant':motion()})
   }
-  slider.oninput=()=>select(route,Number(slider.value)-1,true)
+  slider.oninput=()=>select(route,Number(slider.value)-1,true,true)
   select(route,Math.max(0,turns.length-1),false)
 }
 function rewind(){
@@ -639,56 +711,240 @@ function rewind(){
   if(reviewing)log.push({kind:'rewind',id:last.id,parent:turns.at(-1)?.id})
   chat(last.line)
 }
+const toneNames={soft:'Softer',indirect:'Less direct',direct:'More direct',firm:'Firmer'}
+function appendTurn(line,result,started,tone){
+  if(!result.reply)throw Error('No reply. Try again.')
+  const node={line,reply:result.reply,id:++serial,parent:turns.at(-1)?.id||0,path:scene.path,
+    outcome:scene.outcome,tone,source:result.source}
+  archive.push(node)
+  turns.push(node)
+  record('reply',node,result,started)
+}
+function adjust(last,draft){
+  show()
+  add('h1','How would they say it?')
+  add('blockquote','“'+last.reply+'”')
+  add('small','Choose a direction to try the same moment again. The change follows this path. Your original stays on the map.')
+  const dial=add('div','','compass')
+  const status=add('small','')
+  status.setAttribute('role','status')
+  const before=turns.slice(0,-1)
+  function replace(result,started,tone){
+    if(!result.reply)throw Error('No reply. Try again.')
+    turns=before
+    appendTurn(last.line,result,started,tone)
+    chat(draft)
+  }
+  async function change(tone){
+    const controls=[...main.querySelectorAll('button,textarea')]
+    controls.forEach(e=>e.disabled=true)
+    status.textContent='Trying a different reply…'
+    try{
+      const started=performance.now()
+      const result=await requestAI({...payload('partner',last.line,before),tone})
+      if(result.reply===last.reply)throw Error('That came back the same. Try another direction or use their words.')
+      replace(result,started,tone)
+    }catch(error){
+      status.textContent=error.message||'Try again.'
+      controls.forEach(e=>e.disabled=false)
+    }
+  }
+  for(const [key,title] of Object.entries(toneNames)){
+    const b=button(title,()=>change(key),key)
+    b.setAttribute('aria-pressed',String(last.tone===key))
+    dial.append(b)
+  }
+  const exact=add('details','')
+  exact.append(add('summary','I know what they’d say'))
+  const label=add('label','Their words')
+  const field=add('textarea','')
+  field.id=label.htmlFor='exact'
+  field.rows=2
+  field.maxLength=650
+  field.placeholder='Write their reply here.'
+  const use=button('Use their words',()=>{
+    const reply=field.value.trim()
+    if(!reply){field.focus();return}
+    if(reply===last.reply){chat(draft);return}
+    replace({reply,source:'manual'},performance.now(),last.tone)
+  },'retry')
+  exact.append(label,field,use,add('small','This becomes their message in this path.'))
+  submitOnEnter(field,use)
+  button('Keep original',()=>chat(draft),'link')
+}
+function child(parent,tag,words='',cls=''){
+  const e=document.createElement(tag)
+  e.className=cls
+  e.textContent=words
+  parent.append(e)
+  return e
+}
+function bubble(parent,words,mine=false,arrive=false){
+  const node=child(parent,'div','','bubble'+(mine?' mine':'')+(arrive?' arrive':''))
+  child(node,'span',mine?'You. ':scene.them+'. ','sr')
+  child(node,'span',words)
+  return node
+}
+const motion=()=>window.matchMedia?.('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'
 function chat(draft=''){
   show()
+  main.className='room'
+  const head=child(main,'div','','roomtop')
+  const icon=child(head,'img')
+  icon.src='/conversations/plane.svg'
+  icon.alt=''
+  const title=child(head,'div')
+  child(title,'h1',scene.them==='Conversation partner'?'Conversation':scene.them)
+  child(title,'small',paths[scene.path]||'Lunch with a friend')
+  const more=child(head,'button','•••')
+  more.setAttribute('aria-label','Conversation options')
+  more.onclick=()=>options(value())
+  const thread=child(main,'section','','thread')
+  thread.setAttribute('role','log')
+  thread.setAttribute('aria-label','Conversation')
+  thread.tabIndex=0
+  if(scene.them==='Old friend')child(thread,'p',scenes[active][0],'cue')
+  if(scene.opening)bubble(thread,scene.opening)
+  for(const t of turns){bubble(thread,t.line,true);bubble(thread,t.reply)}
+  let setup,field,send,tune,busy=false
+  if(!turns.length&&scene.userFirst){
+    setup=child(thread,'div','','setup')
+    child(setup,'h2','How would you start?')
+    child(setup,'p',scene.intro)
+  }
+  const status=child(main,'small','','chaterror')
+  status.setAttribute('role','alert')
+  const footer=child(main,'div')
+  const tools=child(main,'div','','tools')
+  const value=()=>field?.value||''
+  const nearEnd=()=>thread.scrollHeight-thread.scrollTop-thread.clientHeight<65
+  function follow(animate=false){
+    thread.scrollTo({top:thread.scrollHeight,behavior:animate?motion():'instant'})
+  }
+  const viewport=window.visualViewport
+  if(viewport){
+    const resize=()=>{
+      const stick=nearEnd()
+      main.style.height=viewport.height+'px'
+      main.style.top=viewport.offsetTop+'px'
+      if(stick)follow()
+    }
+    resize()
+    viewport.addEventListener('resize',resize)
+    viewport.addEventListener('scroll',resize)
+    leaveRoom=()=>{
+      viewport.removeEventListener('resize',resize)
+      viewport.removeEventListener('scroll',resize)
+      main.style.height=main.style.top=''
+    }
+  }
+  function fit(){
+    if(!field)return
+    const stick=nearEnd()
+    field.style.height='auto'
+    field.style.height=field.scrollHeight+'px'
+    send.disabled=busy||!field.value.trim()
+    if(stick)follow()
+  }
+  function actions(){
+    tools.replaceChildren()
+    const last=turns.at(-1)
+    if(last){
+      tune=child(thread,'button','That doesn’t sound like this person','tune')
+      tune.onclick=()=>adjust(last,value())
+      child(tools,'button','Pause for coaching','link').onclick=()=>review(value())
+    }
+    if(archive.length)child(tools,'button','Review & rewind','link').onclick=()=>mapView(value())
+    if(turns.length>=6){
+      field=null
+      footer.className=''
+      footer.replaceChildren()
+      child(footer,'small','Six exchanges · Explore another path or pause here.','finished')
+    }
+  }
+  async function submit(){
+    const line=value().trim()
+    if(!line||busy)return
+    busy=true
+    const started=performance.now()
+    const tone=turns.at(-1)?.tone
+    const keepFocus=document.activeElement===field
+    const draftText=value()
+    const buttons=[more,...tools.querySelectorAll('button')]
+    buttons.forEach(b=>b.disabled=true)
+    field.value=''
+    fit()
+    status.textContent=''
+    if(setup)setup.hidden=true
+    if(tune)tune.style.display='none'
+    const outgoing=bubble(thread,line,true,true)
+    const dots=child(thread,'div','','bubble ellipsis')
+    dots.setAttribute('aria-label','Waiting for reply')
+    for(let i=0;i<3;i++)child(dots,'i')
+    follow(true)
+    try{
+      const result=await requestAI(payload('partner',line,turns))
+      appendTurn(line,result,started,tone)
+    }catch(error){
+      dots.remove()
+      outgoing.remove()
+      if(setup)setup.hidden=false
+      if(tune)tune.style.display=''
+      status.textContent=error.message||'Try again.'
+      field.value=draftText
+      follow()
+      return
+    }finally{
+      buttons.forEach(b=>b.disabled=false)
+      busy=false
+      fit()
+    }
+    const stick=nearEnd()||performance.now()-started<350
+    dots.remove()
+    setup?.remove()
+    setup=null
+    tune?.remove()
+    const incoming=bubble(thread,turns.at(-1).reply,false,true)
+    field.placeholder='Your reply'
+    actions()
+    if(keepFocus&&field&&document.activeElement===document.body)field.focus({preventScroll:true})
+    if(stick){
+      const top=thread.scrollTop+incoming.getBoundingClientRect().top-thread.getBoundingClientRect().top-10
+      thread.scrollTo({top:Math.min(thread.scrollHeight-thread.clientHeight,top),behavior:motion()})
+    }
+  }
+  if(turns.length<6){
+    footer.className='composer'
+    field=child(footer,'textarea')
+    field.rows=1
+    field.value=draft
+    field.maxLength=600
+    field.placeholder=turns.length||scene.opening?'Your reply':'Your opening'
+    field.setAttribute('aria-label','Message. Enter to send, Shift and Enter for a new line.')
+    send=child(footer,'button')
+    send.setAttribute('aria-label','Send message')
+    send.onmousedown=e=>e.preventDefault()
+    send.onclick=submit
+    field.addEventListener('beforeinput',event=>{if(busy)event.preventDefault()})
+    field.oninput=fit
+    submitOnEnter(field,send)
+    fit()
+  }
+  actions()
+  follow()
+}
+function options(saved){
+  show()
   const last=turns.at(-1)
-  if(last){
-    add('small','You · '+last.line)
-  }else if(scene.them==='Old friend'){
-    add('small',lunchIntro)
-    add('p',scenes[active][0],'cue')
-  }
-  if(scene.path)add('small',paths[scene.path])
-  const starting=!last&&scene.userFirst
-  if(starting){
-    add('h1','How would you start?')
-    add('p',scene.intro)
-  }else{
-    add('div',scene.them==='Conversation partner'?'They say':scene.them,'label')
-    add('blockquote','“'+(last?.reply||scene.opening)+'”')
-  }
+  add('h1','Conversation options')
+  button('Back to conversation',()=>chat(saved),'link')
   if(Object.values(plan).some(Boolean)){
     const reminder=add('details','')
     reminder.append(add('summary','My plan'),add('p',[plan.trigger,plan.action].filter(Boolean).join(' ')||plan.reflex))
   }
-  if(turns.length<6){
-    const field=box(starting?'Your opening':'Your reply','What would you actually say?',600,draft)
-    const send=run(starting?'Start talking':'Reply','Listening…',async()=>{
-      const line=field.value.trim()
-      if(!line)throw Error('Write your reply first.')
-      const started=performance.now()
-      const result=await requestAI(payload('partner',line,turns))
-      const {reply}=result
-      if(!reply)throw Error('No reply. Try again.')
-      const node={line,reply,id:++serial,parent:turns.at(-1)?.id||0,path:scene.path,outcome:scene.outcome}
-      archive.push(node)
-      turns.push(node)
-      record('reply',turns.at(-1),result,started)
-      chat()
-    })
-    submitOnEnter(field,send)
-    add('small','Enter to send · Shift + Enter for a new line')
-  }else add('small','That’s six exchanges. Pause here or revisit the last reply.')
-  if(last){
-    button('Pause for coaching',()=>review(draftValue()),turns.length===6?'primary':'link')
-    button('Review & rewind',()=>mapView(draftValue()),'link')
-  }else{
-    if(archive.length)button('Review & rewind',()=>mapView(draftValue()),'link')
-    if(!archive.length&&scene.them==='Old friend')button('Try another opening',()=>lunch((active+1)%3),'link')
-    button('Change conversation',()=>{if(!archive.length||confirm('Leave this rehearsal? Starting a new conversation clears all paths.'))custom()},'link')
-  }
+  if(!archive.length&&scene.them==='Old friend')button('Try another opening',()=>lunch((active+1)%3),'link')
+  button('Change conversation',()=>{if(!archive.length||confirm('Starting a new conversation clears all paths. Continue?'))custom()},'link')
   if(last&&scene.path)button('Try another version',()=>{
-    const saved=draftValue()
     show()
     add('h1','Try the same conversation again')
     const picker=pathPicker(scene.path==='usual'?'hope':'usual')
@@ -703,7 +959,6 @@ function chat(draft=''){
     submitOnEnter(picker.note,restart)
     button('Go back',()=>chat(saved),'link')
   },'link')
-  function draftValue(){return turns.length===6?'':main.querySelector('textarea')?.value||''}
   reviewTools()
 }
 function review(draft){

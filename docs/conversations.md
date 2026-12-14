@@ -26,7 +26,7 @@ Leave `CONVERSATION_PILOT_CODE` unset to keep live replies off. The simulator ma
 3. Enter only the pilot code in the rehearsal screen or the older simulator settings. Saving checks the code without calling a model. A successful check enables live replies for this page session. Refreshing or selecting Turn off AI returns to scripted mode. Rotate or remove the server variable and redeploy to revoke access.
 4. An enabled turn sends the fictional scene, pressure, active dialogue and new line to Netlify and OpenAI. Leave out personal details. Audio, discarded branches, practice cards and coach settings are excluded. The function requests no stored completion and does not log prompts. Provider processing policies still apply.
 
-The function requests one short reply with `gpt-5.4-mini` per enabled turn. It caps input length, uses 180 output tokens for dialogue and 360 for optional coaching and declares a limit of 12 requests per minute per IP and domain, including code checks. This is a shared-code pilot. Limits do not guarantee a spending ceiling. Monitor API usage in OpenAI. The older guided flow offers scripted practice on failure.
+When a turn needs generation, the function requests one short reply with `gpt-5.4-mini` per enabled turn. It caps input length, uses 180 output tokens for dialogue and 360 for optional coaching and declares a limit of 12 requests per minute per IP and domain, including code checks. This is a shared-code pilot. Limits do not guarantee a spending ceiling. Monitor API usage in OpenAI. The older guided flow offers scripted practice on failure.
 
 ## Preview checklist
 
@@ -37,6 +37,14 @@ Try an apology followed by a no, a wrong paraphrase corrected on replay, a child
 Begin with one sentence and speak first, or enter the partner’s exact opening. Optional reactions, recurring patterns and shared history go to both roles. These are possibilities, never evidence of what happened today. The coach alone receives the private reflex, trigger and intended response when requested. Test by describing a history of yelling and then having a quiet exchange. The coach should distinguish a trigger that never occurred from a missed opportunity.
 
 Profiles live in page memory and clear on reload. A manual pilot review can include shared background and feedback that reflects private goals. Read and redact before sharing.
+
+## Rehearsal patterns and corrections
+
+The pilot uses eight authored behaviors. It matches English descriptions of a typical reaction, or uses the optional choice under Our history and their perspective. These are rehearsal possibilities, without personality scores or probabilities. On the familiar path a limited set of English cues can return an authored line directly from the function. Other dialogue uses the selected stance and branch history in a model request. Coaching is separate.
+
+Choose That doesn’t sound like this person to try a different delivery or enter an exact reply. The original remains on the map. Tone follows the new branch. An exact reply becomes part of that branch’s dialogue, so later model requests can include it. Written and manual replies are excluded from model call counts. The options menu contains review sharing on the private preview.
+
+Research informing the design includes [parent and adult child tension strategies](https://pubmed.ncbi.nlm.nih.gov/20001135/), [directness and cooperation](https://pubmed.ncbi.nlm.nih.gov/28025652/), [demand and withdrawal](https://pmc.ncbi.nlm.nih.gov/articles/PMC3218801/) and [humor during conflict](https://pubmed.ncbi.nlm.nih.gov/23456558/). The eight behaviors and example lines are design choices. The couple studies do not establish which response an individual relative is most likely to give.
 
 ## Personal practice and pressure
 
