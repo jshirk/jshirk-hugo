@@ -208,11 +208,11 @@ function enter(){
   const label=add('label','Private pilot code')
   const key=add('input','')
   key.type='password'
-  key.placeholder='Pilot code only, never your API key'
+  key.placeholder='Enter your original pilot code'
   key.autocomplete='off'
   key.addEventListener('keydown',event=>{if(event.key==='Enter'){event.preventDefault();main.querySelector('button').click()}})
   key.id=label.htmlFor='pilot'
-  add('small','Netlify and OpenAI receive the scene and your dialogue. Only the coach receives your optional intention. Leave out names and private details. No recording or saved transcript in this app.')
+  add('small','Keep your OpenAI API key in Netlify. Netlify and OpenAI receive the scene and your dialogue. Only the coach receives your optional intention. Leave out names and private details. No recording or saved transcript in this app.')
   run('Start practice','Checking…',async()=>{
     code=key.value.trim()
     if(/^sk-/i.test(code)) {key.value='';code='';throw Error('Use your private pilot code here. API keys belong in Netlify only.')}
