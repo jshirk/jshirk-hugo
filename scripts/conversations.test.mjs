@@ -1,3 +1,4 @@
+import { readMoments, suggestedMoment } from '../static/conversations/rehearse/moments.js'
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { exercises, follow } from '../static/conversations/quick.js'
@@ -315,4 +316,47 @@ test('familiar replies use authored lines, with constrained tone and branch cont
   const prompt=JSON.parse(model.mock.calls.at(-1).arguments[1].body).messages[0].content
   assert.match(prompt,/Make|more direct/)
   assert.match(prompt,/disputing wording/)
+})
+
+test('the map points back to the reply after a change in direction', () => {
+  const trail = [
+    {line:'I wanted to talk about Friday.',reply:'Okay.'},
+    {line:'I still feel the sting.',reply:'I thought I apologized for that already.'},
+    {line:'Can you help me understand?',reply:'I thought that was it.'}
+  ]
+  const marks = readMoments(trail)
+  assert.equal(marks[0],null)
+  assert.equal(marks[1].speaker,'them')
+  assert.equal(marks[1].quote,'I thought I apologized for that already')
+  assert.equal(marks[1].kind,'tension')
+  assert.equal(marks[1].strength,3)
+  assert.equal(marks[2].kind,'opening')
+  assert.deepEqual(suggestedMoment(marks),{index:1,retry:2,answer:true})
+  const fork = readMoments([...trail.slice(0,2),{line:'You never listen.',reply:'Whatever.'}])
+  assert.deepEqual(fork.slice(0,2),marks.slice(0,2))
+  assert.equal(fork[2].kind,'tension')
+  assert.equal(fork[2].strength,1)
+})
+
+test('repair can be the suggested moment and a request for space is respected', () => {
+  const marks=readMoments([
+    {line:'Can we talk?',reply:'I never said that.'},
+    {line:'What am I missing?',reply:'Friday was hard.'},
+    {line:'Okay.',reply:'I need a minute.'}
+  ])
+  assert.equal(marks[1].speaker,'you')
+  assert.equal(marks[1].strength,3)
+  assert.deepEqual(suggestedMoment(marks),{index:1,retry:1,answer:false})
+  assert.equal(marks[2].kind,'pause')
+  assert.equal(suggestedMoment([marks[2]]),null)
+  assert.equal(suggestedMoment([]),null)
+})
+
+test('no invented turning point from neutral dialogue, quoted words or setup',()=>{
+  const trail=[
+    {line:'She said “You never listen to me.”',reply:'Okay.'},
+    {line:'What if I was wrong?',reply:'Can we talk on Tuesday?'},
+    {line:'Thank you.',reply:'I’m sorry I missed it, but I had work.'}
+  ]
+  assert.deepEqual(readMoments(trail,'You never listen.'),[null,null,null])
 })

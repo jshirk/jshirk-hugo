@@ -111,10 +111,37 @@ main.room{position:fixed;inset:0 0 auto;margin:auto;max-width:660px;height:100dv
 .composer button{transition:opacity .15s,transform .15s}
 .composer button:active{transform:scale(.92)}
 }
+/* Outlined turns are alternate paths. Color describes the words, not the speaker. */
+.tension{--ink:#873e28;--wash:#fff0e5;--mid:#e5a682;--deep:#a44c30;--mist:#ea9a6859}
+.opening{--ink:#145a57;--wash:#e3f4ef;--mid:#79c1b6;--deep:#176963;--mist:#55c2ae59}
+.pause{--ink:#54517e;--wash:#f0eef9;--mid:#b9b4de;--deep:#635994;--mist:#9184cf59}
+.point.cueMark{border-color:var(--deep);color:var(--ink);background:#fffefa}
+.point.cueMark.on{background:var(--wash);color:var(--ink)}
+.point.cueMark.on.level2{background:var(--mid);color:#152c28}
+.point.cueMark.on.level3{background:var(--deep);color:white}
+.point.cueMark::before{content:'';position:absolute;inset:-9px;z-index:-1;border-radius:50%;box-shadow:0 0 0 4px var(--mist);opacity:.4}
+.point.level3::before{box-shadow:0 0 9px 5px var(--mist);opacity:1}
+.point.cueMark::after,.legend i::before{content:var(--symbol);font:700 12px/16px system-ui;text-align:center;border-radius:100%;color:white;background:var(--deep);width:16px;height:16px;display:inline-block}
+.point.cueMark::after{position:absolute;right:-7px;top:-7px;border:1.5px solid #fffefa}
+.tension{--symbol:'↗'}.opening{--symbol:'✧'}.pause{--symbol:'Ⅱ'}
+.point[aria-pressed=true]{box-shadow:0 0 0 2px #fff,0 0 0 4px #213c2f}
+.legend{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;font-size:13px;font-weight:550;margin:3px 0}
+.legend i{display:flex;align-items:center;font-style:normal;gap:5px;color:var(--ink)}
+.pivot{background:var(--wash);color:var(--ink);border-radius:17px;padding:15px 17px;margin:0 0 18px}
+.pivot .label,.why strong{color:var(--ink);font-size:12px;letter-spacing:.06em}
+.pivot blockquote{margin:8px 0;font:normal 23px/1.26 Georgia,serif;letter-spacing:-.02em;color:#20372e;overflow-wrap:anywhere}
+.pivot p,.why p{font-size:15px;line-height:1.4;margin:5px 0 0}
+.pivot button{background:var(--ink);color:white;text-align:center;border:none;margin:12px 0 0;padding:10px;font-size:15px}
+.why{background:var(--wash);color:var(--ink);border-inline-start:3px solid var(--deep);margin:14px 0 4px;padding:10px 12px;border-radius:0 10px 10px 0}
+.why strong{font-size:14px;letter-spacing:0}
+.why q{overflow-wrap:anywhere}
+.navigator .hint{font-size:12px;text-align:center}
+@media(max-height:550px){.navigator .hint{display:none}.navigator{padding:4px 0}.routes{max-height:18svh}}
 </style>
 <header><img alt="" src="/conversations/plane.svg">Tough Conversation</header>
 <main tabindex="-1"></main>
-<script>
+<script type="module">
+import { readMoments, suggestedMoment } from './moments.js'
 const main=document.querySelector('main')
 let leaveRoom
 function show(){
@@ -591,6 +618,18 @@ function useTrail(trail,index){
 }
 function mapView(draft){
   const routes=branches()
+  const marks=new Map()
+  for(const trail of routes){
+    readMoments(trail,scene.opening).forEach((m,i)=>marks.set(trail[i].id,m))
+  }
+  const who=m=>m.speaker==='you'?'You':scene.them==='Conversation partner'?'Them':scene.them
+  function explain(parent,m){
+    const why=el(parent,'div','','why '+m.kind)
+    el(why,'strong',m.lead)
+    const source=el(why,'p',who(m)+' · ')
+    el(source,'q',m.quote)
+    el(why,'p',m.note)
+  }
   let route=Math.max(0,routes.findIndex(r=>r.includes(turns.at(-1))))
   const ids=routes.map(trail=>trail.reduce((id,t)=>archive.find(a=>a.parent===t.parent)===t?id:t.id,0))
   const order=[...ids].sort((a,b)=>a-b)
@@ -614,7 +653,13 @@ function mapView(draft){
   slider.type='range'
   slider.min='1'
   slider.setAttribute('aria-label','Go to turn')
-  el(panel,'small',routes.length>1?'Green shows this path. Tap a gold turn to explore another.':routes[0].length>1?'Tap a turn or drag the slider to revisit your words.':'Try a different reply to see the paths split.')
+  const anyMarks=[...marks.values()].some(Boolean)
+  if(anyMarks){
+    const legend=el(panel,'div','','legend')
+    for(const [key,title] of [['tension','Tension'],['opening','Opening'],['pause','Pause']])
+      el(legend,'i',title,key)
+  }
+  el(panel,'small',anyMarks?'Possible shifts from the words alone. Tap a turn to explore.':routes.length>1?'Tap an outlined turn to explore another path.':'Tap a turn to revisit your words.','hint')
   const transcript=add('div','','transcript')
   const ns='http://www.w3.org/2000/svg'
   const svg=document.createElementNS(ns,'svg')
@@ -647,7 +692,8 @@ function mapView(draft){
       const b=el(graph,'button',String(index+1),'point')
       b.style.left=x+'px'
       b.style.top=y+'px'
-      b.setAttribute('aria-label',name(row)+', turn '+(index+1)+', '+t.line.slice(0,60))
+      const m=marks.get(t.id)
+      b.setAttribute('aria-label',name(row)+', turn '+(index+1)+', '+(m?m.lead+', '+who(m)+', '+m.quote:t.line.slice(0,60)))
       b.onclick=()=>select(trail===routes[route]||routes[route].includes(t)?route:row,index,true)
       prev={x,y,edge,b}
       nodes.set(t.id,prev)
@@ -663,13 +709,35 @@ function mapView(draft){
     const active=new Set(trail.map(t=>t.id))
     for(const [id,n] of nodes){
       n.edge.setAttribute('stroke',active.has(id)?'#30715b':'#c79556')
-      n.b.className='point'+(active.has(id)?' on':'')
+      const m=marks.get(id)
+      n.b.className='point'+(active.has(id)?' on':'')+(m?' cueMark '+m.kind+' level'+m.strength:'')
       n.b.setAttribute('aria-pressed',String(id===current.id))
     }
     const focus=nodes.get(current.id)
     viewport.scrollLeft=focus.x-viewport.clientWidth/2
     viewport.scrollTop=focus.y-viewport.clientHeight/2
     transcript.replaceChildren()
+    const pick=suggestedMoment(trail.map(t=>marks.get(t.id)))
+    if(pick){
+      const m=marks.get(trail[pick.index].id)
+      const focusCard=el(transcript,'div','','pivot '+m.kind)
+      el(focusCard,'div','Worth revisiting · Turn '+(pick.index+1)+' · '+who(m),'label')
+      el(focusCard,'blockquote','“'+m.quote+'”')
+      const lastReply=m.speaker==='them'&&!pick.answer
+      const canContinue=lastReply&&trail.length<6
+      el(focusCard,'p',lastReply&&!canContinue?m.note:m.prompt)
+      const label=canContinue?'Respond to this moment':pick.answer?'Retry your reply · Turn '+(pick.retry+1):'Rewind to turn '+(pick.retry+1)
+      el(focusCard,'button',label).onclick=()=>{
+        if(canContinue){
+          const same=turns.at(-1)===trail.at(-1)
+          turns=trail.slice()
+          const last=turns.at(-1)
+          if(last.path){scene.path=profile.path=last.path;scene.outcome=last.outcome}
+          chat(same?draft:'')
+          main.querySelector('textarea')?.focus()
+        }else useTrail(trail,pick.retry)
+      }
+    }
     if(scene.opening){
       bubble(transcript,scene.opening)
     }
@@ -680,6 +748,8 @@ function mapView(draft){
       el(card,'div','Turn '+(i+1)+(t.tone?' · '+toneNames[t.tone]:'')+(t.source==='manual'?' · Your wording':''),'label')
       bubble(card,t.line,true)
       bubble(card,t.reply)
+      const mark=marks.get(t.id)
+      if(mark)explain(card,mark)
       const alternatives=archive.filter(a=>a.parent===t.parent&&a!==t)
       if(alternatives.length){
         const compare=el(card,'details')
@@ -690,6 +760,7 @@ function mapView(draft){
           if(a.line===t.line)el(compare,'small','Same words from you')
           else bubble(compare,a.line,true)
           bubble(compare,a.reply)
+          if(marks.get(a.id))explain(compare,marks.get(a.id))
           el(compare,'button','Follow '+name(j),'link').onclick=()=>select(j,i,true)
         }
       }
@@ -704,7 +775,8 @@ function mapView(draft){
     if(jump)window.scrollBy({top:chosen.getBoundingClientRect().top-panel.offsetHeight-10,behavior:scrub?'instant':motion()})
   }
   slider.oninput=()=>select(route,Number(slider.value)-1,true,true)
-  select(route,Math.max(0,turns.length-1),false)
+  const suggestion=suggestedMoment(routes[route].map(t=>marks.get(t.id)))
+  select(route,suggestion?.index??Math.max(0,turns.length-1),false)
 }
 function rewind(){
   const last=turns.pop()

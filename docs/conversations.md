@@ -46,6 +46,12 @@ Choose That doesn’t sound like this person to try a different delivery or ente
 
 Research informing the design includes [parent and adult child tension strategies](https://pubmed.ncbi.nlm.nih.gov/20001135/), [directness and cooperation](https://pubmed.ncbi.nlm.nih.gov/28025652/), [demand and withdrawal](https://pmc.ncbi.nlm.nih.gov/articles/PMC3218801/) and [humor during conflict](https://pubmed.ncbi.nlm.nih.gov/23456558/). The eight behaviors and example lines are design choices. The couple studies do not establish which response an individual relative is most likely to give.
 
+## Review and rewind
+
+The map uses a small English phrase list in the browser. It looks at the two spoken lines in a turn and the preceding exchange on that path. Markers distinguish possible tension, an opening and a request for space. A more saturated mark highlights a change in direction or a cue on both sides. No model request, personality assessment or voice analysis is involved.
+
+The suggested retry keeps the partner’s line when there is a following reply to edit. The original conversation remains accessible. Try the same exchange on two branches and check that shared turns match while later callouts reflect only that route. Neutral dialogue should stay unmarked.
+
 ## Personal practice and pressure
 
 Prepare and Reflect use the same rehearsal engine with different optional prompts. Private prep notes stay on the scene in memory. Keep the explicit field lists in the browser and function when adding new fields. Only the opening, public scene description, roles, pressure, selected dialogue and current line belong in a live turn. Personal practice suppresses grades even when a player uses them for fictional scenes. Stop feedback updates the saved preference.
