@@ -25,3 +25,11 @@ The function requests one short reply with `gpt-4.1-mini` per enabled turn. It c
 ## Preview checklist
 
 Try an apology followed by a no, a wrong paraphrase corrected on replay, a child still upset after a limit, and a mentor piling on concerns. Check both roles where offered. Rewind, choose a path, finish and reload. Confirm only the chosen story event continues. On an actual phone test microphone denial, clip playback and deletion. Check narrow widths, keyboard focus, light and dark themes. Live AI requires an explicitly enabled test deployment.
+
+## Personal practice and pressure
+
+Prepare and Reflect use the same rehearsal engine with different optional prompts. Private prep notes stay on the scene in memory. Keep the explicit field lists in the browser and function when adding new fields. Only the opening, public scene description, roles, pressure, selected dialogue and current line belong in a live turn. Personal practice suppresses grades even when a player uses them for fictional scenes. Stop feedback updates the saved preference.
+
+Crucible adds authored pushback chosen from the current path. To test it, try asking two questions in a row, rewind, then try repairing instead. Pause to reduce pressure. Test the coach independently by changing its tone during review and checking that the practice card draft survives.
+
+This or That runs locally even with the pilot enabled. Each entry in quick.js has two choices with two continuations each, followed by a fresh situation for speaking aloud without recording.

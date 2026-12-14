@@ -133,6 +133,9 @@ test('pilot fails closed without a code, with a bad code, or with an oversized t
     reply: 'Hi there.',
   })
   assert.equal(mock.mock.callCount(), 1)
+  assert.equal((await handle(req({ ...payload, pressure: 'Crucible', scene: { ...payload.scene, notes: 'privateCard' } }))).status, 200)
+  assert.equal((await handle(req({ ...payload, pressure: 'unknown' }))).status, 400)
+  assert.equal(mock.mock.callCount(), 2)
 })
 
 for (const scene of exercises) {
@@ -157,3 +160,41 @@ for (const scene of exercises) {
     assert.equal(follow(scene, []).choices.length, 2)
   })
 }
+
+test('Crucible remembers the selected path and respects a pause, repair and boundaries', () => {
+  const intense = (scene, list, line) => turn(scene, line, list, identify(line), 'Crucible')
+  const first = intense(friends, [], 'What happened?')
+  const second = intense(friends, [first], 'Tell me more.')
+  assert.notEqual(first.reply, second.reply)
+  assert.equal(intense(friends, [], 'What happened?').reply, first.reply)
+  assert.equal(intense(friends, [first], 'I’m sorry I pushed.').reply, friends.repair)
+  assert.equal(intense(friends, [], 'Can we pause?').reply, 'Okay. Let’s pause.')
+  assert.equal(intense(mentor, [], 'I can’t do that.').reply, mentor.limit)
+  const pause = intense(mentor, [], 'You always do this!')
+  assert.match(intense(mentor, [pause], 'Let me explain.').reply, /stop/)
+  assert.match(intense(tablet, [], 'The tablet goes off now.').reply, /finish/)
+})
+
+test('personal pressure follows the chosen reaction and leaves the opening intact', () => {
+  const replies = new Set()
+  for (const style of ['push back', 'go quiet', 'change the subject', 'surprise me']) {
+    const scene = personal('What happened?', 'Friend', style)
+    assert.equal(turn(scene, 'I’m sorry I pushed.', [], 'repair', 'Crucible').reply, scene.repair)
+    replies.add(turn(scene, 'Okay.', [], 'quiet', 'Crucible').reply)
+    assert.equal(scene.opening, 'What happened?')
+  }
+  assert.equal(replies.size, 4)
+})
+
+test('permission after a request to speak gives Tine the floor even under pressure', () => {
+  const scene = story(2)
+  const first = turn(scene, 'Because you never asked.', [], 'explain')
+  assert.equal(suggestions(scene, [first])[0][1], 'Please do.')
+  assert.equal(turn(scene, 'Please do.', [first], 'quiet', 'Crucible').reply, scene.cue)
+})
+
+test('three coaching styles change the observation independently of the character', () => {
+  const moment = turn(friends, 'If you really cared you would come.')
+  const styles = ['Gentle', 'Direct', 'Candid']
+  assert.equal(new Set(styles.map(style => coaching([moment], style)[0].text)).size, 3)
+})

@@ -59,6 +59,44 @@ export function identify(line) {
   return 'other'
 }
 
+// The first line tests a concern. The second keeps it alive after a different move.
+// Derive state from the active path so a rewind also rewinds the character.
+const challenges = {
+  Alex: ['Would you still call me if I never came to church?', 'I can’t remember the last time you called just to see how I was.'],
+  Sam: ['Can I even mention church without you thinking I’m selling something?', 'I tell you about the rest of my week. Why do I have to skip Sunday?'],
+  Mentor: ['If I hadn’t brought this up, when would you have told me?', 'I’m still the one chasing people for answers. What are you taking responsibility for?'],
+  Mentee: ['How many more things have you been saving up for this meeting?', 'Do you actually want my side, or have you decided already?'],
+  'Your eight-year-old': ['You get to finish your stuff. Why don’t I?', 'You said one minute and then you started counting really fast!'],
+}
+const storyChallenges = [
+  ['Was I supposed to find out from a video like everybody else?', 'I keep wondering who else you trusted before me.'],
+  ['Did you forget both Thursdays, or did something better come along?', 'I’m tired of being the one who keeps the evening free.'],
+  ['Do you trust me enough to let me help you?', 'There you go again. It’s my turn to listen for once.'],
+  ['If I can’t do Thursdays, will we even see each other?', 'I don’t want to be the only one trying to find a new time.'],
+]
+const personalChallenges = {
+  'go quiet': ['… I’m still deciding if it’s worth saying.', 'Last time I tried to explain, I barely got a word in.'],
+  'change the subject': ['Why are we talking about this when we never settled the last thing?', 'You get to pick the topic every time. When do I get a turn?'],
+  'push back': ['You keep telling me your side. Can you tell me what mine is?', 'I still don’t see what you’re willing to change.'],
+}
+function challenge(scene, turns, kind) {
+  const pair = scene.custom
+    ? personalChallenges[scene.style] || ['Are you sure you want my honest answer?', 'I’m worried you’ve already made up your mind.']
+    : storyChallenges[scene.chapter] || challenges[scene.them]
+  if (!pair) return
+  const last = turns.at(-1)
+  if (last?.kind === 'follow' || last?.kind === 'repair' || last?.kind === 'respect') return
+  if (kind === 'explain' && last?.kind === 'explain' && turns.at(-2)?.kind !== 'explain')
+    return scene.art === 'tablet' ? 'I heard you the first time!' : 'You already told me that. What did you hear me say?'
+  if (kind === 'limit' && scene.art !== 'tablet') return
+  if (!['ask', 'focus', 'quiet', 'explain', 'other', 'limit'].includes(kind)) return
+  return pair.find(line => !turns.some(t => t.reply === line))
+}
+
+const asksPermission = /can i tell you how this feels|could i tell you mine|can i tell you why/i
+const wantsSpace = /stop (here|for)|can we (please )?(leave|pause)|don’t want to go through|rather you didn’t ask|let’s pause|go away!|going to (go|take some space)/i
+const asksToStop = /^(?:please |can we |could we |let['’]s |i (?:want|need) to )?(?:stop(?: here| for now)?|pause|take a break|leave it there)[.!? ]*$/i
+
 export function suggestions(scene, turns) {
   if (!turns.length) return scene.first
   const last = turns.at(-1)
@@ -67,16 +105,17 @@ export function suggestions(scene, turns) {
   const add = (kind, line) => {
     if (!used.has(line)) choices.push([kind, line])
   }
+  if (asksPermission.test(last.reply))
+    add('quiet', 'Please do.')
   if (last.kind === 'push' || last.kind === 'assume')
     add('repair', 'I’m sorry. I put pressure on you just then. That was wrong.')
-  if (
-    /stop (here|for)|can we (please )?(leave|pause)|don’t want to go through|rather you didn’t ask/i.test(
-      last.reply,
-    )
-  ) {
+  if (wantsSpace.test(last.reply)) {
     add('respect', 'Okay. I’ll respect that and leave it here.')
     add('repair', 'I’m sorry I pushed. I’ll stop.')
-    add('explain', 'Can I explain just one more thing first?')
+    add('limit', 'Let’s pause here.')
+    add('respect', 'I’ll give you space.')
+    add('quiet', 'Okay.')
+    if (choices.length >= 3) return choices.slice(0, 3)
   }
   if (scene.art === 'tablet') {
     if (last.kind === 'impact')
@@ -158,12 +197,14 @@ export function respond(scene, turns, line, kind, pressure) {
   const last = turns.at(-1)
   const child = scene.art === 'tablet'
   let reply
-  const stopRequested =
-    last &&
-    /stop (here|for)|can we (please )?(leave|pause)|don’t want to go through|rather you didn’t ask/i.test(
-      last.reply,
-    )
-  if (stopRequested && kind !== 'impact') {
+  if (asksToStop.test(line.trim())) return child ? 'Okay.' : 'Okay. Let’s pause.'
+  if (last && asksPermission.test(last.reply)
+      && /^(yes|sure|please( do)?|of course|go (on|ahead)|okay|ok)[.! ]*$/i.test(line.trim()))
+    return scene.cue
+  const stopRequested = last && wantsSpace.test(last.reply)
+  if (stopRequested && kind === 'impact') return child ? 'I want a minute by myself.' : 'I asked to stop. I still need a break.'
+  if (stopRequested) {
+    if (kind === 'quiet' && /^(ok|okay|sure)[.! ]*$/i.test(line)) return child ? 'Okay.' : 'Thanks. Let’s pause.'
     reply = ['repair', 'respect'].includes(kind)
       ? 'Thanks. I’m going to take some space now.'
       : 'I’ve asked to stop. I’m going to go now.'
@@ -214,7 +255,7 @@ export function respond(scene, turns, line, kind, pressure) {
         ? 'I hadn’t realized you felt like that.'
         : 'Could you say a little more about what you mean?')
   }
-  if (!turns.length && scene.custom && !['impact', 'reflect', 'push'].includes(kind)) {
+  if (!turns.length && scene.custom && ['ask', 'other', 'quiet', 'explain', 'focus'].includes(kind)) {
     reply =
       {
         'go quiet': '… I’m not sure what to say.',
@@ -229,6 +270,8 @@ export function respond(scene, turns, line, kind, pressure) {
     ['explain', 'ask', 'other', 'quiet', 'limit', 'focus'].includes(kind)
   )
     reply = scene.hard
+  if (!stopRequested && pressure === 'Crucible')
+    reply = challenge(scene, turns, kind) || reply
   if (pressure === 'Low' && !turns.length && ['explain', 'other', 'quiet'].includes(kind)) reply = scene.cue
   if (last?.reply === reply)
     reply = child
@@ -327,7 +370,8 @@ const notes = {
     'Leave space for their response. You can keep the rest private.',
   ],
 }
-export function coaching(turns, direct) {
+export function coaching(turns, tone) {
+  const direct = tone === true || tone === 'Direct' || tone === 'Candid'
   return turns
     .map((t, i) => {
       const long = t.line.trim().split(/\s+/).length > 65
@@ -336,10 +380,35 @@ export function coaching(turns, direct) {
         priority: long || ['push', 'repair', 'respect', 'quiet'].includes(t.kind) ? 2 : 1,
         text: long
           ? 'You used more than 65 words in this turn. Where could you have stopped to let them in?'
-          : notes[t.kind]?.[Number(direct)] ||
+          : (tone === 'Candid' && candid[t.kind]) || notes[t.kind]?.[Number(direct)] ||
             'What did you intend here, and what did they actually say next?',
       }
     })
     .sort((a, b) => b.priority - a.priority || b.i - a.i)
     .slice(0, 3)
+}
+
+const candid = {
+  push: 'Read that line as the person on the receiving end. What would it cost them to disagree? Try again without that pressure.',
+  ask: 'Point to something in their answer that changed your understanding. If nothing did, what were you listening for?',
+  reflect: 'Where did your summary go beyond their actual words? Give them the chance to correct that part.',
+  repair: 'Which specific action did you take responsibility for? If you left it out, name it now.',
+  limit: 'Can they tell exactly what you will do? If so, let the boundary stand without arguing for agreement.',
+  explain: 'What did your explanation leave unanswered? Try answering that first.',
+  quiet: 'Were you giving them space or trying to get out of the conversation? What would they have heard?',
+  respect: 'Did you leave the choice with them? Check whether your next words reopened the question.',
+  focus: 'Did narrowing the topic help you finish it or avoid it? Name your next step.',
+  impact: 'Which part of their answer was hardest to hear? Address it before defending what you meant.',
+  share: 'Did sharing this invite a response or ask them to take care of you? What would you like to ask them?',
+  follow: 'What did you promise to do? Check that you can follow through even if they stay upset.',
+}
+
+export function deeperQuestion(kind) {
+  if (['push', 'explain', 'assume'].includes(kind))
+    return 'What were you hoping they would understand about you? What felt at risk if they didn’t?'
+  if (['limit', 'follow', 'focus'].includes(kind))
+    return 'What were you protecting here? What might they have needed you to notice at the same time?'
+  if (['repair', 'respect', 'quiet'].includes(kind))
+    return 'What did you want to happen next? If they stayed upset, what would that mean to you?'
+  return 'What did you hope they would say? How might that hope have shaped what you heard?'
 }
