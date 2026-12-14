@@ -32,6 +32,12 @@ The function requests one short reply with `gpt-5.4-mini` per enabled turn. It c
 
 Try an apology followed by a no, a wrong paraphrase corrected on replay, a child still upset after a limit, and a mentor piling on concerns. Check both roles where offered. Rewind, choose a path, finish and reload. Confirm only the chosen story event continues. On an actual phone test microphone denial, clip playback and deletion. Check narrow widths, keyboard focus, light and dark themes. Live AI requires an explicitly enabled test deployment.
 
+## Personal pilot profiles
+
+Begin with one sentence and speak first, or enter the partner’s exact opening. Optional reactions, recurring patterns and shared history go to both roles. These are possibilities, never evidence of what happened today. The coach alone receives the private reflex, trigger and intended response when requested. Test by describing a history of yelling and then having a quiet exchange. The coach should distinguish a trigger that never occurred from a missed opportunity.
+
+Profiles live in page memory and clear on reload. A manual pilot review can include shared background and feedback that reflects private goals. Read and redact before sharing.
+
 ## Personal practice and pressure
 
 Prepare and Reflect use the same rehearsal engine with different optional prompts. Private prep notes stay on the scene in memory. Keep the explicit field lists in the browser and function when adding new fields. Only the opening, public scene description, roles, pressure, selected dialogue and current line belong in a live turn. Personal practice suppresses grades even when a player uses them for fictional scenes. Stop feedback updates the saved preference.

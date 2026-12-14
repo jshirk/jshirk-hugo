@@ -17,6 +17,10 @@ header{display:flex;align-items:center;gap:10px;padding:20px 0;border-bottom:1px
 main{padding-top:clamp(22px,6svh,64px);outline:none}
 h1,blockquote{font:normal clamp(27px,6vw,37px)/1.18 Georgia,serif;letter-spacing:-.02em;margin:10px 0 22px;overflow-wrap:anywhere;white-space:pre-line}
 small{display:block;color:#546256;font-size:14px}
+details{border-bottom:1px solid #d6dacd;margin:8px 0}
+summary{padding:13px 0;cursor:pointer;font-weight:600}
+details label{margin-top:18px;letter-spacing:0;text-transform:none;font-size:16px}
+details small{padding-bottom:10px}
 label,.label{display:block;font-size:13px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:#38614e}
 input,button,textarea{font:inherit;color:inherit;background:#fffefa;border:1px solid #bdc9bc;border-radius:15px;width:100%;padding:14px 16px;display:block;margin:10px 0}
 button{cursor:pointer;font-weight:550;min-height:46px;touch-action:manipulation;text-align:left}
@@ -213,7 +217,8 @@ function record(kind,turn,result,start){
     feedback:turn.feedback,depth:turns.length,ms,usage:result.usage})
 }
 function report(){
-  const rows=['Tough Conversation · Private review','Scenario: '+scene.intro,'Opening: '+scene.opening]
+  const rows=['Tough Conversation · Private review','Scenario: '+scene.intro,scene.userFirst?'You opened the conversation.':'Opening: '+scene.opening]
+  for(const key of ['reaction','pattern','history'])if(scene[key])rows.push(key+': '+scene[key])
   const ids=new Set(turns.map(t=>t.id))
   let cost=0, measured=0, requests=0
   for(const item of log){
@@ -315,6 +320,8 @@ function enter(){
   show()
   code=''
   scene=null
+  profile={}
+  plan={}
   turns=[]
   add('h1','Practice becoming the person you want to be.').style.textWrap='balance'
   add('p','Try saying the hard part out loud. Then try it another way.')
@@ -325,7 +332,7 @@ function enter(){
   key.autocomplete='off'
   key.addEventListener('keydown',event=>{if(event.key==='Enter'){event.preventDefault();main.querySelector('button').click()}})
   key.id=label.htmlFor='pilot'
-  add('small','Netlify and OpenAI process your dialogue. Only the coach sees your intention. Leave out identifying details. This app doesn’t save a transcript.')
+  add('small','Netlify and OpenAI process your scenario and dialogue. Only the coach receives your private notes. Leave out identifying details. This app doesn’t save a transcript.')
   if(reviewing)add('aside','Review mode · Share before closing. Rewinds and flags stay in this tab until you clear or reload.')
   run(reviewing?'Start review session':'Start practice','Checking…',async()=>{
     code=key.value.trim()
@@ -337,16 +344,46 @@ function enter(){
   })
   button('Try the scripted lunch without AI',()=>{code='';play()},'link')
 }
+let profile={}, plan={}
 function custom(){
   show()
-  add('h1','What might they say?')
-  const opening=box('Their words','You’re not a good friend.',350)
-  const context=box('Context · optional','Who are they to you? How well do you know each other?',500)
+  add('h1','Who do you need to talk to?')
+  const intro=box('What’s going on?','I need to tell my dad we’re staying home for Christmas. He’s expecting us.',1200,profile.intro)
+  intro.rows=3
+  add('small','One sentence is enough. Use roles instead of names. You can speak first or add their opening below. This is one possible exchange, not a prediction.')
+  function section(title,caption){
+    const panel=add('details','')
+    panel.append(add('summary',title),add('small',caption))
+    return panel
+  }
+  function detail(panel,label,hint,limit,value){
+    const title=add('label',label)
+    const field=add('textarea','')
+    field.id=title.htmlFor='detail'+document.querySelectorAll('textarea').length
+    field.maxLength=limit
+    field.placeholder=hint
+    field.rows=3
+    field.value=value||''
+    panel.append(title,field)
+    return field
+  }
+  const both=section('How it usually goes','Both the practice partner and coach use this background. Anything here can be left blank.')
+  const reaction=detail(both,'What do they tend to say or do?','Dad gets quiet, then jokes, “Guess you’ve got a new family now.”',900,profile.reaction)
+  const pattern=detail(both,'What happens between you?','I start explaining. He talks over me. We raise our voices and he walks out.',900,profile.pattern)
+  const history=detail(both,'What else matters between you?','We used to be close. It goes better when we’re alone and have time.',900,profile.history)
+  const opening=detail(both,'Want them to start?','Optional · Write their exact opening line to you.',350,profile.opening)
+  const mine=section('How I want to respond','These notes go only to the coach when you ask for feedback. The practice partner won’t see them.')
+  const reflex=detail(mine,'What happens inside you?','When he raises his voice, I get scared and shut down.',700,plan.reflex)
+  const trigger=detail(mine,'When…','When he says I don’t care, or I catch myself overexplaining…',500,plan.trigger)
+  const action=detail(mine,'I want to…','Say my decision calmly, then stop and ask what he heard.',700,plan.action)
   button('Begin',()=>{
-    if(!opening.value.trim()){opening.focus();return}
+    if(!intro.value.trim()){intro.focus();return}
     const start=words=>{
-      scene={you:'Me',them:'Conversation partner',intro:context.value.trim()||'Relationship unknown. Do not assume a shared history.',opening:words}
+      profile={intro:intro.value.trim(),reaction:reaction.value.trim(),pattern:pattern.value.trim(),history:history.value.trim(),opening:words}
+      plan={reflex:reflex.value.trim(),trigger:trigger.value.trim(),action:action.value.trim()}
+      scene={...profile,you:'Me',them:'Conversation partner',userFirst:!words}
       turns=[]
+      resetLog()
       chat()
     }
     const words=opening.value.trim()
@@ -361,13 +398,15 @@ function custom(){
 }
 function lunch(i){
   active=i
+  resetLog()
+  plan={}
   turns=[]
   scene={you:'Friend who has been out of touch',them:'Old friend',opening:scenes[i][1],
     intro:lunchIntro+' '+scenes[i][0]+' '+voices[i]}
   chat()
 }
 function payload(mode,line,history){
-  return {mode,scene,pressure:'Medium',history:history.map(t=>({line:t.line,reply:t.reply})),line}
+  return {mode,scene,...(mode==='coach'?{plan}:{}),pressure:'Medium',history:history.map(t=>({line:t.line,reply:t.reply})),line}
 }
 function rewind(){
   const last=turns.pop()
@@ -383,11 +422,21 @@ function chat(draft=''){
     add('small',lunchIntro)
     add('p',scenes[active][0],'cue')
   }
-  add('div','Practice partner · AI','label')
-  add('blockquote','“'+(last?.reply||scene.opening)+'”')
+  const starting=!last&&scene.userFirst
+  if(starting){
+    add('h1','How would you start?')
+    add('p',scene.intro)
+  }else{
+    add('div','Practice partner · AI','label')
+    add('blockquote','“'+(last?.reply||scene.opening)+'”')
+  }
+  if(Object.values(plan).some(Boolean)){
+    const reminder=add('details','')
+    reminder.append(add('summary','My plan'),add('p',[plan.trigger,plan.action].filter(Boolean).join(' ')||plan.reflex))
+  }
   if(turns.length<6){
-    const field=box('Your reply','What would you actually say?',600,draft)
-    run('Reply','Listening…',async()=>{
+    const field=box(starting?'Your opening':'Your reply','What would you actually say?',600,draft)
+    run(starting?'Start talking':'Reply','Listening…',async()=>{
       const line=field.value.trim()
       if(!line)throw Error('Write your reply first.')
       const started=performance.now()
@@ -421,7 +470,7 @@ function review(draft){
   bar.max=mine+theirs||1
   bar.value=mine
   bar.setAttribute('aria-label','Your share of words')
-  add('small','Includes their opening. AI replies tend to be short. This measures words, not speaking time. There’s no ideal split.')
+  add('small','AI replies tend to be short. This measures words, not speaking time. There’s no ideal split.')
   add('aside','You said “'+last.line+'”')
   if(last.feedback){
     if(last.intent)add('small','Your intention · '+last.intent)

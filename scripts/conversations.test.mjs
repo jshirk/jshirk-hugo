@@ -162,6 +162,20 @@ test('pilot fails closed without a code, with a bad code, or with an oversized t
   assert.equal(observed.openingWords,1)
   assert.equal((await handle(req({...review,mode:'partner',feedback:'private note'}))).status,200)
   assert.doesNotMatch(mock.mock.calls.at(-1).arguments[1].body,/only for coach|old goal|private note|I understand/)
+  const plan={reflex:'I freeze',trigger:'private trigger',action:'private action'}
+  const scene={...payload.scene,userFirst:true,opening:'',intro:'I need to talk to my dad.',
+    reaction:'He jokes',pattern:'We argue',history:'We used to be close',privatePlan:'hidden field'}
+  const personal={...payload,scene,mode:'partner',plan:{...plan,extra:'hidden field'}}
+  assert.equal((await handle(req(personal))).status,200)
+  const sent=()=>JSON.parse(JSON.parse(mock.mock.calls.at(-1).arguments[1].body).messages[1].content)
+  assert.deepEqual(sent().background,{theirReactions:scene.reaction,usualPattern:scene.pattern,sharedHistory:scene.history})
+  assert.equal(sent().userFirst,true)
+  assert.doesNotMatch(JSON.stringify(sent()),/private trigger|private action|I freeze|hidden field/)
+  assert.equal((await handle(req({...personal,mode:'coach',reply:'Okay.'}))).status,200)
+  assert.deepEqual(sent().privatePlan,plan)
+  assert.equal(sent().openingWords,0)
+  for(const change of [{userFirst:false},{reaction:'x'.repeat(901)}])
+    assert.equal((await handle(req({...personal,scene:{...scene,...change}}))).status,400)
   mock.mock.mockImplementation(async()=>Response.json({
     choices:[{message:{content:'Okay'}}],usage:{prompt_tokens:120,completion_tokens:10,
       prompt_tokens_details:{cached_tokens:30},private:'never return raw usage'}
