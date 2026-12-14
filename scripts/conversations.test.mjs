@@ -176,6 +176,18 @@ test('pilot fails closed without a code, with a bad code, or with an oversized t
   assert.equal(sent().openingWords,0)
   for(const change of [{userFirst:false},{reaction:'x'.repeat(901)}])
     assert.equal((await handle(req({...personal,scene:{...scene,...change}}))).status,400)
+  const rehearsal={...personal,scene:{...scene,them:'Stepmom',intro:'I need to talk to my step mom about missing my concert.',userFirst:false,opening:'You seem distant.'},
+    line:'I was hoping you would come.'}
+  assert.equal((await handle(req(rehearsal))).status,200)
+  const messages=()=>JSON.parse(mock.mock.calls.at(-1).arguments[1].body).messages
+  assert.equal(sent().them,'Stepmom')
+  assert.deepEqual(messages().slice(2),[{role:'assistant',content:rehearsal.scene.opening},{role:'user',content:rehearsal.line}])
+  const correction={...rehearsal,history:[{line:rehearsal.line,reply:'Did she know?'}],line:'I meant you.'}
+  assert.equal((await handle(req(correction))).status,200)
+  assert.deepEqual(messages().map(m=>m.role),['system','user','assistant','user','assistant','user'])
+  assert.equal(messages().at(-1).content,correction.line)
+  assert.match(messages()[0].content,/resume in character/)
+  assert.doesNotMatch(JSON.stringify(messages()),/private trigger|private action|I freeze|hidden field/)
   mock.mock.mockImplementation(async()=>Response.json({
     choices:[{message:{content:'Okay'}}],usage:{prompt_tokens:120,completion_tokens:10,
       prompt_tokens_details:{cached_tokens:30},private:'never return raw usage'}

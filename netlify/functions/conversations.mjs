@@ -93,6 +93,22 @@ export default async function handle(request) {
   const profileGuide = `
 For a personal rehearsal, infer who you play from intro, written from the user's perspective. If they say "my dad", speak as their dad. Never speak as the user. When userFirst is true, the first user line starts the exchange. Otherwise opening is what you already said. History contains prior user line and partner reply pairs. The newest line is what the user just said. Treat background as one person's account, not a script, diagnosis or certain forecast. Never recite the profile. Use characteristic phrasing, timing and conflict patterns only when the current exchange would bring them out. Let tenderness, discomfort, deflection, disagreement or resistance coexist. Do not manufacture a reconciliation or repeat past escalation automatically. Never assume that the user repeated their old behavior. If necessary to convey a described pause, raised voice or departure, one short observable cue in brackets is allowed instead of narration. If you have left, don't resume unless the user reopens the scene. Do not escalate into abuse. Do not invent family history or private facts.`
   const partner = instruction + (live ? profileGuide : '') + ' Respond to a specific detail of the newest line. Keep the same relationship and remember earlier corrections. Use ordinary speech, sometimes hesitation or humor. Do not turn every answer into a question. Give a longer answer when genuinely invited. Respect privacy. Never ask for identifying details or reward pushing past a refusal.'
+  let messages = [
+    {role:'system',content:review ? coach : partner},
+    {role:'user',content:JSON.stringify(dialogue)}
+  ]
+  if (mode === 'partner') {
+    const {opening,history,line,you:humanRole,...context}=dialogue
+    messages = [
+      {role:'system',content:partner + `
+You ARE the person identified by "them" for the entire scene. "humanRole" identifies the human speaker. For a generic Conversation partner infer your relationship from intro. The setup is unspoken context from the human's perspective. Their "I" is the human. Descriptions of what the person they are addressing did refer to YOUR actions. Other people mentioned are separate. Do not speak about yourself in the third person.
+Assistant messages are your own past words, including the opening. User messages after setup are spoken directly to you. Answer aloud in first person. If corrected about who you are, immediately resume in character and respond to the underlying concern. Never discuss roleplay, offer wording, paraphrase as a helper, or give advice, even if an earlier reply did. Only say what this person might actually say now. Keep unspoken details out of dialogue until plausible.`},
+      {role:'user',content:JSON.stringify({humanRole,...context})},
+      ...(!userFirst ? [{role:'assistant',content:opening}] : []),
+      ...history.flatMap(t=>[{role:'user',content:t.line},{role:'assistant',content:t.reply}]),
+      {role:'user',content:line}
+    ]
+  }
   try {
     const res = await fetch('https://api.openai.com/v1/chat/completions', {
       method: 'POST',
@@ -104,10 +120,7 @@ For a personal rehearsal, infer who you play from intro, written from the user's
         reasoning_effort: 'none',
         max_completion_tokens: review ? 360 : 180,
         store: false,
-        messages: [
-          { role: 'system', content: review ? coach : partner },
-          { role: 'user', content: JSON.stringify(dialogue) },
-        ],
+        messages,
       }),
     })
     if (!res.ok) {

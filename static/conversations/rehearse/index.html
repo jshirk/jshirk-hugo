@@ -184,6 +184,14 @@ async function requestAI(payload){
   if(!res.ok)throw Error(res.status===429?'Too many requests. Give it a minute.':'The AI didn’t respond. Try again.')
   return res.json()
 }
+function submitOnEnter(field,control){
+  field.enterKeyHint='send'
+  field.addEventListener('keydown',event=>{
+    if(event.key!=='Enter'||event.shiftKey||event.isComposing||event.keyCode===229)return
+    event.preventDefault()
+    if(!event.repeat&&!control.disabled)control.click()
+  })
+}
 function run(title,waiting,action){
   const status=add('small','')
   status.setAttribute('role','alert')
@@ -201,6 +209,7 @@ function run(title,waiting,action){
       go.textContent=title
     }
   },'primary')
+  return go
 }
 // Review is local, opt-in and limited to the private deployment preview.
 const reviewing=location.hostname==='deploy-preview-27--jshirk.netlify.app' &&
@@ -345,6 +354,12 @@ function enter(){
   button('Try the scripted lunch without AI',()=>{code='';play()},'link')
 }
 let profile={}, plan={}
+function relationship(text){
+  const found=text.match(/\bmy\s+((?:step[ -]?)?(?:mom|mother|mum|dad|father|brother|sister|daughter|son)|husband|wife|partner|friend|boss|manager|coworker|colleague|neighbor|pastor|roommate|uncle|aunt|cousin)\b(?!['’]s|[ -]in[ -]law)/i)
+  if(!found)return ''
+  const role=found[1].toLowerCase().replace(/^step[ -]/,'step')
+  return role[0].toUpperCase()+role.slice(1)
+}
 function custom(){
   show()
   add('h1','Who do you need to talk to?')
@@ -368,6 +383,14 @@ function custom(){
     return field
   }
   const both=section('How it usually goes','Both the practice partner and coach use this background. Anything here can be left blank.')
+  const who=add('label','Who are you talking to?')
+  const role=add('input','')
+  role.id=who.htmlFor='relationship'
+  role.maxLength=60
+  role.value=profile.role||''
+  intro.oninput=()=>{role.placeholder=relationship(intro.value)||'Optional · Their role, such as Stepmom'}
+  intro.oninput()
+  both.append(who,role)
   const reaction=detail(both,'What do they tend to say or do?','Dad gets quiet, then jokes, “Guess you’ve got a new family now.”',900,profile.reaction)
   const pattern=detail(both,'What happens between you?','I start explaining. He talks over me. We raise our voices and he walks out.',900,profile.pattern)
   const history=detail(both,'What else matters between you?','We used to be close. It goes better when we’re alone and have time.',900,profile.history)
@@ -376,12 +399,12 @@ function custom(){
   const reflex=detail(mine,'What happens inside you?','When he raises his voice, I get scared and shut down.',700,plan.reflex)
   const trigger=detail(mine,'When…','When he says I don’t care, or I catch myself overexplaining…',500,plan.trigger)
   const action=detail(mine,'I want to…','Say my decision calmly, then stop and ask what he heard.',700,plan.action)
-  button('Begin',()=>{
+  const begin=button('Begin',()=>{
     if(!intro.value.trim()){intro.focus();return}
     const start=words=>{
-      profile={intro:intro.value.trim(),reaction:reaction.value.trim(),pattern:pattern.value.trim(),history:history.value.trim(),opening:words}
+      profile={role:role.value.trim(),intro:intro.value.trim(),reaction:reaction.value.trim(),pattern:pattern.value.trim(),history:history.value.trim(),opening:words}
       plan={reflex:reflex.value.trim(),trigger:trigger.value.trim(),action:action.value.trim()}
-      scene={...profile,you:'Me',them:'Conversation partner',userFirst:!words}
+      scene={...profile,you:'Me',them:profile.role||relationship(profile.intro)||'Conversation partner',userFirst:!words}
       turns=[]
       resetLog()
       chat()
@@ -393,6 +416,7 @@ function custom(){
       for(const option of ['You’re not a good friend.',words])button(option,()=>start(option))
     }else start(words)
   },'primary')
+  for(const field of [intro,role,reaction,pattern,history,opening,reflex,trigger,action])submitOnEnter(field,begin)
   button('Try lunch with a friend',()=>lunch(0),'link')
   button('Leave pilot',enter,'link')
 }
@@ -427,7 +451,7 @@ function chat(draft=''){
     add('h1','How would you start?')
     add('p',scene.intro)
   }else{
-    add('div','Practice partner · AI','label')
+    add('div',scene.them==='Conversation partner'?'They say':scene.them,'label')
     add('blockquote','“'+(last?.reply||scene.opening)+'”')
   }
   if(Object.values(plan).some(Boolean)){
@@ -436,7 +460,7 @@ function chat(draft=''){
   }
   if(turns.length<6){
     const field=box(starting?'Your opening':'Your reply','What would you actually say?',600,draft)
-    run(starting?'Start talking':'Reply','Listening…',async()=>{
+    const send=run(starting?'Start talking':'Reply','Listening…',async()=>{
       const line=field.value.trim()
       if(!line)throw Error('Write your reply first.')
       const started=performance.now()
@@ -447,6 +471,8 @@ function chat(draft=''){
       record('reply',turns.at(-1),result,started)
       chat()
     })
+    submitOnEnter(field,send)
+    add('small','Enter to send · Shift + Enter for a new line')
   }else add('small','That’s six exchanges. Pause here or revisit the last reply.')
   if(last){
     button('Pause for coaching',()=>review(draftValue()),turns.length===6?'primary':'link')
@@ -478,7 +504,7 @@ function review(draft){
     button('Try that turn again',rewind,'primary')
   }else{
     const goal=box('What were you trying to do with this reply?','Optional · What did you hope they’d hear?',300)
-    run('Get coaching','Reflecting…',async()=>{
+    const coachButton=run('Get coaching','Reflecting…',async()=>{
       const intent=goal.value.trim()
       const started=performance.now()
       const result=await requestAI({...payload('coach',last.line,turns.slice(0,-1)),reply:last.reply,intent})
@@ -488,6 +514,7 @@ function review(draft){
       record('coach',last,result,started)
       review(draft)
     })
+    submitOnEnter(goal,coachButton)
   }
   button('Back to conversation',()=>chat(draft),'link')
   reviewTools()
