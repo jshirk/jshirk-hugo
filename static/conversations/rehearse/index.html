@@ -26,7 +26,7 @@ button.primary:hover{background:#133d2d}
 button.link{border:0;background:none;text-align:center;text-decoration:underline;text-underline-offset:4px;padding:8px;font-size:15px}
 :focus-visible{outline:3px solid #ac6416;outline-offset:3px}
 textarea{resize:vertical;margin-bottom:6px}
-p{margin:12px 0 16px}
+p,aside{overflow-wrap:anywhere}p{margin:12px 0 16px}
 aside{padding:14px 18px;background:#e8eee5;border-radius:14px;margin:16px 0}
 @media(min-width:650px){body{padding:0 40px 32px}}
 @media(max-height:680px){header{padding:10px 0}main{padding-top:18px}button{padding:11px 14px}}
@@ -87,7 +87,7 @@ function setup(){
     }
     line=words
     practice()
-  },'Practice out loud')
+  },'Start practice')
   button('Try a scene · Lunch with a friend',()=>play(),'link')
   add('small','No recording. Your words stay on this page.')
 }
@@ -95,14 +95,92 @@ function quote(words){
   add('div','They say','label')
   add('blockquote','“'+words+'”')
 }
-function aloud(next){
-  add('p','Say your reply out loud, the way you actually would.')
-  button('I’ve answered',next,'primary')
+// Read only visible wording. Goals never determine the interpretation.
+function reading(reply){
+  const rules=[
+    [/\b(?:sorry|apologize)\b[^.!?]{0,80}\bbut\b/i,'They might brace for a reason the apology doesn’t count. Try ending the sentence before “but” and let them answer.'],
+    [/\b(?:you (?:could(?: have|’ve|'ve)?|can) (?:call|text|reach out)|phone works both ways|goes both ways|what about you)\b/i,'They might hear “It’s your fault too.” If you want more give and take, try saying what you’d like them to do next time.'],
+    [/\b(?:you (?:always|never)|you don['’]t care|you just want)\b/i,'They might start looking for a counterexample. Try naming one moment you remember.'],
+    [/\b(?:calm down|relax|overreacting|too sensitive|just kidding|only joking|not a big deal)\b/i,'They may hear that their reaction is the problem. Try asking how it sounded to them.'],
+    [/\b(?:don['’]t call me|can['’]t talk right now|won['’]t be spoken to|please stop|need a break)\b/i,'They can hear where your limit is. If you want to keep talking later, say when you’d be willing to come back.'],
+    [/\b(?:haha+|lol|ha ha|very important|still alive|miss me|who dis)\b|😂|🤣/i,'They might laugh along and still wonder whether it’s safe to be serious. Try adding one honest sentence after the joke.'],
+    [/\b(?:miss(?:ed)? you|love you|care about you|glad (?:you|we)|good to see you)\b/i,'They might hear “I still want you in my life.” Try leaving a little room for them to say how it’s been for them.'],
+    [/\b(?:sorry if|sorry you feel|sorry you felt)\b/i,'They might wonder which part you regret. Try naming something you did or wish you’d done.'],
+    [/\b(?:i should have|i should['’]ve|my fault|i was wrong|i messed up|i dropped the ball|i owe you|i['’]m sorry|i am sorry|sorry i)\b/i,'They may hear you taking some responsibility. Pause here and see if they have more to say before you offer a fix.'],
+    [/\b(?:busy|swamped|hectic|crazy|a lot going on|work['’]s been)\b/i,'They may understand how full your days are and still wonder where they fit. Try telling them directly.'],
+    [/\b(?:what happened|how (?:did|has|was|have)|tell me more|what was|what do you mean|did i get that right)\b/i,'There’s room for them to tell their side. Try waiting through a few seconds of silence after asking.'],
+    [/\b(?:why did(?:n['’]t)? you|why would you|what did you expect)\b/i,'Depending on your tone, they could hear a request to defend themselves. Try asking what was happening for them then.']
+  ]
+  for(const [pattern,note] of rules){
+    const hit=reply.match(pattern)
+    if(hit) return '“'+hit[0]+'” · '+note
+  }
+  if((reply.match(/\?/g)||[]).length>1) return 'You asked several questions. Which one would you most like them to answer? Try just that one.'
+  if(reply.endsWith('?')) return 'Read your question aloud twice, once with curiosity and once with frustration. Which version might they hear?'
+  if(reply.split(/\s+/).length>40) return 'There’s a lot here to take in. Try saying just the part you most want them to remember, then pause.'
+  return ''
+}
+function writeReply(node,first,suggest,draft='',goal=''){
+  const field=add('textarea','')
+  field.setAttribute('aria-label','Your reply')
+  field.placeholder='Say it aloud first, or type your reply here…'
+  field.rows=2
+  field.maxLength=800
+  field.value=draft
+  const label=add('label','What were you trying to do with this reply?')
+  label.style.cssText='font:inherit;text-transform:none;letter-spacing:normal'
+  label.htmlFor='intent'
+  const intent=add('textarea','')
+  intent.id='intent'
+  intent.placeholder='Optional · What did you hope they’d hear?'
+  intent.rows=2
+  intent.maxLength=300
+  intent.value=goal
+  const submit=button('How might this land?',()=>{
+    const reply=field.value.trim(),aim=intent.value.trim()
+    if(!reply)return
+    show()
+    add('div','You said','label')
+    add('p',reply)
+    if(aim){
+      add('div','Your intention','label')
+      add('p',aim)
+    }
+    const note=reading(reply)
+    add('div',note?'One possible reading':'From their seat','label')
+    add('aside',note||'There’s no clear cue I can read reliably here. Say your words back in their voice. Which part stands out?')
+    if(aim)add('p','If they heard only your words, would they know what you meant?')
+    add('small','Based on wording alone. No audio or AI analysis.')
+    if(node&&first){
+      const reactions=[
+        ['They give a small smile.','I’m kidding. Mostly. It’s just been a long six weeks.'],
+        ['They glance down at the menu.','Can we just have lunch for a bit?'],
+        ['They take a breath.','I guess I just wanted you to call me for once.']
+      ]
+      const [cue,words]=reactions[active]
+      button('Keep talking',()=>turn([cue,words,[]]),'primary')
+    }
+    button('Try a different wording',()=>{
+      show()
+      if(node)add('p',node[0],'cue')
+      if(!node||node[1])quote(node?node[1]:line)
+      writeReply(node,first,suggest,reply,aim)
+      button('Finish',()=>{line='';setup()},'link')
+    },node&&first?'link':'primary')
+    button('Finish',()=>{line='';setup()},'link')
+  },'primary')
+  const examples=button('Show possible replies',suggest,'link')
+  field.oninput=()=>{
+    const empty=!field.value.trim()
+    for(const el of [label,intent,submit])el.style.display=empty?'none':'block'
+    examples.style.display=empty&&(!node||node[2].length)?'block':'none'
+  }
+  field.oninput()
 }
 function practice(){
   show()
   quote(line)
-  aloud(()=>choose())
+  writeReply(null,false,choose)
   button('Edit their words',setup,'link')
 }
 // Each turn is an observable cue, the friend's words, and possible spoken replies.
@@ -159,12 +237,12 @@ function play(i=0){
 function turn(node,first=false){
   show()
   if(first) add('small','You used to meet every Thursday. It’s been six weeks. Your friend finally got you out for lunch.')
-  const [cue,words,choices]=node
+  const [cue,words]=node
+  if(!node[2].length)add('small','A scripted continuation for this scene.')
   add('p',cue,'cue')
   if(words) quote(words)
   else add('blockquote','…').setAttribute('aria-label','Silence')
-  add('p',words?'Say your reply out loud first.':'You can wait. Or say what you’d normally say to fill the silence.')
-  button('Choose my closest reply',()=>match(node,first),'primary')
+  writeReply(node,first,()=>match(node,first))
   if(first) {
     button('Try another opening',()=>play((active+1)%scenes.length),'link')
     button('Practice my own conversation',setup,'link')
@@ -177,15 +255,7 @@ function match(node,first){
   for(const [said,...next] of node[2]){
     button(said,()=>first?turn(next):endScene(node,...next))
   }
-  button('I said something else',()=>{
-    show()
-    add('h1','Stay with your words.')
-    add('p',node[0],'cue')
-    if(node[1]) quote(node[1])
-    add('p','Imagine hearing your reply from their seat. What might you say or do next? Try it aloud.')
-    button('Try that moment again',()=>turn(node,first),'primary')
-    button('Finish',setup,'link')
-  },'link')
+  button('Write my own reply',()=>turn(node,first),'link')
 }
 function endScene(node,reply,prompt){
   show()
