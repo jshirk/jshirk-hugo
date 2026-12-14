@@ -1031,3 +1031,29 @@ h3 {
     transition: none !important;
   }
 }
+
+.shorts {
+  background: var(--tint);
+  border-radius: 18px;
+  padding: clamp(16px, 3vw, 26px);
+  margin-top: 24px;
+}
+.shorts .grid {
+  gap: 10px;
+}
+.shorts p {
+  margin: 6px 0 16px;
+}
+#decision {
+  scroll-margin-top: 14rem;
+}
+.shorts h2 {
+  font-size: clamp(1.25rem, 5.2vw, 2rem);
+}
+.shorts .minutes {
+  white-space: nowrap;
+}
+.shorts .row {
+  flex-wrap: wrap;
+  gap: 4px 10px;
+}

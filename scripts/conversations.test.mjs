@@ -1,5 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
+import { exercises, follow } from '../static/conversations/quick.js'
 import { scenes, story, personal } from '../static/conversations/scenes.js'
 import {
   respond,
@@ -133,3 +134,26 @@ test('pilot fails closed without a code, with a bad code, or with an oversized t
   })
   assert.equal(mock.mock.callCount(), 1)
 })
+
+for (const scene of exercises) {
+  test('This or That paths and replay: ' + scene.title, () => {
+    assert.ok(scene.opening && scene.transfer)
+    const paths = new Set()
+    for (const first of [0, 1]) {
+      const halfway = follow(scene, [first])
+      assert.equal(halfway.choices.length, 2)
+      for (const second of [0, 1]) {
+        const { turns, choices } = follow(scene, [first, second])
+        assert.equal(choices.length, 0)
+        assert.equal(turns.length, 2)
+        assert.deepEqual(turns.slice(0, 1), halfway.turns)
+        assert.ok(turns.every(t => t.say && t.reply))
+        assert.ok(turns[1].note)
+        paths.add(turns[1].reply)
+      }
+      assert.deepEqual(follow(scene, [first]), halfway)
+    }
+    assert.equal(paths.size, 4)
+    assert.equal(follow(scene, []).choices.length, 2)
+  })
+}

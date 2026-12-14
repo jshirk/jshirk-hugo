@@ -1,3 +1,4 @@
+import { exercises, follow } from './quick.js'
 import { scenes, story, personal } from './scenes.js'
 import { goals, suggestions, identify, respond, fork, memory, review, coaching } from './engine.js'
 
@@ -131,6 +132,11 @@ function home() {
     <div class="actions">${btn('story', n === 4 ? 'Play again' : n ? 'Continue story' : 'Start story', 'primary cream', 'play')}
     <div class="progress" aria-hidden="true">${[0, 1, 2, 3].map((i) => `<i class="${i <= n ? 'lit' : ''}"></i>`).join('')}</div></div></div>
   </section>
+  <section class="shorts">
+    <div class="row"><h2>This or That</h2><span class="minutes">${icon('clock')} 1 min</span></div>
+    <p>Pick a reply, see what happens, then try the other path.</p>
+    <div class="grid">${exercises.map((item, i) => btn('quick:' + i, esc(item.title), 'outline', 'play')).join('')}</div>
+  </section>
   <div class="row section"><h2>Free play</h2><div class="actions">${btn('random', 'Surprise me', 'plain', 'dice')}${btn('create', 'Create a scene', 'primary', 'plus')}</div></div>
   <div class="grid">${free
     .map((k) => {
@@ -143,6 +149,52 @@ function home() {
   <p class="note center">Fictional practice with optional Christian coaching. ${pilot ? 'AI pilot enabled for this tab.' : 'Scripted replies by default.'}</p>`,
   )
 }
+let exerciseIndex, quickPath, previousPath
+
+function quickPractice() {
+  const exercise = exercises[exerciseIndex]
+  const { turns, choices } = follow(exercise, quickPath)
+  const bubble = (speaker, line, cls = '') =>
+    `<div class="bubble ${cls}"><small>${esc(speaker)}</small>${esc(line)}</div>`
+  const exchange = (turn) => bubble('You', turn.say, 'mine') + bubble(exercise.who, turn.reply)
+  const options = choices.map((choice, index) =>
+    btn('pick:' + index, esc(choice.say), 'choice')).join('')
+  const compare = previousPath && previousPath.join() !== quickPath.join()
+    ? `<details><summary>Compare with your previous attempt</summary>
+      ${follow(exercise, previousPath).turns.map(exchange).join('')}</details>` : ''
+  page('quick', `<section class="narrow">
+    <p class="eyebrow">This or That · ${exerciseIndex + 1} of ${exercises.length}</p>
+    <h1>${esc(exercise.title)}</h1>
+    <p>${esc(exercise.context)}</p>
+    ${bubble(exercise.who, exercise.opening)}
+    ${turns.map(exchange).join('')}
+    <div id="decision">
+    ${choices.length ? `<h2>What would you say?</h2>${options}` : `
+      ${data.feedback === 'No feedback' ? '' : `<details><summary>Coach’s question</summary>
+        <p>${esc(turns.at(-1).note)}</p></details>`}
+      ${compare}
+      ${btn('transfer', 'Try it in your own words', 'primary wide')}`}
+    <div class="actions">
+      ${turns.length ? btn('undoPick', 'Rewind one turn', 'outline') : ''}
+      ${turns.length === 2 ? btn('retryQuick', 'Try another opening', 'plain') : ''}
+    </div>
+    ${btn('home', 'Back to scenes')}
+    </div></section>`, turns.length ? '#decision' : '')
+}
+
+function transfer() {
+  page('transfer', `<section class="narrow">
+    <p class="eyebrow">This or That · A different situation</p>
+    <h1>What would you say now?</h1>
+    <div class="panel pad">${esc(exercises[exerciseIndex].transfer)}</div>
+    <p>Try answering out loud before you read on. Your microphone is off.</p>
+    ${data.feedback === 'No feedback' ? '' : `<details><summary>Reflect on your reply</summary>
+    <p>What did you hear them asking for? Which part would you need to check with them?</p></details>`}
+    ${btn('quick:' + ((exerciseIndex + 1) % exercises.length), 'Next scene · ' + esc(exercises[(exerciseIndex + 1) % exercises.length].title), 'primary wide')}
+    <div class="actions">${btn('returnQuick', 'Review my choices', 'outline')}${btn('home', 'Back to scenes')}</div>
+  </section>`)
+}
+
 function preferences() {
   return (
     group('pressure', 'Conversation pressure', ['Low', 'Medium', 'High'], data.pressure) +
@@ -578,6 +630,8 @@ document.addEventListener('submit', async (e) => {
       readPrefs()
       modal.close()
       if (settingsReturn === 'home') home()
+      if (settingsReturn === 'quick') quickPractice()
+      if (settingsReturn === 'transfer') transfer()
       if (settingsReturn === 'setup') $('main details').innerHTML = preferences()
       if ($('#engine')) $('#engine').textContent = engineLabel()
       if (settingsReturn === 'debrief') redrawDebrief()
@@ -623,6 +677,28 @@ document.addEventListener('click', (e) => {
     return
   }
   switch (action) {
+    case 'quick':
+      exerciseIndex = i
+      previousPath = null
+      quickPath = []
+      quickPractice()
+      break
+    case 'pick':
+      quickPath.push(i)
+      quickPractice()
+      break
+    case 'undoPick':
+    case 'retryQuick':
+      if (quickPath.length === 2) previousPath = [...quickPath]
+      quickPath.length = action === 'retryQuick' ? 0 : quickPath.length - 1
+      quickPractice()
+      break
+    case 'returnQuick':
+      quickPractice()
+      break
+    case 'transfer':
+      transfer()
+      break
     case 'home':
       home()
       break
