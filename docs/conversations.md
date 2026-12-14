@@ -11,6 +11,12 @@ Run the regular Hugo preview and open `/conversations/`. Run `node --test script
 - The player can enter up to six turns on each path. The current conversation, alternative paths and any voice clips live in memory. Players type their spoken words for a reply. This version has no transcription or tone scoring.
 - When the player finishes a chapter, local storage gets the next chapter number and one story event from the selected path. Optional saved cards contain the player's plan, scene title, date, path count, mode, practice goal key and tried flag. Settings and saved progress are specific to the browser. The clear command is available from Settings on the Scenes or Flight log page.
 
+## AI rehearsal
+
+Open `/conversations/rehearse/` for a personal rehearsal or append `#lunch` for the friendship scene. Enter the private pilot code on that page. Scripted lunch remains available without the code. Each Reply sends one model request. Pause for coaching shows local word counts including the opening. Get coaching sends a separate request with the current exchange, earlier dialogue and optional intention. Only the coach receives that intention. Reopening coaching reuses its response until the conversation changes. Rewind discards the last exchange and restores your draft. End and clear resets the page session. No audio or transcript storage. An error keeps the draft for retry.
+
+Test with a brief third-party disclosure, an invited long story and repeated explanations that ignore a question. Check that the coach protects privacy, avoids shaming vulnerability, and treats word share as context rather than a target. Check that a rewind removes the old text from both counts and the next request.
+
 ## Optional AI pilot
 
 Leave `CONVERSATION_PILOT_CODE` unset to keep live replies off. The simulator makes no model requests in scripted mode.
@@ -20,7 +26,7 @@ Leave `CONVERSATION_PILOT_CODE` unset to keep live replies off. The simulator ma
 3. Enter the code in Settings under Private AI pilot. Saving checks the code without calling a model. A successful check enables live replies for this page session. Refreshing or selecting Turn off AI returns to scripted mode. Rotate or remove the server variable and redeploy to revoke access.
 4. An enabled turn sends the fictional scene, pressure, active dialogue and new line to Netlify and OpenAI. Leave out personal details. Audio, discarded branches, practice cards and coach settings are excluded. The function requests no stored completion and does not log prompts. Provider processing policies still apply.
 
-The function requests one short reply with `gpt-4.1-mini` per enabled turn. It caps input length, uses a 125-token output limit and declares a limit of 12 requests per minute per IP and domain, including code checks. This is a shared-code pilot. Limits do not guarantee a spending ceiling. Monitor usage in Netlify. A failed generation returns the player to scripted practice.
+The function requests one short reply with `gpt-5.4-mini` per enabled turn. It caps input length, uses 180 output tokens for dialogue and 360 for optional coaching and declares a limit of 12 requests per minute per IP and domain, including code checks. This is a shared-code pilot. Limits do not guarantee a spending ceiling. Monitor usage in Netlify. The older guided flow offers scripted practice on failure.
 
 ## Preview checklist
 

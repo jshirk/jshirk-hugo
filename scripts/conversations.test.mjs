@@ -136,6 +136,23 @@ test('pilot fails closed without a code, with a bad code, or with an oversized t
   assert.equal((await handle(req({ ...payload, pressure: 'Crucible', scene: { ...payload.scene, notes: 'privateCard' } }))).status, 200)
   assert.equal((await handle(req({ ...payload, pressure: 'unknown' }))).status, 400)
   assert.equal(mock.mock.callCount(), 2)
+  const review = {...payload, mode:'coach', intent:'only for coach', reply:'I understand.',
+    history:[{line:'I was away.',reply:'Why?',intent:'old goal'}]}
+  assert.equal((await handle(req(review,'wrong'))).status,403)
+  assert.equal((await handle(req({...review,reply:''}))).status,400)
+  assert.equal((await handle(req({...review,intent:'a'.repeat(301)}))).status,400)
+  assert.equal(mock.mock.callCount(),2)
+  assert.deepEqual(await (await handle(req(review))).json(),{feedback:'Hi there.'})
+  const coach = JSON.parse(mock.mock.calls.at(-1).arguments[1].body)
+  assert.match(coach.messages[0].content,/disclosure/)
+  const observed = JSON.parse(coach.messages[1].content)
+  assert.equal(observed.intent,review.intent)
+  assert.deepEqual(observed.wordsPerExchange,[{you:3,them:1},{you:1,them:2}])
+  assert.equal(observed.openingWords,1)
+  assert.equal((await handle(req({...review,mode:'partner',feedback:'private note'}))).status,200)
+  assert.doesNotMatch(mock.mock.calls.at(-1).arguments[1].body,/only for coach|old goal|private note|I understand/)
+  mock.mock.mockImplementation(async()=>Response.json({choices:[{finish_reason:'length',message:{content:'unfinished'}}]}))
+  assert.equal((await handle(req(review))).status,503)
 })
 
 for (const scene of exercises) {
