@@ -198,7 +198,120 @@ function run(title,waiting,action){
     }
   },'primary')
 }
+// Review is local, opt-in and limited to the private deployment preview.
+const reviewing=location.hostname==='deploy-preview-27--jshirk.netlify.app' &&
+  new URLSearchParams(location.search).get('review')==='1'
+let log=[], serial=0
+function resetLog(){
+  log=[]
+  serial=0
+}
+function record(kind,turn,result,start){
+  if(!reviewing)return
+  const ms=Math.round(performance.now()-start)
+  log.push({kind,id:turn.id,line:turn.line,reply:turn.reply,intent:turn.intent,
+    feedback:turn.feedback,depth:turns.length,ms,usage:result.usage})
+}
+function report(){
+  const rows=['Tough Conversation · Private review','Scenario: '+scene.intro,'Opening: '+scene.opening]
+  const ids=new Set(turns.map(t=>t.id))
+  let cost=0, measured=0, requests=0
+  for(const item of log){
+    const ref=item.id?'#'+item.id:'opening'
+    if(item.kind==='flag'){rows.push('Flag on '+ref+': '+item.note);continue}
+    if(item.kind==='rewind'){rows.push('Rewound '+ref+' to '+(item.parent?'#'+item.parent:'opening'));continue}
+    if(item.kind==='reply'){
+      rows.push('',ref+' · Turn '+item.depth+(ids.has(item.id)?'':' · rewound'),'You: '+item.line,'Partner: '+item.reply)
+    }else{
+      rows.push('Coaching on '+ref)
+      if(item.intent)rows.push('Intention: '+item.intent)
+      rows.push('Coach: '+item.feedback)
+    }
+    requests++
+    let stats=item.ms+' ms'
+    if(item.usage){
+      const {input,cached,output}=item.usage
+      const usd=((input-cached)*0.75+cached*0.075+output*4.5)/1000000
+      measured++
+      cost+=usd
+      stats+=' · '+input+' input ('+cached+' cached), '+output+' output tokens · ~$'+usd.toFixed(6)
+    }else stats+=' · token data unavailable'
+    rows.push(stats)
+  }
+  rows.push('','Current path: '+(turns.map(t=>'#'+t.id).join(' → ')||'opening'),
+    'GPT-5.4 mini · '+measured+'/'+requests+' successful calls measured'+(measured?' · estimated $'+cost.toFixed(6):''),
+    'Standard token rates, including rewound calls. Failed requests excluded.')
+  return rows.join('\n').split(code).join('[removed]').replace(/sk-[A-Za-z0-9_-]{12,}/g,'[removed]')
+}
+function exportSession(back){
+  show()
+  add('h1','Review before sharing')
+  add('small','Includes your context, intentions, coaching, flags and rewound replies. Remove private details below. Edits affect only this copy. Paste or attach it in our ChatGPT conversation.')
+  const copy=add('textarea','')
+  copy.setAttribute('aria-label','Editable review copy')
+  copy.rows=10
+  copy.value=report()
+  const message=add('small','')
+  message.setAttribute('role','status')
+  button('Copy for ChatGPT',async()=>{
+    try{
+      await navigator.clipboard.writeText(copy.value)
+      message.textContent='Copied. Paste into the ChatGPT conversation you want to share it with.'
+    }catch{
+      copy.focus()
+      copy.select()
+      message.textContent='Select Copy in your device menu.'
+    }
+  },'primary')
+  const filename='conversation-review.txt'
+  if(navigator.share)button('Share text…',async()=>{
+    try{await navigator.share({text:copy.value})}
+    catch(e){if(e.name!=='AbortError')message.textContent='Try copying or downloading instead.'}
+  },'link')
+  button('Download text file',()=>{
+    const a=document.createElement('a')
+    a.href=URL.createObjectURL(new Blob([copy.value],{type:'text/plain;charset=utf-8'}))
+    a.download=filename
+    a.click()
+    setTimeout(()=>URL.revokeObjectURL(a.href),30000)
+  },'link')
+  button('Back',back,'link')
+  button('End and clear',()=>{if(confirm('Clear the session and all flags from this tab?'))enter()},'link')
+}
+function reviewTools(){
+  if(!reviewing){button('End and clear',enter,'link');return}
+  const note=box('Flag this moment','Optional · What felt off?',400)
+  note.hidden=true
+  note.style.display='none'
+  const label=main.querySelector('label[for="'+note.id+'"]')
+  label.style.display='none'
+  let marker
+  const flag=button('Flag this moment',()=>{
+    if(note.hidden){
+      marker={kind:'flag',id:turns.at(-1)?.id,note:'Review this moment'}
+      log.push(marker)
+      note.oninput=()=>{marker.note=note.value.trim()||'Review this moment'}
+      note.hidden=false
+      label.style.display=note.style.display='block'
+      flag.textContent='Done'
+      note.focus()
+      return
+    }
+    note.oninput()
+    note.value=''
+    note.hidden=true
+    label.style.display=note.style.display='none'
+    flag.textContent='Flag saved · Add another'
+  },'link')
+  button('Share session for review',()=>{
+    if(!note.hidden)flag.click()
+    const children=Array.from(main.children)
+    exportSession(()=>{show();main.append(...children)})
+  },'link')
+}
+
 function enter(){
+  resetLog()
   show()
   code=''
   scene=null
@@ -213,7 +326,8 @@ function enter(){
   key.addEventListener('keydown',event=>{if(event.key==='Enter'){event.preventDefault();main.querySelector('button').click()}})
   key.id=label.htmlFor='pilot'
   add('small','Keep your OpenAI API key in Netlify. Netlify and OpenAI receive the scene and your dialogue. Only the coach receives your optional intention. Leave out names and private details. No recording or saved transcript in this app.')
-  run('Start practice','Checking…',async()=>{
+  if(reviewing)add('aside','Developer review · This tab keeps rewinds and flags until you clear it or reload. Sharing is manual. Export before closing.')
+  run(reviewing?'Start review session':'Start practice','Checking…',async()=>{
     code=key.value.trim()
     if(/^sk-/i.test(code)) {key.value='';code='';throw Error('Use your private pilot code here. API keys belong in Netlify only.')}
     if(!code)throw Error('Enter your pilot code first.')
@@ -257,6 +371,7 @@ function payload(mode,line,history){
 }
 function rewind(){
   const last=turns.pop()
+  if(reviewing)log.push({kind:'rewind',id:last.id,parent:turns.at(-1)?.id})
   chat(last.line)
 }
 function chat(draft=''){
@@ -275,9 +390,12 @@ function chat(draft=''){
     run('Reply','Listening…',async()=>{
       const line=field.value.trim()
       if(!line)throw Error('Write your reply first.')
-      const {reply}=await requestAI(payload('partner',line,turns))
+      const started=performance.now()
+      const result=await requestAI(payload('partner',line,turns))
+      const {reply}=result
       if(!reply)throw Error('No reply. Try again.')
-      turns.push({line,reply})
+      turns.push({line,reply,id:++serial})
+      record('reply',turns.at(-1),result,started)
       chat()
     })
   }else add('small','That’s six exchanges. Pause here or revisit the last reply.')
@@ -288,8 +406,8 @@ function chat(draft=''){
     if(scene.them==='Old friend')button('Try another opening',()=>lunch((active+1)%3),'link')
     button('Change conversation',custom,'link')
   }
-  function draftValue(){return main.querySelector('textarea')?.value||''}
-  button('End and clear',enter,'link')
+  function draftValue(){return turns.length===6?'':main.querySelector('textarea')?.value||''}
+  reviewTools()
 }
 function review(draft){
   show()
@@ -313,14 +431,17 @@ function review(draft){
     const goal=box('What were you trying to do with this reply?','Optional · What did you hope they’d hear?',300)
     run('Get coaching','Reflecting…',async()=>{
       const intent=goal.value.trim()
-      const {feedback}=await requestAI({...payload('coach',last.line,turns.slice(0,-1)),reply:last.reply,intent})
+      const started=performance.now()
+      const result=await requestAI({...payload('coach',last.line,turns.slice(0,-1)),reply:last.reply,intent})
+      const {feedback}=result
       if(!feedback)throw Error('No feedback. Try again.')
       Object.assign(last,{intent,feedback})
+      record('coach',last,result,started)
       review(draft)
     })
   }
   button('Back to conversation',()=>chat(draft),'link')
-  button('End and clear',enter,'link')
+  reviewTools()
 }
 enter()
 </script>

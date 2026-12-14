@@ -107,9 +107,14 @@ export default async function handle(request) {
     }
     if (res.ok) {
       const result = await res.json()
+      const input = result.usage?.prompt_tokens
+      const cached = result.usage?.prompt_tokens_details?.cached_tokens ?? 0
+      const output = result.usage?.completion_tokens
+      const stats = [input,cached,output].every(n=>Number.isSafeInteger(n) && n>=0) && cached<=input
+        ? {usage:{input,cached,output}} : {}
       const reply = result.choices?.[0]?.message?.content?.trim()
-      if (review && text(reply, 1800) && result.choices[0].finish_reason !== 'length') return json({ feedback:reply })
-      if (!review && text(reply, 650) && result.choices[0].finish_reason !== 'length') return json({ reply })
+      if (review && text(reply, 1800) && result.choices[0].finish_reason !== 'length') return json({ feedback:reply, ...stats })
+      if (!review && text(reply, 650) && result.choices[0].finish_reason !== 'length') return json({ reply, ...stats })
     }
   } catch {
     /* No request bodies, secrets or provider errors in logs. */

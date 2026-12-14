@@ -39,3 +39,9 @@ Prepare and Reflect use the same rehearsal engine with different optional prompt
 Crucible adds authored pushback chosen from the current path. To test it, try asking two questions in a row, rewind, then try repairing instead. Pause to reduce pressure. Test the coach independently by changing its tone during review and checking that the practice card draft survives.
 
 This or That runs locally even with the pilot enabled. Each entry in quick.js has two choices with two continuations each, followed by a fresh situation for speaking aloud without recording.
+
+## Private session review
+
+On preview 27, open /conversations/rehearse/?review=1#lunch or omit the hash for your own scene. Start review session explicitly opts into a tab-only event log. Flag an opening, reply or coaching moment. Share session for review opens an editable copy. Copy, share or download before ending. No export goes to ChatGPT automatically. A device clipboard or downloaded file survives clearing the tab. Reloading loses the log. Intentions, notes and discarded branches are excluded from subsequent partner requests.
+
+Latency measures round trips. Successful calls with usage data are estimated at GPT-5.4 mini standard USD rates per million tokens of 0.75 input, 0.075 cached input and 4.50 output. Check billing for actual charges. When changing models, revisit these rates.

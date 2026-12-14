@@ -162,6 +162,15 @@ test('pilot fails closed without a code, with a bad code, or with an oversized t
   assert.equal(observed.openingWords,1)
   assert.equal((await handle(req({...review,mode:'partner',feedback:'private note'}))).status,200)
   assert.doesNotMatch(mock.mock.calls.at(-1).arguments[1].body,/only for coach|old goal|private note|I understand/)
+  mock.mock.mockImplementation(async()=>Response.json({
+    choices:[{message:{content:'Okay'}}],usage:{prompt_tokens:120,completion_tokens:10,
+      prompt_tokens_details:{cached_tokens:30},private:'never return raw usage'}
+  }))
+  for(const body of [review,payload]){
+    const data=await (await handle(req(body))).json()
+    assert.deepEqual(data.usage,{input:120,cached:30,output:10})
+    assert.doesNotMatch(JSON.stringify(data),/never return/)
+  }
   mock.mock.mockImplementation(async()=>Response.json({choices:[{finish_reason:'length',message:{content:'unfinished'}}]}))
   assert.equal((await handle(req(review))).status,503)
   for(const [status,reason] of [[401,'key_rejected'],[403,'access'],[429,'quota'],[500,'service']]){
