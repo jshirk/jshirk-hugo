@@ -22,7 +22,7 @@ summary{padding:13px 0;cursor:pointer;font-weight:600}
 details label{margin-top:18px;letter-spacing:0;text-transform:none;font-size:16px}
 details small{padding-bottom:10px}
 label,.label{display:block;font-size:13px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:#38614e}
-input,button,textarea{font:inherit;color:inherit;background:#fffefa;border:1px solid #bdc9bc;border-radius:15px;width:100%;padding:14px 16px;display:block;margin:10px 0}
+select,input,button,textarea{font:inherit;color:inherit;background:#fffefa;border:1px solid #bdc9bc;border-radius:15px;width:100%;padding:14px 16px;display:block;margin:10px 0}
 button{cursor:pointer;font-weight:550;min-height:46px;touch-action:manipulation;text-align:left}
 button:hover{background:#e8eee5}
 button.primary{background:#204d3c;color:white;text-align:center;margin-top:22px;border:none}
@@ -34,6 +34,30 @@ p,aside{overflow-wrap:anywhere}p{margin:12px 0 16px}
 aside{padding:14px 18px;background:#e8eee5;border-radius:14px;margin:16px 0}
 @media(min-width:650px){body{padding:0 40px 32px}}
 @media(max-height:680px){header{padding:10px 0}main{padding-top:18px}button{padding:11px 14px}}
+.maptop{display:flex;align-items:center;justify-content:space-between}
+.maptop h1{font-size:clamp(23px,6vw,32px);margin:0}
+.maptop button{width:auto;margin:0}
+.navigator{position:sticky;top:0;background:#f8f6ef;padding:12px 0 8px;z-index:2;border-bottom:1px solid #d6dacd}
+.navigator .label{font-size:11px;letter-spacing:.07em;margin-bottom:8px}
+.routes{overflow:auto;max-height:min(25svh,200px);border-radius:16px;background:radial-gradient(#d5dcd1 .8px,transparent 1px) 0 0/14px 14px,#edf0e7}
+.graph{position:relative}
+.graph svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke-width:3;stroke-linecap:round}
+.point{position:absolute;transform:translate(-50%,-50%);padding:0;margin:0;text-align:center;border-radius:50%;width:36px;height:36px;min-height:0;border:2px solid #bc8646;color:#815629;font-size:15px}
+.point.on{background:#21503f;border-color:#21503f;color:white}
+.point[aria-pressed=true]{box-shadow:0 0 0 3px #fff,0 0 0 5px #ba7933}
+.navigator input{padding:0;accent-color:#21503f;margin:6px 0 0;height:24px}
+.navigator input[hidden]{display:none}
+.transcript{padding-top:16px;padding-bottom:38svh}
+.exchange{background:#fffefa;border:1px solid #d6dacd;border-radius:18px;padding:17px;margin-bottom:15px}
+.exchange.chosen{border-color:#42765e;box-shadow:0 5px 16px #284f3910}
+.transcript p{white-space:pre-wrap;margin:5px 0 18px}
+.spoken{font:22px/1.35 Georgia,serif}
+.retry{background:#edf2eb;border:none;text-align:center;color:#204d3c;margin-bottom:0}
+@media(prefers-reduced-motion:no-preference){
+.graph path{stroke-dasharray:1;animation:draw .48s ease-out;transition:stroke .2s}
+.point{transition:box-shadow .16s,background .16s}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+}
 </style>
 <header><img alt="" src="/conversations/plane.svg">Tough Conversation</header>
 <main tabindex="-1"></main>
@@ -214,20 +238,22 @@ function run(title,waiting,action){
 // Review is local, opt-in and limited to the private deployment preview.
 const reviewing=location.hostname==='deploy-preview-27--jshirk.netlify.app' &&
   new URLSearchParams(location.search).get('review')==='1'
-let log=[], serial=0
+let log=[], serial=0, archive=[]
 function resetLog(){
   log=[]
+  archive=[]
   serial=0
 }
 function record(kind,turn,result,start){
   if(!reviewing)return
   const ms=Math.round(performance.now()-start)
-  log.push({kind,id:turn.id,line:turn.line,reply:turn.reply,intent:turn.intent,
+  log.push({kind,path:scene.path,parent:turn.parent,id:turn.id,line:turn.line,reply:turn.reply,intent:turn.intent,
     feedback:turn.feedback,depth:turns.length,ms,usage:result.usage})
 }
 function report(){
   const rows=['Tough Conversation · Private review','Scenario: '+scene.intro,scene.userFirst?'You opened the conversation.':'Opening: '+scene.opening]
-  for(const key of ['reaction','pattern','history'])if(scene[key])rows.push(key+': '+scene[key])
+  if(scene.path)rows.push('Current rehearsal: '+paths[scene.path])
+  for(const key of ['reaction','pattern','history','perspective'])if(scene[key])rows.push(key+': '+scene[key])
   const ids=new Set(turns.map(t=>t.id))
   let cost=0, measured=0, requests=0
   for(const item of log){
@@ -235,7 +261,7 @@ function report(){
     if(item.kind==='flag'){rows.push('Flag on '+ref+': '+item.note);continue}
     if(item.kind==='rewind'){rows.push('Rewound '+ref+' to '+(item.parent?'#'+item.parent:'opening'));continue}
     if(item.kind==='reply'){
-      rows.push('',ref+' · Turn '+item.depth+(ids.has(item.id)?'':' · rewound'),'You: '+item.line,'Partner: '+item.reply)
+      rows.push('',ref+' · Turn '+item.depth+(item.parent?' · from #'+item.parent:'')+(item.path?' · '+paths[item.path]:'')+(ids.has(item.id)?'':' · earlier attempt'),'You: '+item.line,'Partner: '+item.reply)
     }else{
       rows.push('Coaching on '+ref)
       if(item.intent)rows.push('Intention: '+item.intent)
@@ -330,6 +356,7 @@ function enter(){
   code=''
   scene=null
   profile={}
+  outcomes={}
   plan={}
   turns=[]
   add('h1','Practice becoming the person you want to be.').style.textWrap='balance'
@@ -360,6 +387,35 @@ function relationship(text){
   const role=found[1].toLowerCase().replace(/^step[ -]/,'step')
   return role[0].toUpperCase()+role.slice(1)
 }
+const paths={usual:'How it usually goes',hope:'What I hope will happen',fear:'What I’m afraid might happen'}
+let outcomes={}
+function pathPicker(selected){
+  const label=add('label','Which version do you want to practice?')
+  const select=add('select','')
+  select.id=label.htmlFor='path'
+  for(const [key,title] of Object.entries(paths)){
+    const option=document.createElement('option')
+    option.value=key
+    option.textContent=title
+    select.append(option)
+  }
+  select.value=selected
+  const hint=add('small','')
+  const note=add('textarea','')
+  note.maxLength=600
+  note.rows=2
+  note.oninput=()=>{outcomes[select.value]=note.value}
+  select.onchange=()=>{
+    const key=select.value
+    hint.textContent=key==='usual'?'Uses your description of past conversations.':key==='hope'?'What would you love to hear?':'What response do you dread?'
+    note.style.display=key==='usual'?'none':'block'
+    note.setAttribute('aria-label',hint.textContent)
+    note.placeholder=key==='hope'?'Optional · They ask what hurt and let me finish.':'Optional · They say we already settled this and walk away.'
+    note.value=outcomes[key]||''
+  }
+  select.onchange()
+  return {select,note}
+}
 function custom(){
   show()
   add('h1','Who do you need to talk to?')
@@ -382,7 +438,8 @@ function custom(){
     panel.append(title,field)
     return field
   }
-  const both=section('How it usually goes','Both the practice partner and coach use this background. Anything here can be left blank.')
+  const picker=pathPicker(profile.path||'usual')
+  const both=section('Our history and their perspective','Both the practice partner and coach use this background. Anything here can be left blank.')
   const who=add('label','Who are you talking to?')
   const role=add('input','')
   role.id=who.htmlFor='relationship'
@@ -395,6 +452,7 @@ function custom(){
   const pattern=detail(both,'What happens between you?','I start explaining. He talks over me. We raise our voices and he walks out.',900,profile.pattern)
   const history=detail(both,'What else matters between you?','We used to be close. It goes better when we’re alone and have time.',900,profile.history)
   const opening=detail(both,'Want them to start?','Optional · Write their exact opening line to you.',350,profile.opening)
+  const perspective=detail(both,'If they told a friend about this, what might they say?','“I thought we’d already talked this through.” Leave blank if you’re unsure.',900,profile.perspective)
   const mine=section('How I want to respond','These notes go only to the coach when you ask for feedback. The practice partner won’t see them.')
   const reflex=detail(mine,'What happens inside you?','When he raises his voice, I get scared and shut down.',700,plan.reflex)
   const trigger=detail(mine,'When…','When he says I don’t care, or I catch myself overexplaining…',500,plan.trigger)
@@ -402,9 +460,9 @@ function custom(){
   const begin=button('Begin',()=>{
     if(!intro.value.trim()){intro.focus();return}
     const start=words=>{
-      profile={role:role.value.trim(),intro:intro.value.trim(),reaction:reaction.value.trim(),pattern:pattern.value.trim(),history:history.value.trim(),opening:words}
+      profile={path:picker.select.value,perspective:perspective.value.trim(),role:role.value.trim(),intro:intro.value.trim(),reaction:reaction.value.trim(),pattern:pattern.value.trim(),history:history.value.trim(),opening:words}
       plan={reflex:reflex.value.trim(),trigger:trigger.value.trim(),action:action.value.trim()}
-      scene={...profile,you:'Me',them:profile.role||relationship(profile.intro)||'Conversation partner',userFirst:!words}
+      scene={...profile,outcome:picker.note.value.trim(),you:'Me',them:profile.role||relationship(profile.intro)||'Conversation partner',userFirst:!words}
       turns=[]
       resetLog()
       chat()
@@ -416,7 +474,7 @@ function custom(){
       for(const option of ['You’re not a good friend.',words])button(option,()=>start(option))
     }else start(words)
   },'primary')
-  for(const field of [intro,role,reaction,pattern,history,opening,reflex,trigger,action])submitOnEnter(field,begin)
+  for(const field of [intro,picker.note,perspective,role,reaction,pattern,history,opening,reflex,trigger,action])submitOnEnter(field,begin)
   button('Try lunch with a friend',()=>lunch(0),'link')
   button('Leave pilot',enter,'link')
 }
@@ -432,6 +490,150 @@ function lunch(i){
 function payload(mode,line,history){
   return {mode,scene,...(mode==='coach'?{plan}:{}),pressure:'Medium',history:history.map(t=>({line:t.line,reply:t.reply})),line}
 }
+function branches(){
+  const children=new Map()
+  for(const node of archive){
+    if(!children.has(node.parent))children.set(node.parent,[])
+    children.get(node.parent).push(node)
+  }
+  const lines=[]
+  function visit(parent,trail){
+    const next=children.get(parent)
+    if(!next)lines.push(trail)
+    else for(const child of next)visit(child.id,[...trail,child])
+  }
+  visit(0,[])
+  return lines
+}
+function useTrail(trail,index){
+  const node=trail[index]
+  turns=trail.slice(0,index)
+  if(node.path){
+    profile.path=scene.path=node.path
+    scene.outcome=node.outcome
+  }
+  if(reviewing)log.push({kind:'rewind',id:node.id,parent:node.parent})
+  chat(node.line)
+}
+function mapView(draft){
+  const routes=branches()
+  let route=Math.max(0,routes.findIndex(r=>r.includes(turns.at(-1))))
+  const ids=routes.map(trail=>trail.reduce((id,t)=>archive.find(a=>a.parent===t.parent)===t?id:t.id,0))
+  const order=[...ids].sort((a,b)=>a-b)
+  const name=i=>ids[i]===0?'Original':'Path '+(order.indexOf(ids[i])+1)
+  show()
+  function el(parent,tag,words='',cls=''){
+    const e=document.createElement(tag)
+    e.className=cls
+    e.textContent=words
+    parent.append(e)
+    return e
+  }
+  const top=add('div','','maptop')
+  el(top,'h1','Your conversation')
+  el(top,'button','Back','link').onclick=()=>chat(draft)
+  const panel=add('section','','navigator')
+  const caption=el(panel,'div','','label')
+  const viewport=el(panel,'div','','routes')
+  const graph=el(viewport,'div','','graph')
+  const slider=el(panel,'input')
+  slider.type='range'
+  slider.min='1'
+  slider.setAttribute('aria-label','Go to turn')
+  el(panel,'small',routes.length>1?'Green shows this path. Tap a gold turn to explore another.':routes[0].length>1?'Tap a turn or drag the slider to revisit your words.':'Try a different reply to see the paths split.')
+  const transcript=add('div','','transcript')
+  const ns='http://www.w3.org/2000/svg'
+  const svg=document.createElementNS(ns,'svg')
+  graph.append(svg)
+  const depth=Math.max(...routes.map(r=>r.length))
+  const width=Math.max(viewport.clientWidth,depth*44+46)
+  const height=routes.length*50+10
+  graph.style.width=width+'px'
+  graph.style.height=height+'px'
+  svg.setAttribute('viewBox','0 0 '+width+' '+height)
+  svg.setAttribute('aria-hidden','true')
+  const nodes=new Map()
+  const origin={x:12,y:30}
+  const dot=document.createElementNS(ns,'circle')
+  dot.setAttribute('cx',12)
+  dot.setAttribute('cy',30)
+  dot.setAttribute('r',5)
+  dot.setAttribute('fill','#30715b')
+  svg.append(dot)
+  routes.forEach((trail,row)=>{
+    let prev=origin
+    trail.forEach((t,index)=>{
+      if(nodes.has(t.id)){prev=nodes.get(t.id);return}
+      const x=12+(index+1)*(width-46)/Math.max(depth,3),y=30+row*50
+      const edge=document.createElementNS(ns,'path')
+      const mid=(prev.x+x)/2
+      edge.setAttribute('d','M'+prev.x+' '+prev.y+' C'+mid+' '+prev.y+' '+mid+' '+y+' '+x+' '+y)
+      edge.setAttribute('pathLength','1')
+      svg.append(edge)
+      const b=el(graph,'button',String(index+1),'point')
+      b.style.left=x+'px'
+      b.style.top=y+'px'
+      b.setAttribute('aria-label',name(row)+', turn '+(index+1)+', '+t.line.slice(0,60))
+      b.onclick=()=>select(trail===routes[route]||routes[route].includes(t)?route:row,index,true)
+      prev={x,y,edge,b}
+      nodes.set(t.id,prev)
+    })
+  })
+  function select(row,index,jump){
+    route=row
+    const trail=routes[row],current=trail[index]
+    caption.textContent=name(row)+' · '+(current.path?paths[current.path]+' · ':'')+(index+1)+' / '+trail.length
+    slider.max=trail.length
+    slider.value=index+1
+    slider.hidden=trail.length===1
+    const active=new Set(trail.map(t=>t.id))
+    for(const [id,n] of nodes){
+      n.edge.setAttribute('stroke',active.has(id)?'#30715b':'#c79556')
+      n.b.className='point'+(active.has(id)?' on':'')
+      n.b.setAttribute('aria-pressed',String(id===current.id))
+    }
+    const focus=nodes.get(current.id)
+    viewport.scrollLeft=focus.x-viewport.clientWidth/2
+    viewport.scrollTop=focus.y-viewport.clientHeight/2
+    transcript.replaceChildren()
+    const other=scene.them==='Conversation partner'?'Them':scene.them
+    if(scene.opening){
+      el(transcript,'div',other,'label')
+      el(transcript,'p',scene.opening,'spoken')
+    }
+    let chosen
+    trail.forEach((t,i)=>{
+      const card=el(transcript,'article','','exchange'+(index===i?' chosen':''))
+      if(index===i)chosen=card
+      el(card,'div','Turn '+(i+1)+' · You','label')
+      el(card,'p',t.line)
+      el(card,'div',other,'label')
+      el(card,'p',t.reply,'spoken')
+      const alternatives=archive.filter(a=>a.parent===t.parent&&a!==t)
+      if(alternatives.length){
+        const compare=el(card,'details')
+        el(compare,'summary','Compare this moment ('+(alternatives.length+1)+')')
+        for(const a of alternatives){
+          const j=routes.findIndex(r=>r.includes(a))
+          el(compare,'div',name(j)+(a.path?' · '+paths[a.path]:''),'label')
+          el(compare,'p',a.line===t.line?'Same words from you':a.line)
+          el(compare,'p',a.reply,'spoken')
+          el(compare,'button','Follow '+name(j),'link').onclick=()=>select(j,i,true)
+        }
+      }
+      el(card,'button','Try again from here','retry').onclick=()=>useTrail(trail,i)
+    })
+    el(transcript,'button','Return to '+name(row),'primary').onclick=()=>{
+      turns=trail.slice()
+      if(current.path){scene.path=profile.path=current.path;scene.outcome=current.outcome}
+      chat()
+    }
+    el(transcript,'small','Paths stay in this tab until you reload, change conversations or end practice.')
+    if(jump)window.scrollBy(0,chosen.getBoundingClientRect().top-panel.offsetHeight-10)
+  }
+  slider.oninput=()=>select(route,Number(slider.value)-1,true)
+  select(route,Math.max(0,turns.length-1),false)
+}
 function rewind(){
   const last=turns.pop()
   if(reviewing)log.push({kind:'rewind',id:last.id,parent:turns.at(-1)?.id})
@@ -446,6 +648,7 @@ function chat(draft=''){
     add('small',lunchIntro)
     add('p',scenes[active][0],'cue')
   }
+  if(scene.path)add('small',paths[scene.path])
   const starting=!last&&scene.userFirst
   if(starting){
     add('h1','How would you start?')
@@ -467,7 +670,9 @@ function chat(draft=''){
       const result=await requestAI(payload('partner',line,turns))
       const {reply}=result
       if(!reply)throw Error('No reply. Try again.')
-      turns.push({line,reply,id:++serial})
+      const node={line,reply,id:++serial,parent:turns.at(-1)?.id||0,path:scene.path,outcome:scene.outcome}
+      archive.push(node)
+      turns.push(node)
       record('reply',turns.at(-1),result,started)
       chat()
     })
@@ -476,11 +681,28 @@ function chat(draft=''){
   }else add('small','That’s six exchanges. Pause here or revisit the last reply.')
   if(last){
     button('Pause for coaching',()=>review(draftValue()),turns.length===6?'primary':'link')
-    button('Rewind one turn',rewind,'link')
+    button('Review & rewind',()=>mapView(draftValue()),'link')
   }else{
-    if(scene.them==='Old friend')button('Try another opening',()=>lunch((active+1)%3),'link')
-    button('Change conversation',custom,'link')
+    if(archive.length)button('Review & rewind',()=>mapView(draftValue()),'link')
+    if(!archive.length&&scene.them==='Old friend')button('Try another opening',()=>lunch((active+1)%3),'link')
+    button('Change conversation',()=>{if(!archive.length||confirm('Leave this rehearsal? Starting a new conversation clears all paths.'))custom()},'link')
   }
+  if(last&&scene.path)button('Try another version',()=>{
+    const saved=draftValue()
+    show()
+    add('h1','Try the same conversation again')
+    const picker=pathPicker(scene.path==='usual'?'hope':'usual')
+    add('small','Your setup and first reply carry over. You can edit your words before sending. Earlier replies stay out of this round.')
+    const restart=button('Start again',()=>{
+      scene.path=profile.path=picker.select.value
+      scene.outcome=picker.note.value.trim()
+      const first=turns[0].line
+      turns=[]
+      chat(first)
+    },'primary')
+    submitOnEnter(picker.note,restart)
+    button('Go back',()=>chat(saved),'link')
+  },'link')
   function draftValue(){return turns.length===6?'':main.querySelector('textarea')?.value||''}
   reviewTools()
 }

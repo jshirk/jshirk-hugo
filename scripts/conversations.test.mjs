@@ -182,6 +182,17 @@ test('pilot fails closed without a code, with a bad code, or with an oversized t
   const messages=()=>JSON.parse(mock.mock.calls.at(-1).arguments[1].body).messages
   assert.equal(sent().them,'Stepmom')
   assert.deepEqual(messages().slice(2),[{role:'assistant',content:rehearsal.scene.opening},{role:'user',content:rehearsal.line}])
+  assert.equal(sent().path,'usual')
+  assert.match(messages()[0].content,/Preserve mixed reactions/)
+  for(const [path,rule] of [['hope',/most receptive/],['fear',/feared reaction/],['usual',/recurring pattern/]]){
+    const variant={...rehearsal.scene,path,perspective:'I thought we had settled it.',outcome:'A specific reaction'}
+    assert.equal((await handle(req({...rehearsal,scene:variant}))).status,200)
+    assert.equal(sent().possiblePerspective,variant.perspective)
+    assert.equal(sent().outcome,path==='usual'?undefined:variant.outcome)
+    assert.match(messages()[0].content,rule)
+  }
+  for(const invalid of [{path:'other'},{outcome:'x'.repeat(601)},{perspective:'x'.repeat(901)}])
+    assert.equal((await handle(req({...rehearsal,scene:{...scene,...invalid}}))).status,400)
   const correction={...rehearsal,history:[{line:rehearsal.line,reply:'Did she know?'}],line:'I meant you.'}
   assert.equal((await handle(req(correction))).status,200)
   assert.deepEqual(messages().map(m=>m.role),['system','user','assistant','user','assistant','user'])
