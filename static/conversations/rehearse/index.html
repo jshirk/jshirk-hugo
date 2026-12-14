@@ -160,12 +160,26 @@ async function requestAI(payload){
   const res=await fetch('/api/conversations',{method:'POST',redirect:'error',cache:'no-store',
     headers:{'content-type':'application/json',authorization:'Bearer '+code},
     body:JSON.stringify(payload)})
-  if(!res.ok)throw Error(res.status===403?'The pilot is off or this code isn’t valid.':res.status===429?'Too many requests. Give it a minute.':'The AI didn’t respond. Try again.')
+  if(res.status===403){
+    const info=await res.json().catch(()=>({}))
+    const messages={
+      unset:'This deploy has no pilot code. Check CONVERSATION_PILOT_CODE for this branch and Functions, then redeploy.',
+      short:'The saved Netlify code needs at least 16 characters. Update it and redeploy.',
+      mismatch:'The code doesn’t match this deploy. Paste the saved value, checking for extra spaces.',
+      gateway:'Code accepted. Netlify AI Gateway is unavailable on this deploy. Check your team’s AI settings.',
+      base:'Code accepted. Netlify did not supply the OpenAI URL. Check for custom OpenAI variables.',
+      conflict:'Code accepted. The OpenAI URL conflicts with Netlify AI Gateway. Check the project and team settings.',
+      origin:'Open the current preview directly in Safari and try again.'
+    }
+    throw Error(messages[info.reason]||'Netlify denied access. Open the latest preview directly.')
+  }
+  if(!res.ok)throw Error(res.status===429?'Too many requests. Give it a minute.':'The AI didn’t respond. Try again.')
   return res.json()
 }
 function run(title,waiting,action){
   const status=add('small','')
-  status.setAttribute('role','status')
+  status.setAttribute('role','alert')
+  status.style.cssText='color:#862d21;font-weight:650;font-size:16px'
   const go=button(title,async()=>{
     const controls=[...main.querySelectorAll('button,textarea,input')]
     controls.forEach(el=>el.disabled=true)
@@ -173,6 +187,7 @@ function run(title,waiting,action){
     status.textContent=''
     try{await action()}catch(error){
       status.textContent=error.message||'Try again.'
+      status.scrollIntoView?.({block:'nearest'})
     }finally{
       controls.forEach(el=>el.disabled=false)
       go.textContent=title
@@ -190,6 +205,7 @@ function enter(){
   const key=add('input','')
   key.type='password'
   key.autocomplete='off'
+  key.addEventListener('keydown',event=>{if(event.key==='Enter'){event.preventDefault();main.querySelector('button').click()}})
   key.id=label.htmlFor='pilot'
   add('small','Netlify and OpenAI receive the scene and your dialogue. Only the coach receives your optional intention. Leave out names and private details. No recording or saved transcript in this app.')
   run('Start practice','Checking…',async()=>{

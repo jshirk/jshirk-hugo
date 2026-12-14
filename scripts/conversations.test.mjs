@@ -124,7 +124,20 @@ test('pilot fails closed without a code, with a bad code, or with an oversized t
     return Response.json({ choices: [{ message: { content: 'Hi there.' } }] })
   })
   assert.equal((await handle(req(payload))).status, 403)
+  const reason = async () => (await (await handle(req({check:true}))).json()).reason
+  assert.equal(await reason(),'unset')
+  process.env.CONVERSATION_PILOT_CODE = 'short'
+  assert.equal(await reason(),'short')
   process.env.CONVERSATION_PILOT_CODE = code
+  assert.equal((await (await handle(req({check:true},'bad'))).json()).reason,'mismatch')
+  delete process.env.NETLIFY_AI_GATEWAY_KEY
+  assert.equal(await reason(),'gateway')
+  process.env.NETLIFY_AI_GATEWAY_KEY = 'fake'
+  process.env.OPENAI_BASE_URL = 'https://other.example'
+  assert.equal(await reason(),'conflict')
+  delete process.env.OPENAI_BASE_URL
+  assert.equal(await reason(),'base')
+  process.env.OPENAI_BASE_URL = 'https://test.example/'
   assert.equal((await handle(req(payload, 'no'))).status, 403)
   assert.equal((await handle(req({ ...payload, line: 'x'.repeat(601) }))).status, 400)
   assert.deepEqual(await (await handle(req({ check: true }))).json(), { enabled: true })
@@ -133,6 +146,7 @@ test('pilot fails closed without a code, with a bad code, or with an oversized t
     reply: 'Hi there.',
   })
   assert.equal(mock.mock.callCount(), 1)
+  process.env.OPENAI_BASE_URL = 'https://test.example/v1'
   assert.equal((await handle(req({ ...payload, pressure: 'Crucible', scene: { ...payload.scene, notes: 'privateCard' } }))).status, 200)
   assert.equal((await handle(req({ ...payload, pressure: 'unknown' }))).status, 400)
   assert.equal(mock.mock.callCount(), 2)
