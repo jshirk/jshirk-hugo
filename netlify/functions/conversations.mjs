@@ -1,6 +1,6 @@
 import { createHash, timingSafeEqual } from 'node:crypto'
 
-// No gateway requests until both a site secret and a matching participant code exist.
+// No model requests until both a site secret and a matching participant code exist.
 export const config = {
   path: '/api/conversations',
   rateLimit: { windowLimit: 12, windowSize: 60, aggregateBy: ['ip', 'domain'] },
@@ -29,13 +29,8 @@ export default async function handle(request) {
   if (!code) return unavailable('unset')
   if (code.length < 16) return unavailable('short')
   if (!timingSafeEqual(digest(auth), digest('Bearer ' + code))) return unavailable('mismatch')
-  const base = process.env.OPENAI_BASE_URL
-  const gateway = process.env.NETLIFY_AI_GATEWAY_URL
-  const token = process.env.NETLIFY_AI_GATEWAY_KEY
-  if (!gateway || !token) return unavailable('gateway')
-  if (!base) return unavailable('base')
-  if (!URL.canParse(base) || !URL.canParse(gateway) || !base.startsWith('https://') ||
-      new URL(base).origin !== new URL(gateway).origin) return unavailable('conflict')
+  const token = process.env.CONVERSATION_OPENAI_API_KEY?.trim()
+  if (!token) return unavailable('missing_key')
 
   if (!request.headers.get('content-type')?.startsWith('application/json')) return json({}, 415)
   const body = await request.text()
@@ -85,7 +80,7 @@ export default async function handle(request) {
   }
   const partner = instruction + ' Respond to a specific detail of the newest line. Keep the same relationship and remember earlier corrections. Use ordinary speech, sometimes hesitation or humor. Do not turn every answer into a question. Give a longer answer when genuinely invited. Respect privacy. Never ask for identifying details or reward pushing past a refusal.'
   try {
-    const res = await fetch(base.replace(/\/(v1\/?)?$/, '') + '/v1/chat/completions', {
+    const res = await fetch('https://api.openai.com/v1/chat/completions', {
       method: 'POST',
       redirect: 'error',
       signal: AbortSignal.timeout(10500),
@@ -101,6 +96,15 @@ export default async function handle(request) {
         ],
       }),
     })
+    if (!res.ok) {
+      const problem = await res.json().catch(() => null)
+      const reason = res.status === 401 ? 'key_rejected'
+        : [402,429].includes(res.status) && (res.status===402 || ['insufficient_quota','credit_balance_exhausted','billing_hard_limit_reached'].includes(problem?.error?.code)) ? 'quota'
+        : res.status === 429 ? 'busy'
+        : [403,404].includes(res.status) ? 'access'
+        : res.status === 400 ? 'request' : 'service'
+      return json({ enabled:false, reason },502)
+    }
     if (res.ok) {
       const result = await res.json()
       const reply = result.choices?.[0]?.message?.content?.trim()

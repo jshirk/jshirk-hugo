@@ -119,7 +119,10 @@ test('pilot fails closed without a code, with a bad code, or with an oversized t
     process.env = original
   })
   const mock = t.mock.method(globalThis, 'fetch', async (url, options) => {
-    assert.equal(url, 'https://test.example/v1/chat/completions')
+    assert.equal(url, 'https://api.openai.com/v1/chat/completions')
+    assert.equal(options.headers.authorization,'Bearer test-only-api-token')
+    assert.equal(options.redirect,'error')
+    assert.doesNotMatch(options.body,/test-only-api-token/)
     assert.doesNotMatch(options.body, /testing-only|audio|privateCard/)
     return Response.json({ choices: [{ message: { content: 'Hi there.' } }] })
   })
@@ -130,14 +133,8 @@ test('pilot fails closed without a code, with a bad code, or with an oversized t
   assert.equal(await reason(),'short')
   process.env.CONVERSATION_PILOT_CODE = code
   assert.equal((await (await handle(req({check:true},'bad'))).json()).reason,'mismatch')
-  delete process.env.NETLIFY_AI_GATEWAY_KEY
-  assert.equal(await reason(),'gateway')
-  process.env.NETLIFY_AI_GATEWAY_KEY = 'fake'
-  process.env.OPENAI_BASE_URL = 'https://other.example'
-  assert.equal(await reason(),'conflict')
-  delete process.env.OPENAI_BASE_URL
-  assert.equal(await reason(),'base')
-  process.env.OPENAI_BASE_URL = 'https://test.example/'
+  assert.equal(await reason(),'missing_key')
+  process.env.CONVERSATION_OPENAI_API_KEY = ' test-only-api-token '
   assert.equal((await handle(req(payload, 'no'))).status, 403)
   assert.equal((await handle(req({ ...payload, line: 'x'.repeat(601) }))).status, 400)
   assert.deepEqual(await (await handle(req({ check: true }))).json(), { enabled: true })
@@ -167,6 +164,10 @@ test('pilot fails closed without a code, with a bad code, or with an oversized t
   assert.doesNotMatch(mock.mock.calls.at(-1).arguments[1].body,/only for coach|old goal|private note|I understand/)
   mock.mock.mockImplementation(async()=>Response.json({choices:[{finish_reason:'length',message:{content:'unfinished'}}]}))
   assert.equal((await handle(req(review))).status,503)
+  for(const [status,reason] of [[401,'key_rejected'],[403,'access'],[429,'quota'],[500,'service']]){
+    mock.mock.mockImplementation(async()=>Response.json({error:{code:'insufficient_quota',message:'sensitive'}},{status}))
+    assert.deepEqual(await (await handle(req(payload))).json(),{enabled:false,reason})
+  }
 })
 
 for (const scene of exercises) {

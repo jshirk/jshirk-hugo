@@ -160,18 +160,22 @@ async function requestAI(payload){
   const res=await fetch('/api/conversations',{method:'POST',redirect:'error',cache:'no-store',
     headers:{'content-type':'application/json',authorization:'Bearer '+code},
     body:JSON.stringify(payload)})
-  if(res.status===403){
+  if(res.status===403 || res.status===502){
     const info=await res.json().catch(()=>({}))
     const messages={
       unset:'This deploy has no pilot code. Check CONVERSATION_PILOT_CODE for this branch and Functions, then redeploy.',
       short:'The saved Netlify code needs at least 16 characters. Update it and redeploy.',
       mismatch:'The code doesn’t match this deploy. Paste the saved value, checking for extra spaces.',
-      gateway:'Code accepted. Netlify AI Gateway is unavailable on this deploy. Check your team’s AI settings.',
-      base:'Code accepted. Netlify did not supply the OpenAI URL. Check for custom OpenAI variables.',
-      conflict:'Code accepted. The OpenAI URL conflicts with Netlify AI Gateway. Check the project and team settings.',
+      missing_key:'Pilot code accepted. Set CONVERSATION_OPENAI_API_KEY for this branch in Netlify and redeploy.',
+      key_rejected:'OpenAI rejected the API key. Check the key in Netlify and redeploy. Keep your pilot code.',
+      quota:'Check the API credit balance and billing limits for the organization that owns this key.',
+      busy:'OpenAI is rate limiting requests. Wait a minute and try again.',
+      access:'Check that this project and key can use GPT-5.4 mini with Chat Completions.',
+      request:'OpenAI could not process this request. Your draft is still here.',
+      service:'OpenAI is temporarily unavailable. Try again shortly.',
       origin:'Open the current preview directly in Safari and try again.'
     }
-    throw Error(messages[info.reason]||'Netlify denied access. Open the latest preview directly.')
+    throw Error(messages[info.reason]||'The pilot could not connect. Open the latest preview and try again.')
   }
   if(!res.ok)throw Error(res.status===429?'Too many requests. Give it a minute.':'The AI didn’t respond. Try again.')
   return res.json()
@@ -204,12 +208,14 @@ function enter(){
   const label=add('label','Private pilot code')
   const key=add('input','')
   key.type='password'
+  key.placeholder='Pilot code only, never your API key'
   key.autocomplete='off'
   key.addEventListener('keydown',event=>{if(event.key==='Enter'){event.preventDefault();main.querySelector('button').click()}})
   key.id=label.htmlFor='pilot'
   add('small','Netlify and OpenAI receive the scene and your dialogue. Only the coach receives your optional intention. Leave out names and private details. No recording or saved transcript in this app.')
   run('Start practice','Checking…',async()=>{
     code=key.value.trim()
+    if(/^sk-/i.test(code)) {key.value='';code='';throw Error('Use your private pilot code here. API keys belong in Netlify only.')}
     if(!code)throw Error('Enter your pilot code first.')
     if(!(await requestAI({check:true})).enabled)throw Error('Pilot unavailable.')
     if(location.hash==='#lunch')lunch(0)

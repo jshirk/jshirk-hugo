@@ -4,7 +4,7 @@ This personal project lives at `/conversations/`. The Tools directory links to i
 
 ## Running and editing
 
-Run the regular Hugo preview and open `/conversations/`. Run `node --test scripts/conversations.test.mjs` with Node 22.12 or newer. The test suite uses a mock gateway.
+Run the regular Hugo preview and open `/conversations/`. Run `node --test scripts/conversations.test.mjs` with Node 22.12 or newer. The test suite uses a mock API.
 
 - Edit the fictional situations and opening moves in `scenes.js`. The two sides of an adult scene can have distinct histories, limits and commitments.
 - Edit the later guided choices, word cues and feedback in `engine.js`. Word matching is approximate and English only. Adapt those rules along with the dialogue when translating. A player can reject a coaching interpretation.
@@ -21,12 +21,12 @@ Test with a brief third-party disclosure, an invited long story and repeated exp
 
 Leave `CONVERSATION_PILOT_CODE` unset to keep live replies off. The simulator makes no model requests in scripted mode.
 
-1. For a trusted Netlify deployment, confirm that Netlify AI Gateway is available and that its usage charges are acceptable. In the project's Netlify environment variables, set `CONVERSATION_PILOT_CODE` to a new random secret of at least 16 characters, scoped to Functions and only the intended deploy context. Never put it in Git, a URL, a build log or the public HTML. Avoid exposing it to untrusted preview builds.
-2. Redeploy that context. The function uses Netlify's injected gateway key, gateway URL and OpenAI-compatible base URL. A conflicting OpenAI base URL disables the pilot. Review the deploy log for the rate-limit rule.
-3. Enter the code in Settings under Private AI pilot. Saving checks the code without calling a model. A successful check enables live replies for this page session. Refreshing or selecting Turn off AI returns to scripted mode. Rotate or remove the server variable and redeploy to revoke access.
+1. Set CONVERSATION_PILOT_CODE to a random secret of at least 16 characters, and CONVERSATION_OPENAI_API_KEY to a separate OpenAI project key authorized for Chat Completions. Use secret values scoped to Functions on the trusted preview branch only. Never put either value in source, URLs or logs.
+2. Redeploy that branch. The function calls api.openai.com directly, billed to the API organization owning the key. It ignores gateway variables. The pilot check validates the code and presence of the key without spending credits. Send a fictional line to test model access.
+3. Enter only the pilot code in the rehearsal screen or the older simulator settings. Saving checks the code without calling a model. A successful check enables live replies for this page session. Refreshing or selecting Turn off AI returns to scripted mode. Rotate or remove the server variable and redeploy to revoke access.
 4. An enabled turn sends the fictional scene, pressure, active dialogue and new line to Netlify and OpenAI. Leave out personal details. Audio, discarded branches, practice cards and coach settings are excluded. The function requests no stored completion and does not log prompts. Provider processing policies still apply.
 
-The function requests one short reply with `gpt-5.4-mini` per enabled turn. It caps input length, uses 180 output tokens for dialogue and 360 for optional coaching and declares a limit of 12 requests per minute per IP and domain, including code checks. This is a shared-code pilot. Limits do not guarantee a spending ceiling. Monitor usage in Netlify. The older guided flow offers scripted practice on failure.
+The function requests one short reply with `gpt-5.4-mini` per enabled turn. It caps input length, uses 180 output tokens for dialogue and 360 for optional coaching and declares a limit of 12 requests per minute per IP and domain, including code checks. This is a shared-code pilot. Limits do not guarantee a spending ceiling. Monitor API usage in OpenAI. The older guided flow offers scripted practice on failure.
 
 ## Preview checklist
 
