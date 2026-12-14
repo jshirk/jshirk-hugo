@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f8f6ef">
+<title>Rehearse a conversation | Tough Conversation</title>
+<link rel="icon" href="/conversations/plane.svg">
+<style>
+*{box-sizing:border-box}
+body{margin:auto;padding:0 6vw 24px;max-width:680px;background:#f8f6ef;color:#20372e;font:17px/1.45 system-ui,sans-serif}
+header{display:flex;align-items:center;gap:10px;padding:20px 0;border-bottom:1px solid #d6dacd;font:bold italic 21px Georgia,serif}
+header img{width:34px}
+main{padding-top:clamp(22px,6svh,64px);outline:none}
+h1,blockquote{font:normal clamp(27px,6vw,37px)/1.18 Georgia,serif;letter-spacing:-.02em;margin:10px 0 22px;overflow-wrap:anywhere;white-space:pre-line}
+small{display:block;color:#546256;font-size:14px}
+label,.label{display:block;font-size:13px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:#38614e}
+button,textarea{font:inherit;color:inherit;background:#fffefa;border:1px solid #bdc9bc;border-radius:15px;width:100%;padding:14px 16px;display:block;margin:10px 0}
+button{cursor:pointer;font-weight:550;min-height:46px;touch-action:manipulation;text-align:left}
+button:hover{background:#e8eee5}
+button.primary{background:#204d3c;color:white;text-align:center;margin-top:22px;border:none}
+button.primary:hover{background:#133d2d}
+button.link{border:0;background:none;text-align:center;text-decoration:underline;text-underline-offset:4px;padding:8px;font-size:15px}
+:focus-visible{outline:3px solid #ac6416;outline-offset:3px}
+textarea{resize:vertical;margin-bottom:6px}
+p{margin:12px 0 16px}
+aside{padding:14px 18px;background:#e8eee5;border-radius:14px;margin:16px 0}
+@media(min-width:650px){body{padding:0 40px 32px}}
+@media(max-height:680px){header{padding:10px 0}main{padding-top:18px}button{padding:11px 14px}}
+</style>
+<header><img alt="" src="/conversations/plane.svg">Tough Conversation</header>
+<main tabindex="-1"></main>
+<script>
+const main=document.querySelector('main')
+function show(){
+  main.replaceChildren()
+  window.scrollTo(0,0)
+  main.focus({preventScroll:true})
+}
+function add(tag,words,style=''){
+  const el=document.createElement(tag)
+  el.textContent=words
+  el.className=style
+  main.append(el)
+  return el
+}
+function button(title,action,style=''){
+  const el=add('button',title,style)
+  el.onclick=action
+  return el
+}
+let line='',exampleMode=false
+function input(label,example,value,action,cta){
+  const title=add('label',label)
+  title.htmlFor='words'
+  const field=add('textarea','')
+  field.id='words'
+  field.rows=3
+  field.placeholder=example
+  field.value=value
+  field.maxLength=260
+  field.required=true
+  field.oninput=()=>field.setCustomValidity('')
+  button(cta,()=>{
+    const words=field.value.trim()
+    if(!words){field.setCustomValidity('Write one sentence to practice.');field.reportValidity();return}
+    action(words)
+  },'primary')
+}
+function setup(){
+  show()
+  add('h1','What might they say to you?')
+  add('p','Write it exactly as you imagine hearing it.')
+  input('Their words','You’re not a good friend.',line,words=>{
+    exampleMode=false
+    if (/^i(?:’m|'m| am) not a good friend[.!]?$/i.test(words)){
+      show()
+      line=words
+      add('h1','Which line do you expect to hear?')
+      for(const option of ['You’re not a good friend.',words]){
+        button(option,()=>{line=option;practice()})
+      }
+      button('Edit their words',setup,'link')
+      return
+    }
+    line=words
+    practice()
+  },'Practice out loud')
+  button('Try the friendship example',()=>{exampleMode=true;line='You’re not a good friend.';practice()},'link')
+  add('small','No recording. Your words stay on this page.')
+}
+function quote(words){
+  add('div','They say','label')
+  add('blockquote','“'+words+'”')
+}
+function aloud(next){
+  add('p','Say your reply out loud, the way you actually would.')
+  button('I’ve answered',next,'primary')
+}
+function friendship(){
+  return exampleMode
+}
+function practice(){
+  show()
+  if(friendship()) add('aside','In this example, you missed a Tuesday coffee with a friend and didn’t text.')
+  quote(line)
+  aloud(()=>choose())
+  button('Edit their words',setup,'link')
+}
+const friend=[
+  ['I explained what’s been going on with me.',
+   'I know you’ve had a lot going on. I just wish you’d told me you couldn’t come. I sat there for half an hour.',
+   'Try acknowledging the wait before you explain what happened.'],
+  ['I asked what made them feel that way.',
+   'Remember Tuesday? I was sitting there by myself. Then I felt stupid for even thinking you’d show up.',
+   'Try saying back what Tuesday felt like for them. Give them room to correct you.'],
+  ['I apologized or offered to fix it.',
+   'You said sorry last time too. How do I know I won’t be sitting there alone next week?',
+   'Try making one small promise you can actually keep.'],
+  ['I pushed back on being called a bad friend.',
+   'Okay. That came out wrong. But you said you’d be there on Tuesday, and you never showed.',
+   'Try owning the missed plan without accepting a label about who you are.']
+]
+const general=[
+  ['I explained my side.', 'What part of your explanation might be hardest for them to accept?', 'Try asking what they heard you say before explaining more.'],
+  ['I asked a question.', 'What answer would be difficult for you to hear?', 'Try repeating the part you most want to argue with. Ask if you got it right.'],
+  ['I apologized or offered a solution.', 'What might still feel unresolved to them?', 'Try checking whether you understood what matters most before offering a fix.'],
+  ['I disagreed or set a limit.', 'What might they worry your limit means for them?', 'Try saying what you can offer while keeping the limit clear.']
+]
+function choose(){
+  show()
+  add('h1','What came closest?')
+  const options=friendship()?friend:general
+  for(const [name,reply,tip] of options){
+    button(name,()=>options===friend?second(reply,tip):imagine(reply,tip))
+  }
+  button('Something else',()=>imagine('Imagine their next sentence.','Try answering the same line again, this time in one sentence.'),'link')
+}
+function imagine(prompt,tip){
+  show()
+  add('h1',prompt)
+  add('p','Take their side for a moment. Say their answer out loud. Then switch back and respond as yourself.')
+  button('I’ve tried both sides',()=>finish(tip),'primary')
+  button('Back to my reply',choose,'link')
+}
+function second(reply,tip){
+  show()
+  add('div','One possible reply','label')
+  add('blockquote','“'+reply+'”')
+  aloud(()=>finish(tip))
+  button('Try a different reply',choose,'link')
+}
+function finish(tip){
+  show()
+  add('div','One more try','label')
+  add('h1',tip)
+  quote(line)
+  add('p','Say it again. Which version would you want them to hear?')
+  button('Try another response',choose,'primary')
+  button('Finish',()=>{line='';setup()},'link')
+}
+setup()
+</script>
+</html>
