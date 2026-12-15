@@ -13,7 +13,7 @@
         <p>{{ .description }}</p>
         <p class="tool-links">
           {{- if .url }}
-          <a href="{{ .url }}"{{ if .affiliate }} rel="sponsored"{{ end }}>Visit {{ .name }}</a>
+          <a href="{{ .url }}"{{ if .affiliate }} rel="sponsored"{{ end }}>{{ .cta | default (printf "Visit %s" .name) }}</a>
           {{- if .affiliate }} <span class="tool-disclosure">Affiliate link</span>{{ end }}
           {{- end }}
           {{- with $guide }}

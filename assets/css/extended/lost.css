@@ -1,0 +1,103 @@
+/* 404 page (layouts/404.html) */
+.lost {
+  max-inline-size: 38rem;
+  margin: clamp(1.5rem, 6vw, 4rem) auto 2rem;
+}
+
+.lost-code {
+  margin-block-end: 0.5rem;
+  color: var(--accent);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.lost h1 {
+  font-size: clamp(1.875rem, 5vw, 2.75rem);
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+.lost-list {
+  margin: 1.75rem 0;
+  padding: 1rem 1.25rem;
+  list-style: none;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--entry);
+}
+
+.lost-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.lost-check {
+  flex: none;
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.lost-check path {
+  stroke-width: 2.4;
+  stroke-dasharray: 16;
+  stroke-dashoffset: 0;
+}
+
+.lost-path {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  color: var(--secondary);
+}
+
+/* The line through the missing address: a background on the inline text, so every
+   wrapped line of a long address gets its own strike */
+.lost-path > span {
+  background: linear-gradient(var(--primary), var(--primary)) no-repeat 0 58% / 100% 2px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .lost-path > span {
+    animation: lost-strike 0.6s 0.5s ease-out both;
+  }
+
+  .lost-check path {
+    animation: lost-tick 0.35s 1.1s ease-out both;
+  }
+}
+
+@keyframes lost-strike {
+  from { background-size: 0% 2px; }
+}
+
+@keyframes lost-tick {
+  from { stroke-dashoffset: 16; }
+}
+
+.lost-search {
+  display: grid;
+  gap: 0.5rem;
+  margin-block: 1rem 1.5rem;
+}
+
+.lost-search label {
+  font-weight: 600;
+}
+
+.lost-more {
+  color: var(--secondary);
+  font-size: 0.9375rem;
+}
+
+.lost-more a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}

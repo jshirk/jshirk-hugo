@@ -1,5 +1,6 @@
 ---
 title: "Peace in Uncertainty"
+description: "Planning can't guarantee outcomes. Where lasting peace comes from when life won't hold still."
 author: "Jordan Shirkman"
 type: post
 date: 2025-07-01T00:00:01+00:00

@@ -24,25 +24,4 @@ I write about **pursuing wisdom, mastering the ordinary, and taking action**. Th
 
 I'm not an expert, but if you want to journey with me on this adventure of discovery, I'd be honored. You can subscribe by [email](#weekly) so you don’t miss a post.
 
-## Where to Start
-
-If this is your first time here, these reader favorites are a great place to begin.
-
-### [Theology](https://jshirk.com/categories/theology/)
-
-- [My Morning Manifesto: How 4 Minutes Can Change Your Day](https://jshirk.com/blog/morning-manifesto/)  
-- [How to Stop Comparing Everyone’s Highlight Reels With Your Life](https://jshirk.com/blog/highlight-reels/)  
-- [The Process for Answering Tough Questions About Christianity](https://jshirk.com/blog/answering-question/)
-
-### [Technology](https://jshirk.com/categories/technology/)
-
-- [The Best Budgeting App: YNAB](https://jshirk.com/blog/ynab/)  
-- [Drafts for iOS: The Official Point Guard of My iPhone](https://jshirk.com/blog/drafts-ios/)  
-- [Why the Internet Can’t Validate Me (But I Try to Let It Anyway)](https://jshirk.com/blog/internet-validation/)
-
-### [Methodology](https://jshirk.com/categories/methodology/)
-
-- [Rationalization: What It Is and How to Stop It](https://jshirk.com/blog/rationalization/)  
-- [The Complete Guide to Air Travel (or 30+ Tips to Fly Like a Boss)](https://jshirk.com/blog/air-travel-guide/)  
-- [10 Tips to Craft a Mind-Blowing Marriage Proposal](https://jshirk.com/blog/proposal-tips/)  
-- [A Starter Guide to Mediocrity (or 21 Steps to Destruction)](https://jshirk.com/blog/mediocrity-guide/)
+If this is your first time here, [these reader favorites](/start-here/) are a great place to begin.

@@ -1,5 +1,6 @@
 ---
 title: 'My Morning Manifesto: How 4 Minutes Can Change Your Day'
+description: "Four minutes each morning to remember what is easiest to forget: loving God and my wife, that I'll die, and that life is not a vacation."
 author: Jordan Shirkman
 type: post
 date: 2013-04-30T09:00:48+00:00

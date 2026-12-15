@@ -108,3 +108,10 @@ search.addEventListener('keydown', event => {
         active.click();
     }
 });
+
+// Searches can be linked to, e.g. from the 404 page: /search/?q=morning+manifesto
+const linkedQuery = new URLSearchParams(location.search).get('q');
+if (linkedQuery) {
+    input.value = linkedQuery.slice(0, 64);
+    updateResults();
+}

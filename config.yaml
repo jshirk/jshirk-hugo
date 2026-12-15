@@ -26,6 +26,8 @@ params:
   ShowReadingTime: true
   ShowWordCount: false
   tagline: "The Useful Life"
+  footer:
+    text: "Applying ancient wisdom to modern life."   # after the copyright line in the footer
   # Social preview cards (layouts/partials/og-image.html). Posts get their own title;
   # every other page uses this line from the homepage.
   socialCardText: "Moving from chaos to clarity through decisive action."

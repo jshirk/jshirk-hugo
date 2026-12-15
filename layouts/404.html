@@ -1,0 +1,45 @@
+{{- define "main" }}
+{{- /* Not found. The missing address is crossed off a to-do list, and the search box is
+       pre-filled with the words from it (e.g. /blog/morning-manfesto/ → "morning manfesto"). */}}
+<div class="lost">
+  <p class="lost-code">404</p>
+  <h1>We’re all trying to discover the way, and we can cross this one off the list.</h1>
+
+  <ul class="lost-list" aria-label="Places we’ve looked">
+    <li>
+      <svg class="lost-check" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+        <rect x="2.5" y="2.5" width="19" height="19" rx="4"></rect>
+        <path d="m7 12.5 3.2 3.2L17 8.8"></path>
+      </svg>
+      <span class="lost-path"><span data-lost-path>This page</span></span>
+    </li>
+  </ul>
+
+  <p>Sorry, you didn’t find what you were looking for. Search here and try again.</p>
+
+  {{- with site.GetPage "/search" }}
+  <form class="lost-search" action="{{ .RelPermalink }}" method="get" role="search">
+    <label for="lost-q">Search articles</label>
+    <div class="weekly-field">
+      <input id="lost-q" name="q" type="search" autocomplete="off" maxlength="64" placeholder="Try “habits” or “prayer”">
+      <button class="site-button" type="submit">Search</button>
+    </div>
+  </form>
+  {{- end }}
+
+  <p class="lost-more">Not sure what to look for?
+    {{- with site.GetPage "/start-here" }} <a href="{{ .RelPermalink }}">Start here</a>{{ end }},
+    {{- with site.GetPage "/topics" }} browse <a href="{{ .RelPermalink }}">topics</a>{{ end }}, or head back
+    {{- with site.Home }} <a href="{{ .RelPermalink }}">home</a>{{ end }}.
+  </p>
+</div>
+<script>
+  (function () {
+    var path = decodeURIComponent(location.pathname);
+    var shown = document.querySelector('[data-lost-path]');
+    if (path && path !== '/') shown.textContent = location.host + path;
+    var words = path.split('/').filter(Boolean).filter(function (part) { return !/^(blog|\d+)$/.test(part); }).pop();
+    if (words) document.getElementById('lost-q').value = words.replace(/\.[a-z]+$/i, '').replace(/[-_+]+/g, ' ').trim();
+  })();
+</script>
+{{- end }}

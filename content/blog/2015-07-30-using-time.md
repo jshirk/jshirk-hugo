@@ -1,5 +1,6 @@
 ---
 title: How to Start Spending Your Time More Wisely
+description: "Rich or poor, everyone gets 24 hours. Practical ways to start spending yours more wisely."
 author: Jordan Shirkman
 type: post
 date: 2015-07-30T09:00:34+00:00

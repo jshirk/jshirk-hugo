@@ -1,5 +1,6 @@
 ---
-title: "Logos Bible Software--Is It Worth It in 2026?"
+title: "Logos Bible Software—Is It Worth It in 2026?"
+description: "Who Logos is for, how I use it every day, the best way to start, and the software's limitations."
 author: "Jordan Shirkman"
 type: post
 date: 2026-01-07T00:00:01+00:00

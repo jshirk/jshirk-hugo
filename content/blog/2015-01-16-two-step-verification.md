@@ -1,5 +1,6 @@
 ---
 title: Increasing Digital Security with Two-Step Verification
+description: "A thorough, plain-language guide to protecting your most important accounts."
 author: Jordan Shirkman
 type: post
 date: 2015-01-16T10:00:33+00:00

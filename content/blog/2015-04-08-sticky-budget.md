@@ -1,5 +1,6 @@
 ---
 title: 5 Keys to Sticking to a Budget for the Long Haul
+description: "Five keys that kept us on a budget for years, from someone who hates being boxed in."
 author: Jordan Shirkman
 type: post
 date: 2015-04-08T09:00:38+00:00

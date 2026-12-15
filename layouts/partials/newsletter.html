@@ -1,6 +1,6 @@
 {{- /*
   The one newsletter signup. Usage:
-    {{ partial "newsletter.html" (dict "page" . "variant" "band" "title" "Enjoyed this? Get useful ideas each week.") }}
+    {{ partial "newsletter.html" (dict "page" . "variant" "band" "title" "Enjoyed this? Get more useful ideas in your inbox.") }}
   Variants: "inline" (inside page text: label, field, button, promise) and "band" (a full
   section with a headline and a short pitch, used after posts).
 
@@ -35,14 +35,14 @@
           <path d="M3.5 13.5V26.5a2 2 0 0 0 2 2h21a2 2 0 0 0 2-2V13.5L16 22z"></path>
           <path class="letter-flap" d="M3.8 12.8 16 21.5l12.2-8.7z"></path>
         </svg>
-        <span>A weekly letter from Jordan</span>
+        <span>The Useful Life newsletter</span>
       </span>
       {{- else }}
-      <span>A weekly letter from Jordan</span>
+      <span>The Useful Life newsletter</span>
       {{- end }}
     </p>
-    <h2 class="weekly-title" id="{{ $id }}-title">{{ .title | default "A weekly dose of clarity, creativity, and challenge." }}</h2>
-    <p>Useful ideas each week including frameworks to test, tools worth trying, and truth worth remembering. Join readers doing more of what truly matters.</p>
+    <h2 class="weekly-title" id="{{ $id }}-title">{{ .title | default "A dose of clarity, creativity, and challenge." }}</h2>
+    <p>An occasional newsletter with ongoing experiments, insights, and reflections, straight to your inbox. Join readers doing more of what truly matters.</p>
   </div>
   {{- end }}
   <form class="weekly-form" action="https://app.kit.com/forms/{{ $kit.form }}/subscriptions" method="post"
@@ -54,6 +54,6 @@
              placeholder="you@example.com" required aria-describedby="{{ $id }}-fine">
       <button class="site-button" type="submit">Subscribe</button>
     </div>
-    <p class="weekly-fine" id="{{ $id }}-fine">Free, one email a week, unsubscribe in one click. No spam, ever.</p>
+    <p class="weekly-fine" id="{{ $id }}-fine">Free. Unsubscribe in one click. No spam, ever.</p>
   </form>
 </section>

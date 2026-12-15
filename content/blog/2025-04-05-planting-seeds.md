@@ -1,5 +1,6 @@
 ---
 title: "The Tiny Seeds That Shape Your Life"
+description: "Your habits, thoughts, and beliefs all started as small seeds. You don't reap what you wish. You reap what you plant."
 author: "Jordan Shirkman"
 type: post
 date: 2025-04-05T01:03:24+00:00
