@@ -3,23 +3,42 @@
 <section class="tools-group" aria-labelledby="{{ .id }}">
   <h2 id="{{ .id }}">{{ .title }}</h2>
   <ul class="tools-list">
-    {{- range .tools }}
+    {{- range $tool := .tools }}
       {{- $guide := false }}
       {{- with .guide }}
         {{- $guide = partial "curated-article.html" (dict "articles" $bySlug "slug" (path.Base .) "source" "data/tools.yaml") }}
       {{- end }}
-      <li>
-        <h3>{{ .name }}</h3>
-        <p>{{ .description }}</p>
-        <p class="tool-links">
-          {{- if .url }}
-          <a href="{{ .url }}"{{ if .affiliate }} rel="sponsored"{{ end }}>{{ .cta | default (printf "Visit %s" .name) }}</a>
-          {{- if .affiliate }} <span class="tool-disclosure">Affiliate link</span>{{ end }}
+      <li{{ if .image }} class="tool-with-cover"{{ end }}>
+        {{- with .image }}
+        {{- $alt := printf "Cover of %s" $tool.name }}{{ with $tool.author }}{{ $alt = printf "%s by %s" $alt . }}{{ end }}
+        <img class="tool-cover" src="{{ . | relURL }}" alt="{{ $alt }}" width="120" height="183" loading="lazy" decoding="async">
+        {{- end }}
+        <div>
+          {{- with .kicker }}
+          <p class="tool-kicker">{{ . }}</p>
           {{- end }}
-          {{- with $guide }}
-          <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+          <h3>{{ .name }}</h3>
+          {{- with .author }}
+          <p class="tool-author">by {{ . }}</p>
           {{- end }}
-        </p>
+          <p>{{ .description }}</p>
+          {{- with .points }}
+          <ul class="tool-points">
+            {{- range . }}
+            <li>{{ . }}</li>
+            {{- end }}
+          </ul>
+          {{- end }}
+          <p class="tool-links">
+            {{- if .url }}
+            <a href="{{ .url }}"{{ if .affiliate }} rel="sponsored"{{ end }}>{{ .cta | default (printf "Visit %s" .name) }}</a>
+            {{- if .affiliate }} <span class="tool-disclosure">Affiliate link</span>{{ end }}
+            {{- end }}
+            {{- with $guide }}
+            <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+            {{- end }}
+          </p>
+        </div>
       </li>
     {{- end }}
   </ul>
