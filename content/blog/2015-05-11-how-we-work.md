@@ -1,5 +1,6 @@
 ---
 title: The Problem With the Way Most of Us Work
+description: "For most of us, the most urgent crisis sets our priorities. A better way to decide what deserves your work."
 author: Jordan Shirkman
 type: post
 date: 2015-05-11T09:00:11+00:00

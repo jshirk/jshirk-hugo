@@ -1,5 +1,6 @@
 ---
 title: The Only Identity You Can’t Lose
+description: "Where do you find your identity? The one answer that can't be taken from you."
 author: Jordan Shirkman
 type: post
 date: 2016-03-10T10:00:54+00:00

@@ -1,5 +1,6 @@
 ---
 title: "Apparent Constraints vs. Actual Constraints"
+description: "What looks like it's holding you back is rarely the real problem. How to find the constraint you can actually change."
 author: "Jordan Shirkman"
 type: post
 date: 2025-05-19T12:01:22+00:00

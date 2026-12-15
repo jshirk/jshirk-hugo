@@ -1,0 +1,26 @@
+{{- /* Start Here: every topic collection from data/collections.yaml, with its quote and the
+       three articles to read first. Fails the build if a slug doesn't resolve. */ -}}
+{{- $bySlug := partialCached "blog-by-slug.html" site }}
+<div class="start-topics">
+  {{- range $collection := site.Data.collections }}
+  <section class="start-topic" aria-labelledby="start-{{ .id }}">
+    <h2 id="start-{{ .id }}">
+      {{- with site.GetPage (printf "/topics/%s" .id) }}
+      <a href="{{ .RelPermalink }}">{{ partial "home/icon.html" $collection.id }}<span>{{ $collection.title }}</span></a>
+      {{- end }}
+    </h2>
+    <p class="start-topic-description">{{ .description }}</p>
+    <p class="start-topic-quote">“{{ .quote }}”</p>
+    <ol class="start-topic-articles">
+      {{- range .articles }}
+      {{- $article := partial "curated-article.html" (dict "articles" $bySlug "slug" .slug "source" (printf "Start Here: %s" $collection.title)) }}
+      <li>
+        <a href="{{ $article.RelPermalink }}">{{ $article.Title }}</a>
+        <p>{{ .description }}</p>
+        <p class="home-meta">{{ $article.ReadingTime }} min read</p>
+      </li>
+      {{- end }}
+    </ol>
+  </section>
+  {{- end }}
+</div>

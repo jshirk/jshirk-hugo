@@ -1,4 +1,5 @@
 {{- $hasNewsletter := or .IsHome (and .IsPage .Content (not (in (slice "search" "archives") .Layout))) -}}
+{{- $signup := printf "%s#weekly" (cond (and $hasNewsletter (not .IsHome)) "" site.Home.RelPermalink) -}}
 <header class="header">
   <div class="site-header-inner">
     <a class="site-logo" href="{{ site.Home.RelPermalink }}" aria-label="The Useful Life, home">
@@ -13,16 +14,19 @@
       <span>The Useful Life</span>
     </a>
 
-    {{- /* The same links on every page. Section links go to the homepage; Newsletter goes to the
-           signup on this page when it has one, otherwise the homepage's. */}}
+    {{- /* The same links on every page. Favorites and Recent go to those homepage sections, About to
+           the About page; Newsletter and Subscribe go to the signup on this page when it has one,
+           otherwise the homepage's. */}}
     <nav class="header-jumps" aria-label="Site">
       {{- with site.GetPage "/tools" }}
       <a href="{{ .RelPermalink }}">Tools</a>
       {{- end }}
       <a href="{{ site.Home.RelPermalink }}#favorites">Favorites</a>
       <a href="{{ site.Home.RelPermalink }}#recent">Recent</a>
-      <a href="{{ site.Home.RelPermalink }}#about">About</a>
-      <a href="{{ if and $hasNewsletter (not .IsHome) }}{{ else }}{{ site.Home.RelPermalink }}{{ end }}#weekly">Newsletter</a>
+      {{- with site.GetPage "/about" }}
+      <a href="{{ .RelPermalink }}">About</a>
+      {{- end }}
+      <a href="{{ $signup }}">Newsletter</a>
     </nav>
 
     <div class="header-actions">
@@ -45,9 +49,7 @@
         </svg>
       </button>
       {{- end }}
-      {{- if $hasNewsletter }}
-      <a class="site-button header-subscribe" href="{{ if .IsHome }}{{ site.Home.RelPermalink }}{{ end }}#weekly">Subscribe</a>
-      {{- end }}
+      <a class="site-button header-subscribe" href="{{ $signup }}">Subscribe</a>
     </div>
   </div>
 </header>

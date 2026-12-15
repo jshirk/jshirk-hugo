@@ -1,5 +1,6 @@
 ---
 title: "Iterating: First Walk, Then Run"
+description: "You have to start something before you can perfect it. Why iteration is the key, and why you can't optimize a blank slate."
 author: "Jordan Shirkman"
 type: post
 date: 2025-06-09T00:00:01+00:00

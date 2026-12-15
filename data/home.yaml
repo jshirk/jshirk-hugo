@@ -3,14 +3,18 @@ motto:
   - Master the ordinary
   - Leave a legacy
 headline: Moving from chaos to clarity through decisive action.
-description: Jordan Shirkman’s writings on theology, technology, and methodology to help you apply ancient wisdom to modern life, so you can walk the narrow path with confidence.
+# The line under the homepage headline, in Jordan's voice (from content/_index.md)
+description: My writing on theology, technology, and methodology will help you apply ancient wisdom to modern life so you can walk the narrow path with confidence.
+# Third-person summary for machines only (layouts/index.llms.txt)
+summary: Jordan Shirkman’s writing on theology, technology, and methodology to help you apply ancient wisdom to modern life, so you can walk the narrow path with confidence.
+# Pick posts that aren't already on the homepage (topic panels, quote band, recent list)
 favorites:
-  - slug: tiny-seeds
-    label: Habits
-    description: Your habits, thoughts, and beliefs all started as small seeds. You don't reap what you wish. You reap what you plant.
-  - slug: helping-grievers
-    label: Hard seasons
-    description: "From our family's own loss: what to say, what not to say, and why silence is not an option."
+  - slug: highlight-reels
+    label: Comparison
+    description: The only two people we should compare ourselves to are Jesus and our past selves. Jesus humbles us, and our past selves encourage us.
+  - slug: rationalization
+    label: Honesty
+    description: Humans are masters of rationalization (myself most certainly included). How we talk ourselves into things, and how to stop.
   - slug: actual-constraints
     label: Thinking
     description: What looks like it's holding you back is rarely the real problem. How to find the constraint you can actually change.
@@ -20,4 +24,4 @@ quote:
 about:
   title: Hey, I’m Jordan.
   description: "I’m a husband, dad, and writer living in Ljubljana, Slovenia. I write to clarify my own thinking and share what I believe will help others: pursuing wisdom, mastering the ordinary, and taking action."
-  more: You’ll often find me lifting heavy things, spending time in nature, or chasing chords on the piano.
+  more: You’ll often find me lifting heavy things, spending time in nature, or scribbling in a notebook.

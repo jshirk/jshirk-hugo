@@ -1,5 +1,6 @@
 ---
 title: "How to Use Daily Affirmations as Verbal Jigs"
+description: "Short daily affirmations based on who I want to be today. What the Bible says about them, and why they work like a woodworking jig."
 author: "Jordan Shirkman"
 type: post
 date: 2025-06-02T00:00:01+00:00

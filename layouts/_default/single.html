@@ -31,7 +31,10 @@
   </header>
   {{- $isHidden := (.Param "cover.hiddenInSingle") | default (.Param "cover.hidden") | default false }}
   {{- partial "cover.html" (dict "cxt" . "IsSingle" true "isHidden" $isHidden) }}
-  {{- if (.Param "ShowToc") }}
+  {{- /* Table of contents only on long posts (10+ min), unless the page sets ShowToc itself */}}
+  {{- $toc := .Param "ShowToc" }}
+  {{- if and $toc (not (isset .Params "showtoc")) (lt .ReadingTime 10) }}{{ $toc = false }}{{ end }}
+  {{- if $toc }}
   {{- partial "toc.html" . }}
   {{- end }}
 
@@ -41,10 +44,18 @@
 
   {{- if .Content }}
   <div class="post-content">
+    {{- /* Optional portrait beside the opening paragraphs (e.g. About): front matter `portrait` and `portraitAlt` */}}
+    {{- with .Params.portrait }}
+    <img class="page-portrait" src="{{ . | relURL }}" alt="{{ $.Params.portraitAlt }}" width="132" height="132" decoding="async">
+    {{- end }}
     {{- if not (.Param "disableAnchoredHeadings") }}
     {{- partial "anchored_headings.html" .Content -}}
     {{- else }}{{ .Content }}{{ end }}
   </div>
+
+  {{- if eq .Section "blog" }}
+    {{- partial "author-note.html" . }}
+  {{- end }}
 
   {{- if and (eq .Section "blog") (not .Params.retired) }}
     {{- partial "related.html" . }}
@@ -52,7 +63,7 @@
 
   {{- /* Newsletter signup at the end, unless the page already placed one (e.g. Contact) */}}
   {{- if not (.Store.Get "newsletterCount") }}
-  {{- $title := cond (eq .Section "blog") "Enjoyed this? Get useful ideas each week." "" }}
+  {{- $title := cond (eq .Section "blog") "Enjoyed this? Get more useful ideas in your inbox." "" }}
   {{ partial "newsletter.html" (dict "page" . "variant" "band" "title" $title) }}
   {{- end }}
   {{- end }}

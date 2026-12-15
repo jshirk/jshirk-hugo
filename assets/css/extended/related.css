@@ -10,7 +10,7 @@
   color: var(--secondary);
 }
 
-.reading-next-collection a, .reading-next-list a {
+.reading-next-collection a {
   text-decoration: underline;
   text-decoration-color: var(--accent);
   text-underline-offset: 0.2em;
@@ -18,6 +18,11 @@
 
 .reading-next-collection a:hover, .reading-next-list a:hover {
   color: var(--accent);
+}
+
+.reading-next-list a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
 }
 
 .reading-next-list {
@@ -32,14 +37,60 @@
   border-block-start: 1px solid var(--border);
 }
 
+/* Titles in the body face, like the homepage lists: easier to scan than three columns of small caps */
 .reading-next-list h3 {
-  font-size: 1.375rem;
+  font-family: inherit;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 1.0625rem;
+  line-height: 1.35;
 }
 
 .reading-next-list p {
-  margin-block-start: 0.5rem;
+  margin-block-start: 0.4rem;
   color: var(--secondary);
   font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.reading-next-list p.home-meta {
+  margin-block-start: 0.35rem;
+  font-size: 0.8125rem;
+}
+
+/* Sign-off after each article (layouts/partials/author-note.html) */
+.author-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-block-start: 2.5rem;
+  padding: 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.author-note img {
+  flex: none;
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px var(--theme), 0 0 0 4px var(--accent);
+}
+
+.author-note p {
+  margin: 0 0 0.35rem;
+  color: var(--secondary);
+  font-size: 0.9375rem;
+  line-height: 1.55;
+}
+
+.author-note .author-note-greeting {
+  margin: 0 0 0.2rem;
+  color: var(--primary);
+  font: italic 400 1.375rem/1.2 'Playfair Display SC', Georgia, serif;
+  font-variant-ligatures: no-common-ligatures;
+}
+
+.author-note + .reading-next {
+  margin-block-start: 2rem;
 }
 
 @media (min-width: 650px) {

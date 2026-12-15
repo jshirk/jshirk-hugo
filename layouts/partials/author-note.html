@@ -1,0 +1,13 @@
+{{- /* A short, personal sign-off after every article. Text: data/author.yaml */ -}}
+{{- with site.Data.author }}
+<aside class="author-note" aria-label="About the author">
+  <img src="{{ "images/jordan-shirkman.webp" | relURL }}" alt="" width="72" height="72" loading="lazy" decoding="async">
+  <div>
+    <p class="author-note-greeting">{{ .greeting }}</p>
+    <p>{{ .note }}</p>
+    {{- with site.GetPage "/about" }}
+    <a class="home-arrow" href="{{ .RelPermalink }}">More about me</a>
+    {{- end }}
+  </div>
+</aside>
+{{- end }}

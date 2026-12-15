@@ -1,5 +1,6 @@
 ---
 title: "AI: The Rocket for the Mind"
+description: "Steve Jobs called the computer a bicycle for the mind. AI may be a rocket. How to use it well."
 author: "Jordan Shirkman"
 type: post
 date: 2025-04-19T01:01:22+00:00

@@ -1,5 +1,6 @@
 ---
 title: "The Fastest Way to Transcribe Something from Your iPhone—For Free"
+description: "Use the built-in Voice Memos app and ChatGPT to turn spoken thoughts into clean text, for free."
 author: "Jordan Shirkman"
 type: post
 date: 2025-03-30T01:03:24+00:00

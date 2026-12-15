@@ -1,5 +1,5 @@
 ---
-title: "Blog"
-description: "Latest posts"
+title: "Articles"
+description: "Everything I’ve written, newest first."
 ShowPostNavLinks: true
 ---

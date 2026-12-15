@@ -1,30 +1,69 @@
+# The Tools & Resources page (content/tools.md, layouts/shortcodes/tools-directory.html).
+# Each entry: name, description, and optionally url, affiliate, cta (link text, default
+# "Visit <name>"), guide (/blog/<slug>/ of a related post), points (a bulleted list),
+# and for books: author, kicker (small label above the title) and image (cover in static/).
+# A section can end with a `note` (Markdown) under its list.
 - id: finances
   title: Money
   tools:
     - name: YNAB
-      description: The budgeting app I use to give each dollar a job.
+      description: The budgeting app I use every day and have for well over a decade. Every dollar passes through here and gets assigned a job, and it’s been a tremendous tool in helping us steward all God has given us.
       url: https://www.ynab.com/referral?ref=hjtGScdNtYEwmP9n
       affiliate: true
       guide: /blog/ynab/
     - name: Charles Schwab Bank
-      description: A banking option for everyday use and travel.
+      description: Hands down, the best bank in the U.S.
+      points:
+        - Free ATM withdrawals anywhere in the world, including a reimbursement of fees charged by other banks on ATMs
+        - Incredible customer service and just everything you’d hope for but didn’t know was possible with a bank
       url: https://www.schwab.com/client-referral?refrid=REFERFF8CP
       affiliate: true
     - name: N26
-      description: A mobile banking option in Europe.
+      description: A great free banking option with a mobile-first design for people in the Eurozone.
       url: https://n26.com/r/jordans2045
+      affiliate: true
+
+- id: writing
+  title: Writing
+  tools:
+    - name: Wispr Flow
+      description: Dictation, exactly as you dreamed it could be.
+      points:
+        - Clean up your dictation automatically
+        - Have a custom dictionary so it spells and gets words exactly right
+        - Write at the speed that you speak
+      url: https://wisprflow.ai/r/JORDAN665
       affiliate: true
 
 - id: bible-study
   title: Bible study
   tools:
     - name: Logos Bible Software
-      description: A digital library and workspace for studying Scripture.
+      description: A serious tool for people serious about the Bible. Learn and discover more. Dive deeply and connect with God.
+      url: https://logos.sjv.io/jshirk
+      affiliate: true
+      cta: Start a 60-day free trial
       guide: /blog/logos-bible-software-review/
 
-- id: communication
-  title: Conversation practice
+- id: books
+  title: Books
   tools:
-    - name: Tough Conversation Flight Simulator
-      description: Practice difficult conversations, replay a turning point and choose one move to try in real life.
-      url: /conversations/
+    - name: Theo of Golden
+      author: Allen Levi
+      kicker: My favorite novel
+      image: images/theo-of-golden.webp
+      description: A beautiful story of a life well lived, intended to bless others and point us all heavenward.
+      # Atria trade paperback (ISBN 9781668236512); Amazon's page offers every format
+      url: https://www.amazon.com/dp/1668236516?tag=thepoiofimp-20
+      affiliate: true
+      cta: Get it on Amazon
+  note: Curious what I’m reading lately? [Discover more on Goodreads](https://www.goodreads.com/user/show/17519772-jordan-shirkman).
+
+# Off the page for now; the simulator itself stays live at /conversations/.
+# - id: communication
+#   title: Conversation practice
+#   tools:
+#     - name: Tough Conversation Flight Simulator
+#       description: Practice difficult conversations, replay a turning point and choose one move to try in real life.
+#       url: /conversations/
+#       cta: Try the simulator
