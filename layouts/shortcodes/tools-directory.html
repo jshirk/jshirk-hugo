@@ -42,5 +42,8 @@
       </li>
     {{- end }}
   </ul>
+  {{- with .note }}
+  <p class="tools-note">{{ . | markdownify }}</p>
+  {{- end }}
 </section>
 {{- end }}

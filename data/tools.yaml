@@ -2,6 +2,7 @@
 # Each entry: name, description, and optionally url, affiliate, cta (link text, default
 # "Visit <name>"), guide (/blog/<slug>/ of a related post), points (a bulleted list),
 # and for books: author, kicker (small label above the title) and image (cover in static/).
+# A section can end with a `note` (Markdown) under its list.
 - id: finances
   title: Money
   tools:
@@ -52,6 +53,7 @@
       url: https://www.amazon.com/dp/1668236516?tag=thepoiofimp-20
       affiliate: true
       cta: Get it on Amazon
+  note: Curious what I’m reading lately? [Discover more on Goodreads](https://www.goodreads.com/user/show/17519772-jordan-shirkman).
 
 # Off the page for now; the simulator itself stays live at /conversations/.
 # - id: communication
