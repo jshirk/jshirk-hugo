@@ -27,7 +27,11 @@
   title: Writing
   tools:
     - name: Wispr Flow
-      description: Voice dictation that turns your spoken thoughts into clean text in any app.
+      description: Dictation, exactly as you dreamed it could be.
+      points:
+        - Clean up your dictation automatically
+        - Have a custom dictionary so it spells and gets words exactly right
+        - Write at the speed that you speak
       url: https://wisprflow.ai/r/JORDAN665
       affiliate: true
 
@@ -35,7 +39,7 @@
   title: Bible study
   tools:
     - name: Logos Bible Software
-      description: A digital library and workspace for studying Scripture.
+      description: A serious tool for people serious about the Bible. Learn and discover more. Dive deeply and connect with God.
       url: https://logos.sjv.io/jshirk
       affiliate: true
       cta: Start a 60-day free trial
