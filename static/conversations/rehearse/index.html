@@ -98,7 +98,6 @@ main.room{position:fixed;inset:0 0 auto;margin:auto;max-width:660px;height:100dv
 .tools{display:flex;justify-content:space-evenly;align-items:center}
 .tools .link{margin:0;font:550 14px/1.2 system-ui,sans-serif;text-decoration:none;color:#37604e;padding:6px;width:auto;flex:1;letter-spacing:-.01em}
 .chaterror{color:#862d21}
-.finished{border-top:1px solid #d6dacd;text-align:center;padding:10px 0 0}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media(max-height:520px){.roomtop{padding:3px 0}.roomtop small{display:none}}
 @media(prefers-reduced-motion:no-preference){
@@ -141,6 +140,7 @@ main.room{position:fixed;inset:0 0 auto;margin:auto;max-width:660px;height:100dv
 <header><img alt="" src="/conversations/plane.svg">Tough Conversation</header>
 <main tabindex="-1"></main>
 <script type="module">
+import { contextWindow, reviewContext, behaviors, paths } from './session.js'
 import { readMoments, suggestedMoment } from './moments.js'
 const main=document.querySelector('main')
 let leaveRoom
@@ -326,6 +326,7 @@ let log=[], serial=0, archive=[]
 function resetLog(){
   log=[]
   archive=[]
+  reviewAnswers={}
   serial=0
 }
 function record(kind,turn,result,start){
@@ -335,10 +336,7 @@ function record(kind,turn,result,start){
     feedback:turn.feedback,depth:turns.length,ms,usage:result.usage})
 }
 function report(){
-  const rows=['Tough Conversation · Private review','Scenario: '+scene.intro,scene.userFirst?'You opened the conversation.':'Opening: '+scene.opening]
-  if(scene.path)rows.push('Current rehearsal: '+paths[scene.path])
-  for(const key of ['reaction','pattern','history','perspective'])if(scene[key])rows.push(key+': '+scene[key])
-  if(scene.behavior)rows.push('Usual response: '+scene.behavior)
+  const rows=reviewContext(scene,plan,archive,reviewAnswers)
   const ids=new Set(turns.map(t=>t.id))
   let cost=0, measured=0, requests=0
   for(const item of log){
@@ -349,7 +347,6 @@ function report(){
       rows.push('',ref+' · Turn '+item.depth+(item.parent?' · from #'+item.parent:'')+(item.path?' · '+paths[item.path]:'')+(ids.has(item.id)?'':' · earlier attempt'),'You: '+item.line,'Partner: '+item.reply)
     }else{
       rows.push('Coaching on '+ref)
-      if(item.intent)rows.push('Intention: '+item.intent)
       rows.push('Coach: '+item.feedback)
     }
     if(item.kind==='reply'&&item.tone)rows.push('Direction: '+toneNames[item.tone])
@@ -376,7 +373,7 @@ function report(){
 function exportSession(back){
   show()
   add('h1','Review before sharing')
-  add('small','Includes your context, intentions, coaching, flags and rewound replies. Remove private details below. Edits affect only this copy. Paste or attach it in our ChatGPT conversation.')
+  add('small','Includes all setup answers, your private plan, intentions, coaching, flags and earlier paths. Remove private details below. Edits affect only this copy. Paste or attach it in our ChatGPT conversation.')
   const copy=add('textarea','')
   copy.setAttribute('aria-label','Editable review copy')
   copy.rows=10
@@ -459,7 +456,7 @@ function enter(){
   key.addEventListener('keydown',event=>{if(event.key==='Enter'){event.preventDefault();main.querySelector('button').click()}})
   key.id=label.htmlFor='pilot'
   add('small','Replies use AI and written examples. Netlify and OpenAI process your scenario and dialogue. Only the coach receives your private notes. Leave out identifying details. This app doesn’t save a transcript.')
-  if(reviewing)add('aside','Review mode · Share before closing. Rewinds and flags stay in this tab until you clear or reload.')
+  if(reviewing)add('aside','Review mode · Your editable review includes your private answers. Nothing is shared automatically.')
   run(reviewing?'Start review session':'Start practice','Checking…',async()=>{
     code=key.value.trim()
     if(/^sk-/i.test(code)) {key.value='';code='';throw Error('Use your private pilot code here. API keys belong in Netlify only.')}
@@ -472,13 +469,12 @@ function enter(){
 }
 let profile={}, plan={}
 function relationship(text){
-  const found=text.match(/\bmy\s+((?:step[ -]?)?(?:mom|mother|mum|dad|father|brother|sister|daughter|son)|husband|wife|partner|friend|boss|manager|coworker|colleague|neighbor|pastor|roommate|uncle|aunt|cousin)\b(?!['’]s|[ -]in[ -]law)/i)
+  const found=text.match(/\bmy\s+((?:step[ -]?)?(?:mom|mother|mum|dad|father|brother|sister|daughter|son)|husband|wife|partner|friend|teammate|team member|boss|manager|coworker|colleague|neighbor|pastor|roommate|uncle|aunt|cousin)\b(?!['’]s|[ -]in[ -]law)/i)
   if(!found)return ''
   const role=found[1].toLowerCase().replace(/^step[ -]/,'step')
   return role[0].toUpperCase()+role.slice(1)
 }
-const paths={usual:'How it usually goes',hope:'What I hope will happen',fear:'What I’m afraid might happen'}
-let outcomes={}
+let outcomes={}, reviewAnswers={}
 function pathPicker(selected){
   const label=add('label','Which version do you want to practice?')
   const select=add('select','')
@@ -542,7 +538,7 @@ function custom(){
   const behaviorLabel=add('label','Their usual response')
   const behavior=add('select','')
   behavior.id=behaviorLabel.htmlFor='behavior'
-  for(const [key,title] of Object.entries({'':'Use my description',settled:'Thinks it’s already settled',dispute:'Disputes what was said',humor:'Makes a joke',avoid:'Acts like everything is fine',withdraw:'Goes quiet or leaves',counter:'Turns it back on me',blunt:'Says it bluntly',repair:'Tries to work it out'})){
+  for(const [key,title] of Object.entries(behaviors)){
     const option=document.createElement('option')
     option.value=key
     option.textContent=title
@@ -554,7 +550,7 @@ function custom(){
   const history=detail(both,'What else matters between you?','We used to be close. It goes better when we’re alone and have time.',900,profile.history)
   const opening=detail(both,'Want them to start?','Optional · Write their exact opening line to you.',350,profile.opening)
   const perspective=detail(both,'If they told a friend about this, what might they say?','“I thought we’d already talked this through.” Leave blank if you’re unsure.',900,profile.perspective)
-  const mine=section('How I want to respond','These notes go only to the coach when you ask for feedback. The practice partner won’t see them.')
+  const mine=section('How I want to respond','The practice partner won’t see these notes. They go to the coach when you request feedback and appear in your editable review if you share it.')
   const reflex=detail(mine,'What happens inside you?','When he raises his voice, I get scared and shut down.',700,plan.reflex)
   const trigger=detail(mine,'When…','When he says I don’t care, or I catch myself overexplaining…',500,plan.trigger)
   const action=detail(mine,'I want to…','Say my decision calmly, then stop and ask what he heard.',700,plan.action)
@@ -566,6 +562,7 @@ function custom(){
       scene={...profile,outcome:picker.note.value.trim(),you:'Me',them:profile.role||relationship(profile.intro)||'Conversation partner',userFirst:!words}
       turns=[]
       resetLog()
+      if(reviewing)reviewAnswers={outcomes:{...outcomes},originalOpening:opening.value.trim()}
       chat()
     }
     const words=opening.value.trim()
@@ -589,7 +586,7 @@ function lunch(i){
   chat()
 }
 function payload(mode,line,history){
-  return {mode,scene,...(mode==='coach'?{plan}:{tone:history.at(-1)?.tone}),pressure:'Medium',history:history.map(t=>({line:t.line,reply:t.reply})),line}
+  return {mode,scene,...(mode==='coach'?{plan}:{tone:history.at(-1)?.tone}),pressure:'Medium',...contextWindow(history,line),line}
 }
 function branches(){
   const children=new Map()
@@ -598,13 +595,18 @@ function branches(){
     children.get(node.parent).push(node)
   }
   const lines=[]
-  function visit(parent,trail){
-    const next=children.get(parent)
-    if(!next)lines.push(trail)
-    else for(const child of next)visit(child.id,[...trail,child])
+  const stack=[{id:0,trail:[]}]
+  while(stack.length){
+    const {id,trail}=stack.pop()
+    const next=children.get(id)
+    if(!next){lines.push(trail); continue}
+    for(let i=next.length-1;i>=0;i--){
+      const branch=i?trail.slice():trail
+      branch.push(next[i])
+      stack.push({id:next[i].id,trail:branch})
+    }
   }
-  visit(0,[])
-  return lines
+  return {lines,children}
 }
 function useTrail(trail,index){
   const node=trail[index]
@@ -617,7 +619,7 @@ function useTrail(trail,index){
   chat(node.line)
 }
 function mapView(draft){
-  const routes=branches()
+  const {lines:routes,children}=branches()
   const marks=new Map()
   for(const trail of routes){
     readMoments(trail,scene.opening).forEach((m,i)=>marks.set(trail[i].id,m))
@@ -631,7 +633,7 @@ function mapView(draft){
     el(why,'p',m.note)
   }
   let route=Math.max(0,routes.findIndex(r=>r.includes(turns.at(-1))))
-  const ids=routes.map(trail=>trail.reduce((id,t)=>archive.find(a=>a.parent===t.parent)===t?id:t.id,0))
+  const ids=routes.map(trail=>trail.reduce((id,t)=>children.get(t.parent)[0]===t?id:t.id,0))
   const order=[...ids].sort((a,b)=>a-b)
   const name=i=>ids[i]===0?'Original':'Path '+(order.indexOf(ids[i])+1)
   show()
@@ -699,6 +701,7 @@ function mapView(draft){
       nodes.set(t.id,prev)
     })
   })
+  let renderedRow,chosen
   function select(row,index,jump,scrub=false){
     route=row
     const trail=routes[row],current=trail[index]
@@ -716,6 +719,14 @@ function mapView(draft){
     const focus=nodes.get(current.id)
     viewport.scrollLeft=focus.x-viewport.clientWidth/2
     viewport.scrollTop=focus.y-viewport.clientHeight/2
+    if(renderedRow===row){
+      chosen.className='exchange'
+      chosen=transcript.querySelectorAll('article')[index]
+      chosen.className='exchange chosen'
+      if(jump)window.scrollBy({top:chosen.getBoundingClientRect().top-panel.offsetHeight-10,behavior:scrub?'instant':motion()})
+      return
+    }
+    renderedRow=row
     transcript.replaceChildren()
     const pick=suggestedMoment(trail.map(t=>marks.get(t.id)))
     if(pick){
@@ -723,9 +734,8 @@ function mapView(draft){
       const focusCard=el(transcript,'div','','pivot '+m.kind)
       el(focusCard,'div','Worth revisiting · Turn '+(pick.index+1)+' · '+who(m),'label')
       el(focusCard,'blockquote','“'+m.quote+'”')
-      const lastReply=m.speaker==='them'&&!pick.answer
-      const canContinue=lastReply&&trail.length<6
-      el(focusCard,'p',lastReply&&!canContinue?m.note:m.prompt)
+      const canContinue=m.speaker==='them'&&!pick.answer
+      el(focusCard,'p',m.prompt)
       const label=canContinue?'Respond to this moment':pick.answer?'Retry your reply · Turn '+(pick.retry+1):'Rewind to turn '+(pick.retry+1)
       el(focusCard,'button',label).onclick=()=>{
         if(canContinue){
@@ -741,7 +751,6 @@ function mapView(draft){
     if(scene.opening){
       bubble(transcript,scene.opening)
     }
-    let chosen
     trail.forEach((t,i)=>{
       const card=el(transcript,'article','','exchange'+(index===i?' chosen':''))
       if(index===i)chosen=card
@@ -750,7 +759,7 @@ function mapView(draft){
       bubble(card,t.reply)
       const mark=marks.get(t.id)
       if(mark)explain(card,mark)
-      const alternatives=archive.filter(a=>a.parent===t.parent&&a!==t)
+      const alternatives=children.get(t.parent).filter(a=>a!==t)
       if(alternatives.length){
         const compare=el(card,'details')
         el(compare,'summary','Compare this moment ('+(alternatives.length+1)+')')
@@ -927,12 +936,6 @@ function chat(draft=''){
       child(tools,'button','Pause for coaching','link').onclick=()=>review(value())
     }
     if(archive.length)child(tools,'button','Review & rewind','link').onclick=()=>mapView(value())
-    if(turns.length>=6){
-      field=null
-      footer.className=''
-      footer.replaceChildren()
-      child(footer,'small','Six exchanges · Explore another path or pause here.','finished')
-    }
   }
   async function submit(){
     const line=value().trim()
@@ -985,23 +988,21 @@ function chat(draft=''){
       thread.scrollTo({top:Math.min(thread.scrollHeight-thread.clientHeight,top),behavior:motion()})
     }
   }
-  if(turns.length<6){
-    footer.className='composer'
-    field=child(footer,'textarea')
-    field.rows=1
-    field.value=draft
-    field.maxLength=600
-    field.placeholder=turns.length||scene.opening?'Your reply':'Your opening'
-    field.setAttribute('aria-label','Message. Enter to send, Shift and Enter for a new line.')
-    send=child(footer,'button')
-    send.setAttribute('aria-label','Send message')
-    send.onmousedown=e=>e.preventDefault()
-    send.onclick=submit
-    field.addEventListener('beforeinput',event=>{if(busy)event.preventDefault()})
-    field.oninput=fit
-    submitOnEnter(field,send)
-    fit()
-  }
+  footer.className='composer'
+  field=child(footer,'textarea')
+  field.rows=1
+  field.value=draft
+  field.maxLength=600
+  field.placeholder=turns.length||scene.opening?'Your reply':'Your opening'
+  field.setAttribute('aria-label','Message. Enter to send, Shift and Enter for a new line.')
+  send=child(footer,'button')
+  send.setAttribute('aria-label','Send message')
+  send.onmousedown=e=>e.preventDefault()
+  send.onclick=submit
+  field.addEventListener('beforeinput',event=>{if(busy)event.preventDefault()})
+  field.oninput=fit
+  submitOnEnter(field,send)
+  fit()
   actions()
   follow()
 }
@@ -1009,6 +1010,7 @@ function options(saved){
   show()
   const last=turns.at(-1)
   add('h1','Conversation options')
+  add('small','You can continue at your own pace. The full path stays in this tab. On longer paths, AI uses the setup, first exchange, recent dialogue and selected earlier lines.')
   button('Back to conversation',()=>chat(saved),'link')
   if(Object.values(plan).some(Boolean)){
     const reminder=add('details','')
@@ -1024,6 +1026,7 @@ function options(saved){
     const restart=button('Start again',()=>{
       scene.path=profile.path=picker.select.value
       scene.outcome=picker.note.value.trim()
+      if(reviewing)reviewAnswers.outcomes={...outcomes}
       const first=turns[0].line
       turns=[]
       chat(first)
@@ -1053,6 +1056,8 @@ function review(draft){
     button('Try that turn again',rewind,'primary')
   }else{
     const goal=box('What were you trying to do with this reply?','Optional · What did you hope they’d hear?',300)
+    goal.value=last.intent||''
+    goal.oninput=()=>{last.intent=goal.value.trim()}
     const coachButton=run('Get coaching','Reflecting…',async()=>{
       const intent=goal.value.trim()
       const started=performance.now()

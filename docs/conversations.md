@@ -8,12 +8,12 @@ Run the regular Hugo preview and open `/conversations/`. Run `node --test script
 
 - Edit the fictional situations and opening moves in `scenes.js`. The two sides of an adult scene can have distinct histories, limits and commitments.
 - Edit the later guided choices, word cues and feedback in `engine.js`. Word matching is approximate and English only. Adapt those rules along with the dialogue when translating. A player can reject a coaching interpretation.
-- The player can enter up to six turns on each path. The current conversation, alternative paths and any voice clips live in memory. Players type their spoken words for a reply. This version has no transcription or tone scoring.
+- The older guided simulator has up to six turns per path. The personal AI pilot lets you continue until you choose to stop. The current conversation, alternative paths and any voice clips live in memory. Players type their spoken words for a reply. This version has no transcription or tone scoring.
 - When the player finishes a chapter, local storage gets the next chapter number and one story event from the selected path. Optional saved cards contain the player's plan, scene title, date, path count, mode, practice goal key and tried flag. Settings and saved progress are specific to the browser. The clear command is available from Settings on the Scenes or Flight log page.
 
 ## AI rehearsal
 
-Open `/conversations/rehearse/` for a personal rehearsal or append `#lunch` for the friendship scene. Enter the private pilot code on that page. Scripted lunch remains available without the code. Each Reply sends one model request. Pause for coaching shows local word counts including the opening. Get coaching sends a separate request with the current exchange, earlier dialogue and optional intention. Only the coach receives that intention. Reopening coaching reuses its response until the conversation changes. Rewind discards the last exchange and restores your draft. End and clear resets the page session. No audio or transcript storage. An error keeps the draft for retry.
+Open `/conversations/rehearse/` for a personal rehearsal or append `#lunch` for the friendship scene. Enter the private pilot code on that page. Scripted lunch remains available without the code. Each generated Reply sends one model request. Written replies use no model calls. Pause for coaching shows local word counts including the opening. Get coaching sends a separate request with the current exchange, earlier dialogue and optional intention. Only the coach receives that intention. Reopening coaching reuses its response until the conversation changes. Rewind restores your words, keeping the previous path available. End and clear resets the page session. No audio or transcript storage. An error keeps the draft for retry.
 
 Test with a brief third-party disclosure, an invited long story and repeated explanations that ignore a question. Check that the coach protects privacy, avoids shaming vulnerability, and treats word share as context rather than a target. Check that a rewind removes the old text from both counts and the next request.
 
@@ -32,15 +32,19 @@ When a turn needs generation, the function requests one short reply with `gpt-5.
 
 Try an apology followed by a no, a wrong paraphrase corrected on replay, a child still upset after a limit, and a mentor piling on concerns. Check both roles where offered. Rewind, choose a path, finish and reload. Confirm only the chosen story event continues. On an actual phone test microphone denial, clip playback and deletion. Check narrow widths, keyboard focus, light and dark themes. Live AI requires an explicitly enabled test deployment.
 
+## Long conversations
+
+The personal rehearsal keeps the full dialogue and review in the tab. Model requests include up to fifteen previous exchanges from the active branch. On longer paths, session.js sends the first exchange, up to two older matches by word overlap and the twelve most recent pairs in chronological order. Earlier details can be missed. The model receives turn numbers to mark gaps. No summarization request is made. Word share in the interface covers the entire active path.
+
 ## Personal pilot profiles
 
 Begin with one sentence and speak first, or enter the partner’s exact opening. Optional reactions, recurring patterns and shared history go to both roles. These are possibilities, never evidence of what happened today. The coach alone receives the private reflex, trigger and intended response when requested. Test by describing a history of yelling and then having a quiet exchange. The coach should distinguish a trigger that never occurred from a missed opportunity.
 
-Profiles live in page memory and clear on reload. A manual pilot review can include shared background and feedback that reflects private goals. Read and redact before sharing.
+Profiles live in page memory and clear on reload. The editable pilot review contains the setup, role, scenario variants, private plan, per-turn intentions, flags and earlier paths. Remove sensitive answers before copying or sharing. Read and redact before sharing.
 
 ## Rehearsal patterns and corrections
 
-The pilot uses eight authored behaviors. It matches English descriptions of a typical reaction, or uses the optional choice under Our history and their perspective. These are rehearsal possibilities, without personality scores or probabilities. On the familiar path a limited set of English cues can return an authored line directly from the function. Other dialogue uses the selected stance and branch history in a model request. Coaching is separate.
+The pilot uses nine authored behaviors. It matches English descriptions of a typical reaction, or uses the optional choice under Our history and their perspective. These are rehearsal possibilities, without personality scores or probabilities. On the familiar path a limited set of English cues can return an authored line directly from the function. Other dialogue uses the selected stance and branch history in a model request. Coaching is separate.
 
 Choose That doesn’t sound like this person to try a different delivery or enter an exact reply. The original remains on the map. Tone follows the new branch. An exact reply becomes part of that branch’s dialogue, so later model requests can include it. Written and manual replies are excluded from model call counts. The options menu contains review sharing on the private preview.
 

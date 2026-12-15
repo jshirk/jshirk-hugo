@@ -1,3 +1,4 @@
+import {contextWindow,reviewContext} from '../static/conversations/rehearse/session.js'
 import { readMoments, suggestedMoment } from '../static/conversations/rehearse/moments.js'
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
@@ -359,4 +360,45 @@ test('no invented turning point from neutral dialogue, quoted words or setup',()
     {line:'Thank you.',reply:'I’m sorry I missed it, but I had work.'}
   ]
   assert.deepEqual(readMoments(trail,'You never listen.'),[null,null,null])
+})
+
+test('long rehearsals retain speaker context without sending private notes or the whole transcript',async t=>{
+  const code='fictional-pilot-code'
+  const original=process.env
+  process.env={...original,CONVERSATION_PILOT_CODE:code,CONVERSATION_OPENAI_API_KEY:'fake'}
+  t.after(()=>{process.env=original})
+  const mock=t.mock.method(globalThis,'fetch',async()=>Response.json({choices:[{message:{content:'Hmm, what happened?'}}]}))
+  const scene={you:'Me',them:'Teammate',intro:'We work together.',userFirst:true,opening:'',path:'usual',reaction:'Only share a little, surface-level stuff.'}
+  const send=extra=>handle(new Request('https://preview.example/api/conversations',{
+    method:'POST',headers:{authorization:'Bearer '+code,'content-type':'application/json'},
+    body:JSON.stringify({scene,mode:'partner',line:'Remember the exhibition?',pressure:'Medium',...extra})
+  }))
+  const turns=Array.from({length:80},(_,i)=>({line:i===5?'I missed the exhibition.':'Line '+i,reply:'Reply '+i,feedback:'personal feedback 123',intent:'unshared intent 456'}))
+  assert.equal((await send(contextWindow(turns.slice(0,6),'Next'))).status,200)
+  const selected=contextWindow(turns,'Remember the exhibition?')
+  assert.deepEqual(selected.turnNumbers,[1,6,...Array.from({length:12},(_,i)=>69+i)])
+  assert.equal((await send(selected)).status,200)
+  const messages=JSON.parse(mock.mock.calls.at(-1).arguments[1].body).messages
+  assert.match(messages[0].content,/Show reserve/)
+  assert.match(messages[0].content,/interview|silver lining|matching story/)
+  assert.doesNotMatch(JSON.stringify(messages),/personal feedback 123|unshared intent 456|Reply 45/)
+  assert.equal(messages.at(-2).content,'Reply 79')
+  assert.equal((await send({...selected,mode:'coach',reply:'Okay.'})).status,200)
+  assert.equal((await send({...selected,turnNumbers:[1,3]})).status,400)
+  assert.equal((await send({history:turns})).status,400)
+  const many=contextWindow(turns,'Line')
+  assert.equal(many.history.length,15)
+  assert.equal((await send(many)).status,200)
+})
+
+test('editable review includes setup answers, private goals, versions and coaching intentions',()=>{
+  const scene={intro:'An upcoming meeting',role:'Peer',opening:'Is this a good time?',reaction:'Stays quiet',
+    path:'hope',outcome:'They ask a question',behavior:'guarded',perspective:'I felt rushed',history:'Former colleagues',
+    pattern:'I overexplain',secret:'must be excluded'}
+  const plan={reflex:'I freeze',trigger:'When interrupted',action:'Ask for time'}
+  const archive=[{id:1,path:'fear',outcome:'They leave',intent:'Be understood'},{id:2,intent:'Show respect'}]
+  const text=reviewContext(scene,plan,archive).join('\n')
+  for(const answer of [scene.intro,scene.role,scene.opening,scene.reaction,scene.outcome,scene.perspective,scene.history,
+    scene.pattern,'Keeps it surface-level','They leave','Be understood','Show respect',...Object.values(plan)])assert.ok(text.includes(answer),answer)
+  assert.doesNotMatch(text,/must be excluded/)
 })
