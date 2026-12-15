@@ -1,5 +1,6 @@
+import { exercises, follow } from './quick.js'
 import { scenes, story, personal } from './scenes.js'
-import { goals, suggestions, identify, respond, fork, memory, review, coaching } from './engine.js'
+import { goals, suggestions, identify, respond, fork, memory, review, coaching, deeperQuestion } from './engine.js'
 
 const $ = (selector) => document.querySelector(selector)
 const main = $('#main'),
@@ -131,7 +132,17 @@ function home() {
     <div class="actions">${btn('story', n === 4 ? 'Play again' : n ? 'Continue story' : 'Start story', 'primary cream', 'play')}
     <div class="progress" aria-hidden="true">${[0, 1, 2, 3].map((i) => `<i class="${i <= n ? 'lit' : ''}"></i>`).join('')}</div></div></div>
   </section>
-  <div class="row section"><h2>Free play</h2><div class="actions">${btn('random', 'Surprise me', 'plain', 'dice')}${btn('create', 'Create a scene', 'primary', 'plus')}</div></div>
+  <section class="personal-entry panel pad">
+    <h2>Bring a conversation</h2>
+    <p>Start with a line you’re worried about or one you keep replaying.</p>
+    <div class="actions">${btn('create', 'Prepare', 'primary', 'chat')}${btn('reflect', 'Reflect', 'outline', 'rewind')}</div>
+  </section>
+  <section class="shorts">
+    <div class="row"><h2>This or That</h2><span class="minutes">${icon('clock')} 1 min</span></div>
+    <p>Pick a reply, see what happens, then try the other path.</p>
+    <div class="grid">${exercises.map((item, i) => btn('quick:' + i, esc(item.title), 'outline', 'play')).join('')}</div>
+  </section>
+  <div class="row section"><h2>Free play</h2><div class="actions">${btn('random', 'Surprise me', 'plain', 'dice')}</div></div>
   <div class="grid">${free
     .map((k) => {
       const s = scenes[k]
@@ -143,15 +154,66 @@ function home() {
   <p class="note center">Fictional practice with optional Christian coaching. ${pilot ? 'AI pilot enabled for this tab.' : 'Scripted replies by default.'}</p>`,
   )
 }
+let exerciseIndex, quickPath, previousPath
+
+function quickPractice() {
+  const exercise = exercises[exerciseIndex]
+  const { turns, choices } = follow(exercise, quickPath)
+  const bubble = (speaker, line, cls = '') =>
+    `<div class="bubble ${cls}"><small>${esc(speaker)}</small>${esc(line)}</div>`
+  const exchange = (turn) => bubble('You', turn.say, 'mine') + bubble(exercise.who, turn.reply)
+  const options = choices.map((choice, index) =>
+    btn('pick:' + index, esc(choice.say), 'choice')).join('')
+  const compare = previousPath && previousPath.join() !== quickPath.join()
+    ? `<details><summary>Compare with your previous attempt</summary>
+      ${follow(exercise, previousPath).turns.map(exchange).join('')}</details>` : ''
+  page('quick', `<section class="narrow">
+    <p class="eyebrow">This or That · ${exerciseIndex + 1} of ${exercises.length}</p>
+    <h1>${esc(exercise.title)}</h1>
+    <p>${esc(exercise.context)}</p>
+    ${bubble(exercise.who, exercise.opening)}
+    ${turns.map(exchange).join('')}
+    <div id="decision">
+    ${choices.length ? `<h2>What would you say?</h2>${options}` : `
+      ${data.feedback === 'No feedback' ? '' : `<details><summary>Coach’s question</summary>
+        <p>${esc(turns.at(-1).note)}</p></details>`}
+      ${compare}
+      ${btn('transfer', 'Try it in your own words', 'primary wide')}`}
+    <div class="actions">
+      ${turns.length ? btn('undoPick', 'Rewind one turn', 'outline') : ''}
+      ${turns.length === 2 ? btn('retryQuick', 'Try another opening', 'plain') : ''}
+    </div>
+    ${btn('home', 'Back to scenes')}
+    </div></section>`, turns.length ? '#decision' : '')
+}
+
+function transfer() {
+  page('transfer', `<section class="narrow">
+    <p class="eyebrow">This or That · A different situation</p>
+    <h1>What would you say now?</h1>
+    <div class="panel pad">${esc(exercises[exerciseIndex].transfer)}</div>
+    <p>Try answering out loud before you read on. Your microphone is off.</p>
+    ${data.feedback === 'No feedback' ? '' : `<details><summary>Reflect on your reply</summary>
+    <p>What did you hear them asking for? Which part would you need to check with them?</p></details>`}
+    ${btn('quick:' + ((exerciseIndex + 1) % exercises.length), 'Next scene · ' + esc(exercises[(exerciseIndex + 1) % exercises.length].title), 'primary wide')}
+    <div class="actions">${btn('returnQuick', 'Review my choices', 'outline')}${btn('home', 'Back to scenes')}</div>
+  </section>`)
+}
+
 function preferences() {
   return (
-    group('pressure', 'Conversation pressure', ['Low', 'Medium', 'High'], data.pressure) +
-    group('feedback', 'After the conversation', ['No feedback', 'One tip', 'Skill grades'], data.feedback) +
-    group('tone', 'Christian coach', ['Gentle', 'Direct', 'Candid'], data.tone)
+    group('pressure', 'Conversation pressure', ['Low', 'Medium', 'High', 'Crucible'], data.pressure) +
+    '<small>Crucible brings intense pushback. Use Pause to ease up at any time.</small>' +
+    group('feedback', 'After the conversation', scene?.custom ? ['No feedback', 'One tip'] : ['No feedback', 'One tip', 'Skill grades'],
+      scene?.custom && data.feedback === 'Skill grades' ? 'One tip' : data.feedback) +
+    group('tone', 'Coaching style', ['Gentle', 'Direct', 'Candid'], data.tone)
   )
 }
 function readPrefs() {
-  for (const name of ['pressure', 'feedback', 'tone']) data[name] = selected(name)
+  data.pressure = selected('pressure')
+  data.tone = selected('tone')
+  if (!(scene?.custom && data.feedback === 'Skill grades' && selected('feedback') === 'One tip'))
+    data.feedback = selected('feedback')
   save()
 }
 function settings() {
@@ -168,17 +230,48 @@ function settings() {
     ${['log', 'home'].includes(view) ? btn('clear', 'Clear saved progress', 'plain danger') : ''}`,
   )
 }
-function create() {
+const prompts = {
+  prepare: [
+    'What might be hardest to hear?',
+    'What would be ideal?',
+    'What outcome could you accept?',
+    'What might they want you to understand?',
+    'Who do you want to be in this conversation?',
+  ],
+  reflect: [
+    'What did you say next?',
+    'What did you assume they meant?',
+    'What else might explain it?',
+    'What do you wish you had asked?',
+  ],
+}
+
+function create(intent = 'prepare') {
+  const past = intent === 'reflect'
   popup(
-    'Create a scene',
-    `<p>Fictionalize the details. Skip names and anything that could identify someone.</p>
-    <form id="custom">${select('role', 'Who are you speaking with?', { Friend: 'Friend', Colleague: 'Colleague', Relative: 'Relative', Leader: 'Leader' })}
+    past ? 'Replay a moment' : 'Prepare for a conversation',
+    `<p>Use fictional details. Start with one line.</p>
+    <form id="custom" data-intent="${intent}">
+    <label for="opening">${past ? 'What did they say when things changed?' : 'What are you worried they’ll say?'}</label>
+    <textarea id="opening" required maxlength="350" placeholder="I thought I could count on you."></textarea>
+    ${select('role', 'Who are you speaking with?', { Friend: 'Friend', Colleague: 'Colleague', Relative: 'Relative', Leader: 'Leader' })}
     ${select('style', 'Under pressure, they might…', { 'push back': 'Push back', 'go quiet': 'Go quiet', 'change the subject': 'Change the subject', 'surprise me': 'I’m not sure' })}
-    <label for="opening">What do you wish you could respond to?</label><textarea id="opening" required maxlength="350" placeholder="I thought I could count on you."></textarea>
-    <p class="note">${pilot ? 'AI pilot is on.' : 'Scripted practice uses your opening line and a few possible reactions.'} Only you can describe your side of the relationship.</p>
+    <details><summary>${past ? 'Separate facts from guesses' : 'Think it through'} · optional</summary>
+      <p class="note">These notes stay in this tab during practice. They’re excluded from AI requests and saved cards.</p>
+      ${prompts[intent].map((label, i) => `<label for="prep-${i}">${label}</label><textarea id="prep-${i}" maxlength="300"></textarea>`).join('')}
+    </details>
+    <p class="note">${pilot ? 'AI pilot is on. The opening and conversation will be shared for replies.' : 'Scripted replies stay on this device.'} Replies are imagined possibilities.</p>
     <button class="primary wide">Set up practice</button></form>`,
   )
 }
+
+function privateNotes() {
+  if (!scene.notes?.length) return ''
+  return `<details><summary>My private notes</summary>${scene.notes.map(({ label, value }) =>
+    `<p><strong>${label}</strong><br>${esc(value)}</p>`).join('')}
+    <small>Only for this practice. These notes disappear when you leave.</small></details>`
+}
+
 const engineLabel = () =>
   pilot ? 'AI pilot · Dialogue leaves this device' : 'Scripted replies · Your dialogue stays on this device'
 function setup(s) {
@@ -189,13 +282,15 @@ function setup(s) {
     <section class="panel setup"><img class="banner" src="${s.art}.webp" alt="">
     <div class="pad"><p class="eyebrow">${s.category} &nbsp;·&nbsp; Play as ${esc(s.you)}</p>
     <h1>${s.title}</h1><p>${s.intro}</p>
+    ${privateNotes()}
+    ${s.custom ? '<p class="note">Personal practice is always ungraded.</p>' : ''}
     ${s.reverse ? btn('scene:' + s.reverse, 'Play as ' + scenes[s.reverse].you, 'outline', 'people') : ''}
     <form id="ready">${group('mode', 'Practice mode', ['Guided', 'Expert'], data.mode)}
     <small>Guided offers possible replies. Expert leaves every word to you.</small>
     ${select('goal', 'What will you practice?', goalNames, s.goal)}
     <small id="goal-note">${goals[s.goal]}</small>
     <div id="own" hidden><label for="custom-goal">Your commitment</label><input id="custom-goal" maxlength="160" placeholder="I’ll pause if I start repeating myself."></div>
-    <details><summary>Pressure &amp; coaching</summary>${preferences()}</details>
+    <details><summary>Pressure &amp; coaching${data.pressure === 'Crucible' ? ' · Crucible' : ''}</summary>${preferences()}</details>
     <button class="primary wide">${icon('play')}Begin conversation</button>
     <p class="note center" id="engine">${engineLabel()}</p>
     </form></div></section></div>`,
@@ -242,6 +337,7 @@ function play() {
     ${heading()}<div class="toolbar row"><div class="actions">${btn('pause', 'Pause', 'plain', 'pause')}
     ${list.length ? btn('rewind:' + (list.length - 1), 'Rewind', 'plain', 'rewind') : ''}
     ${paths.length > 1 ? btn('compare', 'Paths (' + paths.length + ')') : ''}</div>${btn('end', 'End', 'outline')}</div>
+    ${data.pressure === 'Crucible' ? '<p class="note">Crucible · Use Pause to ease up.</p>' : ''}
     <div class="transcript">${transcript(list)}</div>
     ${limit ? '<p class="center">You’ve reached the end of this short rehearsal.</p>' : ''}
     ${list.length >= 3 ? btn('end', 'Review this path', 'primary wide', 'log') : ''}
@@ -274,8 +370,9 @@ function pause() {
   popup(
     'Take a breath',
     `<p>What are you noticing in yourself? You can leave this conversation here.</p>
-    <details><summary>Ask the coach</summary><p>${scene.tip}</p><p class="note">${esc(commitment)}</p></details>
-    ${group('adjust', 'Pressure for the next turn', ['Low', 'Medium', 'High'], data.pressure)}
+    ${privateNotes()}
+    ${data.feedback === 'No feedback' ? '' : `<details><summary>Ask the coach</summary><p>${scene.tip}</p><p class="note">${esc(commitment)}</p></details>`}
+    ${group('adjust', 'Pressure for the next turn', ['Low', 'Medium', 'High', 'Crucible'], data.pressure)}
     ${btn('resume', 'Resume conversation', 'primary wide') + btn('end', 'End here', 'outline wide')}`,
   )
 }
@@ -320,9 +417,9 @@ function redrawDebrief() {
 }
 function debrief() {
   const list = turns(),
-    grades = data.feedback === 'Skill grades'
+    grades = !scene.custom && data.feedback === 'Skill grades'
   const result = review(list, goal)
-  const moments = coaching(list, data.tone !== 'Gentle')
+  const moments = coaching(list, data.tone)
   const indexes = grades ? moments.sort((a, b) => a.i - b.i) : moments.slice(0, 1)
   const direct = data.tone === 'Candid'
   const last = list.at(-1)
@@ -333,6 +430,7 @@ function debrief() {
     `<div class="narrow">${heading()}
     <div class="row"><h2>Flight debrief</h2>${paths.length > 1 ? btn('compare', 'Compare paths', 'outline', 'rewind') : ''}</div>
     <p class="note">Path ${active + 1} · ${list.length} turns · One possible exchange. A real person may respond differently.</p>
+    ${privateNotes()}
     <details><summary>Review &amp; rewind</summary>${transcript(list)}</details>
     ${clips.size ? btn('deleteaudio', 'Delete all audio', 'plain danger') : ''}
     ${
@@ -357,13 +455,15 @@ function debrief() {
         ${
           declined.has(list[i])
             ? '<p>Reading set aside. How would you describe this moment?</p>'
-            : `<p>${direct && list[i].kind === 'push' ? 'You put pressure on them. Was that fair? ' : direct ? 'Be honest with yourself. ' : ''}${text}</p>
+            : `<p>${text}</p>
+          <details><summary>Explore this moment</summary><p>${deeperQuestion(list[i].kind)}</p></details>
           ${btn('reject:' + i, 'That doesn’t fit', 'plain mini')}`
         }
         ${btn('rewind:' + i, 'Try this turn again', 'plain mini', 'rewind')}</article>`,
         )
         .join('')}
-      <div class="actions">${data.tone !== 'Gentle' ? btn('softer', 'Too direct', 'outline') : ''}${!direct ? btn('firmer', 'Give it to me straighter', 'outline') : ''}</div>
+      <div class="actions">${data.tone !== 'Gentle' ? btn('softer', 'Too direct', 'outline') : ''}${!direct ? btn('firmer', 'More direct', 'outline') : ''}
+      ${btn('silence', 'Stop feedback', 'plain')}</div>
       <details><summary>A moment with Scripture</summary><p>${list.some((t) => t.kind === 'push') ? 'Matthew 7:3–5 invites us to look at our own faults first. What could you name and make right without asking them to change?' : 'James 1:19 invites us to be quick to listen and slow to speak. Where was it hard to give the other person room?'}</p></details>
     </section>`
     }
@@ -433,6 +533,7 @@ function discardClip() {
   pendingClip = ''
 }
 function dispose() {
+  if (!modal.open) modal.replaceChildren()
   for (const url of clips) URL.revokeObjectURL(url)
   clips.clear()
   draft = ''
@@ -578,7 +679,13 @@ document.addEventListener('submit', async (e) => {
       readPrefs()
       modal.close()
       if (settingsReturn === 'home') home()
-      if (settingsReturn === 'setup') $('main details').innerHTML = preferences()
+      if (settingsReturn === 'play') {
+        rememberText()
+        play()
+      }
+      if (settingsReturn === 'quick') quickPractice()
+      if (settingsReturn === 'transfer') transfer()
+      if (settingsReturn === 'setup') $('#ready details').innerHTML = `<summary>Pressure &amp; coaching${data.pressure === 'Crucible' ? ' · Crucible' : ''}</summary>` + preferences()
       if ($('#engine')) $('#engine').textContent = engineLabel()
       if (settingsReturn === 'debrief') redrawDebrief()
       notify(pilot ? 'Settings saved. AI pilot on.' : 'Settings saved. Scripted replies on.')
@@ -586,6 +693,11 @@ document.addEventListener('submit', async (e) => {
     }
     case 'custom': {
       const s = personal($('#opening').value.trim(), $('#role').value, $('#style').value)
+      const intent = e.target.dataset.intent
+      s.title = intent === 'reflect' ? 'Try that moment again' : 'My rehearsal'
+      s.notes = prompts[intent].map((label, i) => ({ label, value: $('#prep-' + i).value.trim() }))
+        .filter(note => note.value)
+      e.target.reset()
       modal.close()
       setup(s)
       break
@@ -623,6 +735,28 @@ document.addEventListener('click', (e) => {
     return
   }
   switch (action) {
+    case 'quick':
+      exerciseIndex = i
+      previousPath = null
+      quickPath = []
+      quickPractice()
+      break
+    case 'pick':
+      quickPath.push(i)
+      quickPractice()
+      break
+    case 'undoPick':
+    case 'retryQuick':
+      if (quickPath.length === 2) previousPath = [...quickPath]
+      quickPath.length = action === 'retryQuick' ? 0 : quickPath.length - 1
+      quickPractice()
+      break
+    case 'returnQuick':
+      quickPractice()
+      break
+    case 'transfer':
+      transfer()
+      break
     case 'home':
       home()
       break
@@ -641,6 +775,9 @@ document.addEventListener('click', (e) => {
       break
     case 'story':
       setup(story(data.chapter % 4, data.previous))
+      break
+    case 'reflect':
+      create('reflect')
       break
     case 'create':
       create()
@@ -672,6 +809,7 @@ document.addEventListener('click', (e) => {
       data.pressure = selected('adjust')
       save()
       modal.close()
+      play()
       break
     case 'end':
       modal.close()
@@ -702,6 +840,12 @@ document.addEventListener('click', (e) => {
     case 'reject':
       declined.add(turns()[i])
       redrawDebrief()
+      break
+    case 'silence':
+      data.feedback = 'No feedback'
+      save()
+      redrawDebrief()
+      notify('Feedback off. Change it in Settings whenever you like.')
       break
     case 'softer':
       data.tone = data.tone === 'Candid' ? 'Direct' : 'Gentle'
