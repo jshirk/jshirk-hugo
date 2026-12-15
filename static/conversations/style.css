@@ -7,6 +7,7 @@
 }
 :root {
   --paper: #f8f6ef;
+  --danger: #882e20;
   --surface: #fffdf8;
   --ink: #212f28;
   --green: #204d3c;
@@ -791,9 +792,6 @@ h3 {
     gap: 5px;
     white-space: nowrap;
   }
-  .tab:first-child {
-    display: none;
-  }
   .tab .i {
     width: 16px;
   }
@@ -1008,6 +1006,7 @@ h3 {
 @media (prefers-color-scheme: dark) {
   :root {
     --ink: #f6f2e7;
+    --danger: #ffb1a2;
     --surface: #242d28;
     --paper: #19201b;
     --green: #b7d9bb;
@@ -1058,21 +1057,127 @@ h3 {
   gap: 4px 10px;
 }
 
-.personal-entry {
-  margin-top: 24px;
-}
-.personal-entry p {
-  margin: 8px 0 16px;
-}
-.personal-entry .actions {
-  gap: 12px;
-}
 @media (max-width: 470px) {
   .group:has(label:nth-child(4)) {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
   }
-  .personal-entry .actions {
-    flex-wrap: wrap;
-  }
+}
+
+/* Shared identity, home and personal practice */
+.brand {
+  font: bold clamp(1.3rem, 2.45vw, 1.8rem)/1 Georgia, serif;
+  letter-spacing: -.045em;
+  color: var(--ink);
+  gap: 12px;
+}
+.brand em { color: var(--green) }
+.welcome {
+  isolation: isolate;
+  position: relative;
+  overflow: hidden;
+  border-radius: 26px;
+  background: #12392e;
+  color: #fff8eb;
+}
+.welcome img, .welcome::after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+.welcome img { object-fit: cover; object-position: 65% 53% }
+.welcome::after {
+  content: '';
+  background: linear-gradient(90deg, #0c3028fa 0%, #0c3028ec 29%, #0c302893 53%, transparent 82%);
+}
+.welcome > div { padding: clamp(42px, 5vw, 64px) 5.5% }
+.welcome h1 {
+  font: 500 clamp(2.4rem, 5.3vw, 4.3rem)/1.02 Georgia, serif;
+  letter-spacing: -.048em;
+  color: inherit;
+  margin: 0;
+}
+.welcome em { color: #ffd08b }
+.welcome p {
+  margin: 22px 0 28px;
+  max-width: min(45%, 25rem);
+  font-size: clamp(1rem, 1.6vw, 1.13rem);
+  line-height: 1.52;
+  text-wrap: pretty;
+}
+.welcome .primary {
+  background: #fff5df;
+  color: #153d31;
+  min-height: 54px;
+  padding-inline: 25px;
+  font-size: 1rem;
+}
+.welcome .primary:hover { background: #ffdc9e }
+.next { display: grid; grid-template-columns: 1fr 1fr; margin-top: 24px }
+.route {
+  display: flex;
+  padding: 18px 6%;
+  justify-content: start;
+  gap: clamp(12px, 1.7vw, 24px);
+  text-align: left;
+  border-radius: 18px;
+}
+.route .i {
+  width: 46px;
+  height: 46px;
+  padding: 12px;
+  border-radius: 50%;
+  color: var(--green);
+  background: var(--tint);
+}
+.route strong { font: bold clamp(1.12rem, 2vw, 1.4rem)/1.2 Georgia, serif; letter-spacing: -.03em }
+.route small { display: block; margin-top: 5px; font-size: .925rem }
+.route:after {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border: solid var(--green);
+  border-width: 1.5px 1.5px 0 0;
+  transform: rotate(45deg);
+  flex: none;
+  margin-left: auto;
+}
+@media (hover:hover) {
+  .route:hover { background: var(--surface); box-shadow: var(--shadow) }
+}
+.personal main { padding: 0; width: min(91%, 680px) }
+.personal footer, .chatting header, .chatting .skip { display: none }
+.chatting { overflow: hidden }
+#pilot-status { color: var(--danger); font-size: .93rem }
+.consent { padding: 12px 15px; border-radius: 14px; background: var(--tint); font-size: .93rem }
+@media (max-width: 760px) {
+  .brand { gap: 8px; font-size: clamp(1rem, 5.15vw, 1.38rem) }
+  nav { gap: 6px }
+  .cards span { display: none }
+  nav .cards { width: 36px; padding: 0 }
+  nav .cards .i { display: block; width: 19px }
+  .next { grid-template-columns: auto; margin: 12px 0 0 }
+  .route { padding: 16px 3%; gap: 13px }
+  .route + .route { border-top: 1px solid var(--line); border-radius: 0 }
+  .route small { font-size: .84rem; margin-top: 3px }
+  .route .i { width: 38px; height: 38px; padding: 9px }
+  .welcome { border-radius: 21px }
+  .welcome > div { padding: 36px 6% }
+  .welcome h1 { font-size: clamp(2rem, 9.5vw, 3rem) }
+  .welcome p { max-width: 21rem; font-size: .98rem; margin: 16px 0 23px }
+  .welcome img { object-position: 70% center }
+  .welcome::after { background: linear-gradient(90deg, #0b2b24e8, #0b2b2496 55%, #0b2b2438), linear-gradient(0deg,#0b2b24bf, transparent 80%) }
+  .welcome .primary { min-height: 50px; padding: 0 16px; font-size: .95rem }
+  footer.wrap { margin-top: 18px !important }
+}
+@media (max-width: 440px) {
+  .welcome > div { padding: 31px 6% 25px }
+  .welcome .primary { width: 100% }
+  .route { padding-inline: 1.5% 3% }
+  .brand img { width: 32px; height: 32px }
+}
+@media (max-width: 355px) {
+  .brand span { white-space: normal; max-width: 7em }
 }

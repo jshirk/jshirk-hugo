@@ -1,3 +1,4 @@
+import { mountPractice, requestAI } from './rehearse/practice.js'
 import { exercises, follow } from './quick.js'
 import { scenes, story, personal } from './scenes.js'
 import { goals, suggestions, identify, respond, fork, memory, review, coaching, deeperQuestion } from './engine.js'
@@ -100,12 +101,17 @@ let clips = new Set(),
   recordingTimer
 const turns = () => paths[active]
 const free = ['friends', 'tablet', 'mentor']
+const reviewing = location.hostname === 'deploy-preview-27--jshirk.netlify.app' &&
+  new URLSearchParams(location.search).get('review') === '1'
+let leavePractice
 function nav() {
+  const personal = view === 'practice'
+  document.body.classList.toggle('personal', personal)
   $('#nav').innerHTML =
-    `<button class="brand" data-do="home" aria-label="Tough Conversation Flight Simulator home"><img src="plane.svg" width="46" height="46" alt=""><span>Tough Conversation<small>Flight Simulator</small></span></button>
-    <nav aria-label="Practice">${btn('home', 'Scenes', 'tab ' + (view === 'log' ? '' : 'current'), 'grid')}
-    ${btn('log', 'Flight log', 'tab ' + (view === 'log' ? 'current' : ''), 'log')}
-    <button class="round" data-do="settings" aria-label="Settings">${icon('gear')}</button></nav>`
+    `<button class="brand" data-do="home" aria-label="Conversation Crucible home"><img src="crucible.svg" width="46" height="46" alt=""><span>Conversation <em>Crucible</em></span></button>
+    <nav aria-label="Practice">${personal ? btn('home', 'Home', 'plain') :
+      `<button class="tab cards ${view === 'log' ? 'current' : ''}" data-do="log" aria-label="Practice log">${icon('log')}<span>Practice log</span></button>
+      <button class="round" data-do="settings" aria-label="Settings">${icon('gear')}</button>`}</nav>`
 }
 function page(name, html, anchor = '') {
   view = name
@@ -121,9 +127,24 @@ function popup(title, html) {
 }
 function home() {
   dispose()
+  page('home', `<section class="welcome">
+    <img src="story.webp" alt="" fetchpriority="high">
+    <div>
+      <h1>Practice becoming<br> the person you<br> <em>want to be.</em></h1>
+      <p>Try saying the hard part out loud. Rewind a moment and see where different words might lead.</p>
+      ${btn('practice', 'Practice a conversation', 'primary', 'chat')}
+    </div>
+  </section>
+  <div class="next">
+    ${btn('reflect', '<span><strong>Reflect on a conversation</strong><small>Revisit a moment you keep replaying.</small></span>', 'route', 'rewind')}
+    ${btn('library', '<span><strong>Explore practice scenes</strong><small>Start with a story or a one-minute exercise.</small></span>', 'route', 'book')}
+  </div>`)
+}
+function library() {
+  dispose()
   const n = data.chapter
   page(
-    'home',
+    'library',
     `<section class="hero">
     <img src="story.webp" alt="Two friends walking beside the Ljubljanica at sunset." fetchpriority="high">
     <div><p class="eyebrow">${icon('book')} Story campaign <b>·</b> ${n === 4 ? 'Completed' : 'Chapter ' + (n + 1) + ' of 4'}</p>
@@ -132,10 +153,10 @@ function home() {
     <div class="actions">${btn('story', n === 4 ? 'Play again' : n ? 'Continue story' : 'Start story', 'primary cream', 'play')}
     <div class="progress" aria-hidden="true">${[0, 1, 2, 3].map((i) => `<i class="${i <= n ? 'lit' : ''}"></i>`).join('')}</div></div></div>
   </section>
-  <section class="personal-entry panel pad">
-    <h2>Bring a conversation</h2>
-    <p>Start with a line you’re worried about or one you keep replaying.</p>
-    <div class="actions">${btn('create', 'Prepare', 'primary', 'chat')}${btn('reflect', 'Reflect', 'outline', 'rewind')}</div>
+  <section class="shorts">
+    <div class="row"><h2>Guided practice</h2></div>
+    <p>Try your own opening or meet a friend for lunch.</p>
+    <div class="actions">${btn('create', 'Use my own line', 'outline', 'chat')}${btn('sample', 'Lunch with a friend', 'outline', 'people')}</div>
   </section>
   <section class="shorts">
     <div class="row"><h2>This or That</h2><span class="minutes">${icon('clock')} 1 min</span></div>
@@ -151,7 +172,7 @@ function home() {
       <strong>${s.title}</strong><span class="row"><span class="minutes">${icon('clock')} ${s.minutes} min</span><span class="round">${icon('play')}</span></span></span></button>`
     })
     .join('')}</div>
-  <p class="note center">Fictional practice with optional Christian coaching. ${pilot ? 'AI pilot enabled for this tab.' : 'Scripted replies by default.'}</p>`,
+  <p class="note center">Fictional practice with optional Christian coaching. ${pilot ? 'AI replies are on for guided practice.' : 'Scripted replies by default.'}</p>`,
   )
 }
 let exerciseIndex, quickPath, previousPath
@@ -183,7 +204,7 @@ function quickPractice() {
       ${turns.length ? btn('undoPick', 'Rewind one turn', 'outline') : ''}
       ${turns.length === 2 ? btn('retryQuick', 'Try another opening', 'plain') : ''}
     </div>
-    ${btn('home', 'Back to scenes')}
+    ${btn('library', 'Back to scenes')}
     </div></section>`, turns.length ? '#decision' : '')
 }
 
@@ -196,7 +217,7 @@ function transfer() {
     ${data.feedback === 'No feedback' ? '' : `<details><summary>Reflect on your reply</summary>
     <p>What did you hear them asking for? Which part would you need to check with them?</p></details>`}
     ${btn('quick:' + ((exerciseIndex + 1) % exercises.length), 'Next scene · ' + esc(exercises[(exerciseIndex + 1) % exercises.length].title), 'primary wide')}
-    <div class="actions">${btn('returnQuick', 'Review my choices', 'outline')}${btn('home', 'Back to scenes')}</div>
+    <div class="actions">${btn('returnQuick', 'Review my choices', 'outline')}${btn('library', 'Back to scenes')}</div>
   </section>`)
 }
 
@@ -216,18 +237,78 @@ function readPrefs() {
     data.feedback = selected('feedback')
   save()
 }
+// The access code lives in memory. Personal practice never enables AI for other scenes.
+function accessField() {
+  return `<label for="code">Private pilot code</label>
+    <input id="code" type="password" maxlength="160" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="pilot-status">
+    <p id="pilot-status" role="alert"></p>`
+}
+async function checkAccess(form) {
+  const field = form.querySelector('#code')
+  const value = field?.value.trim() || pilot
+  const status = form.querySelector('#pilot-status')
+  if (!value) {
+    status.textContent = 'Enter your pilot code first.'
+    field?.focus()
+    return
+  }
+  if (/^sk-/i.test(value)) {
+    field.value = ''
+    status.textContent = 'Use your pilot code here. Keep API keys in Netlify.'
+    return
+  }
+  if (value === pilot) return pilot
+  busy = true
+  status.textContent = 'Checking code…'
+  try {
+    if (!(await requestAI(value, { check: true })).enabled) throw Error('Practice unavailable.')
+    if (form.isConnected && modal.open) return value
+  } catch (error) {
+    status.textContent = error.message || 'Check your connection and try again.'
+  } finally {
+    busy = false
+  }
+}
+function access(mode) {
+  popup(mode === 'lunch' ? 'Lunch with a friend' : 'Practice a conversation',
+    `<form id="access" data-mode="${mode}">
+      ${pilot ? '<p>AI replies are on for this tab.</p>' : accessField()}
+      <p class="note">Netlify and OpenAI process your scene and dialogue. Only the coach receives your private notes. Leave out identifying details. This app doesn’t save a transcript.</p>
+      ${reviewing ? '<p class="consent">Private review includes all your answers and alternate paths. You can edit it before sharing. Nothing is shared automatically.</p>' : ''}
+      <button class="primary wide">${reviewing ? 'Start review session' : 'Start practice'}</button>
+    </form>
+    ${btn('sample', 'Try lunch without AI', 'plain wide')}`)
+}
+function practice(mode, code = '') {
+  modal.close()
+  dispose()
+  page('practice', '<div id="practice"></div>')
+  const root = $('#practice').attachShadow({ mode: 'open' })
+  // Keep the transcript and map styles local to this view.
+  root.innerHTML = '<link rel="stylesheet" href="rehearse/practice.css"><div tabindex="-1"></div>'
+  leavePractice = mountPractice(root.querySelector('div'), {
+    mode, code, reviewing: reviewing && !!code,
+    onRoom: active => document.body.classList.toggle('chatting', active),
+    onExit() {
+      if (mode !== 'sample') pilot = ''
+      leavePractice = null
+      document.body.classList.remove('chatting')
+      home()
+    },
+  })
+}
 function settings() {
   settingsReturn = view
   if (view === 'setup' && !modal.open) readPrefs()
   popup(
-    'Settings',
+    'Guided practice settings',
     `<form id="prefs">${preferences()}
-  <details ${pilot ? 'open' : ''}><summary>Private AI pilot ${pilot ? '· On' : '· Off'}</summary>
-    <p class="note">Optional live character replies send your scene and dialogue, including prior turns on the current path, to Netlify and OpenAI. Leave out identifying details. Clips, coaching and your flight log stay here. The code only lasts in this tab.</p>
-    ${pilot ? btn('disable', 'Turn off AI', 'outline') : '<label for="code">Private pilot code</label><input id="code" type="password" maxlength="160" autocomplete="off"><p class="note">Leave blank for scripted replies. Entering a valid code and saving enables the pilot.</p>'}
-    <p id="pilot-status" role="status"></p></details>
+  <details ${pilot ? 'open' : ''}><summary>AI replies for guided scenes ${pilot ? '· On' : '· Off'}</summary>
+    <p class="note">Optional live character replies send your scene and dialogue, including prior turns on the current path, to Netlify and OpenAI. Leave out identifying details. Clips, coaching and your practice log stay here. The code only lasts in this tab.</p>
+    ${pilot ? btn('disable', 'Turn off AI', 'outline') : accessField() + '<p class="note">Leave blank for scripted replies. Enter a code and save to enable AI for guided scenes.</p>'}
+    </details>
     <button class="primary wide">Save settings</button></form>
-    ${['log', 'home'].includes(view) ? btn('clear', 'Clear saved progress', 'plain danger') : ''}`,
+    ${['log', 'home', 'library'].includes(view) ? btn('clear', 'Clear saved progress', 'plain danger') : ''}`,
   )
 }
 const prompts = {
@@ -260,7 +341,7 @@ function create(intent = 'prepare') {
       <p class="note">These notes stay in this tab during practice. They’re excluded from AI requests and saved cards.</p>
       ${prompts[intent].map((label, i) => `<label for="prep-${i}">${label}</label><textarea id="prep-${i}" maxlength="300"></textarea>`).join('')}
     </details>
-    <p class="note">${pilot ? 'AI pilot is on. The opening and conversation will be shared for replies.' : 'Scripted replies stay on this device.'} Replies are imagined possibilities.</p>
+    <p class="note">${pilot ? 'AI replies are on. The opening and conversation will be shared for replies.' : 'Scripted replies stay on this device.'} Replies are imagined possibilities.</p>
     <button class="primary wide">Set up practice</button></form>`,
   )
 }
@@ -273,12 +354,12 @@ function privateNotes() {
 }
 
 const engineLabel = () =>
-  pilot ? 'AI pilot · Dialogue leaves this device' : 'Scripted replies · Your dialogue stays on this device'
+  pilot ? 'AI replies · Dialogue leaves this device' : 'Scripted replies · Your dialogue stays on this device'
 function setup(s) {
   scene = s
   page(
     'setup',
-    `<div class="narrow">${btn('home', 'All scenes', 'plain', 'grid')}
+    `<div class="narrow">${btn('library', 'All scenes', 'plain', 'grid')}
     <section class="panel setup"><img class="banner" src="${s.art}.webp" alt="">
     <div class="pad"><p class="eyebrow">${s.category} &nbsp;·&nbsp; Play as ${esc(s.you)}</p>
     <h1>${s.title}</h1><p>${s.intro}</p>
@@ -428,7 +509,7 @@ function debrief() {
   page(
     'debrief',
     `<div class="narrow">${heading()}
-    <div class="row"><h2>Flight debrief</h2>${paths.length > 1 ? btn('compare', 'Compare paths', 'outline', 'rewind') : ''}</div>
+    <div class="row"><h2>Practice debrief</h2>${paths.length > 1 ? btn('compare', 'Compare paths', 'outline', 'rewind') : ''}</div>
     <p class="note">Path ${active + 1} · ${list.length} turns · One possible exchange. A real person may respond differently.</p>
     ${privateNotes()}
     <details><summary>Review &amp; rewind</summary>${transcript(list)}</details>
@@ -473,7 +554,7 @@ function debrief() {
       ${input('when', 'Next time, when…', scene.art === 'tablet' ? 'there’s pushback at bedtime' : scene.art === 'mentor' ? 'another issue comes up' : 'the conversation gets difficult')}
       ${input('will', 'I’ll…', reminder.replace(/\.$/, ''), 180)}
       ${btn('rehearse', 'Rehearse once more', 'outline wide', 'chat')}
-      <p class="note">Saving keeps this card, the scene title and practice summary in this browser. You can delete them in your flight log.</p>
+      <p class="note">Saving keeps this card, the scene title and practice summary in this browser. You can delete them in your practice log.</p>
       <button class="primary wide">${icon('check')}Save card &amp; finish</button>
       ${btn('finish', scene.chapter !== undefined ? 'Finish chapter without a card' : 'Finish without saving', 'plain wide')}
       ${scene.chapter !== undefined ? `<p class="note">Path ${active + 1} will continue in the story. Other paths disappear when you finish.</p>` : ''}</form></div>`,
@@ -504,7 +585,7 @@ function log() {
   const tried = data.log.filter((c) => c.tried).length
   page(
     'log',
-    `<div class="narrow"><h1>Flight log</h1>
+    `<div class="narrow"><h1>Practice log</h1>
     <p>${data.log.length ? data.log.length + ' saved · ' + tried + ' tried in real life' : 'Your practice cards will show up here. Try a conversation and choose one move to take with you.'}</p>
     ${data.log
       .map(
@@ -515,7 +596,7 @@ function log() {
       ${btn('remove:' + i, 'Delete', 'plain danger')}</div></article>`,
       )
       .join('')}
-    ${btn('home', 'Choose a scene', 'primary', 'grid')}
+    ${btn('library', 'Choose a scene', 'primary', 'grid')}
     <p class="note">Saved on this browser only. Clearing site data removes these cards and story progress.</p></div>`,
   )
 }
@@ -595,18 +676,6 @@ modal.addEventListener('close', () => {
 })
 window.addEventListener('pagehide', stop)
 
-async function api(code, payload) {
-  const res = await fetch('/api/conversations', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + code },
-    body: JSON.stringify(payload),
-    signal: AbortSignal.timeout(14000),
-    cache: 'no-store',
-    redirect: 'error',
-  })
-  if (!res.ok) throw new Error('Pilot unavailable')
-  return res.json()
-}
 async function send(line, kind, own) {
   if (!line.trim() || busy) return
   const list = turns()
@@ -616,7 +685,7 @@ async function send(line, kind, own) {
     busy = true
     notify('Waiting for a reply…')
     try {
-      const result = await api(pilot, {
+      const result = await requestAI(pilot, {
         scene: { you: scene.you, them: scene.them, intro: scene.intro, opening: scene.opening },
         pressure: data.pressure,
         history: list.map(({ line, reply }) => ({ line, reply })),
@@ -658,27 +727,22 @@ document.addEventListener('submit', async (e) => {
     return
   }
   switch (e.target.id) {
+    case 'access': {
+      const form = e.target
+      const code = await checkAccess(form)
+      if (code && form.isConnected && modal.open) practice(form.dataset.mode, code)
+      break
+    }
     case 'prefs': {
-      const code = $('#code')?.value.trim()
-      if (code) {
-        busy = true
-        $('#pilot-status').textContent = 'Checking code…'
-        try {
-          const result = await api(code, { check: true })
-          if (!result.enabled) throw new Error()
-          if (!modal.open) return
-          pilot = code
-        } catch {
-          $('#pilot-status').textContent =
-            'Code not accepted or pilot unavailable. Clear the code to use scripted replies.'
-          return
-        } finally {
-          busy = false
-        }
+      if ($('#code')?.value.trim()) {
+        const code = await checkAccess(e.target)
+        if (!code) return
+        pilot = code
       }
       readPrefs()
       modal.close()
       if (settingsReturn === 'home') home()
+      if (settingsReturn === 'library') library()
       if (settingsReturn === 'play') {
         rememberText()
         play()
@@ -688,7 +752,7 @@ document.addEventListener('submit', async (e) => {
       if (settingsReturn === 'setup') $('#ready details').innerHTML = `<summary>Pressure &amp; coaching${data.pressure === 'Crucible' ? ' · Crucible' : ''}</summary>` + preferences()
       if ($('#engine')) $('#engine').textContent = engineLabel()
       if (settingsReturn === 'debrief') redrawDebrief()
-      notify(pilot ? 'Settings saved. AI pilot on.' : 'Settings saved. Scripted replies on.')
+      notify(pilot ? 'Settings saved. AI replies on.' : 'Settings saved. Scripted replies on.')
       break
     }
     case 'custom': {
@@ -727,7 +791,7 @@ document.addEventListener('click', (e) => {
   if (!button || busy) return
   const [action, param] = button.dataset.do.split(':'),
     i = Number(param)
-  if (['home', 'log'].includes(action) && paths) {
+  if (['home', 'library', 'log'].includes(action) && paths) {
     popup(
       'Leave this practice?',
       `<p>Unsaved paths and audio will be discarded.</p>${btn('leave:' + action, 'Leave practice', 'primary wide') + btn('close', 'Keep practicing', 'outline wide')}`,
@@ -757,15 +821,25 @@ document.addEventListener('click', (e) => {
     case 'transfer':
       transfer()
       break
+    case 'practice':
+      access('practice')
+      break
+    case 'sample':
+      practice('sample')
+      break
+    case 'library':
+      library()
+      break
     case 'home':
-      home()
+      if (leavePractice) leavePractice()
+      else home()
       break
     case 'log':
       log()
       break
     case 'leave':
       modal.close()
-      param === 'log' ? log() : home()
+      param === 'log' ? log() : param === 'library' ? library() : home()
       break
     case 'scene':
       setup(scenes[param])
@@ -788,13 +862,13 @@ document.addEventListener('click', (e) => {
     case 'disable':
       pilot = ''
       if ($('#engine')) $('#engine').textContent = engineLabel()
-      if (view === 'home') home()
+      if (view === 'library') library()
       settings()
       break
     case 'about':
       popup(
         'How it works',
-        `<p>Practice a moment you wish you could do over. Choose a role and an “I will,” try a reply, then rewind and compare. You decide which path continues.</p><p>Christian coaching is optional. A respectful no, a repair or a pause can be enough.</p><p>Scripted replies use written branches and simple word matching. The private AI pilot is optional. Neither can predict a real person’s reaction.</p><p>Cards, preferences and chapter progress stay in this browser. Your conversation and audio are discarded when you leave practice. Use fictional details.</p>${btn('close', 'Got it', 'primary wide')}`,
+        `<p>Practice a moment you wish you could do over. Choose a role and an “I will,” try a reply, then rewind and compare. You decide which path continues.</p><p>Christian coaching is optional. A respectful no, a repair or a pause can be enough.</p><p>Scripted replies use written branches and simple word matching. Personal practice uses AI. You can also enable AI for guided scenes in Settings. A rehearsal can’t predict a real person’s reaction.</p><p>Cards, preferences and chapter progress stay in this browser. Your conversation and audio are discarded when you leave practice. Use fictional details.</p>${btn('close', 'Got it', 'primary wide')}`,
       )
       break
     case 'choice': {
@@ -925,3 +999,9 @@ document.addEventListener('click', (e) => {
   }
 })
 home()
+// Old rehearsal bookmarks land on the same form. Keep review opt-in in the query.
+if (['#practice', '#lunch'].includes(location.hash)) {
+  const mode = location.hash.slice(1)
+  history.replaceState(null, '', location.pathname + location.search)
+  access(mode)
+}

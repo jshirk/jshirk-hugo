@@ -398,7 +398,23 @@ test('editable review includes setup answers, private goals, versions and coachi
   const plan={reflex:'I freeze',trigger:'When interrupted',action:'Ask for time'}
   const archive=[{id:1,path:'fear',outcome:'They leave',intent:'Be understood'},{id:2,intent:'Show respect'}]
   const text=reviewContext(scene,plan,archive).join('\n')
+  assert.ok(text.startsWith('Conversation Crucible · Private review'))
   for(const answer of [scene.intro,scene.role,scene.opening,scene.reaction,scene.outcome,scene.perspective,scene.history,
     scene.pattern,'Keeps it surface-level','They leave','Be understood','Show respect',...Object.values(plan)])assert.ok(text.includes(answer),answer)
   assert.doesNotMatch(text,/must be excluded/)
+})
+
+test('legacy practice links keep the review opt-in and lunch scene on the shared home',async()=>{
+  const {readFile}=await import('node:fs/promises')
+  const {runInNewContext}=await import('node:vm')
+  const legacy=await readFile(new URL('../static/conversations/rehearse/index.html',import.meta.url),'utf8')
+  const script=legacy.match(/<script>([\s\S]*?)<\/script>/)[1]
+  for(const [suffix,expected] of [['','#practice'],['?review=1','?review=1#practice'],['?review=1#lunch','?review=1#lunch']]){
+    const base='https://preview.example/conversations/'
+    const location=new URL(base+'rehearse/'+suffix)
+    let target
+    location.replace=value=>{target=value}
+    runInNewContext(script,{URL,location})
+    assert.equal(target,base+expected)
+  }
 })

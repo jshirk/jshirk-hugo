@@ -26,7 +26,7 @@ export const paths={usual:'How it usually goes',hope:'What I hope will happen',f
 
 // Local, editable export only. Never include credentials or send this to the partner.
 export function reviewContext(scene,plan,archive,answers={}){
-  const rows=['Tough Conversation · Private review','','Context']
+  const rows=['Conversation Crucible · Private review','','Context']
   function answer(question,value){
     if(value?.trim())rows.push(question+' '+value.trim())
   }
