@@ -285,8 +285,15 @@ function practice(mode, code = '') {
   page('practice', '<div id="practice"></div>')
   const root = $('#practice').attachShadow({ mode: 'open' })
   // Keep the transcript and map styles local to this view.
-  root.innerHTML = '<link rel="stylesheet" href="rehearse/practice.css"><div tabindex="-1"></div>'
-  leavePractice = mountPractice(root.querySelector('div'), {
+  const styles = document.createElement('link')
+  styles.rel = 'stylesheet'
+  styles.href = 'rehearse/practice.css'
+  const screen = document.createElement('div')
+  screen.tabIndex = -1
+  screen.style.opacity = '0'
+  styles.onload = styles.onerror = () => { screen.style.opacity = '' }
+  root.append(styles, screen)
+  leavePractice = mountPractice(screen, {
     mode, code, reviewing: reviewing && !!code,
     onRoom: active => document.body.classList.toggle('chatting', active),
     onExit() {

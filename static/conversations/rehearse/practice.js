@@ -123,7 +123,6 @@ function turn(node,first=false){
   button('Show possible replies',()=>match(node,first),'primary')
   if(first) {
     button('Try another opening',()=>play((active+1)%scenes.length),'link')
-    button('Back to home',exit,'link')
   }
   else button('Start this scene over',()=>play(active),'link')
 }
