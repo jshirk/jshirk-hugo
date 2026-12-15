@@ -32,6 +32,31 @@ h1, h2, h3, h4, h5, h6, .site-logo {
   font-weight: 700;
 }
 
+/* Playfair Display SC has no small-cap "fi"/"fl" ligatures: its ligatures draw lowercase
+   letters in the middle of small caps (a lowercase "fi" in GRATIFICATION). Turn them off. */
+h1, h2, h3, h4, h5, h6, .site-logo,
+.home-motto p, .home-topic-quote blockquote, .home-quote-band blockquote {
+  font-variant-ligatures: no-common-ligatures;
+}
+
+/* Portrait beside the opening paragraphs of a page (front matter `portrait`, used on About) */
+.post-content .page-portrait {
+  float: inline-end;
+  inline-size: 132px;
+  block-size: 132px;
+  margin: 0.35rem 0 1rem 1.5rem;
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px var(--theme), 0 0 0 4px var(--accent);
+}
+
+@media (max-width: 520px) {
+  .post-content .page-portrait {
+    inline-size: 88px;
+    block-size: 88px;
+    margin: 0.3rem 0 0.5rem 1rem;
+  }
+}
+
 .post-title, .page-header h1, .post-content h1 {
   font-size: clamp(2rem, 5vw, 3rem);
   line-height: 1.12;

@@ -41,6 +41,10 @@
 
   {{- if .Content }}
   <div class="post-content">
+    {{- /* Optional portrait beside the opening paragraphs (e.g. About): front matter `portrait` and `portraitAlt` */}}
+    {{- with .Params.portrait }}
+    <img class="page-portrait" src="{{ . | relURL }}" alt="{{ $.Params.portraitAlt }}" width="132" height="132" decoding="async">
+    {{- end }}
     {{- if not (.Param "disableAnchoredHeadings") }}
     {{- partial "anchored_headings.html" .Content -}}
     {{- else }}{{ .Content }}{{ end }}

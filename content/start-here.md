@@ -2,6 +2,7 @@
 title: Start Here
 description: Reader favorites from The Useful Life on theology, technology, and methodology.
 ShowToc: false
+ShowReadingTime: false
 ---
 
 If this is your first time here, these reader favorites are a great place to begin.

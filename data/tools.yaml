@@ -15,6 +15,14 @@
       url: https://n26.com/r/jordans2045
       affiliate: true
 
+- id: writing
+  title: Writing
+  tools:
+    - name: Wispr Flow
+      description: Voice dictation that turns your spoken thoughts into clean text in any app.
+      url: https://wisprflow.ai/r/JORDAN665
+      affiliate: true
+
 - id: bible-study
   title: Bible study
   tools:

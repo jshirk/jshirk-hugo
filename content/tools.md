@@ -1,7 +1,8 @@
 ---
 title: Tools
-description: A collection of tools for budgeting and Bible study.
+description: The tools I use for money, writing, Bible study, and hard conversations.
 ShowToc: false
+ShowReadingTime: false
 ---
 
 I’d be remiss if I didn't share a few of my favorite tools that help me think, work, and act more decisively.

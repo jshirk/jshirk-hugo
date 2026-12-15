@@ -1,6 +1,8 @@
 ---
 title: "Contact"
 description: ""
+ShowToc: false
+ShowReadingTime: false
 ---
 
 I’d love to hear from you. Whether you have a question, feedback, or just want to say hi, feel free to reach out.
