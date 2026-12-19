@@ -12,7 +12,9 @@
         {{- if site.Copyright }}
         <span>{{ site.Copyright | markdownify }}</span>
         {{- else }}
-        <span>&copy; {{ now.Year }} <a href="{{ "" | absLangURL }}">{{ site.Title }}</a></span>
+        {{- /* Years of writing: from the first post to now */}}
+        {{- $first := (index (site.GetPage "/blog").RegularPages.ByDate 0).Date.Year }}
+        <span>&copy; {{ $first }}–{{ now.Year }} Jordan Shirkman</span>
         {{- end }}
         {{- print " · "}}
     {{- end }}
@@ -34,6 +36,7 @@
 {{- partial "extend_footer.html" . }}
 
 <script>
+    console.log("%cHey, I’m Jordan.%c\nYou’re reading the source. I like you already.\nThe people behind this site: {{ "humans.txt" | absURL }}\nSay hi: {{ "contact/" | absURL }}", "font: italic 700 18px Georgia, serif", "font: 13px/1.5 system-ui, sans-serif");
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
             e.preventDefault();

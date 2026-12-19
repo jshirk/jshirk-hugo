@@ -6,6 +6,8 @@
 {{- end }}
 <link rel="preload" href="{{ "fonts/playfair-display-sc-italic-700-latin.woff2" | absURL }}" as="font" type="font/woff2" crossorigin>
 
+<link rel="author" href="{{ "humans.txt" | absURL }}">
+
 {{- /* GoatCounter analytics: no cookies, no personal data. Only on the live site, so
        deploy previews and local builds don't count as visits. */}}
 {{- if and hugo.IsProduction (eq site.BaseURL "https://jshirk.com/") }}

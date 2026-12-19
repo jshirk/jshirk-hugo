@@ -1,6 +1,6 @@
 {{- define "main" }}
 
-<article class="post-single">
+<article class="post-single" data-print-source="{{ .Permalink }}">
   <header class="post-header">
     {{ partial "breadcrumbs.html" . }}
     <h1 class="post-title entry-hint-parent">
@@ -22,6 +22,10 @@
     {{- if not (.Param "hideMeta") }}
     <div class="post-meta">
       {{- partial "post_meta.html" . -}}
+      {{- /* Long reads get a nudge toward the kettle, and my AeroPress guide */}}
+      {{- if and (eq .Section "blog") (ge .ReadingTime 12) }}
+      {{- with site.GetPage "/blog/2013-11-20-aeropress" }}&nbsp;·&nbsp;<a href="{{ .RelPermalink }}">brew a coffee first</a>{{ end }}
+      {{- end }}
       {{- partial "last_updated.html" . -}}
       {{- partial "translation_list.html" . -}}
       {{- partial "edit_post.html" . -}}
@@ -39,7 +43,7 @@
   {{- end }}
 
   {{- if .Params.retired }}
-  <p class="post-description">This article has been retired and is available for historical reference.</p>
+  <p class="post-description">I’ve retired this article. It stays up for the record, but it may no longer reflect my thinking or the tools I use.</p>
   {{- end }}
 
   {{- if .Content }}
@@ -48,9 +52,10 @@
     {{- with .Params.portrait }}
     <img class="page-portrait" src="{{ . | relURL }}" alt="{{ $.Params.portraitAlt }}" width="132" height="132" decoding="async">
     {{- end }}
+    {{- $content := partial "post-content.html" .Content }}
     {{- if not (.Param "disableAnchoredHeadings") }}
-    {{- partial "anchored_headings.html" .Content -}}
-    {{- else }}{{ .Content }}{{ end }}
+    {{- partial "anchored_headings.html" $content -}}
+    {{- else }}{{ $content }}{{ end }}
   </div>
 
   {{- if eq .Section "blog" }}

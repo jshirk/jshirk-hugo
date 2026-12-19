@@ -1,0 +1,20 @@
+{{- /*
+  An article's HTML, ready to show. 43 posts from the WordPress years still hold its
+  [footnote]…[/footnote] shortcodes, and two hold dead [tweetmeme …] share buttons; both
+  printed as raw text. Here the footnotes become numbered notes at the end of the article
+  (the same markup Goldmark writes for Markdown footnotes) and the share buttons go away.
+  The Markdown files themselves are not changed. Usage: partial "post-content.html" .Content
+*/ -}}
+{{- $html := string . | replaceRE `\[tweetmeme[^\]]*\]` "" }}
+{{- with findRE `(?s)\[footnote\].*?\[/footnote\]` $html }}
+  {{- $items := slice }}
+  {{- range $i, $raw := . }}
+    {{- $n := add $i 1 }}
+    {{- $ref := printf `<sup id="fnref:%d"><a href="#fn:%d" class="footnote-ref" role="doc-noteref">%d</a></sup>` $n $n $n }}
+    {{- $html = replace $html $raw $ref 1 }}
+    {{- $text := $raw | strings.TrimPrefix "[footnote]" | strings.TrimSuffix "[/footnote]" | strings.TrimSpace }}
+    {{- $items = $items | append (printf `<li id="fn:%d"><p>%s&#160;<a href="#fnref:%d" class="footnote-backref" role="doc-backlink" aria-label="Back to note %d">&#x21a9;&#xfe0e;</a></p></li>` $n $text $n $n) }}
+  {{- end }}
+  {{- $html = printf `%s<div class="footnotes" role="doc-endnotes"><hr><ol>%s</ol></div>` $html (delimit $items "") }}
+{{- end }}
+{{- return ($html | safeHTML) -}}

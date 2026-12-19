@@ -72,8 +72,10 @@ async function updateResults() {
 
         const matches = fuse.search(query);
         results.replaceChildren(...matches.map(({ item }) => resultCard(item)));
-        status.textContent = matches.length === 1 ? '1 result' :
-            matches.length ? matches.length + ' results' : 'No results found.';
+        status.textContent = (query === '42' ? 'The answer to life, the universe and everything. ' : '') +
+            (matches.length === 1 ? '1 result' :
+            matches.length ? matches.length + ' results' :
+            'No results. Try a shorter word, or a different one.');
     } catch {
         if (request !== revision) return;
         results.replaceChildren();

@@ -58,12 +58,3 @@
       affiliate: true
       cta: Get it on Amazon
   note: Curious what I’m reading lately? [Discover more on Goodreads](https://www.goodreads.com/user/show/17519772-jordan-shirkman).
-
-# Off the page for now; the simulator itself stays live at /conversations/.
-# - id: communication
-#   title: Conversation practice
-#   tools:
-#     - name: Tough Conversation Flight Simulator
-#       description: Practice difficult conversations, replay a turning point and choose one move to try in real life.
-#       url: /conversations/
-#       cta: Try the simulator
