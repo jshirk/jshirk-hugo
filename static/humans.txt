@@ -14,5 +14,5 @@ Type: Playfair Display SC, and your system's own sans-serif
 Hosting: Netlify
 Analytics: GoatCounter (no cookies)
 
-/* MOTTO */
-Pursue wisdom. Master the ordinary. Leave a legacy.
+/* THE QUESTION */
+What makes a life useful?

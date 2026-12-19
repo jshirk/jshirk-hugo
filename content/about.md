@@ -1,5 +1,6 @@
 ---
 title: "About"
+summary: "I’m Jordan Shirkman, a husband, dad, and writer in Ljubljana, Slovenia. I’m learning to follow Jesus and figuring out what makes a life useful."
 portrait: images/jordan-shirkman.webp
 portraitAlt: "Jordan Shirkman, smiling outdoors"
 ShowToc: false
@@ -7,21 +8,22 @@ ShowReadingTime: false
 draft: false
 ---
 
-Modern life is complicated, but there's ancient wisdom that we can apply today that enables clarity, joy, and purpose.
+Hey, I’m Jordan Shirkman. I’m a husband, dad, and writer living in Ljubljana, Slovenia.
 
-In my own experience, as I've applied the teachings of Jesus to my life, it helps me better understand the world around me, see my place and contribution, and help others discover their God-given purpose.
+I love a good shortcut. But if I save an hour a week and still don’t have time to [take a meal to a grieving friend](/blog/helping-grievers/), what exactly did I save the hour for?
 
-I always have more ideas than time to execute on them, and I'm much better at building than I am at maintaining. But my writings here are the discoveries I've made in my own life that have helped me live a better, more meaningful, others-oriented life.
+I’m still figuring out what makes a life useful. Jesus told us to love our neighbors. I usually get a pretty good idea of how much practice I need before I even leave the house.
 
-I love understanding the inner workings and systems that make things tick, and then breaking it down to make it simple and reproducible for myself and anyone else to follow and apply.
+I often want to get out the door faster than five little pairs of legs can move. It’s a lot easier to tell my kids to hurry up than to ask [why I’m in such a hurry](/blog/actual-constraints/) and admit how much I like being in control.
 
-I’m Jordan Shirkman—a husband, dad, and writer living in Ljubljana, Slovenia. You’ll often find me lifting heavy things, spending time in nature, or scribbling in a notebook. But more than anything, I’m learning to be fully present with the people I love—and to live for what will still matter a hundred years from now.
+So what does any of this have to do with writing about technology?
 
-I write about **pursuing wisdom, mastering the ordinary, and taking action**. This includes:  
-- **[Following Jesus faithfully](/categories/theology/)** — living out biblical truth in everyday life  
-- **[Leveraging the right tools](/categories/technology/)** — using technology that serves, not distracts  
-- **[Building with purpose](/categories/methodology/)** — refining habits, systems, and mindsets that lead to lasting impact  
+Years ago [I asked](/blog/5-years/), “Does telling people how to save a buck on apps advance the Kingdom of God?”
 
-I'm not an expert, but if you want to journey with me on this adventure of discovery, I'd be honored. You can subscribe by [email](#weekly) so you don’t miss a post.
+I’m still not sure. But if you’re my neighbor and I know how to save you a buck, why wouldn’t I tell you?
 
-If this is your first time here, [these reader favorites](/start-here/) are a great place to begin.
+That’s how you end up with articles about [praying with a stranger](/blog/stop-praying-for-people/), [my favorite budgeting app](/blog/ynab/), and [how to make a really good cup of coffee](/blog/aeropress/) on the same website.
+
+You’ll often find me lifting heavy things, spending time in nature, or scribbling in a notebook. More than anything, I’m learning to be fully present with the people I love and to live for what will still matter a hundred years from now.
+
+If you’re new here, [these are a few good places to start](/start-here/). And if you try something you read here, [tell me how it went](/contact/).

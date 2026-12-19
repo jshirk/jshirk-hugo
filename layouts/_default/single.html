@@ -68,8 +68,7 @@
 
   {{- /* Newsletter signup at the end, unless the page already placed one (e.g. Contact) */}}
   {{- if not (.Store.Get "newsletterCount") }}
-  {{- $title := cond (eq .Section "blog") "Enjoyed this? Get more useful ideas in your inbox." "" }}
-  {{ partial "newsletter.html" (dict "page" . "variant" "band" "title" $title) }}
+  {{ partial "newsletter.html" (dict "page" . "variant" "band") }}
   {{- end }}
   {{- end }}
 

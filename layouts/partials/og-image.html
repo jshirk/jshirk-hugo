@@ -2,7 +2,7 @@
   Returns the social preview image for a page as a dict {url, width, height}.
   1. `cover.image` or the first of `images:` in front matter, if set (an override for one post).
   2. Otherwise a 1200x630 card drawn at build time: assets/og/base.png plus the post title, drawn inside assets/og/title-area.png
-     (or params.socialCardText on non-post pages) in Playfair Display SC.
+     (or the homepage headline on non-post pages) in Playfair Display SC.
   Hugo caches the generated images in resources/_gen.
 */ -}}
 {{- $override := "" }}
@@ -17,7 +17,7 @@
 {{- if $override }}
 {{- $out = dict "url" ($override | absURL) }}
 {{- else }}
-{{- $text := site.Params.socialCardText | default site.Title }}
+{{- $text := site.Data.home.headline | default site.Title }}
 {{- if and .IsPage (eq .Section "blog") }}
 {{- $text = .Title | plainify | htmlUnescape }}
 {{- end }}

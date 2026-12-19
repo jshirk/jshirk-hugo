@@ -1,6 +1,6 @@
 ---
 title: Start Here
-description: New here? Pick what you need most right now and start with the first article. Or begin with a reader favorite.
+description: What’s on your mind? Pick the topic that comes closest or skip down to the reader favorites.
 ShowToc: false
 ShowReadingTime: false
 ---

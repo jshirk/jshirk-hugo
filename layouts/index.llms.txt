@@ -1,6 +1,6 @@
 # {{ site.Params.tagline }}
 
-> {{ site.Data.home.summary | default site.Data.home.description }}
+> {{ site.Params.description }}
 
 {{ site.Data.home.headline }}
 

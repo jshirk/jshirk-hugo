@@ -5,13 +5,13 @@ ShowToc: false
 ShowReadingTime: false
 ---
 
-I’d love to hear from you. Whether you have a question, feedback, or just want to say hi, feel free to reach out.
+If you tried something I wrote about, I’d love to hear how it went. Especially if it didn’t work.
 
 ## Email
 📩 [jshirkman@gmail.com](mailto:jshirkman@gmail.com)
 
 ## Newsletter
-Want new writing in your inbox? Join a growing community of clever people sharpening their thinking, learning practical frameworks, and doing more of what truly matters.
+Every so often I send a letter about what I’m learning. You can sign up below.
 
 {{< convertkit-blog-form >}}
 

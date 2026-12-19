@@ -1,6 +1,6 @@
 {{- /*
   The one newsletter signup. Usage:
-    {{ partial "newsletter.html" (dict "page" . "variant" "band" "title" "Enjoyed this? Get more useful ideas in your inbox.") }}
+    {{ partial "newsletter.html" (dict "page" . "variant" "band") }}
   Variants: "inline" (inside page text: label, field, button, promise) and "band" (a full
   section with a headline and a short pitch, used after posts).
 
@@ -44,8 +44,8 @@
       <span>The Useful Life newsletter</span>
       {{- end }}
     </p>
-    <h2 class="weekly-title" id="{{ $id }}-title">{{ .title | default "A dose of clarity, creativity, and challenge." }}</h2>
-    <p>An occasional newsletter with ongoing experiments, insights, and reflections, straight to your inbox. Join readers doing more of what truly matters.</p>
+    <h2 class="weekly-title" id="{{ $id }}-title">{{ .title | default $kit.title }}</h2>
+    <p>{{ $kit.description }}</p>
   </div>
   {{- end }}
   <form class="weekly-form" action="https://app.kit.com/forms/{{ $kit.form }}/subscriptions" method="post"
