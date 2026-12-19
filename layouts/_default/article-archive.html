@@ -1,11 +1,12 @@
 {{- define "main" }}
+{{- $posts := where (site.GetPage "/blog").RegularPages "Params.retired" "ne" true }}
 <header class="page-header directory-header">
   <h1>{{ .Title }}</h1>
   <p>{{ .Description }}</p>
 </header>
 
 <div class="article-directory">
-  {{- range (where (site.GetPage "/blog").RegularPages "Params.retired" "ne" true).GroupByDate "2006" "desc" }}
+  {{- range $posts.GroupByDate "2006" "desc" }}
   <section aria-labelledby="year-{{ .Key }}">
     <h2 id="year-{{ .Key }}">{{ .Key }}</h2>
     <ul class="directory-list">
@@ -16,4 +17,10 @@
   </section>
   {{- end }}
 </div>
+
+<figure class="archive-coda">
+  <p>{{ len $posts }} articles, and counting.</p>
+  <blockquote>“Of making many books there is no end, and much study is a weariness of the flesh.”</blockquote>
+  <figcaption>Ecclesiastes 12:12</figcaption>
+</figure>
 {{- end }}

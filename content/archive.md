@@ -1,5 +1,5 @@
 ---
 title: Archive
 layout: article-archive
-description: All articles from The Useful Life, grouped by year.
+description: Every article I’ve published since 2009, newest first.
 ---

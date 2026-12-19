@@ -25,6 +25,7 @@ params:
   ShowPostNavLinks: true
   ShowReadingTime: true
   ShowWordCount: false
+  hideAuthor: true        # one writer, so no "By Jordan Shirkman" on every post; still in structured data
   tagline: "The Useful Life"
   footer:
     text: "Applying ancient wisdom to modern life."   # after the copyright line in the footer

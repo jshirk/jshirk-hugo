@@ -91,3 +91,47 @@ h1, h2, h3, h4, h5, h6, .site-logo,
   font-style: italic;
   border-inline-start-color: var(--accent);
 }
+
+/* Footnotes: Goldmark's, and the WordPress-era ones rebuilt by partials/post-content.html */
+.post-content sup {
+  line-height: 0;
+}
+
+.post-content .footnote-ref {
+  padding-inline: 0.1em;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.post-content .footnotes {
+  margin-block-start: 2.5rem;
+  font-size: 0.9em;
+  color: var(--secondary);
+}
+
+.post-content .footnotes hr {
+  inline-size: 4rem;
+  margin-block-end: 1rem;
+  background: var(--rule);
+}
+
+.post-content .footnotes li {
+  margin-block-end: 0.5rem;
+}
+
+.post-content .footnotes a.footnote-backref {
+  text-decoration: none;
+}
+
+/* The occasional link in a post's byline ("brew a coffee first" on long reads) */
+.post-meta a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--rule);
+  text-underline-offset: 0.2em;
+}
+
+.post-meta a:hover {
+  color: var(--accent);
+  text-decoration-color: currentColor;
+}

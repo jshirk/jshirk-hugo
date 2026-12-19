@@ -74,7 +74,7 @@
     {{- end }}
   ],
   "articleSection": {{ index (.Params.categories | default (slice "")) 0 }},
-  "articleBody": {{ .Content | safeJS | htmlUnescape | plainify }},
+  "articleBody": {{ partial "post-content.html" .Content | safeJS | htmlUnescape | plainify }},
   "wordCount" : "{{ .WordCount }}",
   "inLanguage": {{ .Language.Lang | default "en-us" }},
   {{ if .Params.cover.image -}}

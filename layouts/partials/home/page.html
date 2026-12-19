@@ -49,10 +49,7 @@
 
 <div class="home-wrap home-section home-split">
   <section id="recent" aria-labelledby="home-recent">
-    <div class="home-section-head">
-      <h2 id="home-recent">Recently published</h2>
-      <a class="home-arrow" href="{{ (site.GetPage "/archive").RelPermalink }}">Archive</a>
-    </div>
+    <h2 id="home-recent">Recently published</h2>
     <ul class="home-recent">
       {{- range first 5 .articles }}
         <li>
@@ -61,6 +58,9 @@
         </li>
       {{- end }}
     </ul>
+    {{- with site.GetPage "/archive" }}
+    <a class="home-arrow" href="{{ .RelPermalink }}">Every article since {{ (index $.articles.ByDate 0).Date.Year }}, by year</a>
+    {{- end }}
   </section>
 
   <section class="home-about" id="about" aria-labelledby="home-about">

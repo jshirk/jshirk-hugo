@@ -6,7 +6,16 @@
   <h1>We’re all trying to discover the way, and we can cross this one off the list.</h1>
 
   <ul class="lost-list" aria-label="Places we’ve looked">
-    <li>
+    {{- range $i, $place := slice "Under the couch cushions" "The junk drawer" "Behind the bookshelf" }}
+    <li style="--i: {{ $i }}">
+      <svg class="lost-check" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+        <rect x="2.5" y="2.5" width="19" height="19" rx="4"></rect>
+        <path d="m7 12.5 3.2 3.2L17 8.8"></path>
+      </svg>
+      <span class="lost-path"><span>{{ $place }}</span></span>
+    </li>
+    {{- end }}
+    <li style="--i: 3">
       <svg class="lost-check" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
         <rect x="2.5" y="2.5" width="19" height="19" rx="4"></rect>
         <path d="m7 12.5 3.2 3.2L17 8.8"></path>
@@ -15,7 +24,7 @@
     </li>
   </ul>
 
-  <p>Sorry, you didn’t find what you were looking for. Search here and try again.</p>
+  <p>Maybe it moved, maybe it never existed. Either way, a search will probably find what you came for.</p>
 
   {{- with site.GetPage "/search" }}
   <form class="lost-search" action="{{ .RelPermalink }}" method="get" role="search">

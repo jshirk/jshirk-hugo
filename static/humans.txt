@@ -1,0 +1,18 @@
+/* TEAM */
+Writer, builder, and keeper of too many half-finished ideas: Jordan Shirkman
+From: Ljubljana, Slovenia
+Contact: https://jshirk.com/contact/
+
+/* THANKS */
+Every reader who has stopped by since 2009.
+You, for reading the fine print. Most people don't.
+
+/* SITE */
+Standards: HTML, CSS, and as little JavaScript as possible
+Built with: Hugo and the PaperMod theme
+Type: Playfair Display SC, and your system's own sans-serif
+Hosting: Netlify
+Analytics: GoatCounter (no cookies)
+
+/* MOTTO */
+Pursue wisdom. Master the ordinary. Leave a legacy.
