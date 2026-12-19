@@ -43,6 +43,10 @@
   fill: none;
 }
 
+.home-weekly-icon .letter-back {
+  transform: scaleY(0);
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .logo-visual.is-playing .logo-mark {
     animation: hammer-strike 750ms cubic-bezier(.3, 1.4, .5, 1);
@@ -101,9 +105,14 @@
     animation: letter-lift 1500ms ease-in-out;
   }
 
-  .home-letter.is-playing .letter-flap {
+  .home-letter.is-playing .letter-flap,
+  .home-letter.is-playing .letter-back {
     transform-origin: 50% 0;
-    animation: envelope-open 1500ms ease-in-out;
+    animation: envelope-front 1500ms ease-in-out;
+  }
+
+  .home-letter.is-playing .letter-back {
+    animation-name: envelope-back;
   }
 
   @keyframes hammer-strike {
@@ -150,10 +159,18 @@
   }
 
   @keyframes letter-lift {
-    45%, 70% { translate: 0 -1px; }
+    22%, 78% { translate: 0 7px; }
+    43%, 57% { translate: 0 -1px; }
   }
 
-  @keyframes envelope-open {
-    22%, 78% { transform: scaleY(-1); }
+  /* Hand off the flap at the hinge, while both faces are edge-on. */
+  @keyframes envelope-front {
+    0%, 100% { transform: scaleY(1); animation-timing-function: ease-in; }
+    11%, 89% { transform: scaleY(0); animation-timing-function: ease-out; }
+  }
+
+  @keyframes envelope-back {
+    11%, 89% { transform: scaleY(0); animation-timing-function: ease-out; }
+    22%, 78% { transform: scaleY(-1); animation-timing-function: ease-in; }
   }
 }
