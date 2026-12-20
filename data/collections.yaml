@@ -1,11 +1,11 @@
 - id: habits
   label: Habits
   title: Habits & Daily Rhythms
-  description: Small, repeatable practices that quietly shape who you become.
+  description: What am I practicing every day without realizing it?
   quote: you don’t reap what you wish—you reap what you plant.
   articles:
     - slug: tiny-seeds
-      description: Your habits, thoughts, and beliefs all started as small seeds. You don't reap what you wish. You reap what you plant.
+      description: “Dad can’t wait for me to do this myself.” That’s one lesson I don’t want my kids learning from me.
     - slug: build-habits
       description: Most of what we do each day we've done hundreds of times before. Three tiny steps for making those repeats work for you.
     - slug: morning-manifesto
@@ -13,23 +13,23 @@
 - id: focus
   label: Focus
   title: Work, Time & Focus
-  description: Getting the right things done without letting urgency run your life.
+  description: Who gets to decide how I spend my day?
   quote: No one has ever changed the world by being a speedy email responder.
   articles:
     - slug: how-we-work
-      description: For most of us, the most urgent crisis sets our priorities. A better way to decide what deserves your work.
+      description: How to decide what needs your attention before you open your inbox.
     - slug: actual-constraints
-      description: What looks like it's holding you back is rarely the real problem. How to find the constraint you can actually change.
+      description: I was in a hurry, my kids were taking their time, and I was pretty sure I knew whose fault it was.
     - slug: using-time
       description: Rich or poor, everyone gets 24 hours. Practical ways to start spending yours more wisely.
 - id: faith
   label: Faith
   title: Faith in Ordinary Life
-  description: Following Jesus faithfully in prayer, identity, and everyday decisions.
+  description: Learning to pray with people, live with uncertainty, and trust what Jesus says about me.
   quote: Stop praying for people. And start praying with them.
   articles:
     - slug: stop-praying-for-people
-      description: Don't only pray for people. Pray with them. A simple way to offer, and why most people say yes.
+      description: How I offer to pray with someone I just met, and what happened when I went back to the same restaurant almost a year later.
     - slug: peace-in-uncertainty
       description: Planning can't guarantee outcomes. Where lasting peace comes from when life won't hold still.
     - slug: only-identity
@@ -37,23 +37,23 @@
 - id: money
   label: Money
   title: Money & Contentment
-  description: Budgeting, spending, and learning to want less.
+  description: We give every dollar a job. I’m still figuring out how much is enough.
   quote: our happiness levels always normalize after some change (positive or negative).
   articles:
     - slug: hedonic-treadmill
-      description: Lottery winners and accident victims reported similar happiness six months later. What that means for the things you want.
+      description: I asked a friend if his new phone made his life better in all the ways he’d hoped. He laughed.
     - slug: ynab
-      description: Why YNAB is the budgeting app we keep coming back to, and how we use it day to day.
+      description: Why we traded our spreadsheet for YNAB and how we got started.
     - slug: sticky-budget
       description: Five keys that kept us on a budget for years, even though I don’t like being boxed in.
 - id: tech
   label: Tech
   title: Tech & Tools
-  description: Apps and systems that serve you instead of distracting you.
+  description: If a tool saves me an hour, what do I do with the hour?
   quote: Fast doesn't mean right, and it definitely doesn't mean better.
   articles:
     - slug: ai-rocket
-      description: Steve Jobs called the computer a bicycle for the mind. AI may be a rocket. How to use it well.
+      description: If a computer is a bicycle for the mind and AI is a rocket, how many of us know how to fly one?
     - slug: two-step-verification
       description: A thorough, plain-language guide to protecting your most important accounts.
     - slug: voice-memo-transcription

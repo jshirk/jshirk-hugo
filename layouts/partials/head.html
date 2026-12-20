@@ -60,17 +60,20 @@
 {{- $license_css := (resources.Get "css/core/license.css") }}
 {{- $common := (resources.Match "css/common/*.css") | resources.Concat "assets/css/common.css" }}
 
-{{- /* markup.highlight.noClasses should be set to `false` */}}
-{{- $chroma_styles := (resources.Get "css/includes/chroma-styles.css") }}
-{{- $chroma_mod := (resources.Get "css/includes/chroma-mod.css") }}
-
-{{- /* order is important */}}
-{{- $core := (slice $theme_vars $reset $common $chroma_styles $chroma_mod $includes_all $media) | resources.Concat "assets/css/core.css" | resources.Minify }}
-{{- $extended := (resources.Match "css/extended/*.css") | resources.Concat "assets/css/extended.css" | resources.Minify }}
-
-{{- /* bundle all required css */}}
-{{- /* Add extended css after theme style */ -}}
-{{- $stylesheet := (slice $license_css $core $extended) | resources.Concat "assets/css/stylesheet.css"  }}
+{{- /* Use distinct Hugo resource paths so the homepage never replaces the full stylesheet.
+       Keep the theme's common styles for the legacy paginated homepage. */}}
+{{- $bundle := "assets/css/" }}
+{{- $coreFiles := slice $theme_vars $reset $common }}
+{{- $extensions := resources.Match "css/extended/*.css" }}
+{{- if .IsHome }}
+  {{- $bundle = "assets/css/home-" }}
+  {{- $extensions = resources.Match "css/extended/{components,custom,home,home-motion,print,tokens,typography}.css" }}
+{{- else }}
+  {{- $coreFiles = $coreFiles | append (resources.Get "css/includes/chroma-styles.css") (resources.Get "css/includes/chroma-mod.css") }}
+{{- end }}
+{{- $core := $coreFiles | append $includes_all $media | resources.Concat (print $bundle "core.css") | resources.Minify }}
+{{- $extended := $extensions | resources.Concat (print $bundle "extended.css") | resources.Minify }}
+{{- $stylesheet := (slice $license_css $core $extended) | resources.Concat (print $bundle "stylesheet.css") }}
 
 {{- if not site.Params.assets.disableFingerprinting }}
 {{- $stylesheet := $stylesheet | fingerprint }}

@@ -1,11 +1,11 @@
 ---
 title: Tools & Resources
-description: The tools I use for money, writing, and Bible study, and the books I recommend.
+description: What I use to manage our money, write, and study the Bible, plus my favorite novel.
 ShowToc: false
 ShowReadingTime: false
 ---
 
-I’d be remiss if I didn't share a few of my favorite tools that help me think, work, and act more decisively.
+I wrote [my review of YNAB](/blog/ynab/) a month after we started using it. More than a decade later, I still use it every day.
 
 Links marked **Affiliate link** may earn me a commission or referral reward if you sign up or make a purchase. As an Amazon Associate I earn from qualifying purchases.
 

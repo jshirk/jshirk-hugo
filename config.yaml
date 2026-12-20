@@ -13,14 +13,14 @@ permalinks:
 params:
   author: "Jordan Shirkman"   # one identity for meta tags, feeds, and structured data
   defaultTheme: auto
-  description: "Pursue wisdom. Master the ordinary. Leave a legacy."
+  description: "Jordan Shirkman writes about what he’s learning as he follows Jesus and figures out what makes a life useful."
   disableAnchoredHeadings: true
   enableEmoji: true
   latest_posts_count: 5
   mainSections: ["blog"]
   show_latest_posts: true
   showtoc: true
-  ShowBreadCrumbs: true
+  ShowBreadCrumbs: false
   ShowFullTextinRSS: true
   ShowPostNavLinks: true
   ShowReadingTime: true
@@ -28,10 +28,7 @@ params:
   hideAuthor: true        # one writer, so no "By Jordan Shirkman" on every post; still in structured data
   tagline: "The Useful Life"
   footer:
-    text: "Applying ancient wisdom to modern life."   # after the copyright line in the footer
-  # Social preview cards (layouts/partials/og-image.html). Posts get their own title;
-  # every other page uses this line from the homepage.
-  socialCardText: "Moving from chaos to clarity through decisive action."
+    text: "The Useful Life"   # after the copyright line in the footer
   logo:
     # The header mark is static/images/logo-mark.png, drawn in the text colour by CSS
     text: "Jordan Shirkman | The Useful Life"
@@ -78,15 +75,6 @@ markup:
 # Navigation Menu
 menu:
   main:
-    - name: "Start here"
-      pageRef: /start-here
-      weight: 1
-    - name: "Topics"
-      pageRef: /topics
-      weight: 2
-    - name: "Articles"
-      pageRef: /blog
-      weight: 3
     - name: "Archive"
       pageRef: /archive
       weight: 4

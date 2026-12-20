@@ -2,7 +2,6 @@
 
 <article class="post-single" data-print-source="{{ .Permalink }}">
   <header class="post-header">
-    {{ partial "breadcrumbs.html" . }}
     <h1 class="post-title entry-hint-parent">
       {{ .Title }}
       {{- if .Draft }}
@@ -22,9 +21,9 @@
     {{- if not (.Param "hideMeta") }}
     <div class="post-meta">
       {{- partial "post_meta.html" . -}}
-      {{- /* Long reads get a nudge toward the kettle, and my AeroPress guide */}}
+      {{- /* Long reads get a nudge toward the kettle, and my Chemex guide */}}
       {{- if and (eq .Section "blog") (ge .ReadingTime 12) }}
-      {{- with site.GetPage "/blog/2013-11-20-aeropress" }}&nbsp;·&nbsp;<a href="{{ .RelPermalink }}">brew a coffee first</a>{{ end }}
+      {{- with site.GetPage "/blog/2016-01-21-chemex-instructions" }}&nbsp;·&nbsp;<a href="{{ .RelPermalink }}" class="coffee-link"><svg viewBox="0 0 24 28" width="19" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16l-5 8 4 7q1 3-2 3H7q-3 0-2-3l4-7zM8 14h8m-8 3h8M6 22h12"/><path class="steam" d="M10 6q-2-1 0-4m4 4q-2-2 0-5"/></svg>brew a coffee first</a>{{ end }}
       {{- end }}
       {{- partial "last_updated.html" . -}}
       {{- partial "translation_list.html" . -}}
@@ -68,8 +67,7 @@
 
   {{- /* Newsletter signup at the end, unless the page already placed one (e.g. Contact) */}}
   {{- if not (.Store.Get "newsletterCount") }}
-  {{- $title := cond (eq .Section "blog") "Enjoyed this? Get more useful ideas in your inbox." "" }}
-  {{ partial "newsletter.html" (dict "page" . "variant" "band" "title" $title) }}
+  {{ partial "newsletter.html" (dict "page" . "variant" "band") }}
   {{- end }}
   {{- end }}
 

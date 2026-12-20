@@ -22,7 +22,6 @@
           {{- end }}
         </div>
         <div>
-          <p class="home-kicker">Start here</p>
           <ol class="home-topic-articles">
             {{- range .articles }}
               {{- $article := partial "curated-article.html" (dict "articles" $ "slug" .slug "source" $collection.title) }}
@@ -40,7 +39,7 @@
     {{- end }}
   </fieldset>
 
-  <p class="home-browse">Or browse by category:
+  <p class="home-browse">Browse by category
     {{- range $i, $name := slice "Theology" "Technology" "Methodology" }}
       {{- with site.GetPage (printf "/categories/%s" (lower $name)) }}
         {{- if $i }} <span aria-hidden="true">·</span>{{ end }}

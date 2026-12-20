@@ -1,0 +1,19 @@
+{{- $posts := where (site.GetPage "/blog").RegularPages.ByDate.Reverse "Params.retired" "ne" true }}
+{{- $short := first 16 (where $posts "ReadingTime" "le" 4) }}
+<dialog class="coffee-break" aria-labelledby="break-title">
+  <form method="dialog"><button aria-label="Close coffee break" autofocus>×</button></form>
+  <a href="{{ (site.GetPage "/blog/2016-01-21-chemex-instructions").RelPermalink }}" aria-label="Brew a Chemex">
+    <svg viewBox="0 0 64 76" width="70" height="84" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path class="steam" d="M25 14c-6-6 5-7 0-12m13 12c-6-6 5-7 0-12"/>
+      <path d="M11 21h42L40 40v6l10 18q3 7-5 7H19q-8 0-5-7l10-18v-6ZM24 40h16m-16 6h16M17 60q8-2 15 0t15 0"/>
+      <path class="coffee-drop" d="M32 50v2"/>
+    </svg>
+  </a>
+  <h2 id="break-title">While the coffee brews</h2>
+  <div aria-live="polite">
+    {{- range $short }}
+    <p hidden><a href="{{ .RelPermalink }}">{{ .Title }}</a><small>{{ .ReadingTime }} min read</small></p>
+    {{- end }}
+  </div>
+  <button type="button" class="site-button">Pick another post</button>
+</dialog>

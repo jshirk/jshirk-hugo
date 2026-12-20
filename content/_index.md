@@ -2,10 +2,10 @@
 title: "Jordan Shirkman | The Useful Life"
 ---
 
-# Moving from chaos to clarity through decisive action.
+# What makes a life useful?
 
-Hey, I’m [Jordan](/about). My writing on [theology](/categories/theology), [technology](/categories/technology), and [methodology](/categories/methodology) will help you apply ancient wisdom to modern life so you can walk the narrow path with confidence.
+That’s the question I’ve been asking myself for decades. I don’t have it all figured out, but I do know that the more I apply the teachings of Jesus to my life, the more useful my life becomes.
 
-If you're looking for powerful ideas and helpful tools for living the useful life well, you’re in the right place.
+I write at the intersection of three things I’m passionate about—[theology](/categories/theology/), [technology](/categories/technology/), and [methodology](/categories/methodology/). I’m trying to work out what it looks like to love God and my neighbor today.
 
-You can subscribe by email below to receive my newsletter, find out more [about me](https://jshirk.com/about), or check out the [latest posts](https://jshirk.com/blog).
+[More about me](/about/) · [Browse all posts](/blog/) · [How can I help?](#topics)

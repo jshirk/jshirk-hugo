@@ -40,3 +40,69 @@ if (letter) {
     motion.addEventListener('change', syncMotion);
     syncMotion();
 }
+
+const band = document.querySelector('.home-quote-band');
+if (band) {
+    const stack = band.querySelector('.quote-stack');
+    const pages = [...stack.children];
+    const dots = [...band.querySelectorAll('.quote-dot')];
+    let index = 0;
+    let reading = false;
+    let visible = false;
+    let hovering = false;
+    let timer;
+    function schedule() {
+        clearTimeout(timer);
+        const auto = visible && motion.matches && !hovering && !reading && !document.hidden;
+        stack.setAttribute('aria-live', auto ? 'off' : 'polite');
+        if (auto) {
+            timer = setTimeout(() => select(index + 1), 9000);
+        }
+    }
+    function select(next) {
+        index = (next + pages.length) % pages.length;
+        schedule();
+        pages.forEach((page, i) => {
+            page.setAttribute('aria-hidden', String(i !== index));
+            dots[i].setAttribute('aria-pressed', String(i === index));
+        });
+    }
+    dots.forEach((dot, i) => dot.addEventListener('click', e => {
+        select(i);
+        dot.focus({preventScroll: true});
+        if (e.detail) { reading = false; schedule(); }
+    }));
+    band.addEventListener('keydown', e => {
+        if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+        e.preventDefault();
+        select(index + (e.key === 'ArrowLeft' ? -1 : 1));
+        dots[index].focus({preventScroll: true});
+    });
+    band.addEventListener('focusin', e => {
+        reading = stack.contains(e.target) || e.target.matches(':focus-visible');
+        schedule();
+    });
+    band.addEventListener('focusout', () => { reading = false; schedule(); });
+    stack.addEventListener('pointerenter', e => {
+        if (e.pointerType === 'mouse') { hovering = true; schedule(); }
+    });
+    stack.addEventListener('pointerleave', () => { hovering = false; schedule(); });
+    let start;
+    stack.addEventListener('touchstart', e => { start = e.touches.length === 1 ? e.touches[0] : null; }, { passive: true });
+    stack.addEventListener('touchend', e => {
+        if (!start) return;
+        const dx = e.changedTouches[0].clientX - start.clientX;
+        const dy = e.changedTouches[0].clientY - start.clientY;
+        if (Math.abs(dx) > Math.max(40, 1.5 * Math.abs(dy))) select(index + (dx < 0 ? 1 : -1));
+        start = null;
+    });
+    motion.addEventListener('change', schedule);
+    document.addEventListener('visibilitychange', schedule);
+    new IntersectionObserver(([entry]) => {
+        visible = entry.intersectionRatio >= 0.4;
+        band.classList.toggle('in-view', visible);
+        schedule();
+    }, { threshold: 0.4 }).observe(band);
+    band.querySelector('.quote-controls').hidden = false;
+    schedule();
+}

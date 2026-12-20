@@ -2,9 +2,6 @@
 {{- $collection := index (where site.Data.collections "id" .Params.collection) 0 }}
 {{- $bySlug := partialCached "blog-by-slug.html" site }}
 <header class="page-header directory-header">
-  <nav class="breadcrumbs" aria-label="Breadcrumb">
-    <a href="{{ (site.GetPage "/topics").RelPermalink }}">All topics</a>
-  </nav>
   <h1>{{ .Title }}</h1>
   <p>{{ .Description }}</p>
 </header>

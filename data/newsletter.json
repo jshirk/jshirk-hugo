@@ -1,5 +1,7 @@
 {
   "_comment": "Kit (formerly ConvertKit) signup form used everywhere on the site. The form posts straight to Kit; assets/js/weekly.js submits it in place and shows success_message.",
   "form": "7752752",
-  "success_message": "Boom 💥 You’re 90% subscribed. One last click in your inbox, and you’re officially part of the Useful Life crew—launching into a fresh dose of clarity, creativity, and challenge."
+  "title": "Stay in the loop when something new drops.",
+  "description": "Every so often I’ll send you a note about something I’m trying, a question I’m wrestling with, or a tool I keep telling my friends about.",
+  "success_message": "Check your inbox and click the link in the email I just sent you. That’ll confirm your subscription."
 }

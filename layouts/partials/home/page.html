@@ -1,23 +1,41 @@
 {{- $home := site.Data.home }}
 {{- $blog := site.GetPage "/blog" }}
 {{- $bySlug := partialCached "blog-by-slug.html" site }}
-{{- $featured := partial "curated-article.html" (dict "articles" $bySlug "slug" $home.quote.slug "source" "data/home.yaml featured quote") }}
-
-<div class="home-motto home-wrap">
-  <p>{{- range $index, $line := $home.motto -}}
-    {{- if $index }}<span class="home-motto-separator" aria-hidden="true">·</span>{{ end -}}
-    <span>{{ $line }}</span>
-  {{- end }}</p>
-</div>
 
 <section class="home-hero home-wrap">
   <h1 id="moving-from-chaos-to-clarity-through-decisive-action">{{ $home.headline }}</h1>
   <p>{{ $home.description }}</p>
-  <div class="home-actions">
-    <a class="site-button" href="{{ (site.GetPage "/start-here").RelPermalink }}">Start here</a>
-    <a class="home-arrow" href="{{ $blog.RelPermalink }}">Browse all {{ len .articles }} articles</a>
-  </div>
+  <p>{{ $home.application | markdownify }}</p>
 </section>
+
+<div class="home-wrap home-section home-split">
+  <section class="home-about" id="about" aria-labelledby="home-about">
+    {{- $about := (site.GetPage "/about").RelPermalink }}
+    <div class="home-greeting">
+      <a class="portrait-link" href="{{ $about }}" aria-label="About Jordan Shirkman">
+        <img src="{{ "images/jordan-shirkman.webp" | relURL }}" alt="" width="96" height="96" decoding="async">
+      </a>
+      <h2 id="home-about">{{ $home.about.title }}</h2>
+    </div>
+    <p>{{ $home.about.description }}</p>
+    <p>{{ $home.about.more }}</p>
+    <p>{{ $home.about.writing }}</p>
+    <a class="site-button" href="{{ $about }}">More about me</a>
+  </section>
+
+  <section id="recent" aria-labelledby="home-recent">
+    <h2 id="home-recent">Recently published</h2>
+    <ul class="home-recent">
+      {{- range first 5 .articles }}
+        <li>
+          <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+          <p class="home-meta">{{ with .Params.categories }}{{ delimit . " · " }} · {{ end }}{{ .ReadingTime }} min read</p>
+        </li>
+      {{- end }}
+    </ul>
+    <a class="site-button" href="{{ $blog.RelPermalink }}">Browse all {{ len .articles }} posts</a>
+  </section>
+</div>
 
 {{ partial "home/collections.html" $bySlug }}
 
@@ -38,39 +56,27 @@
   </div>
 </section>
 
-{{- with $featured }}
-<div class="home-quote-band">
-  <figure class="home-wrap">
-    <blockquote>“{{ $home.quote.text }}”</blockquote>
-    <figcaption>From <a href="{{ .RelPermalink }}">{{ .Title }}</a> · {{ .ReadingTime }} min read</figcaption>
-  </figure>
-</div>
-{{- end }}
-
-<div class="home-wrap home-section home-split">
-  <section id="recent" aria-labelledby="home-recent">
-    <h2 id="home-recent">Recently published</h2>
-    <ul class="home-recent">
-      {{- range first 5 .articles }}
-        <li>
-          <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-          <p class="home-meta">{{ with .Params.categories }}{{ delimit . " · " }} · {{ end }}{{ .ReadingTime }} min read</p>
-        </li>
+<section id="quotes" class="home-quote-band" aria-label="From the essays" aria-roledescription="carousel">
+  <div class="home-wrap">
+    <div class="quote-stack">
+      {{- range $i, $quote := $home.quotes }}
+      {{- $post := partial "curated-article.html" (dict "articles" $bySlug "slug" .slug "source" "data/home.yaml quotes") }}
+      <figure class="quote-page" aria-hidden="{{ if $i }}true{{ else }}false{{ end }}">
+        {{ partial "home/illustration.html" .drawing }}
+        <div>
+          <blockquote>“{{ .text }}”</blockquote>
+          <figcaption>From <a href="{{ $post.RelPermalink }}">{{ $post.Title }}</a> · {{ $post.ReadingTime }}&nbsp;min&nbsp;read</figcaption>
+        </div>
+      </figure>
       {{- end }}
-    </ul>
-    {{- with site.GetPage "/archive" }}
-    <a class="home-arrow" href="{{ .RelPermalink }}">Every article since {{ (index $.articles.ByDate 0).Date.Year }}, by year</a>
-    {{- end }}
-  </section>
-
-  <section class="home-about" id="about" aria-labelledby="home-about">
-    <img src="{{ "images/jordan-shirkman.webp" | relURL }}" alt="Jordan Shirkman, smiling outdoors" width="132" height="132" loading="lazy" decoding="async">
-    <h2 id="home-about">{{ $home.about.title }}</h2>
-    <p>{{ $home.about.description }}</p>
-    <p>{{ $home.about.more }}</p>
-    <a class="home-arrow" href="{{ (site.GetPage "/about").RelPermalink }}">More about me</a>
-  </section>
-</div>
+    </div>
+    <div class="quote-controls" hidden>
+      {{- range $i, $quote := $home.quotes }}
+      <button type="button" class="quote-dot" aria-label="Quote {{ add $i 1 }} of {{ len $home.quotes }}: {{ .text }}" aria-pressed="{{ if $i }}false{{ else }}true{{ end }}"></button>
+      {{- end }}
+    </div>
+  </div>
+</section>
 
 <div class="home-weekly home-wrap">
   {{ partial "newsletter.html" (dict "page" .page "variant" "band") }}
