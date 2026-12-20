@@ -15,6 +15,7 @@ params:
   defaultTheme: auto
   description: "Jordan Shirkman writes about what he’s learning as he follows Jesus and figures out what makes a life useful."
   disableAnchoredHeadings: true
+  disableScrollToTop: true
   enableEmoji: true
   latest_posts_count: 5
   mainSections: ["blog"]
