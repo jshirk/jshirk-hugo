@@ -13,11 +13,32 @@
 <section class="home-hero home-wrap">
   <h1 id="moving-from-chaos-to-clarity-through-decisive-action">{{ $home.headline }}</h1>
   <p>{{ $home.description }}</p>
-  <div class="home-actions">
-    <a class="site-button" href="{{ (site.GetPage "/start-here").RelPermalink }}">Start here</a>
-    <a class="home-arrow" href="{{ $blog.RelPermalink }}">Browse all {{ len .articles }} articles</a>
-  </div>
+  <p>{{ $home.application }}</p>
 </section>
+
+<div class="home-wrap home-section home-split">
+  <section class="home-about" id="about" aria-labelledby="home-about">
+    <img src="{{ "images/jordan-shirkman.webp" | relURL }}" alt="Jordan Shirkman, smiling outdoors" width="132" height="132" decoding="async">
+    <h2 id="home-about">{{ $home.about.title }}</h2>
+    <p>{{ $home.about.description }}</p>
+    <p>{{ $home.about.more }}</p>
+    <p>{{ $home.about.writing }}</p>
+    <a class="home-arrow" href="{{ (site.GetPage "/about").RelPermalink }}">More about me</a>
+  </section>
+
+  <section id="recent" aria-labelledby="home-recent">
+    <h2 id="home-recent">Recently published</h2>
+    <ul class="home-recent">
+      {{- range first 5 .articles }}
+        <li>
+          <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+          <p class="home-meta">{{ with .Params.categories }}{{ delimit . " · " }} · {{ end }}{{ .ReadingTime }} min read</p>
+        </li>
+      {{- end }}
+    </ul>
+    <a class="site-button" href="{{ $blog.RelPermalink }}">Browse all {{ len .articles }} articles</a>
+  </section>
+</div>
 
 {{ partial "home/collections.html" $bySlug }}
 
@@ -46,31 +67,6 @@
   </figure>
 </div>
 {{- end }}
-
-<div class="home-wrap home-section home-split">
-  <section id="recent" aria-labelledby="home-recent">
-    <h2 id="home-recent">Recently published</h2>
-    <ul class="home-recent">
-      {{- range first 5 .articles }}
-        <li>
-          <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-          <p class="home-meta">{{ with .Params.categories }}{{ delimit . " · " }} · {{ end }}{{ .ReadingTime }} min read</p>
-        </li>
-      {{- end }}
-    </ul>
-    {{- with site.GetPage "/archive" }}
-    <a class="home-arrow" href="{{ .RelPermalink }}">Every article since {{ (index $.articles.ByDate 0).Date.Year }}, by year</a>
-    {{- end }}
-  </section>
-
-  <section class="home-about" id="about" aria-labelledby="home-about">
-    <img src="{{ "images/jordan-shirkman.webp" | relURL }}" alt="Jordan Shirkman, smiling outdoors" width="132" height="132" loading="lazy" decoding="async">
-    <h2 id="home-about">{{ $home.about.title }}</h2>
-    <p>{{ $home.about.description }}</p>
-    <p>{{ $home.about.more }}</p>
-    <a class="home-arrow" href="{{ (site.GetPage "/about").RelPermalink }}">More about me</a>
-  </section>
-</div>
 
 <div class="home-weekly home-wrap">
   {{ partial "newsletter.html" (dict "page" .page "variant" "band") }}

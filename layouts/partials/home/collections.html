@@ -22,7 +22,6 @@
           {{- end }}
         </div>
         <div>
-          <p class="home-kicker">Start here</p>
           <ol class="home-topic-articles">
             {{- range .articles }}
               {{- $article := partial "curated-article.html" (dict "articles" $ "slug" .slug "source" $collection.title) }}

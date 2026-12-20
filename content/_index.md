@@ -4,6 +4,8 @@ title: "Jordan Shirkman | The Useful Life"
 
 # What makes a life useful?
 
-I’m figuring that out as I try to live the way Jesus lived and do what he taught. Some days it’s easier for me to pray with a stranger than to wait patiently for my kids to put on their shoes.
+That’s the question I’ve been asking myself for decades. I don’t have it all figured out, but I do know that the more I apply the teachings of Jesus to my life, the more useful my life becomes.
 
-[Start here](/start-here/), browse [all the articles](/blog/), or read [more about me](/about/).
+I write at the intersection of three things I’m passionate about—theology, technology, and methodology. I’m trying to work out what it looks like to love God and my neighbor today.
+
+[More about me](/about/) · [Browse all articles](/blog/) · [How can I help?](#topics)

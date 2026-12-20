@@ -34,12 +34,12 @@
 
 .home-hero p {
   max-width: 57ch;
-  margin-block: 1rem 1.25rem;
+  margin-block-start: 1rem;
   color: var(--ink-2);
   font-size: clamp(1.0625rem, 1.65vw, 1.25rem);
 }
 
-.home-actions, .home-section-head {
+.home-section-head {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -50,7 +50,7 @@
   justify-content: space-between;
 }
 
-.home-hero .site-button {
+.home-split .site-button {
   border-radius: 2em;
 }
 
@@ -273,6 +273,7 @@
 }
 
 .home-split {
+  padding-block: 0 1rem;
   gap: 2.5rem;
 }
 
