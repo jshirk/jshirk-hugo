@@ -46,39 +46,32 @@ if (band) {
     const stack = band.querySelector('.quote-stack');
     const pages = [...stack.children];
     const dots = [...band.querySelectorAll('.quote-dot')];
-    const toggle = band.querySelector('.quote-play');
     let index = 0;
-    let paused = !motion.matches;
+    let reading = false;
     let visible = false;
     let hovering = false;
     let timer;
     function schedule() {
         clearTimeout(timer);
-        toggle.classList.toggle('paused', paused);
-        toggle.setAttribute('aria-label', paused ? 'Play quotes' : 'Pause rotation');
-        stack.setAttribute('aria-live', paused ? 'polite' : 'off');
-        if (visible && !paused && !hovering && !document.hidden) {
-            timer = setTimeout(() => select(index + 1, false), 9000);
+        const auto = visible && motion.matches && !hovering && !reading && !document.hidden;
+        stack.setAttribute('aria-live', auto ? 'off' : 'polite');
+        if (auto) {
+            timer = setTimeout(() => select(index + 1), 9000);
         }
     }
-    function select(next, manual = true) {
+    function select(next) {
         index = (next + pages.length) % pages.length;
-        if (manual) paused = true;
         schedule();
         pages.forEach((page, i) => {
             page.setAttribute('aria-hidden', String(i !== index));
             dots[i].setAttribute('aria-pressed', String(i === index));
         });
     }
-    dots.forEach((dot, i) => dot.addEventListener('click', () => {
+    dots.forEach((dot, i) => dot.addEventListener('click', e => {
         select(i);
         dot.focus({preventScroll: true});
+        if (e.detail) { reading = false; schedule(); }
     }));
-    toggle.addEventListener('click', () => {
-        paused = !paused;
-        hovering = false;
-        schedule();
-    });
     band.addEventListener('keydown', e => {
         if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
         e.preventDefault();
@@ -86,12 +79,14 @@ if (band) {
         dots[index].focus({preventScroll: true});
     });
     band.addEventListener('focusin', e => {
-        if (e.target !== toggle) { paused = true; schedule(); }
+        reading = stack.contains(e.target) || e.target.matches(':focus-visible');
+        schedule();
     });
-    band.addEventListener('pointerenter', e => {
+    band.addEventListener('focusout', () => { reading = false; schedule(); });
+    stack.addEventListener('pointerenter', e => {
         if (e.pointerType === 'mouse') { hovering = true; schedule(); }
     });
-    band.addEventListener('pointerleave', () => { hovering = false; schedule(); });
+    stack.addEventListener('pointerleave', () => { hovering = false; schedule(); });
     let start;
     stack.addEventListener('touchstart', e => { start = e.touches.length === 1 ? e.touches[0] : null; }, { passive: true });
     stack.addEventListener('touchend', e => {
@@ -101,10 +96,11 @@ if (band) {
         if (Math.abs(dx) > Math.max(40, 1.5 * Math.abs(dy))) select(index + (dx < 0 ? 1 : -1));
         start = null;
     });
-    motion.addEventListener('change', () => { paused = true; schedule(); });
+    motion.addEventListener('change', schedule);
     document.addEventListener('visibilitychange', schedule);
     new IntersectionObserver(([entry]) => {
         visible = entry.intersectionRatio >= 0.4;
+        band.classList.toggle('in-view', visible);
         schedule();
     }, { threshold: 0.4 }).observe(band);
     band.querySelector('.quote-controls').hidden = false;

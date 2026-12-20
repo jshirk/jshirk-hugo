@@ -241,3 +241,33 @@ html {
     100% { opacity: 0; transform: translateY(-4px); }
   }
 }
+
+.coffee-break {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(25rem, 90vw);
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--rule);
+  border-radius: 16px;
+  padding: 2rem 1.5rem;
+  text-align: center;
+}
+.coffee-break::backdrop { background: rgb(18 28 20 / 55%); }
+.coffee-break form { position: absolute; top: .4rem; right: .4rem; }
+.coffee-break form button { width: 44px; height: 44px; border-radius: 50%; outline-offset: -3px; font-size: 1.65rem; }
+.coffee-break a { color: var(--accent); }
+.coffee-break h2 { font-size: 1.85rem; text-wrap: balance; }
+.coffee-break p { margin: 1.3rem 0; text-wrap: balance; }
+.coffee-break p a { text-decoration: underline; text-underline-offset: .2em; }
+.coffee-break small { display: block; margin-top: .5rem; color: var(--ink-2); }
+@media (prefers-reduced-motion: no-preference) {
+  .coffee-break[open] .steam { animation: drift-up 1.8s ease-out 2; }
+  .coffee-break[open] .coffee-drop { animation: brew-drop 1.2s ease-in 3; }
+  @keyframes brew-drop {
+    0% { opacity: 0; }
+    30% { opacity: 1; }
+    100% { transform: translateY(7px); opacity: 0; }
+  }
+}

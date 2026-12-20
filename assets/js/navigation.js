@@ -19,3 +19,36 @@
     });
     window.matchMedia('(max-width: 539px)').addEventListener('change', close);
 })();
+
+// A short read for the time it takes to make a pour-over.
+(() => {
+    const dialog = document.querySelector('.coffee-break');
+    if (!dialog?.showModal) return;
+    const posts = [...dialog.querySelectorAll('p')].filter(p => p.querySelector('a').pathname !== location.pathname);
+    if (!posts.length) return;
+    let last;
+    function draw() {
+        const choices = posts.filter(post => post !== last);
+        if (!choices.length) return;
+        if (last) last.hidden = true;
+        last = choices[Math.floor(Math.random() * choices.length)];
+        last.hidden = false;
+    }
+    dialog.querySelector('.site-button').addEventListener('click', draw);
+    const keys = { ArrowUp: 'U', ArrowDown: 'D', ArrowRight: 'R', ArrowLeft: 'L', a: 'A', b: 'B', A: 'A', B: 'B' };
+    let sequence = '';
+    document.addEventListener('keydown', e => {
+        if (e.repeat) return;
+        if (e.metaKey || e.ctrlKey || e.altKey || dialog.open || e.target.isContentEditable ||
+            e.target.closest('input, textarea, select, [role="textbox"]')) {
+            sequence = '';
+            return;
+        }
+        sequence = Object.hasOwn(keys, e.key) ? (sequence + keys[e.key]).slice(-10) : '';
+        if (sequence === 'UUDDURURBA' || sequence === 'UUDDLRLRBA') {
+            sequence = '';
+            draw();
+            dialog.showModal();
+        }
+    });
+})();

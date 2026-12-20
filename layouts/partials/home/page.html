@@ -56,7 +56,7 @@
   </div>
 </section>
 
-<section class="home-quote-band" aria-label="From the essays" aria-roledescription="carousel">
+<section id="quotes" class="home-quote-band" aria-label="From the essays" aria-roledescription="carousel">
   <div class="home-wrap">
     <div class="quote-stack">
       {{- range $i, $quote := $home.quotes }}
@@ -65,7 +65,7 @@
         {{ partial "home/illustration.html" .drawing }}
         <div>
           <blockquote>“{{ .text }}”</blockquote>
-          <figcaption>From <a href="{{ $post.RelPermalink }}">{{ $post.Title }}</a> · {{ $post.ReadingTime }} min read</figcaption>
+          <figcaption>From <a href="{{ $post.RelPermalink }}">{{ $post.Title }}</a> · {{ $post.ReadingTime }}&nbsp;min&nbsp;read</figcaption>
         </div>
       </figure>
       {{- end }}
@@ -74,7 +74,6 @@
       {{- range $i, $quote := $home.quotes }}
       <button type="button" class="quote-dot" aria-label="Quote {{ add $i 1 }} of {{ len $home.quotes }}: {{ .text }}" aria-pressed="{{ if $i }}false{{ else }}true{{ end }}"></button>
       {{- end }}
-      <button type="button" class="quote-play" aria-label="Pause rotation"></button>
     </div>
   </div>
 </section>
