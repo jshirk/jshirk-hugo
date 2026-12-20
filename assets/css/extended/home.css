@@ -419,7 +419,7 @@
   }
 }
 
-#home-topics, .home-browse { text-align: center; }
+#home-topics, #home-favorites, .home-browse { text-align: center; }
 
 /* Keep the existing dark surfaces. Only the light homepage uses the sage palette. */
 html:not(.dark) .main-home:has(.home-hero) {

@@ -6,7 +6,6 @@
 
 {{- if not .IsHome | and .Title }}
 <header class="page-header">
-  {{- if ne .Data.Plural "categories" }}{{ partial "breadcrumbs.html" . }}{{ end }}
   <h1>
     {{ .Title }}
     {{- if and (or (eq .Kind `term`) (eq .Kind `section`)) (.Param "ShowRssButtonInSectionTermList") }}

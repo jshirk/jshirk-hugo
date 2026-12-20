@@ -28,6 +28,7 @@ html {
 }
 
 .site-logo {
+  touch-action: manipulation;
   grid-area: brand;
   justify-self: start;
   display: flex;

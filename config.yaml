@@ -20,7 +20,7 @@ params:
   mainSections: ["blog"]
   show_latest_posts: true
   showtoc: true
-  ShowBreadCrumbs: true
+  ShowBreadCrumbs: false
   ShowFullTextinRSS: true
   ShowPostNavLinks: true
   ShowReadingTime: true

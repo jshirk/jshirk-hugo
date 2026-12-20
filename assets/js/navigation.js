@@ -35,6 +35,52 @@
         last.hidden = false;
     }
     dialog.querySelector('.site-button').addEventListener('click', draw);
+    function coffeeBreak() {
+        draw();
+        dialog.showModal();
+    }
+
+    // Only touch taps wait for a repeat. Mouse, keyboard and modified clicks stay native.
+    const logo = document.querySelector('.site-logo');
+    if (logo) {
+        let taps = 0;
+        let timer;
+        let touch = false;
+        function reset() {
+            clearTimeout(timer);
+            taps = 0;
+            touch = false;
+        }
+        document.addEventListener('pointerdown', e => {
+            if (!logo.contains(e.target) || !e.isPrimary || e.pointerType !== 'touch') {
+                reset();
+                return;
+            }
+            clearTimeout(timer);
+            touch = true;
+        });
+        document.addEventListener('pointercancel', reset);
+        window.addEventListener('pagehide', reset);
+        document.addEventListener('keydown', reset);
+        logo.addEventListener('click', e => {
+            if (!touch || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.defaultPrevented) {
+                reset();
+                return;
+            }
+            e.preventDefault();
+            touch = false;
+            if (++taps === 3) {
+                reset();
+                coffeeBreak();
+                return;
+            }
+            timer = setTimeout(() => {
+                reset();
+                location.assign(logo.href);
+            }, 330);
+        });
+    }
+
     const keys = { ArrowUp: 'U', ArrowDown: 'D', ArrowRight: 'R', ArrowLeft: 'L', a: 'A', b: 'B', A: 'A', B: 'B' };
     let sequence = '';
     document.addEventListener('keydown', e => {
@@ -47,8 +93,7 @@
         sequence = Object.hasOwn(keys, e.key) ? (sequence + keys[e.key]).slice(-10) : '';
         if (sequence === 'UUDDURURBA' || sequence === 'UUDDLRLRBA') {
             sequence = '';
-            draw();
-            dialog.showModal();
+            coffeeBreak();
         }
     });
 })();
