@@ -1,6 +1,6 @@
 headline: What makes a life useful?
 description: That’s the question I’ve been asking myself for decades. I don’t have it all figured out, but I do know that the more I apply the teachings of Jesus to my life, the more useful my life becomes.
-application: I write at the intersection of three things I’m passionate about—theology, technology, and methodology. I’m trying to work out what it looks like to love God and my neighbor today.
+application: I write at the intersection of three things I’m passionate about—[theology](/categories/theology/), [technology](/categories/technology/), and [methodology](/categories/methodology/). I’m trying to work out what it looks like to love God and my neighbor today.
 # Pick posts that aren't already on the homepage (topic panels, quote band, recent list)
 favorites:
   - slug: highlight-reels
@@ -12,11 +12,21 @@ favorites:
   - slug: actual-constraints
     label: Thinking
     description: I thought my kids were keeping us from getting out the door on time. Turns out I was in a hurry for no good reason.
-quote:
-  slug: helping-grievers
-  text: Say something. Show up. Don’t try to fix anything.
+quotes:
+  - slug: helping-grievers
+    text: Say something. Show up. Don’t try to fix anything.
+    drawing: chairs
+  - slug: how-we-work
+    text: No one has ever changed the world by being a speedy email responder.
+    drawing: flight
+  - slug: stop-praying-for-people
+    text: Stop praying for people. And start praying with them.
+    drawing: coffee
+  - slug: 5-years
+    text: Write to make a difference. Write to be helpful. Write to love your neighbor.
+    drawing: pen
 about:
-  title: Hey there,
-  description: I’m Jordan, a husband living in Ljubljana, Slovenia. I’m trying to help others live the life they were created for.
+  title: Hey there
+  description: I’m Jordan, a husband and father living in Ljubljana, Slovenia. I’m trying to help others live the life they were created for.
   more: I have more ideas than time, and I’m much better at building things than I am at maintaining them.
   writing: I write to figure out what I think, and when I find something that helps me, I can’t help but share it with others.

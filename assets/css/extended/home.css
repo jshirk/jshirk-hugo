@@ -10,18 +10,19 @@
 }
 
 .home-hero {
-  padding-block: clamp(2rem, 4vw, 3.25rem);
+  padding-block: clamp(1.35rem, 4vw, 2.6rem);
 }
 
 .home-hero h1 {
-  max-width: 17ch;
-  font-size: clamp(2.4rem, 5.6vw, 4.6rem);
+  text-wrap: balance;
+  font-size: clamp(2rem, 6.1vw, 3.65rem);
   line-height: 1.07;
 }
 
 .home-hero p {
-  max-width: 57ch;
-  margin-block-start: 1rem;
+  max-width: 74ch;
+  margin-block-start: .72rem;
+  text-wrap: pretty;
   color: var(--ink-2);
   font-size: clamp(1.0625rem, 1.65vw, 1.25rem);
 }
@@ -41,7 +42,7 @@
   border-radius: 2em;
 }
 
-.home-browse a,
+.home-hero a, .home-browse a,
 .home-topic-quote a, .home-quote-band a {
   text-decoration: underline;
   text-underline-offset: 0.24em;
@@ -234,14 +235,14 @@
 }
 
 .home-quote-band {
-  padding-block: clamp(2.75rem, 6vw, 4.5rem);
+  padding-block: clamp(1.6rem, 4vw, 3rem) 1rem;
   border-block: 1px solid var(--rule);
   background: var(--entry);
 }
 
 .home-quote-band blockquote {
-  max-width: 29ch;
-  font-size: clamp(1.9rem, 4.2vw, 3.4rem);
+  text-wrap: balance;
+  font-size: clamp(1.55rem, 3.6vw, 2.8rem);
 }
 
 .home-recent {
@@ -258,7 +259,7 @@
   display: grid;
   align-content: start;
   justify-items: start;
-  gap: 0.9rem;
+  gap: .68rem;
 }
 
 .home-about .site-button {
@@ -268,8 +269,8 @@
 .home-greeting {
   display: flex;
   align-items: center;
-  gap: 1.25rem;
-  margin-block-end: 0.35rem;
+  gap: 1rem;
+  margin-block-end: .15rem;
 }
 
 .portrait-link {
@@ -285,7 +286,7 @@
 }
 
 .home-greeting img {
-  inline-size: clamp(4.5rem, 11vw, 6rem);
+  inline-size: clamp(3.75rem, 10vw, 5.5rem);
   block-size: auto;
   box-shadow: 0 0 0 3px var(--paper), 0 0 0 4px var(--accent);
 }
@@ -351,10 +352,6 @@
 }
 
 @media (min-width: 900px) {
-  .home-hero h1, .home-hero p {
-    max-width: none;
-  }
-
   #home-topics {
     text-align: center;
   }
@@ -381,4 +378,69 @@
     scroll-behavior: smooth;
   }
 
+}
+
+.home-hero a {
+  color: var(--accent);
+  text-decoration-color: color-mix(in srgb, currentColor 60%, transparent);
+}
+.home-hero a:hover { text-decoration-color: currentColor; }
+@media (max-width: 719px) {
+  .home-wrap { padding-inline: clamp(1.125rem, 5vw, 2rem); }
+  .home-hero p, .home-about p { font-size: 1.025rem; line-height: 1.55; }
+  .home-split { gap: 1.8rem; }
+}
+
+/* Reserve space for the longest quote so the letter below never shifts. */
+.quote-stack { display: grid; touch-action: pan-y pinch-zoom; }
+.quote-page {
+  grid-area: 1 / 1;
+  display: grid;
+  align-items: center;
+  align-content: center;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+.quote-page[aria-hidden="true"] { visibility: hidden; opacity: 0; }
+.quote-sketch { color: var(--accent); width: 88px; height: auto; }
+.quote-controls:not([hidden]) { display: flex; margin-top: .65rem; }
+.quote-controls button {
+  display: grid;
+  place-items: center;
+  color: var(--accent);
+  width: 36px;
+  height: 40px;
+  border-radius: 50%;
+}
+.quote-dot::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: 1.5px solid currentColor;
+}
+.quote-dot[aria-pressed="true"]::before { background: currentColor; }
+.quote-dot:hover::before { outline: 1px solid currentColor; outline-offset: 3px; }
+.quote-play::before {
+  content: "";
+  height: 12px;
+  width: 9px;
+  border-inline: 3px solid currentColor;
+}
+.quote-play.paused::before {
+  width: 0;
+  height: 0;
+  border: 6px solid transparent;
+  border-left: 10px solid currentColor;
+  margin-left: 6px;
+}
+@media (min-width: 700px) {
+  .quote-page { grid-template-columns: minmax(0, 1fr) 21%; gap: 3rem; }
+  .quote-sketch { grid-area: 1 / 2; width: 100%; max-width: 190px; justify-self: center; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .quote-page[aria-hidden="false"] { animation: turn-quote .45s ease-out; }
+  @keyframes turn-quote {
+    from { opacity: 0; transform: translateX(9px); }
+  }
 }

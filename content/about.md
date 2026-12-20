@@ -22,7 +22,7 @@ Years ago [I asked](/blog/5-years/), “Does telling people how to save a buck o
 
 I’m still not sure. But if you’re my neighbor and I know how to save you a buck, why wouldn’t I tell you?
 
-Most of what I share here comes from things I’m trying in my own life. That’s how [praying with strangers](/blog/stop-praying-for-people/), [budgeting apps](/blog/ynab/), and [how to make a really good cup of coffee](/blog/aeropress/) all end up on the same website. It’s stuff I’m learning and things I love.
+Most of what I share here comes from things I’m trying in my own life. That’s how [praying with strangers](/blog/stop-praying-for-people/), [budgeting apps](/blog/ynab/), and [how to make a really good cup of coffee](/blog/chemex-instructions/) all end up on the same website. It’s stuff I’m learning and things I love.
 
 You’ll often find me lifting heavy things, spending time in nature, or scribbling in a notebook. More than anything, I’m learning to be fully present with the people I love and to live for what will still matter a hundred years from now.
 

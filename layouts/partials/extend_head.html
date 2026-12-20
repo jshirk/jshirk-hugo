@@ -13,3 +13,6 @@
 {{- if and hugo.IsProduction (eq site.BaseURL "https://jshirk.com/") }}
 <script data-goatcounter="https://jshirk.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 {{- end }}
+
+{{- $nav := resources.Get "js/navigation.js" | resources.Minify | fingerprint }}
+<script defer src="{{ $nav.RelPermalink }}" integrity="{{ $nav.Data.Integrity }}"></script>

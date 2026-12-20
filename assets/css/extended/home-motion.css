@@ -101,17 +101,17 @@
     animation: wrench-turn 700ms cubic-bezier(.3, 1.4, .5, 1);
   }
 
-  .home-letter.is-playing .letter-sheet {
+  :is(.home-letter.is-playing, .header-subscribe:hover, .header-subscribe:focus-visible) .letter-sheet {
     animation: letter-lift 1500ms ease-in-out;
   }
 
-  .home-letter.is-playing .letter-flap,
-  .home-letter.is-playing .letter-back {
+  :is(.home-letter.is-playing, .header-subscribe:hover, .header-subscribe:focus-visible) .letter-flap,
+  :is(.home-letter.is-playing, .header-subscribe:hover, .header-subscribe:focus-visible) .letter-back {
     transform-origin: 50% 0;
     animation: envelope-front 1500ms ease-in-out;
   }
 
-  .home-letter.is-playing .letter-back {
+  :is(.home-letter.is-playing, .header-subscribe:hover, .header-subscribe:focus-visible) .letter-back {
     animation-name: envelope-back;
   }
 

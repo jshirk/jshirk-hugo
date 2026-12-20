@@ -14,7 +14,10 @@
       <span>The Useful Life</span>
     </a>
 
-    <nav class="header-jumps" aria-label="Site">
+    <button class="header-icon nav-toggle" type="button" aria-controls="primary-links" aria-expanded="false" aria-label="Menu" hidden>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg>
+    </button>
+    <nav id="primary-links" class="header-jumps" aria-label="Site">
       <a href="{{ (site.GetPage "/blog").RelPermalink }}">All posts</a>
       <a href="{{ (site.GetPage "/about").RelPermalink }}">About</a>
       <a href="{{ (site.GetPage "/tools").RelPermalink }}">Tools</a>
@@ -41,6 +44,8 @@
       </button>
       {{- end }}
     </div>
-    <a class="site-button header-subscribe" href="{{ $signup }}">Subscribe</a>
+    <a class="header-subscribe" href="{{ $signup }}" aria-label="Newsletter" title="Newsletter">
+      {{ partial "letter.html" 26 }}<span>Newsletter</span>
+    </a>
   </div>
 </header>
