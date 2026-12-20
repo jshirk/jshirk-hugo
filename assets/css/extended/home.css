@@ -389,7 +389,7 @@
   gap: 1rem;
 }
 .quote-page[aria-hidden="true"] { visibility: hidden; opacity: 0; }
-.quote-sketch { color: var(--accent); width: 68px; height: auto; }
+.quote-sketch { overflow: visible; color: var(--accent); width: 68px; height: auto; }
 .quote-controls:not([hidden]) { display: flex; justify-content: center; margin-top: .65rem; }
 .quote-controls button {
   display: grid;
@@ -471,8 +471,12 @@ html:not(.dark) .home-weekly .weekly-band {
   .in-view .quote-page[aria-hidden="false"] .quote-sketch {
     animation: mark-arrival .65s ease-out both;
   }
-  .in-view [aria-hidden="false"] .paper-plane { animation: launch-note .9s ease-out both; }
-  .in-view [aria-hidden="false"] .flight-trail { animation: mark-arrival .42s .42s ease-out both; }
+  .in-view [aria-hidden="false"] .chair-left { animation: scoot-in .86s .24s ease-in-out both; }
+  .in-view [aria-hidden="false"] .paper-plane { animation: launch-note .85s .48s ease-out both; }
+  .in-view [aria-hidden="false"] .flight-reveal {
+    stroke-dasharray: 100;
+    animation: trace-loop 1.05s .18s ease-in-out both;
+  }
   .in-view [aria-hidden="false"] .prayer-heart {
     transform-box: fill-box;
     transform-origin: center;
@@ -484,7 +488,13 @@ html:not(.dark) .home-weekly .weekly-band {
     animation: finish-line .85s .25s ease-in-out both;
   }
   @keyframes mark-arrival { from { opacity: 0; transform: translateY(6px); } }
-  @keyframes launch-note { from { transform: translate(-6px, 5px); opacity: 0; } }
+  @keyframes scoot-in {
+    from { transform: translateX(-4px); }
+    45% { transform: translate(-3px, -1px); }
+    72% { transform: translateX(-2px); }
+  }
+  @keyframes trace-loop { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+  @keyframes launch-note { from { transform: translate(-4px, 3px); opacity: 0; } }
   @keyframes quiet-beat { 35%, 70% { transform: scale(1.13); } 55% { transform: scale(1); } }
   @keyframes write-note { from { transform: translate(-2px, 0); } 50% { transform: translate(-1px, -1px); } }
   @keyframes finish-line { from { stroke-dashoffset: 4; } }
