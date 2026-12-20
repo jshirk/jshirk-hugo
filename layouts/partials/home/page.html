@@ -3,13 +3,6 @@
 {{- $bySlug := partialCached "blog-by-slug.html" site }}
 {{- $featured := partial "curated-article.html" (dict "articles" $bySlug "slug" $home.quote.slug "source" "data/home.yaml featured quote") }}
 
-<div class="home-motto home-wrap">
-  <p>{{- range $index, $line := $home.motto -}}
-    {{- if $index }}<span class="home-motto-separator" aria-hidden="true">·</span>{{ end -}}
-    <span>{{ $line }}</span>
-  {{- end }}</p>
-</div>
-
 <section class="home-hero home-wrap">
   <h1 id="moving-from-chaos-to-clarity-through-decisive-action">{{ $home.headline }}</h1>
   <p>{{ $home.description }}</p>
@@ -18,12 +11,17 @@
 
 <div class="home-wrap home-section home-split">
   <section class="home-about" id="about" aria-labelledby="home-about">
-    <img src="{{ "images/jordan-shirkman.webp" | relURL }}" alt="Jordan Shirkman, smiling outdoors" width="132" height="132" decoding="async">
-    <h2 id="home-about">{{ $home.about.title }}</h2>
+    {{- $about := (site.GetPage "/about").RelPermalink }}
+    <div class="home-greeting">
+      <a class="portrait-link" href="{{ $about }}" aria-label="About Jordan Shirkman">
+        <img src="{{ "images/jordan-shirkman.webp" | relURL }}" alt="" width="96" height="96" decoding="async">
+      </a>
+      <h2 id="home-about">{{ $home.about.title }}</h2>
+    </div>
     <p>{{ $home.about.description }}</p>
     <p>{{ $home.about.more }}</p>
     <p>{{ $home.about.writing }}</p>
-    <a class="home-arrow" href="{{ (site.GetPage "/about").RelPermalink }}">More about me</a>
+    <a class="site-button" href="{{ $about }}">More about me</a>
   </section>
 
   <section id="recent" aria-labelledby="home-recent">
@@ -36,7 +34,7 @@
         </li>
       {{- end }}
     </ul>
-    <a class="site-button" href="{{ $blog.RelPermalink }}">Browse all {{ len .articles }} articles</a>
+    <a class="site-button" href="{{ $blog.RelPermalink }}">Browse all {{ len .articles }} posts</a>
   </section>
 </div>
 

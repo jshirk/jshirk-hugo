@@ -8,4 +8,4 @@ That’s the question I’ve been asking myself for decades. I don’t have it a
 
 I write at the intersection of three things I’m passionate about—theology, technology, and methodology. I’m trying to work out what it looks like to love God and my neighbor today.
 
-[More about me](/about/) · [Browse all articles](/blog/) · [How can I help?](#topics)
+[More about me](/about/) · [Browse all posts](/blog/) · [How can I help?](#topics)

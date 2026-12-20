@@ -4,18 +4,32 @@
   outline-offset: 3px;
 }
 
+html {
+  scroll-padding-block-start: 112px;
+}
+
+.header {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 20;
+  background: var(--paper);
+  border-block-end: 1px solid var(--rule);
+}
+
 .site-header-inner {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas: "brand actions" "links subscribe";
   align-items: center;
-  justify-content: space-between;
-  gap: 6px 12px;
+  gap: 2px 8px;
   max-inline-size: calc(var(--nav-width) + var(--gap) * 2);
   margin-inline: auto;
-  padding: 12px var(--gap);
+  padding: 5px var(--gap) 9px;
 }
 
 .site-logo {
+  grid-area: brand;
+  justify-self: start;
   display: flex;
   align-items: center;
   gap: 10px;
@@ -40,13 +54,14 @@
 }
 
 .header-actions {
+  grid-area: actions;
+  justify-self: end;
   gap: 2px;
 }
 
 .header-jumps {
-  order: 1;
-  flex-basis: 100%;
-  gap: 6px 20px;
+  grid-area: links;
+  gap: 4px clamp(12px, 5vw, 28px);
   font-size: 0.9375rem;
 }
 
@@ -58,7 +73,7 @@
 .header-jumps a {
   display: inline-flex;
   align-items: center;
-  min-block-size: 32px;
+  min-block-size: 40px;
 }
 
 .header-jumps a:hover, .footer-nav a:hover {
@@ -118,8 +133,10 @@
 }
 
 .header-subscribe {
-  display: none;
-  margin-inline-start: 8px;
+  grid-area: subscribe;
+  justify-self: end;
+  min-block-size: 38px;
+  padding: 0.35em 0.85em;
   font-size: 0.875rem;
   color: var(--ink);
   background: transparent;
@@ -158,14 +175,34 @@
   opacity: 1;
 }
 
-@media (min-width: 640px) {
+@media (max-width: 359px) {
+  .site-logo {
+    gap: 6px;
+    font-size: 1.0625rem;
+  }
+
   .header-jumps {
-    order: 0;
-    flex-basis: auto;
-    margin-inline-start: auto;
+    font-size: 0.875rem;
+  }
+}
+
+@media (min-width: 720px) {
+  html {
+    scroll-padding-block-start: 76px;
+  }
+
+  .site-header-inner {
+    grid-template-columns: 1fr auto auto auto;
+    grid-template-areas: "brand links actions subscribe";
+    gap: 12px;
+    padding-block: 10px;
+  }
+
+  .header-jumps {
+    gap: 20px;
   }
 
   .header-subscribe {
-    display: inline-flex;
+    min-block-size: 44px;
   }
 }

@@ -14,19 +14,10 @@
       <span>The Useful Life</span>
     </a>
 
-    {{- /* The same links on every page. Favorites and Recent go to those homepage sections, About to
-           the About page; Newsletter and Subscribe go to the signup on this page when it has one,
-           otherwise the homepage's. */}}
     <nav class="header-jumps" aria-label="Site">
-      {{- with site.GetPage "/tools" }}
-      <a href="{{ .RelPermalink }}">Tools</a>
-      {{- end }}
-      <a href="{{ site.Home.RelPermalink }}#favorites">Favorites</a>
-      <a href="{{ site.Home.RelPermalink }}#recent">Recent</a>
-      {{- with site.GetPage "/about" }}
-      <a href="{{ .RelPermalink }}">About</a>
-      {{- end }}
-      <a href="{{ $signup }}">Newsletter</a>
+      <a href="{{ (site.GetPage "/blog").RelPermalink }}">All posts</a>
+      <a href="{{ (site.GetPage "/about").RelPermalink }}">About</a>
+      <a href="{{ (site.GetPage "/tools").RelPermalink }}">Tools</a>
     </nav>
 
     <div class="header-actions">
@@ -49,7 +40,7 @@
         </svg>
       </button>
       {{- end }}
-      <a class="site-button header-subscribe" href="{{ $signup }}">Subscribe</a>
     </div>
+    <a class="site-button header-subscribe" href="{{ $signup }}">Subscribe</a>
   </div>
 </header>

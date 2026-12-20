@@ -35,7 +35,7 @@ h1, h2, h3, h4, h5, h6, .site-logo {
 /* Playfair Display SC has no small-cap "fi"/"fl" ligatures: its ligatures draw lowercase
    letters in the middle of small caps (a lowercase "fi" in GRATIFICATION). Turn them off. */
 h1, h2, h3, h4, h5, h6, .site-logo,
-.home-motto p, .home-topic-quote blockquote, .home-quote-band blockquote {
+.home-topic-quote blockquote, .home-quote-band blockquote {
   font-variant-ligatures: no-common-ligatures;
 }
 

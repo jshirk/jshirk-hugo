@@ -9,19 +9,6 @@
   padding-inline: var(--gap);
 }
 
-.home-motto p {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0 0.65em;
-  padding-block: 9px;
-  border-block: 1px solid var(--rule);
-  color: var(--ink-2);
-  font-family: 'Playfair Display SC', Georgia, serif;
-  font-size: 0.875rem;
-  text-align: center;
-}
-
 .home-hero {
   padding-block: clamp(2rem, 4vw, 3.25rem);
 }
@@ -50,24 +37,14 @@
   justify-content: space-between;
 }
 
-.home-split .site-button {
+.home-split .site-button, .author-note .site-button {
   border-radius: 2em;
 }
 
-.home-arrow, .home-browse a,
+.home-browse a,
 .home-topic-quote a, .home-quote-band a {
   text-decoration: underline;
   text-underline-offset: 0.24em;
-}
-
-.home-arrow {
-  color: var(--accent);
-  font-size: 0.9375rem;
-  font-weight: 600;
-}
-
-.home-arrow::after {
-  content: " →";
 }
 
 .home-section {
@@ -281,12 +258,40 @@
   display: grid;
   align-content: start;
   justify-items: start;
-  gap: 0.75rem;
+  gap: 0.9rem;
 }
 
-.home-about img {
+.home-about .site-button {
+  margin-block-start: 0.35rem;
+}
+
+.home-greeting {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-block-end: 0.35rem;
+}
+
+.portrait-link {
+  display: block;
+  flex: none;
   border-radius: 50%;
+  outline-offset: 6px;
+}
+
+.portrait-link img {
+  display: block;
+  border-radius: inherit;
+}
+
+.home-greeting img {
+  inline-size: clamp(4.5rem, 11vw, 6rem);
+  block-size: auto;
   box-shadow: 0 0 0 3px var(--paper), 0 0 0 4px var(--accent);
+}
+
+.portrait-link:hover img {
+  box-shadow: 0 0 0 3px var(--paper), 0 0 0 5px var(--accent);
 }
 
 .home-about h2 {
@@ -368,16 +373,6 @@
 
   .home-topic-panel {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
-  }
-}
-
-@media (max-width: 860px) {
-  .header-jumps:has(a[href$="#favorites"]) {
-    order: 1;
-    flex-basis: 100%;
-    margin-inline-start: 0;
-    justify-content: space-between;
-    gap: 4px 8px;
   }
 }
 

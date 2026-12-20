@@ -28,7 +28,7 @@ params:
   hideAuthor: true        # one writer, so no "By Jordan Shirkman" on every post; still in structured data
   tagline: "The Useful Life"
   footer:
-    text: "Learning to live the way Jesus lived."   # after the copyright line in the footer
+    text: "The Useful Life"   # after the copyright line in the footer
   logo:
     # The header mark is static/images/logo-mark.png, drawn in the text colour by CSS
     text: "Jordan Shirkman | The Useful Life"
@@ -75,12 +75,6 @@ markup:
 # Navigation Menu
 menu:
   main:
-    - name: "Topics"
-      pageRef: /topics
-      weight: 2
-    - name: "Articles"
-      pageRef: /blog
-      weight: 3
     - name: "Archive"
       pageRef: /archive
       weight: 4
