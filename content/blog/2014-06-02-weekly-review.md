@@ -1,5 +1,6 @@
 ---
 title: 'Getting Things Done: The Weekly Review'
+description: "The weekly review is my time to get caught up and prepare for the week ahead. Here’s the template I use on Sunday evenings."
 author: Jordan Shirkman
 type: post
 date: 2014-06-02T09:00:11+00:00

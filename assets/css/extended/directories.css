@@ -89,3 +89,18 @@
   margin-block-start: 0.5rem;
   font-size: 0.85rem;
 }
+
+.topic-others {
+  margin-block: 1.5rem 2.5rem;
+  color: var(--secondary);
+}
+
+.topic-others a {
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 0.2em;
+}
+
+.topic-others a:hover {
+  color: var(--accent);
+}

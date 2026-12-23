@@ -31,7 +31,7 @@
   </div>
   {{- else if (ne (.Param "hideSummary") true) }}
   <div class="entry-content">
-    <p>{{ partial "summary.html" . | plainify | htmlUnescape }}{{ if .Truncated }}...{{ end }}</p>
+    <p>{{ with .Description }}{{ . }}{{ else }}{{ partial "summary.html" . | plainify | htmlUnescape }}{{ if .Truncated }}...{{ end }}{{ end }}</p>
   </div>
   {{- end }}
   {{- if not (.Param "hideMeta") }}

@@ -28,5 +28,32 @@
       {{- end }}
     {{- end }}
   </ol>
+
+  {{- with $collection.more }}
+  <h2>Keep reading</h2>
+  <ul class="directory-list">
+    {{- range . }}
+      {{- $article := partial "curated-article.html" (dict "articles" $bySlug "slug" .slug "source" $collection.title) }}
+      {{- if $article }}
+      <li>
+        <a href="{{ $article.RelPermalink }}">{{ $article.Title }}</a>
+        <p>{{ .description | default (partial "description.html" $article) }}</p>
+        <p class="home-meta">{{ $article.ReadingTime }} min read</p>
+      </li>
+      {{- end }}
+    {{- end }}
+  </ul>
+  {{- end }}
 </section>
+
+<nav class="topic-others" aria-label="Other topics">
+  <p>Other topics:
+    {{- range $i, $other := where site.Data.collections "id" "ne" $collection.id }}
+      {{- if $i }} <span aria-hidden="true">·</span>{{ end }}
+      {{- with site.GetPage (printf "/topics/%s" .id) }} <a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+    {{- end }}
+  </p>
+</nav>
+
+{{ partial "newsletter.html" (dict "page" . "variant" "band") }}
 {{- end }}

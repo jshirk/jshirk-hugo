@@ -1,5 +1,6 @@
 ---
 title: "You Can't Change Alone"
+description: "Any change is easier with friends. Why you have to invite people in, and how to be the friend you want to be."
 author: "Jordan Shirkman"
 type: post
 date: 2025-04-26T01:01:22+00:00

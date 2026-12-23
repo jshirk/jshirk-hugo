@@ -1,3 +1,4 @@
-{{- /* A page's summary without WordPress-era shortcodes (see post-content.html). A summary can
-       end partway through a footnote, so an unclosed one is dropped too. Returns HTML. */ -}}
-{{- return (.Summary | string | replaceRE `(?s)\[footnote\].*?(\[/footnote\]|$)` "" | replaceRE `\[tweetmeme[^\]]*\]` "") -}}
+{{- /* A page's summary without WordPress-era shortcodes or unrendered Markdown images (see
+       post-content.html). A summary can end partway through a footnote, so an unclosed one is
+       dropped too. Returns HTML. */ -}}
+{{- return (.Summary | string | replaceRE `(?s)\[footnote\].*?(\[/footnote\]|$)` "" | replaceRE `\[tweetmeme[^\]]*\]` "" | replaceRE `!\[[^\]]*\]\([^)]*(\)|$)` "" | replaceRE `\*\*` "") -}}

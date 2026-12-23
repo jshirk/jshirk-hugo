@@ -77,19 +77,7 @@
   "articleBody": {{ partial "post-content.html" .Content | safeJS | htmlUnescape | plainify }},
   "wordCount" : "{{ .WordCount }}",
   "inLanguage": {{ .Language.Lang | default "en-us" }},
-  {{ if .Params.cover.image -}}
-  "image":
-    {{- if (ne .Params.cover.relative true) -}}
-    {{ .Params.cover.image | absURL }},
-    {{- else -}}
-    {{ (path.Join .RelPermalink .Params.cover.image ) | absURL }},
-    {{- end}}
-  {{- else }}
-    {{- $images := partial "partials/templates/_funcs/get-page-images" . -}}
-    {{- with index $images 0 -}}
-  "image": {{ .Permalink }},
-    {{- end }}
-  {{- end -}}
+  "image": {{ (partial "og-image.html" .).url }},
   "datePublished": {{ .PublishDate }},
   "dateModified": {{ .Lastmod }},
   "author": {{ $personRef | jsonify | safeJS }},

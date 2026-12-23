@@ -1,5 +1,6 @@
 ---
 title: Living for Notifications
+description: "Notifications are instant validation, and I’m practically addicted to them. A few theories on why, and how I’m fighting it."
 author: Jordan Shirkman
 type: post
 date: 2013-11-09T10:00:02+00:00

@@ -1,3 +1,5 @@
+# The five topics on the homepage, Start Here and /topics/<id>/.
+# `articles`: the three to read first, in order. `more`: further reading, topic pages only.
 - id: habits
   label: Habits
   title: Habits & Daily Rhythms
@@ -10,6 +12,13 @@
       description: Most of what we do each day we've done hundreds of times before. Three tiny steps for making those repeats work for you.
     - slug: morning-manifesto
       description: "Four minutes each morning to remember what is easiest to forget: loving God and my wife, that I'll die, and that life is not a vacation."
+  more:
+    - { slug: evening-routine }
+    - { slug: journaling }
+    - { slug: create-your-manifesto }
+    - { slug: affirmations-as-jigs }
+    - { slug: iterating }
+    - { slug: cant-change-alone }
 - id: focus
   label: Focus
   title: Work, Time & Focus
@@ -22,6 +31,13 @@
       description: I was in a hurry, my kids were taking their time, and I was pretty sure I knew whose fault it was.
     - slug: using-time
       description: Rich or poor, everyone gets 24 hours. Practical ways to start spending yours more wisely.
+  more:
+    - { slug: 7-steps-weekly-schedule }
+    - { slug: weekly-review }
+    - { slug: using-friction }
+    - { slug: simplify-workflow }
+    - { slug: unfinished-work }
+    - { slug: over-confidence }
 - id: faith
   label: Faith
   title: Faith in Ordinary Life
@@ -34,6 +50,13 @@
       description: Planning can't guarantee outcomes. Where lasting peace comes from when life won't hold still.
     - slug: only-identity
       description: Where do you find your identity? The one answer that can't be taken from you.
+  more:
+    - { slug: helping-grievers }
+    - { slug: luther-meditation }
+    - { slug: meditate-day-night }
+    - { slug: organizing-prayers }
+    - { slug: family-worship }
+    - { slug: fathers-help }
 - id: money
   label: Money
   title: Money & Contentment
@@ -46,6 +69,12 @@
       description: Why we traded our spreadsheet for YNAB and how we got started.
     - slug: sticky-budget
       description: Five keys that kept us on a budget for years, even though I don’t like being boxed in.
+  more:
+    - { slug: three-step-budget }
+    - { slug: budgeting-objections }
+    - { slug: christian-buying-guide }
+    - { slug: subscription-limitation }
+    - { slug: high-cost }
 - id: tech
   label: Tech
   title: Tech & Tools
@@ -58,3 +87,8 @@
       description: A thorough, plain-language guide to protecting your most important accounts.
     - slug: voice-memo-transcription
       description: Use the built-in Voice Memos app and ChatGPT to turn spoken thoughts into clean text, for free.
+  more:
+    - { slug: internet-validation }
+    - { slug: living-for-notifications }
+    - { slug: pay-for-apps }
+    - { slug: logos-bible-software-review }

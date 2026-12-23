@@ -40,6 +40,12 @@ from `main`. Read `README.md` for build and deploy commands.
   (`f.convertkit.com`), and do not use class names or ids containing "newsletter",
   "subscribe" or "formkit": content blockers hide or block them.
 
+## Read next, topics and practice steps
+
+- `data/related.yaml` is written by `scripts/build_related.py`; rerun the script instead of editing it.
+- Steps in `data/practice.yaml` are copied word for word from the article. Never write one.
+- Signups are counted in GoatCounter as an event with the page path. Never send the email address.
+
 ## Checks before opening a PR
 
 ```bash

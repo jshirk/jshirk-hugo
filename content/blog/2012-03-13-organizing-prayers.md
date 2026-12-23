@@ -1,5 +1,6 @@
 ---
 title: Organizing Your Prayers
+description: "My prayer list kept growing, and I needed a system. How I split up the people and things I pray for across the week."
 author: Jordan Shirkman
 type: post
 date: 2012-03-13T10:00:18+00:00

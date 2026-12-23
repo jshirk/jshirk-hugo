@@ -58,6 +58,7 @@
   </div>
 
   {{- if eq .Section "blog" }}
+    {{- partial "practice.html" . }}
     {{- partial "author-note.html" . }}
   {{- end }}
 

@@ -7,6 +7,9 @@
   <div>
     <p class="author-note-greeting">{{ .greeting }}</p>
     <p>{{ .note }}</p>
+    {{- with .reply }}
+    <p>{{ . | markdownify }}</p>
+    {{- end }}
     {{- with site.GetPage "/about" }}
     <a class="site-button" href="{{ .RelPermalink }}">More about me</a>
     {{- end }}
