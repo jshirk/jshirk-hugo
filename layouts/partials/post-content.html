@@ -1,11 +1,46 @@
 {{- /*
-  An article's HTML, ready to show. 43 posts from the WordPress years still hold its
-  [footnote]…[/footnote] shortcodes, and two hold dead [tweetmeme …] share buttons; both
-  printed as raw text. Here the footnotes become numbered notes at the end of the article
-  (the same markup Goldmark writes for Markdown footnotes) and the share buttons go away.
-  The Markdown files themselves are not changed. Usage: partial "post-content.html" .Content
+  An article's HTML, ready to show. Posts from the WordPress years hold leftovers that would
+  print as raw text, so they are tidied here and the Markdown files stay unchanged:
+  - [footnote]…[/footnote] shortcodes become numbered notes at the end of the article (the same
+    markup Goldmark writes for Markdown footnotes), and dead [tweetmeme …] buttons go away.
+  - Markdown inside an HTML block is not rendered. ![alt](/images/file) becomes the image when
+    the file exists in static/. Images hot-linked from other sites are left out: many are
+    dead, and the rest would add requests to other servers.
+  - **bold** that Goldmark skipped because of a stray space or an HTML block becomes bold.
+  - HTML that was indented in the Markdown file, which Goldmark takes for a code sample, is
+    shown as HTML. Only blocks that open with a tag for text count; a real sample belongs in a
+    fenced block (three backticks), which this never touches.
+  - Empty headings, which screen readers announce as blank, are removed.
+  Usage: partial "post-content.html" .Content
 */ -}}
 {{- $html := string . | replaceRE `\[tweetmeme[^\]]*\]` "" }}
+{{- range findRE `(?s)<pre><code>&lt;(?:!--more--|p[ &]|dd[ &]|h[2-6][ &]).*?</code></pre>` $html }}
+  {{- $html = replace $html . (. | strings.TrimPrefix "<pre><code>" | strings.TrimSuffix "</code></pre>" | htmlUnescape) 1 }}
+{{- end }}
+{{- /* Set code samples aside, so nothing inside them changes */}}
+{{- $code := findRE `(?s)<pre.*?</pre>|<code.*?</code>` $html }}
+{{- range $i, $sample := $code }}
+  {{- $html = replace $html $sample (printf "@@code-%d@@" $i) 1 }}
+{{- end }}
+{{- range findRE `!\[[^\]]*\]\([^)]*\)` $html | uniq }}
+  {{- $alt := . | replaceRE `(?s)^!\[([^\]]*)\].*$` "$1" }}
+  {{- $src := . | replaceRE `(?s)^.*\]\(\s*([^)\s]*).*$` "$1" }}
+  {{- $img := "" }}
+  {{- $file := printf "static%s" $src }}
+  {{- if and (hasPrefix $src "/images/") (fileExists $file) }}
+    {{- $size := "" }}
+    {{- with try (images.Config $file) }}
+      {{- if not .Err }}{{ $size = printf ` width="%d" height="%d"` .Value.Width .Value.Height }}{{ end }}
+    {{- end }}
+    {{- $img = printf `<img src="%s" alt="%s"%s loading="lazy" decoding="async">` $src $alt $size }}
+  {{- end }}
+  {{- $html = replace $html . $img }}
+{{- end }}
+{{- $html = $html | replaceRE `\*\*([^*<>]{2,120}?)\*\*` "<strong>$1</strong>" }}
+{{- $html = $html | replaceRE `<h[1-6][^>]*>\s*</h[1-6]>` "" }}
+{{- range $i, $sample := $code }}
+  {{- $html = replace $html (printf "@@code-%d@@" $i) $sample 1 }}
+{{- end }}
 {{- with findRE `(?s)\[footnote\].*?\[/footnote\]` $html }}
   {{- $items := slice }}
   {{- range $i, $raw := . }}

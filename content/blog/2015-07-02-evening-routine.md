@@ -1,5 +1,6 @@
 ---
 title: Starting an Evening Routine
+description: "Two reminders, three steps. The simple evening routine I’m starting so I stop throwing away my nights."
 author: Jordan Shirkman
 type: post
 date: 2015-07-02T09:00:02+00:00

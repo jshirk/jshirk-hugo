@@ -46,6 +46,7 @@
              placeholder="you@example.com" required aria-describedby="{{ $id }}-fine">
       <button class="site-button" type="submit">Subscribe</button>
     </div>
-    <p class="weekly-fine" id="{{ $id }}-fine">Free. Unsubscribe in one click. No spam, ever.</p>
+    <p class="weekly-fine" id="{{ $id }}-fine">Free. Unsubscribe in one click. No spam, ever.
+      {{- if eq $variant "band" }}{{ with site.Home.OutputFormats.Get "rss" }} Prefer a feed reader? Here’s the <a href="{{ .RelPermalink }}">RSS feed</a>.{{ end }}{{ end }}</p>
   </form>
 </section>

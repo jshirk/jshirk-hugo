@@ -1,5 +1,6 @@
 ---
 title: 7 Steps to Taming Your Weekly Schedule
+description: "I tend to forget and lose things, so I’ve had to train myself to spend my time more wisely. Here are the seven steps I use."
 author: Jordan Shirkman
 type: post
 date: 2013-01-31T12:30:10+00:00

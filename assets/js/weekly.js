@@ -22,6 +22,10 @@ document.querySelectorAll('form[data-weekly-form]').forEach(function (form) {
           var fields = form.querySelector('.weekly-field');
           fields.parentNode.replaceChild(done, fields);
           errors.hidden = true;
+          // Count the signup in GoatCounter by page. The email address is never sent there.
+          if (window.goatcounter && window.goatcounter.count) {
+            window.goatcounter.count({ path: 'signup ' + location.pathname, title: 'Signup', event: true });
+          }
         } else if (data.status === 'quarantined' || !data.errors) {
           fallback(); // Kit wants an extra check, which its own page handles
         } else {

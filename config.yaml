@@ -75,6 +75,12 @@ markup:
 # Navigation Menu
 menu:
   main:
+    - name: "Start Here"
+      pageRef: /start-here
+      weight: 2
+    - name: "Topics"
+      pageRef: /topics
+      weight: 3
     - name: "Archive"
       pageRef: /archive
       weight: 4

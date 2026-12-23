@@ -108,6 +108,10 @@
 {{ range .AlternativeOutputFormats -}}
 <link rel="{{ .Rel }}" type="{{ .MediaType.Type | html }}" href="{{ .Permalink | safeURL }}">
 {{ end -}}
+{{- /* Let feed readers find the feed from an article or page, not only from the homepage */}}
+{{- if .IsPage }}{{ with site.Home.OutputFormats.Get "rss" }}
+<link rel="alternate" type="{{ .MediaType.Type | html }}" title="{{ site.Params.tagline }}" href="{{ .Permalink | safeURL }}">
+{{ end }}{{ end -}}
 {{- range .AllTranslations -}}
 <link rel="alternate" hreflang="{{ .Lang }}" href="{{ .Permalink }}">
 {{ end -}}

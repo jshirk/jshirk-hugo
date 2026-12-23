@@ -1,4 +1,4 @@
-{{- $hasNewsletter := or .IsHome (and .IsPage .Content (not (in (slice "search" "archives") .Layout))) -}}
+{{- $hasNewsletter := or .IsHome (and .IsPage (or .Content (eq .Section "topics")) (not (in (slice "search" "archives") .Layout))) -}}
 {{- $signup := printf "%s#weekly" (cond (and $hasNewsletter (not .IsHome)) "" site.Home.RelPermalink) -}}
 <header class="header">
   <div class="site-header-inner">

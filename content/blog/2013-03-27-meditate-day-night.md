@@ -1,5 +1,6 @@
 ---
 title: How I Meditate on The Word of God Day and Night
+description: "Psalm 1 talks about meditating on God’s law day and night. Here’s what that means and how I’m trying to do it."
 author: Jordan Shirkman
 type: post
 date: 2013-03-27T09:00:20+00:00
