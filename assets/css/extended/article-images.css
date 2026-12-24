@@ -5,7 +5,8 @@
 /* Only reviewed white-background photographs use the paper treatment. */
 .post-content img[data-product] {
   display: block;
-  width: auto;
+  /* Keep the width attribute so lazy images reserve space before decoding. */
+  object-fit: contain;
   max-width: min(100%, 300px);
   max-height: 300px;
   margin: 1.5rem auto;
