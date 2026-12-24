@@ -1,3 +1,50 @@
 .post-content img[width][height] {
   height: auto;
 }
+
+/* Only reviewed white-background photographs use the paper treatment. */
+.post-content img[data-product] {
+  display: block;
+  width: auto;
+  max-width: min(100%, 300px);
+  max-height: 300px;
+  margin: 1.5rem auto;
+  mix-blend-mode: multiply;
+  border-radius: 0;
+}
+
+/* Keep clear glass and dark equipment legible on charcoal. */
+.dark .post-content img[data-product] {
+  mix-blend-mode: normal;
+  background: white;
+  padding: 14px;
+  border-radius: 10px;
+  filter: brightness(.87) sepia(.12);
+}
+
+.post-content img[data-product="wrap"] {
+  max-width: min(100%, 210px);
+  max-height: 200px;
+  margin: 0 auto 1rem;
+}
+
+/* WordPress imports often have a hard break immediately after the image. */
+.post-content img[data-product="wrap"] + br {
+  display: none;
+}
+
+@media screen and (min-width: 680px) {
+  .post-content img[data-product="wrap"] {
+    float: right;
+    max-width: min(30%, 210px);
+    margin: .25rem 0 1rem 1.75rem;
+  }
+
+  .post-content:has(img[data-product="wrap"]) {
+    display: flow-root;
+  }
+
+  .post-content:has(img[data-product="wrap"]) :is(h2, h3, h4, h5, h6) {
+    clear: right;
+  }
+}
