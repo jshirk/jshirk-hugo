@@ -1,0 +1,45 @@
+{{- /* Apply only to rendered page HTML. Preserve the authored text and feeds. */ -}}
+{{- $html := string . -}}
+{{- $settings := site.Data.amazon -}}
+{{- $found := false -}}
+{{- range findRE `(?i)<a\s[^>]*?\bhref="https?://(?:(?:www\.|smile\.|m\.)?amazon\.com|amzn\.to|a\.co)(?:[/?#][^"]*)?"[^>]*>` $html | uniq -}}
+  {{- $original := . -}}
+  {{- $source := replaceRE `(?i)^<a\s.*?\bhref="([^"]+)".*$` "$1" . | htmlUnescape -}}
+  {{- $url := $source -}}
+  {{- $short := findRE `(?i)^https?://(amzn\.to|a\.co)/` $source -}}
+  {{- if $short -}}
+    {{- with index $settings.destinations (replaceRE `^https?://` "" $source) -}}
+      {{- $url = . -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $link := $original -}}
+  {{- if findRE `(?i)^https?://(www\.|smile\.|m\.)?amazon\.com([/?#]|$)` $url -}}
+    {{- $parts := split $url "#" -}}
+    {{- $base := split (index $parts 0) "?" -}}
+    {{- $path := replaceRE `(?i)^https?://(www\.|smile\.|m\.)?amazon\.com` "https://www.amazon.com" (index $base 0) -}}
+    {{- $fields := slice -}}
+    {{- range split (delimit (after 1 $base) "?") "&" -}}
+      {{- if and . (ne (lower (index (split . "=") 0)) "tag") -}}
+        {{- $fields = $fields | append . -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $fields = $fields | append (printf "tag=%s" $settings.tag) -}}
+    {{- $target := printf "%s?%s" $path (delimit $fields "&") -}}
+    {{- if gt (len $parts) 1 }}{{ $target = printf "%s#%s" $target (delimit (after 1 $parts) "#") }}{{ end -}}
+    {{- $href := index (findRE `(?i)\bhref="[^"]*"` $original) 0 -}}
+    {{- $link = replace $original $href (printf `href="%s"` (htmlEscape $target)) 1 -}}
+  {{- end -}}
+  {{- if not (findRE `(?i)\srel="[^"]*\bsponsored\b` $link) -}}
+    {{- if findRE `(?i)\srel="` $link -}}
+      {{- $link = replaceRE `(?i)\srel="` ` rel="sponsored ` $link -}}
+    {{- else -}}
+      {{- $link = replaceRE `^<a ` `<a rel="sponsored" ` $link -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $found = true -}}
+  {{- $html = replace $html $original $link -}}
+{{- end -}}
+{{- if and $found (not (in $html "As an Amazon Associate I earn from qualifying purchases")) -}}
+  {{- $html = printf `<p class="post-meta amazon-disclosure">As an Amazon Associate I earn from qualifying purchases.</p>%s` $html -}}
+{{- end -}}
+{{- return ($html | safeHTML) -}}
