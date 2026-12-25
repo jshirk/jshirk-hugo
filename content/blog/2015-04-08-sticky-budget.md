@@ -11,7 +11,7 @@ categories:
 ---
 Sticking to a plan is hard for me. I don’t like to be boxed in or [have limited options](https://jshirk.com/blog/both-ways/). But one thing I’ve successfully stuck to in the last three and a half years is a budget. Three years isn't exactly a &#8220;long haul&#8221; but in terms of budgeting, that's just shy of an eternity.
 
-[Last year](https://jshirk.com/blog/ynab/) I highlighted my favorite app for budgeting, [YNAB](http://ynab.refr.cc/B4QQBWJ). I can’t imagine not using it, and I wouldn’t dream of switching to anything else at this point. It’s a perfect blend of ease, features, and delight. I still whole-heartedly recommend it as the hands-down-best-budgeting app.
+[Last year](https://jshirk.com/blog/ynab/) I highlighted my favorite app for budgeting, [YNAB](https://www.ynab.com/referral?ref=hjtGScdNtYEwmP9n). I can’t imagine not using it, and I wouldn’t dream of switching to anything else at this point. It’s a perfect blend of ease, features, and delight. I still whole-heartedly recommend it as the hands-down-best-budgeting app.
 
 <p style="text-align: center;">
   ![Image](/images/Sticky-Budget.jpeg)<em>Sticking to a budget. Bad, I know.</em>
@@ -89,7 +89,7 @@ You don’t have to save every penny for retirement today. You don’t have to d
 
 I’ve tooted the budgeting horn here more times than I can count, but outside of Jesus, it’s been the single best thing for our marriage and for pursuing a life pleasing to God and enjoyable for us. It’s not easy, but it’s worth it, and I can’t overemphasize what a massive impact it will make on your life.
 
-### If you want to use the magical software we do called You Need a Budget, [download a free trial here](http://ynab.refr.cc/B4QQBWJ). When you’re ready to purchase it, use this [link](http://ynab.refr.cc/B4QQBWJ), and you’ll save $6 off the price tag once your trial is up.
+YNAB costs $109 a year or $14.99 a month (USD, plus applicable taxes). If you [sign up through my referral link](https://www.ynab.com/referral?ref=hjtGScdNtYEwmP9n), you can try it free for six weeks without a credit card. If you decide to subscribe, we each get an extra month free.
 
 Here are a few budgeting posts from the last few years if you want more info on getting started:
 
