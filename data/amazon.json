@@ -1,4 +1,24 @@
 {
   "tag": "thepoiofimp-20",
-  "destinations": {}
+  "destinations": {
+    "amzn.to/1OmD2NC": "https://www.amazon.com/dp/B000I1WP7W",
+    "amzn.to/1YU2T0N": "https://www.amazon.com/dp/B0000CF3HB",
+    "amzn.to/1OmEK1C": "https://www.amazon.com/dp/B001804CLY",
+    "amzn.to/1YU3bVH": "https://www.amazon.com/dp/B00018RRRK",
+    "amzn.to/1OmCJCk": "https://www.amazon.com/dp/B000IGOXLS",
+    "amzn.to/1Xx4g6B": "https://www.amazon.com/dp/1414319711",
+    "amzn.to/1Q0Oa3I": "https://www.amazon.com/dp/1476769923",
+    "amzn.to/1oIGjgY": "https://www.amazon.com/dp/1414336284",
+    "amzn.to/1ooTPpY": "https://www.amazon.com/dp/1433547074",
+    "amzn.to/1oIG5Xb": "https://www.amazon.com/dp/0544483944",
+    "amzn.to/1Q0NT0q": "https://www.amazon.com/dp/1476746583",
+    "amzn.to/1Q0NRpv": "https://www.amazon.com/dp/1591847613",
+    "amzn.to/1oIG3OQ": "https://www.amazon.com/dp/0830836993",
+    "amzn.to/1Q0NLOI": "https://www.amazon.com/dp/0804141231",
+    "amzn.to/1Xx3SVJ": "https://www.amazon.com/dp/0385539002",
+    "amzn.to/1HIh8wk": "https://www.amazon.com/dp/0553392042",
+    "amzn.to/1JeqUNY": "https://www.amazon.com/dp/081298160X",
+    "amzn.to/3RDNQgB": "https://www.amazon.com/dp/1400341043",
+    "amzn.to/4i46wRb": "https://www.amazon.com/dp/0525533338"
+  }
 }
