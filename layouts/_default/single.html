@@ -51,7 +51,7 @@
     {{- with .Params.portrait }}
     <img class="page-portrait" src="{{ . | relURL }}" alt="{{ $.Params.portraitAlt }}" width="132" height="132" decoding="async">
     {{- end }}
-    {{- $content := partial "post-content.html" .Content }}
+    {{- $content := partial "post-content.html" .Content | partial "amazon-links.html" }}
     {{- if not (.Param "disableAnchoredHeadings") }}
     {{- partial "anchored_headings.html" $content -}}
     {{- else }}{{ $content }}{{ end }}
