@@ -38,6 +38,11 @@ jobs:
       - name: Check internal links
         run: python3 scripts/check_links.py public
 
+      - name: Check malformed URLs and Amazon links offline
+        run: |
+          python3 -B scripts/test_amazon.py
+          python3 scripts/check_amazon.py public
+
       - name: Check metadata
         run: python3 scripts/check_meta.py public
 

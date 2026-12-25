@@ -47,5 +47,5 @@ The thing about each day you wake up is that it's more important than yesterday 
 </address>
 
 <address>
-  (Photo provided by <a href="http://http://www.flickr.com/photos/floridamemory/">State Library and Archives of Florida</a>)<br />
+  (Photo provided by <a href="https://www.flickr.com/photos/floridamemory/">State Library and Archives of Florida</a>)<br />
 </address>

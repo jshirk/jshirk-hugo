@@ -1,4 +1,4 @@
-"""Audit rendered Amazon anchors. Optionally inspect shortener headers without following them."""
+"""Audit Amazon links and repeated HTTP(S) schemes in all rendered anchors."""
 import argparse
 from collections import Counter
 import csv
@@ -12,6 +12,7 @@ from urllib.parse import parse_qsl, urlsplit
 
 US = {'amazon.com', 'www.amazon.com', 'smile.amazon.com', 'm.amazon.com'}
 SHORT = {'amzn.to', 'a.co'}
+REPEATED_SCHEME = re.compile(r'^https?://https?://', re.I)
 TAG = json.loads((Path(__file__).resolve().parents[1] / 'data/amazon.json').read_text())['tag']
 
 
@@ -24,6 +25,17 @@ class Links(HTMLParser):
         if name == 'a':
             attrs = dict(attrs)
             self.links.append((attrs.get('href') or '', (attrs.get('rel') or '').split()))
+
+
+def destination(href):
+    # urlsplit sees "http" as the host in http://http://example.org.
+    # Only check the prefix. Nested URLs in paths and queries are legitimate.
+    if REPEATED_SCHEME.match(href.lstrip()):
+        return None
+    try:
+        return urlsplit(href)
+    except ValueError:
+        return None
 
 
 def preview(url):
@@ -59,10 +71,12 @@ def main():
         links = Links()
         links.feed(html)
         for href, rel in links.links:
-            url = urlsplit(href)
-            host = url.hostname or ''
+            url = destination(href)
+            host = (url.hostname or '') if url else ''
             candidate = ''
-            if host in SHORT:
+            if url is None:
+                state = 'malformed'
+            elif host in SHORT:
                 state = 'short'
                 key = host + url.path
                 if key not in redirects:
@@ -80,7 +94,7 @@ def main():
             counts[state] += 1
             rows.writerow([page.relative_to(args.public), state, href, candidate])
     print(dict(counts), 'unique short paths:', len(redirects), file=sys.stderr)
-    return int(bool(counts['invalid'] or counts['disclosure-review'] or not counts))
+    return int(not counts or any(counts[key] for key in ('malformed', 'invalid', 'disclosure-review')))
 
 
 if __name__ == '__main__':
