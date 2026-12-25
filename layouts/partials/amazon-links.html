@@ -2,13 +2,19 @@
 {{- $html := string . -}}
 {{- $settings := site.Data.amazon -}}
 {{- $found := false -}}
-{{- range findRE `(?i)<a\s[^>]*?\bhref="https?://(?:(?:www\.|smile\.|m\.)?amazon\.com|amzn\.to|a\.co)(?:[/?#][^"]*)?"[^>]*>` $html | uniq -}}
-  {{- $original := . -}}
-  {{- $source := replaceRE `(?i)^<a\s.*?\bhref="([^"]+)".*$` "$1" . | htmlUnescape -}}
-  {{- $url := $source -}}
-  {{- $short := findRE `(?i)^https?://(amzn\.to|a\.co)/` $source -}}
+{{- range findRESubmatch `(?i)<a(?:\s[^>]*?)?(\shref="((?:https?://)+(?:(?:www\.|smile\.|m\.)?amazon\.com|amzn\.to|a\.co)(?:[/?#][^"]*)?)")[^>]*>` $html | uniq -}}
+  {{- $original := index . 0 -}}
+  {{- $href := index . 1 -}}
+  {{- $source := index . 2 | htmlUnescape -}}
+  {{- /* Repair only approved hosts, before looking up short links. */ -}}
+  {{- $url := replaceRE `(?i)^(?:https?://){2,}` "https://" $source -}}
+  {{- if ne $url $source -}}
+    {{- warnf "Repeated URL scheme in Amazon link, fix the source: %s" $source -}}
+  {{- end -}}
+  {{- $target := $url -}}
+  {{- $short := findRE `(?i)^https?://(amzn\.to|a\.co)/` $url -}}
   {{- if $short -}}
-    {{- with index $settings.destinations (replaceRE `^https?://` "" $source) -}}
+    {{- with index $settings.destinations (replaceRE `(?i)^https?://` "" $url) -}}
       {{- $url = . -}}
     {{- end -}}
   {{- end -}}
@@ -24,16 +30,17 @@
       {{- end -}}
     {{- end -}}
     {{- $fields = $fields | append (printf "tag=%s" $settings.tag) -}}
-    {{- $target := printf "%s?%s" $path (delimit $fields "&") -}}
+    {{- $target = printf "%s?%s" $path (delimit $fields "&") -}}
     {{- if gt (len $parts) 1 }}{{ $target = printf "%s#%s" $target (delimit (after 1 $parts) "#") }}{{ end -}}
-    {{- $href := index (findRE `(?i)\bhref="[^"]*"` $original) 0 -}}
-    {{- $link = replace $original $href (printf `href="%s"` (htmlEscape $target)) 1 -}}
+  {{- end -}}
+  {{- if ne $target $source -}}
+    {{- $link = replace $original $href (printf ` href="%s"` (htmlEscape $target)) 1 -}}
   {{- end -}}
   {{- if not (findRE `(?i)\srel="[^"]*\bsponsored\b` $link) -}}
     {{- if findRE `(?i)\srel="` $link -}}
       {{- $link = replaceRE `(?i)\srel="` ` rel="sponsored ` $link -}}
     {{- else -}}
-      {{- $link = replaceRE `^<a ` `<a rel="sponsored" ` $link -}}
+      {{- $link = replaceRE `(?i)^<a\s` `<a rel="sponsored" ` $link -}}
     {{- end -}}
   {{- end -}}
   {{- $found = true -}}

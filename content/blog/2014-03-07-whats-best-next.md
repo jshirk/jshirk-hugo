@@ -9,7 +9,7 @@ categories:
   - Theology
 
 ---
-Uniting theology and productivity is no easy task. Fortunately, Matt Perman marries the gospel and getting things done in a beautiful ceremony in _[What's Best Next: How the Gospel Transforms the Way You Get Things Done](http://http://www.amazon.com/Whats-Best-Next-Gospel-Transforms/dp/0310494222/ref=sr_1_1?ie=UTF8&qid=1394130505&sr=8-1&keywords=what%27s+best+next)_.
+Uniting theology and productivity is no easy task. Fortunately, Matt Perman marries the gospel and getting things done in a beautiful ceremony in _[What's Best Next: How the Gospel Transforms the Way You Get Things Done](https://www.amazon.com/Whats-Best-Next-Gospel-Transforms/dp/0310494222/ref=sr_1_1?ie=UTF8&qid=1394130505&sr=8-1&keywords=what%27s+best+next)_.
 
 Usually, productivity is left to gurus and hackers, while theology is reserved for the super-spiritual and seminarians. _What's Best Next_ thoroughly dismantles the separation of the spiritual and the practical, and puts the gospel at the center of our work–no matter what we do.
 
@@ -19,7 +19,7 @@ Matt Perman has written about productivity from a Christian perspective for year
   ![Image](/images/whats-best-next.jpeg)
 </p>
 
-[Note: This is one of my longest posts ever. If you trust my judgment, go buy _What's Best Next_ right now, at [Amazon](http://http://www.amazon.com/Whats-Best-Next-Gospel-Transforms/dp/0310494222/ref=sr_1_1?ie=UTF8&qid=1394130505&sr=8-1&keywords=what%27s+best+next) (affiliate) or [WTS Books](http://www.wtsbooks.com/index/page/product/product_id/10220/product_name/What%27s+Best+Next%3A+How+the+Gospel+Transforms+the+Way+You+Get+Things+Done?utm_source=jshirkman&utm_medium=blogpartners). Feel free to skim and scan this review to get a glimpse into why I loved the book.]
+[Note: This is one of my longest posts ever. If you trust my judgment, go buy _What's Best Next_ right now, at [Amazon](https://www.amazon.com/Whats-Best-Next-Gospel-Transforms/dp/0310494222/ref=sr_1_1?ie=UTF8&qid=1394130505&sr=8-1&keywords=what%27s+best+next) (affiliate) or [WTS Books](http://www.wtsbooks.com/index/page/product/product_id/10220/product_name/What%27s+Best+Next%3A+How+the+Gospel+Transforms+the+Way+You+Get+Things+Done?utm_source=jshirkman&utm_medium=blogpartners). Feel free to skim and scan this review to get a glimpse into why I loved the book.]
 
 ## The Aim
 
@@ -156,7 +156,7 @@ From beginning to end, _WBN_ is squarely centered on Jesus and practically drive
 
 Matt says this book is written to Christians and not alike–and I agree. It's filled to the brim with practical advice centered on the truth of the Bible. And as he reiterates throughout, productivity makes the most sense when it is done in the context of eternity.
 
-If you made it all the way through this review, do yourself a favor and buy _What's Best Next_, at [Amazon](http://http://www.amazon.com/Whats-Best-Next-Gospel-Transforms/dp/0310494222/ref=sr_1_1?ie=UTF8&qid=1394130505&sr=8-1&keywords=what%27s+best+next) (affiliate) or [WTS Books](http://www.wtsbooks.com/index/page/product/product_id/10220/product_name/What%27s+Best+Next%3A+How+the+Gospel+Transforms+the+Way+You+Get+Things+Done?utm_source=jshirkman&utm_medium=blogpartners). Here's a [sample](http://whatsbestnext.com/wp-content/uploads/sites/6/2014/02/WhatsBestNext-foreword-preface-intro-firstchapter.pdf) of the book to to check out too.
+If you made it all the way through this review, do yourself a favor and buy _What's Best Next_, at [Amazon](https://www.amazon.com/Whats-Best-Next-Gospel-Transforms/dp/0310494222/ref=sr_1_1?ie=UTF8&qid=1394130505&sr=8-1&keywords=what%27s+best+next) (affiliate) or [WTS Books](http://www.wtsbooks.com/index/page/product/product_id/10220/product_name/What%27s+Best+Next%3A+How+the+Gospel+Transforms+the+Way+You+Get+Things+Done?utm_source=jshirkman&utm_medium=blogpartners). Here's a [sample](http://whatsbestnext.com/wp-content/uploads/sites/6/2014/02/WhatsBestNext-foreword-preface-intro-firstchapter.pdf) of the book to to check out too.
 
 And I'll let Matt's final exhortation in the book be mine as well:
 

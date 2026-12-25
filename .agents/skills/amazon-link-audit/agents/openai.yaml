@@ -1,4 +1,4 @@
 interface:
   display_name: "Amazon Link Audit"
-  short_description: "Check Amazon tags and disclosures across the Hugo blog"
+  short_description: "Check malformed URLs, Amazon tags and disclosures"
   default_prompt: "Use $amazon-link-audit to review and clean up Amazon affiliate links across my Hugo blog."
