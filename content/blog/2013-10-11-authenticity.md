@@ -13,8 +13,6 @@ In Revelation 3:16, Jesus says he spits lukewarm followers out of his mouth. Tha
 
 As far as credentials go, I feel particularly qualified to speak to this issue because I'm still a recovering hypocrite and former lukewarm “follower” of Jesus. This isn't meant to condemn, simply to clarify what I think it means to follow Jesus.
 
-[![Image](/images/AUTHENTICITY.jpeg)](https://jshirk.com/blog/authenticity)
-
 ### Lukewarm followers aren't really following
 
 You can't follow a leader you don't trust enough to listen to. You can't make Jesus your Savior without making him your Lord. If you aren't walking closely with Jesus, you'll quickly lose your way. We most follow closely behind him, walking in his steps.

@@ -2,7 +2,7 @@
   height: auto;
 }
 
-/* Only reviewed white-background photographs use the paper treatment. */
+/* Only reviewed article images receive these treatments. */
 .post-content img[data-product] {
   display: block;
   /* Keep the width attribute so lazy images reserve space before decoding. */
@@ -10,12 +10,33 @@
   max-width: min(100%, 300px);
   max-height: 300px;
   margin: 1.5rem auto;
+}
+
+.post-content img[data-product="screen"] {
+  max-width: 100%;
+  max-height: none;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-shadow: 0 3px 12px rgb(34 29 20 / 10%);
+}
+
+.post-content img[data-product="wide"] {
+  max-width: min(100%, 560px);
+  max-height: none;
+}
+
+.post-content img[data-product="icon"] {
+  max-width: min(100%, 220px);
+  max-height: 160px;
+}
+
+.post-content img[data-product]:not([data-product="screen"]) {
   mix-blend-mode: multiply;
   border-radius: 0;
 }
 
 /* Keep clear glass and dark equipment legible on charcoal. */
-.dark .post-content img[data-product] {
+.dark .post-content img[data-product]:not([data-product="screen"]) {
   mix-blend-mode: normal;
   background: white;
   padding: 14px;

@@ -21,8 +21,6 @@ When you're leading, I think the best way to empower team members is to give the
 
 Sometimes people do things in ways we don't think is best. That's when letting them stay flexible is hard. A sudden urge to micro-manage boils up when they say things we don't agree with. Or if they act in ways we wouldn't act.
 
-[![Image](/images/hammer-swing.jpeg)](https://jshirk.com/blog/fix-or-leave)
-
 Sometimes they are wrong. They need to be corrected. Someone (you, if you're the leader) needs to talk with them.
 
 Other times the way they do or say something that gets under your skin. It bothers you and rubs you the wrong way. But it's actually not fundamentally wrong or hurtful or even in need of correction. It's just preference.<!--more-->

@@ -35,6 +35,6 @@
 <img src="{{ $src }}" alt="{{ .PlainText }}"
   {{- with .Title }} title="{{ . }}"{{ end -}}
   {{- if and $width $height }} width="{{ $width }}" height="{{ $height }}"{{ end }}
-  {{- if in (slice "center" "wrap") $product }} data-product="{{ $product }}"{{ end }}
+  {{- if in (slice "center" "wrap" "wide" "icon" "screen") $product }} data-product="{{ $product }}"{{ end }}
   loading="lazy" decoding="async">
 {{- /* Preserve inline image spacing. */ -}}

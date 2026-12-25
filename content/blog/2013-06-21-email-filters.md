@@ -26,9 +26,7 @@ Here's what I do. This process is for anyone using Gmail or a Google Apps accoun
 
 I'll share the general guidelines first and then get into the nitty gritty.
 
-<p style="text-align: center;">
-  ![Image](/images/email-key.jpeg)
-</p>
+![Image](/images/email-key.jpeg)
 
 ## Regaining Control of Your Inbox Through Filters and Labels
 
