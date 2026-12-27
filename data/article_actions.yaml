@@ -26,9 +26,36 @@ the-focus-course:
   next: [create-your-manifesto, how-we-work, actual-constraints]
 
 logos-bible-software-review:
-  sections: [where-do-i-start-and-is-it-for-me, subscriptions-vs-libraries, how-i-use-logos]
+  # Impact's sub IDs identify the page and the offer, never a reader.
+  referrals:
+    https://www.logos.com/product/202041/logos-8-starter-legacy-library: https://logos.sjv.io/c/6135297/2524153/26054?subId1=logos-review&subId2=starter&u=https://www.logos.com/product/202041/logos-8-starter-legacy-library
+    https://www.logos.com/product/2436/da-carson-love-of-god-collection: https://logos.sjv.io/c/6135297/2524153/26054?subId1=logos-review&subId2=carson&u=https://www.logos.com/product/2436/da-carson-love-of-god-collection
+    https://www.logos.com/partner-offer: https://logos.sjv.io/c/6135297/2524153/26054?subId1=logos-review&subId2=trial&u=https://www.logos.com/partner-offer
+  groups:
+    guide:
+      - { label: "Daily study", icon: down, url: "#how-i-use-logos" }
+      - { label: "Plan prices", icon: down, url: "#subscriptions-vs-libraries" }
+      - { label: "Setup tips", icon: down, url: "#where-do-i-start" }
+      - { label: "Free books", icon: down, url: "#free-books-every-month" }
+    start:
+      - { label: "View the $39.99 library", icon: book, event: logos-starter, url: "https://www.logos.com/product/202041/logos-8-starter-legacy-library" }
+      - { label: "Logos Free Edition", icon: download, event: logos-free, url: "https://www.logos.com/free-edition" }
+    carson:
+      - { label: "Carson’s three books · $24.99", icon: book, event: logos-carson, url: "https://www.logos.com/product/2436/da-carson-love-of-god-collection" }
+    plans:
+      - { label: "Compare plans", icon: list, url: "https://www.logos.com/configure/subscriptions" }
+      - { label: "60-day free trial", icon: external, event: logos-trial, url: "https://www.logos.com/partner-offer" }
+    learn:
+      - { label: "Watch Logos webinars", icon: play, url: "https://www.bigmarker.com/communities/logos/" }
+      - { label: "Prioritize books", icon: list, url: "https://support.logos.com/hc/en-us/articles/360019683652-Prioritize-Books" }
+    books:
+      - { label: "Free book of the month", icon: book, url: "https://www.logos.com/free-book" }
+      - { label: "Subscriber book", icon: book, url: "https://www.logos.com/free-book/subscriber" }
+      - { label: "Catholic book", icon: book, url: "https://www.logos.com/another-free-book" }
   next: [luther-meditation, meditate-day-night, family-worship]
-  review: true
+
+two-simple-resources-for-tracking-bible-reading:
+  next: [luther-meditation, meditate-day-night, logos-bible-software-review]
 
 answering-question:
   next: [asking-vs-answering, how-to-talk-to-anyone, stop-praying-for-people]

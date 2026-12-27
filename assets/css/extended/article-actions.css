@@ -33,6 +33,35 @@
 .article-jumps .action-link { font-size: .9rem; }
 .article-jumps svg { width: 17px; }
 .review-disclosure { color: var(--secondary); font-size: .9375rem; line-height: 1.5; }
+.logos-start {
+  margin-block: 1.5rem 1rem;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  background: var(--paper-2);
+}
+.post-content .logos-start h2 { margin-top: 0; }
+.logos-start .article-jumps { margin-bottom: 0; }
+.logos-start + .article-jumps { gap: .45rem; }
+.logos-guide { margin-bottom: 1.25rem; }
+.logos-guide summary { cursor: pointer; color: var(--accent); font-weight: 600; padding-block: .6rem; }
+.logos-guide ul { columns: 12rem; }
+.logos-guide li { break-inside: avoid; }
+.post-content a:has(> img[data-product="screen"]) {
+  display: block;
+  width: fit-content;
+  margin-inline: auto;
+  cursor: zoom-in;
+}
+.post-content img[data-product="screen"][src$="/5-logos-prioritized-books.jpeg"] {
+  width: auto;
+  max-height: min(65vh, 36rem);
+}
+@media (max-width: 560px) {
+  .logos-start .action-link { width: 100%; }
+  .logos-start + .article-jumps { display: grid; grid-template-columns: repeat(2, 1fr); }
+  .logos-start + .article-jumps .action-link { padding-inline: .4rem; }
+}
 .review-mark { color: var(--accent); font: normal 700 .8rem/1 system-ui; vertical-align: super; margin-inline-start: .12em; }
 .course-options {
   margin-bottom: 1.5rem;

@@ -1,6 +1,9 @@
 {{- $actions := index site.Data.article_actions (path.Base .Page.RelPermalink) -}}
-<div class="article-jumps" id="free-resources">
-  {{- range $actions.resources }}
-  <a class="action-link" href="{{ .url }}">{{ partial "article/icon.html" .icon }}{{ .label }}</a>
+{{- $group := .Get 0 -}}
+{{- $items := $actions.resources -}}
+{{- with $group }}{{ $items = index $actions.groups . }}{{ end -}}
+<div class="article-jumps"{{ if not $group }} id="free-resources"{{ end }}>
+  {{- range $items }}
+  <a class="action-link"{{ with .event }} data-goatcounter-click="{{ . }}"{{ end }} href="{{ .url }}">{{ partial "article/icon.html" .icon }}{{ .label }}</a>
   {{- else }}{{ errorf "Missing resources for %s" .Page.RelPermalink }}{{ end }}
 </div>

@@ -8,7 +8,6 @@
 {{- range findRESubmatch `(?s)<a( [^>]*?)? href="([^"]+)">(.*?)</a>` $html | uniq -}}
   {{- $url := index . 2 | htmlUnescape -}}
   {{- $target := index ($.referrals | default dict) $url -}}
-  {{- if findRE `^https://logos\.sjv\.io/jshirk(?:\?.*)?$` $url }}{{ $target = $url }}{{ end -}}
   {{- if $target -}}
     {{- $found = true -}}
     {{- $link := printf `<a%s href="%s" rel="sponsored" aria-describedby="review-disclosure">%s%s</a>` (index . 1) (htmlEscape $target) (index . 3) $marker -}}
@@ -19,4 +18,10 @@
 {{- range .referrals -}}
   {{- if not (in $html (htmlEscape .)) }}{{ errorf "Missing referral link %s" . }}{{ end -}}
 {{- end -}}
-{{- return (printf `<p class="review-disclosure" id="review-disclosure">%s</p>%s` $notice $html | safeHTML) -}}
+{{- $disclosure := printf `<p class="review-disclosure" id="review-disclosure">%s</p>` $notice -}}
+{{- if in $html "<!--review-disclosure-->" -}}
+  {{- $html = replace $html "<!--review-disclosure-->" $disclosure 1 -}}
+{{- else -}}
+  {{- $html = print $disclosure $html -}}
+{{- end -}}
+{{- return ($html | safeHTML) -}}
