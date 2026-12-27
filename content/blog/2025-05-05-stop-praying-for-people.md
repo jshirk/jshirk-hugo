@@ -1,5 +1,6 @@
 ---
 title: "Stop Praying For People"
+description: "Don't only pray for people. Pray with them. A simple way to offer, and why most people say yes."
 author: "Jordan Shirkman"
 type: post
 date: 2025-05-05T01:01:22+00:00

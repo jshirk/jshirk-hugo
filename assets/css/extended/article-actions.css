@@ -1,0 +1,220 @@
+/* Keep prose links in the line. Give actions their own tap targets. */
+.action-link, .post-content a.action-link, .sheet-actions button, .article-copy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  padding: .6rem .9rem;
+  min-height: 44px;
+  max-width: 100%;
+  border-radius: 1.6rem;
+  font: 600 .9375rem/1.35 -apple-system, system-ui, sans-serif;
+  text-align: start;
+}
+.action-link, .post-content a.action-link {
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  color: var(--accent);
+  text-decoration: none;
+  box-shadow: none;
+}
+.action-link:hover, .post-content a.action-link:hover {
+  border-color: var(--accent);
+  background: var(--paper-2);
+}
+.action-link svg, .sheet-actions svg, .article-copy svg, .article-questions summary svg,
+.practice-directory svg { flex: none; }
+.article-jumps, .sheet-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-bottom: 1.5rem;
+}
+.article-jumps .action-link { font-size: .9rem; }
+.article-jumps svg { width: 17px; }
+.review-disclosure { color: var(--secondary); font-size: .9375rem; line-height: 1.5; }
+.review-mark { color: var(--accent); font: normal 700 .8rem/1 system-ui; vertical-align: super; margin-inline-start: .12em; }
+.course-options {
+  margin-bottom: 1.5rem;
+  padding: clamp(.85rem, 3vw, 1.3rem);
+  background: var(--paper-2);
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+.post-content .course-options dl { display: block; margin: 0 0 1rem; }
+.course-options dl div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .1rem 1rem; }
+.course-options dl div + div { margin-top: .5rem; border-top: 1px solid var(--rule); padding-top: .5rem; }
+.post-content .course-options dt { font-weight: 600; }
+.post-content .course-options :is(dt, dd, .article-jumps) { width: auto; margin: 0; padding: 0; }
+@media (max-width: 560px) {
+  .course-options dt { flex-basis: 100%; }
+  .course-options .action-link { width: 100%; }
+}
+
+.article-questions, .article-prompt {
+  margin: 0 auto 1.65rem;
+  background: var(--paper-2);
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  padding-inline: clamp(.85rem, 3vw, 1.5rem);
+}
+.article-questions[hidden], .article-questions [hidden], .article-copy[hidden], .print-title, .idea-picker ol { display: none; }
+.article-questions summary, .prompt-heading, .practice-directory summary {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  padding-block: 1rem;
+  list-style: none;
+  color: var(--accent);
+}
+.article-questions summary, .practice-directory summary { cursor: pointer; }
+.article-questions summary::-webkit-details-marker, .practice-directory summary::-webkit-details-marker { display: none; }
+.article-questions summary::after, .practice-directory summary::after {
+  content: "";
+  flex: none;
+  width: .44rem;
+  height: .44rem;
+  margin-inline: .2rem;
+  border: solid currentColor;
+  border-width: 0 1.7px 1.7px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+.article-questions[open] summary::after, .practice-directory [open] summary::after { transform: translateY(2px) rotate(225deg); }
+.sheet-label, .post-content .prompt-heading h2 {
+  margin: 0 auto 0 0;
+  color: var(--primary);
+  font: italic 400 clamp(1.2rem, 3vw, 1.5rem)/1.2 'Playfair Display SC', Georgia, serif;
+}
+.question-count, .practice-directory summary span {
+  font-size: .9rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.article-questions summary {
+  position: relative;
+  background: linear-gradient(var(--accent),var(--accent)) no-repeat left bottom / var(--progress,0) 3px;
+}
+.article-questions.is-complete .question-count { background: var(--accent); color: var(--accent-ink); border-radius: 2rem; padding: .2rem .55rem; }
+.article-questions ol, .article-prompt ol { margin: 0; font-size: 1rem; line-height: 1.5; }
+.article-questions ol { list-style: none; padding: 0; }
+.article-questions li, .article-questions label, .article-questions li a {
+  display: flex;
+  align-items: center;
+}
+.article-questions li { border-block-start: 1px solid var(--rule); }
+.article-questions label {
+  flex: 1;
+  cursor: pointer;
+  gap: .75rem;
+  min-height: 52px;
+  padding-block: .7rem;
+}
+.article-questions input {
+  flex: none;
+  margin: 0;
+  width: 1.35rem;
+  height: 1.35rem;
+  appearance: none;
+  border-radius: 50%;
+  border: 1.6px solid var(--accent);
+  background: var(--paper);
+  color: var(--accent-ink);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+.article-questions input::after {
+  content: "";
+  width: .67rem;
+  height: .36rem;
+  border: solid currentColor;
+  border-width: 0 0 2px 2px;
+  transform: translateY(-.07rem) rotate(-45deg) scale(0);
+}
+.article-questions input:checked { background: var(--accent); }
+.article-questions input:checked::after { transform: translateY(-.07rem) rotate(-45deg) scale(1); }
+.article-questions label:hover input { outline: 2px solid var(--accent); outline-offset: 2px; }
+.article-questions input:checked + span { color: var(--accent); }
+.article-questions li a {
+  width: 44px;
+  height: 44px;
+  justify-content: center;
+  border-radius: 50%;
+  color: var(--accent);
+}
+.article-questions li a:hover { background: var(--paper); }
+.article-questions li a svg { width: 16px; }
+.sheet-actions { margin: .75rem 0 .85rem; gap: .4rem; }
+.sheet-actions button { padding: .5rem .75rem; font-size: .875rem; }
+.sheet-actions button:disabled { opacity: .55; cursor: default; }
+.sheet-actions .article-copy { min-width: 5.8rem; }
+.article-copy { text-transform: capitalize; }
+.article-prompt .article-copy { min-width: 7rem; color: var(--accent-ink); background: var(--accent); }
+.article-prompt ol { padding: 0 0 1rem 1.6rem; border-block-start: 1px solid var(--rule); }
+.article-prompt li { padding: .35rem 0 0 .25rem; }
+.article-prompt li::marker { font-weight: 650; color: var(--accent); }
+.idea-picker .sheet-actions { margin: .85rem 0; }
+.picked-idea a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  border-top: 1px solid var(--rule);
+  padding-block: 1rem;
+  color: var(--accent);
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+.picked-idea svg { flex: none; }
+.post-content:has(.review-disclosure) table {
+  display: table;
+  width: 100%;
+  font-size: clamp(.85rem, 3.8vw, 1.05rem);
+  font-variant-numeric: tabular-nums;
+}
+.post-content:has(.review-disclosure) :is(td, th) { padding: .65rem clamp(.25rem, 2vw, 1rem); }
+.post-content:has(.review-disclosure) th { color: var(--accent); background: var(--paper-2); }
+@media (prefers-reduced-motion: no-preference) {
+  .article-questions input::after { transition: transform .16s ease-out; }
+  .article-questions summary { transition: background-size .2s ease-out; }
+  .picked-idea a { animation: pick-in .22s ease-out; }
+  @keyframes pick-in { from { opacity: 0; transform: translateY(.3rem); } }
+}
+@media (forced-colors: active) {
+  .article-questions input { appearance: auto; }
+  .article-questions input::after { display: none; }
+}
+/* If there is no gutter for the theme's arrow, keep it below the footer so
+   it cannot cover the reading column or intercept a checklist tap. */
+@media screen and (max-width: 880px) {
+  .top-link { position: static; display: block; margin: 0 auto 1rem; }
+}
+@media (max-width: 540px) {
+  .prompt-heading { flex-wrap: wrap; }
+  .sheet-actions button { padding-inline: .65rem; }
+}
+@media (max-width: 410px) {
+  .sheet-actions .print-detail { display: none; }
+}
+@media (max-width: 375px) {
+  .sheet-actions .article-copy { min-width: 5rem; }
+  .sheet-actions button { padding-inline: .5rem; font-size: .8125rem; gap: .25rem; }
+  .sheet-actions svg { width: 16px; }
+}
+@media print {
+  .article-jumps, .article-questions, .article-copy, .article-print, .picked-idea { display: none !important; }
+  .print-questions .post-single > :not(.article-questions),
+  .print-questions .article-questions :is(summary,.sheet-actions),
+  .print-questions details.article-questions li a { display: none; }
+  .print-questions .article-questions { display: block !important; border: 0; margin: 0; padding: 0; }
+  .print-questions .print-title { display: block; font: bold 16pt/1.2 Georgia, serif; margin-bottom: 1em; }
+  .print-questions .article-questions label { padding-block: 5pt; min-height: 0; }
+  .print-questions .article-questions input { color: black; background: white; width: 12pt; height: 12pt; }
+  .print-questions .article-questions ol { display: block; font-size: 11pt; }
+  .print-questions .article-questions li { break-inside: avoid; }
+  .print-questions .idea-picker li a { width: auto; height: auto; display: block; padding-block: 3pt; font-size: 10pt; }
+  .print-questions .idea-picker ol { columns: 2; column-gap: 18pt; }
+}

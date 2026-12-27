@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blog Image Cleanup"
+  short_description: "Review and blend white-background photos on jshirk.com"
+  default_prompt: "Use $blog-image-cleanup to scan the entire Hugo blog and clean up suitable white-background object photos."

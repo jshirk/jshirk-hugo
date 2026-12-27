@@ -1,8 +1,7 @@
 {{- define "main" }}
 
-<article class="post-single">
+<article class="post-single" data-print-source="{{ .Permalink }}">
   <header class="post-header">
-    {{ partial "breadcrumbs.html" . }}
     <h1 class="post-title entry-hint-parent">
       {{ .Title }}
       {{- if .Draft }}
@@ -22,6 +21,10 @@
     {{- if not (.Param "hideMeta") }}
     <div class="post-meta">
       {{- partial "post_meta.html" . -}}
+      {{- /* Long reads get a nudge toward the kettle, and my Chemex guide */}}
+      {{- if and (eq .Section "blog") (ge .ReadingTime 12) }}
+      {{- with site.GetPage "/blog/2016-01-21-chemex-instructions" }}&nbsp;·&nbsp;<a href="{{ .RelPermalink }}" class="coffee-link"><svg viewBox="0 0 24 28" width="19" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16l-5 8 4 7q1 3-2 3H7q-3 0-2-3l4-7zM8 14h8m-8 3h8M6 22h12"/><path class="steam" d="M10 6q-2-1 0-4m4 4q-2-2 0-5"/></svg>brew a coffee first</a>{{ end }}
+      {{- end }}
       {{- partial "last_updated.html" . -}}
       {{- partial "translation_list.html" . -}}
       {{- partial "edit_post.html" . -}}
@@ -31,20 +34,50 @@
   </header>
   {{- $isHidden := (.Param "cover.hiddenInSingle") | default (.Param "cover.hidden") | default false }}
   {{- partial "cover.html" (dict "cxt" . "IsSingle" true "isHidden" $isHidden) }}
-  {{- if (.Param "ShowToc") }}
+  {{- /* Table of contents only on long posts (10+ min), unless the page sets ShowToc itself */}}
+  {{- $toc := .Param "ShowToc" }}
+  {{- if and $toc (not (isset .Params "showtoc")) (lt .ReadingTime 10) }}{{ $toc = false }}{{ end }}
+  {{- if $toc }}
   {{- partial "toc.html" . }}
   {{- end }}
 
   {{- if .Params.retired }}
-  <p class="post-description">This article has been retired and is available for historical reference.</p>
+  <p class="post-description">I’ve retired this article. It stays up for the record, but it may no longer reflect my thinking or the tools I use.</p>
   {{- end }}
 
   {{- if .Content }}
+  {{- $slug := path.Base .RelPermalink }}
+  {{- $content := partial "post-content.html" .Content | partial "amazon-links.html" }}
+  {{- if and (eq .Section "blog") (not .Params.retired) }}
+    {{- $actions := index site.Data.article_actions $slug | default dict }}
+    {{- $spec := index site.Data.practice_lists $slug }}
+    {{- if or $actions $spec }}
+      {{- partial "article/actions.html" (dict "page" . "actions" $actions "spec" $spec) }}
+    {{- end }}
+    {{- if $spec }}
+      {{- $sheet := partial "article/extract.html" (dict "spec" $spec "html" $content "url" .RelPermalink) }}
+      {{- $content = $sheet.html }}
+      {{- partial "article/sheet.html" (dict "page" . "spec" $spec "items" $sheet.items) }}
+    {{- end }}
+    {{- if or $actions.review $actions.referrals }}
+      {{- $content = partial "article/review.html" (dict "html" $content "referrals" $actions.referrals) }}
+    {{- end }}
+    {{- if $actions.prompt }}{{ $content = partial "article/prompt.html" (dict "page" . "html" $content) }}{{ end }}
+  {{- end }}
   <div class="post-content">
+    {{- /* Optional portrait beside the opening paragraphs (e.g. About): front matter `portrait` and `portraitAlt` */}}
+    {{- with .Params.portrait }}
+    <img class="page-portrait" src="{{ . | relURL }}" alt="{{ $.Params.portraitAlt }}" width="132" height="132" decoding="async">
+    {{- end }}
     {{- if not (.Param "disableAnchoredHeadings") }}
-    {{- partial "anchored_headings.html" .Content -}}
-    {{- else }}{{ .Content }}{{ end }}
+    {{- partial "anchored_headings.html" $content -}}
+    {{- else }}{{ $content }}{{ end }}
   </div>
+
+  {{- if eq .Section "blog" }}
+    {{- partial "practice.html" . }}
+    {{- partial "author-note.html" . }}
+  {{- end }}
 
   {{- if and (eq .Section "blog") (not .Params.retired) }}
     {{- partial "related.html" . }}
@@ -52,8 +85,7 @@
 
   {{- /* Newsletter signup at the end, unless the page already placed one (e.g. Contact) */}}
   {{- if not (.Store.Get "newsletterCount") }}
-  {{- $title := cond (eq .Section "blog") "Enjoyed this? Get useful ideas each week." "" }}
-  {{ partial "newsletter.html" (dict "page" . "variant" "band" "title" $title) }}
+  {{ partial "newsletter.html" (dict "page" . "variant" "band") }}
   {{- end }}
   {{- end }}
 

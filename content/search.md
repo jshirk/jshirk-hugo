@@ -2,5 +2,6 @@
 title: "Search"
 layout: "search"  # Necessary for search
 summary: "search"
-placeholder: "Type to search..."
+placeholder: "Try “habits”, “prayer”, or “YNAB”"
+description: "Search every article by title, topic, or idea."
 ---

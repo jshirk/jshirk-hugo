@@ -22,7 +22,7 @@ Get the socks at [DarnTough.com](https://darntough.com) or find an occasional sa
 
 ### AirPods Pro
 
-If you've ever had your ears nearly separated from your head due to the sudden sensation of a headphone cord catching on something, you already know that wireless headphones are a dream come true. The big bummer about wireless headphones is that the connection is often finicky and the batteries rarely last long enough to make it through the day. [AirPods Pro](https://amzn.to/3l9Z4K0) are not like normal wireless headphones. If you're an Apple user, you'll get the added convenience of your headphones automatically connecting to whatever device you're on, so you can switch between your iPhone, iPad, and Mac seamlessly. The AirPods Pro also have noise canceling, which is an especially handy feature when you're rocking a wailing infant. Bless your ears with these bad bones and there's no going back to the wired past.
+If you've ever had your ears nearly separated from your head due to the sudden sensation of a headphone cord catching on something, you already know that wireless headphones are a dream come true. The big bummer about wireless headphones is that the connection is often finicky and the batteries rarely last long enough to make it through the day. [AirPods Pro](https://www.amazon.com/dp/B0FQFB8FMG) are not like normal wireless headphones. If you're an Apple user, you'll get the added convenience of your headphones automatically connecting to whatever device you're on, so you can switch between your iPhone, iPad, and Mac seamlessly. The AirPods Pro also have noise canceling, which is an especially handy feature when you're rocking a wailing infant. Bless your ears with these bad bones and there's no going back to the wired past.
 
 ### [Threads 4 Thought Triblend Hoodies](https://i.refs.cc/i6gtEHC8)
 
@@ -40,10 +40,10 @@ Committing to a journal is a serious endeavor. It helps if you've got some nice 
 
 My most used is the [flagship size blank journal](https://baronfig.com/tools/confidant/classic?size=flagship+%285.4%22+x+7.7%22%29&color=light+gray&paper+type=blank), but I love the [plus](https://baronfig.com/tools/confidant/classic?size=plus+%287%22+x+10%22%29&color=light+gray&paper+type=blank) for sketching and planning.
 
-### [YNAB](https://ynab.com/referral/?ref=hjtGScdNtYEwmP9n)
+### [YNAB](https://www.ynab.com/referral?ref=hjtGScdNtYEwmP9n)
 
 We've been zero-based budgeters for over a decade now, and we have used YNAB (short for You Need A Budget) for almost that entire time. It's still my absolute favorite app for budgeting. The design is incredible, you can update your budget on any device, it syncs with your bank accounts, and they are constantly adding new features. If you're serious about getting your finances in order, this is worth the subscription fee many times over.
 
 {{< figure src="/images/ynab.jpeg" alt="YNAB App" >}}
 
-Check out the rest of the features and get started [here](https://ynab.com/referral/?ref=hjtGScdNtYEwmP9n).
+Check out the rest of the features and get started [here](https://www.ynab.com/referral?ref=hjtGScdNtYEwmP9n).

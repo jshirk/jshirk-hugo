@@ -8,7 +8,7 @@
 {{- $d = . }}
 {{- else }}
 {{- if and (or .IsPage .IsSection) (not .IsHome) }}
-{{- $d = .Summary | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace | truncate 160 }}
+{{- $d = partial "summary.html" . | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace | truncate 160 }}
 {{- end }}
 {{- end }}
 {{- if not $d }}

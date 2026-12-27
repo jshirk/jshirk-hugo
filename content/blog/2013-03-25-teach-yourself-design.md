@@ -1,4 +1,5 @@
 ---
+retired: true
 title: Everything You Need to Know To Teach Yourself Design from Scratch
 author: Jordan Shirkman
 type: post

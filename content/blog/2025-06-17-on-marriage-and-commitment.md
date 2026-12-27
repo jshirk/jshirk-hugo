@@ -1,5 +1,6 @@
 ---
 title: "On Marriage and Commitment"
+description: "Seven things that have helped us thrive through 14 years of marriage, from praying together to never letting divorce be an option."
 author: "Jordan Shirkman"
 type: post
 date: 2025-06-17T00:00:01+00:00

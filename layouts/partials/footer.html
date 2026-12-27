@@ -12,21 +12,16 @@
         {{- if site.Copyright }}
         <span>{{ site.Copyright | markdownify }}</span>
         {{- else }}
-        <span>&copy; {{ now.Year }} <a href="{{ "" | absLangURL }}">{{ site.Title }}</a></span>
+        {{- /* Years of writing: from the first post to now */}}
+        {{- $first := (index (site.GetPage "/blog").RegularPages.ByDate 0).Date.Year }}
+        <span>&copy; {{ $first }}–{{ now.Year }} Jordan Shirkman</span>
         {{- end }}
         {{- print " · "}}
     {{- end }}
 
     {{- with site.Params.footer.text }}
-        {{ . | markdownify }}
-        {{- print " · "}}
+    <span class="footer-motto">{{ . | markdownify }}</span>
     {{- end }}
-
-    <span>
-        Powered by
-        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
-        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
-    </span>
 </footer>
 {{- end }}
 
@@ -41,6 +36,7 @@
 {{- partial "extend_footer.html" . }}
 
 <script>
+    console.log("%cHey, I’m Jordan.%c\nYou’re reading the source. I like you already.\nThe people behind this site: {{ "humans.txt" | absURL }}\nSay hi: {{ "contact/" | absURL }}", "font: italic 700 18px Georgia, serif", "font: 13px/1.5 system-ui, sans-serif");
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
             e.preventDefault();
@@ -142,3 +138,5 @@
     });
 </script>
 {{- end }}
+
+{{ partialCached "coffee-break.html" . }}

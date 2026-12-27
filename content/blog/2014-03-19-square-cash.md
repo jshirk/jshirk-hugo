@@ -48,9 +48,10 @@ $36.41, in our example.
 
 I normally explain what the payment is for (January Utilities).
 
-<div id="attachment_3192" style="width: 610px" class="wp-caption aligncenter">
-  ![Image](/images/photo-1.jpeg)
-  
+<div id="attachment_3192" class="wp-caption aligncenter">
+
+![Image](/images/photo-1.jpeg)
+
   <p id="caption-attachment-3192" class="wp-caption-text">
     Your email paying a friend with Square Cash.
   </p>

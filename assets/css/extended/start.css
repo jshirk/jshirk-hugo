@@ -1,0 +1,91 @@
+/* Start Here topics (layouts/shortcodes/start-topics.html) */
+.post-content .start-topics {
+  margin-block: 0.5rem 2.5rem;
+}
+
+.post-content .start-topic {
+  padding-block: 1.5rem;
+  border-block-start: 1px solid var(--border);
+}
+
+.post-content .start-topic:first-child {
+  border-block-start: 0;
+  padding-block-start: 0;
+}
+
+.post-content .start-topic h2 {
+  margin: 0 0 0.4rem;
+  font-size: clamp(1.5rem, 3.5vw, 1.875rem);
+}
+
+.post-content .start-topic h2 a:not(.anchor) {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.post-content .start-topic h2 a:hover span {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.post-content .start-topic h2 svg {
+  flex: none;
+  inline-size: 1.4rem;
+  block-size: 1.4rem;
+  color: var(--accent);
+}
+
+.post-content .start-topic-description {
+  margin-block-end: 0.75rem;
+  color: var(--secondary);
+}
+
+.post-content .start-topic-quote {
+  margin-block: 0 1rem;
+  padding-inline-start: 1rem;
+  border-inline-start: 2px solid var(--accent);
+  font: italic 400 1.25rem/1.3 'Playfair Display SC', Georgia, serif;
+  font-variant-ligatures: no-common-ligatures;
+}
+
+.post-content .start-topic-articles {
+  margin: 0;
+  padding-inline-start: 1.3rem;
+}
+
+.post-content .start-topic-articles li {
+  margin: 0;
+  padding-inline-start: 0.25rem;
+}
+
+.post-content .start-topic-articles li + li {
+  margin-block-start: 0.65rem;
+  padding-block-start: 0.65rem;
+  border-block-start: 1px solid var(--border);
+}
+
+.post-content .start-topics .start-topic-articles a:not(.anchor) {
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.post-content .start-topics .start-topic-articles a:not(.anchor):hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.post-content .start-topic-articles p {
+  margin: 0.2rem 0 0;
+  color: var(--secondary);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.post-content .start-topic-articles p.home-meta {
+  font-size: 0.8125rem;
+}

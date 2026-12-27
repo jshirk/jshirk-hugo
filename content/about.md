@@ -1,44 +1,29 @@
 ---
 title: "About"
+summary: "I’m Jordan Shirkman, a husband, dad, and writer in Ljubljana, Slovenia. I’m learning to follow Jesus and figuring out what makes a life useful."
+portrait: images/jordan-shirkman.webp
+portraitAlt: "Jordan Shirkman, smiling outdoors"
+ShowToc: false
+ShowReadingTime: false
 draft: false
 ---
 
-I’m Jordan Shirkman—a husband, dad, and writer living in Ljubljana, Slovenia. I help people move from chaos to clarity through thoughtful reflection and decisive action.
+Hey, I’m Jordan Shirkman. I’m a husband, dad, and writer living in Ljubljana, Slovenia.
 
-In a noisy, distracted world, I’m trying to build a life marked by presence, purpose, and truth that holds up under pressure.
+I love a good shortcut. But if I save an hour a week and still don’t have time to [take a meal to a grieving friend](/blog/helping-grievers/), what exactly did I save that hour for?
 
-When I face a challenge, I look for the pattern beneath the problem. I listen carefully, ask questions, and search for a path forward—one rooted in wisdom, not impulse. That same process shapes how I write, lead, parent, and grow.
+I’m an optimizer, so I’m always trying to figure out how to make things more useful, including my own life. Jesus told us to love God and to love our neighbors. I’m not doing either perfectly by any stretch. In fact, I usually get a pretty good idea of how much practice I need before I even leave my house.
 
-I write to clarify my own thinking and share what I believe will help others. I want my beliefs tested, convictions refined, and habits practiced. A life worth living won’t be built by accident.
+I often want to get out the door faster than five little pairs of legs can move. It’s a lot easier to tell my kids to hurry up than to ask [why I’m in such a hurry](/blog/actual-constraints/) and admit how much I like being in control.
 
-You’ll often find me lifting heavy things, spending time in nature, scribbling in a notebook, or chasing chords on the piano or guitar. But more than anything, I’m learning to be fully present with the people I love—and to live for what will still matter a hundred years from now.
+So what does any of this have to do with writing about technology?
 
-I write about **pursuing wisdom, mastering the ordinary, and taking action**. This includes:  
-- **[Following Jesus faithfully](/categories/theology/)** — living out biblical truth in everyday life  
-- **[Leveraging the right tools](/categories/technology/)** — using technology that serves, not distracts  
-- **[Building with purpose](/categories/methodology/)** — refining habits, systems, and mindsets that lead to lasting impact  
+Years ago [I asked](/blog/5-years/), “Does telling people how to save a buck on apps advance the Kingdom of God?”
 
-If you're searching for clarity, truth, and tools that hold up—welcome. You can subscribe by [email](https://jshirk.kit.com) so you don’t miss a post.
+I’m still not sure. But if you’re my neighbor and I know how to save you a buck, why wouldn’t I tell you?
 
-## Where to Start
+Most of what I share here comes from things I’m trying in my own life. That’s how [praying with strangers](/blog/stop-praying-for-people/), [budgeting apps](/blog/ynab/), and [how to make a really good cup of coffee](/blog/chemex-instructions/) all end up on the same website. It’s stuff I’m learning and things I love.
 
-If this is your first time here, these reader favorites are a great place to begin.
+You’ll often find me lifting heavy things, spending time in nature, or scribbling in a notebook. More than anything, I’m learning to be fully present with the people I love and to live for what will still matter a hundred years from now.
 
-### [Theology](https://jshirk.com/categories/theology/)
-
-- [My Morning Manifesto: How 4 Minutes Can Change Your Day](https://jshirk.com/blog/morning-manifesto/)  
-- [How to Stop Comparing Everyone’s Highlight Reels With Your Life](https://jshirk.com/blog/highlight-reels/)  
-- [The Process for Answering Tough Questions About Christianity](https://jshirk.com/blog/answering-question/)
-
-### [Technology](https://jshirk.com/categories/technology/)
-
-- [The Best Budgeting App: YNAB](https://jshirk.com/blog/ynab/)  
-- [Drafts for iOS: The Official Point Guard of My iPhone](https://jshirk.com/blog/drafts-ios/)  
-- [Why the Internet Can’t Validate Me (But I Try to Let It Anyway)](https://jshirk.com/blog/internet-validation/)
-
-### [Methodology](https://jshirk.com/categories/methodology/)
-
-- [Rationalization: What It Is and How to Stop It](https://jshirk.com/blog/rationalization/)  
-- [The Complete Guide to Air Travel (or 30+ Tips to Fly Like a Boss)](https://jshirk.com/blog/air-travel-guide/)  
-- [10 Tips to Craft a Mind-Blowing Marriage Proposal](https://jshirk.com/blog/proposal-tips/)  
-- [A Starter Guide to Mediocrity (or 21 Steps to Destruction)](https://jshirk.com/blog/mediocrity-guide/)
+If you’re new here, [these are a few good places to start](/start-here/). And if you try something you read here, [tell me how it went](/contact/).

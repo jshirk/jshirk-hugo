@@ -1,5 +1,6 @@
 ---
 title: Worshipping as a Family
+description: "Sing, pray, read, and pray again. The simple 15-to-20-minute routine our family uses to worship together."
 author: Jordan Shirkman
 type: post
 date: 2015-01-20T10:00:35+00:00

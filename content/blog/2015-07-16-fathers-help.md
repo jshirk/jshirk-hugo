@@ -1,5 +1,6 @@
 ---
 title: Crying for the Father’s Help
+description: "Three weeks into fatherhood, my crying daughter reminded me to call to the Father and let him do what only he can do."
 author: Jordan Shirkman
 type: post
 date: 2015-07-16T09:00:34+00:00

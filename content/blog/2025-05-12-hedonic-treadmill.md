@@ -1,5 +1,6 @@
 ---
 title: "Hopping Off the Hedonic Treadmill"
+description: "Lottery winners and accident victims reported similar happiness six months later. What that means for the things you want."
 author: "Jordan Shirkman"
 type: post
 date: 2025-05-12T01:01:22+00:00

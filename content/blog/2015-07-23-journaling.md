@@ -1,5 +1,6 @@
 ---
 title: Why to Journal and How to Start
+description: "I’ve never been a faithful journaler. Why I picked it back up, and four ways to make it stick."
 author: Jordan Shirkman
 type: post
 date: 2015-07-23T09:00:41+00:00

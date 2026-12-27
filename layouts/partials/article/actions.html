@@ -1,0 +1,24 @@
+{{- $page := .page }}
+{{- with .actions.sections }}
+<div class="article-jumps">
+  {{- range . }}
+    {{- with index $page.Fragments.HeadingsMap . }}
+    <a class="action-link" href="{{ $page.RelPermalink }}#{{ .ID }}">{{ partial "article/icon.html" "down" }}{{ .Title | plainify | htmlUnescape }}</a>
+    {{- else }}{{ errorf "Missing section %s in %s" . $page.RelPermalink }}{{ end }}
+  {{- end }}
+  {{- with $.actions.resourceTitle }}
+    <a class="action-link" href="{{ $page.RelPermalink }}#free-resources">{{ partial "article/icon.html" "play" }}{{ . }}</a>
+  {{- end }}
+</div>
+{{- end }}
+{{- if .actions.prompt }}
+<div class="article-jumps">
+  <a class="action-link" href="{{ $page.RelPermalink }}#steps">{{ partial "article/icon.html" "list" }}Step-by-Step Guide</a>
+  <a class="action-link" href="{{ $page.RelPermalink }}#instructions">{{ partial "article/icon.html" "copy" }}Instructions for ChatGPT</a>
+  <a class="action-link" href="{{ $page.RelPermalink }}#shortcut">{{ partial "article/icon.html" "down" }}iOS shortcut</a>
+</div>
+{{- end }}
+{{- if or .actions.prompt .spec }}
+  {{- $js := resources.Get "js/article-actions.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{- end }}

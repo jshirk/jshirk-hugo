@@ -1,0 +1,44 @@
+/* Print: just the article, in ink on paper. Some posts (the Morning Manifesto, for one)
+   are meant to be printed and kept close. */
+@media print {
+  :root, :root.dark {
+    --paper: #fff;
+    --paper-2: #fff;
+    --ink: #000;
+    --ink-2: #333;
+    --rule: #bbb;
+    --accent: #000;
+  }
+
+  .header, .footer, .top-link, .breadcrumbs, .weekly, .reading-next, .author-note,
+  .post-footer, .toc, .copy-code {
+    display: none !important;
+  }
+
+  body, .main {
+    background: #fff;
+    color: #000;
+  }
+
+  .post-content a {
+    text-decoration: none;
+  }
+
+  .post-content h2, .post-content h3 {
+    break-after: avoid;
+  }
+
+  .post-content img, .post-content blockquote, .post-content pre {
+    break-inside: avoid;
+  }
+
+  .post-single::after {
+    content: "From The Useful Life · " attr(data-print-source);
+    display: block;
+    margin-block-start: 2rem;
+    padding-block-start: 0.75rem;
+    border-block-start: 1px solid #bbb;
+    font-size: 0.8rem;
+    color: #333;
+  }
+}

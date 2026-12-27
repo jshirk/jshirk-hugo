@@ -6,11 +6,26 @@
 {{- $recommendations := slice }}
 {{- $seen := slice $post.RelPermalink }}
 
-{{- /* Curated topic membership comes from the same data that builds the topic pages. */}}
+{{- with index site.Data.article_actions $slug }}
+  {{- range .next }}
+    {{- $article := partial "curated-article.html" (dict "articles" $bySlug "slug" . "source" "data/article_actions.yaml") }}
+    {{- if or $article.Params.retired (in $seen $article.RelPermalink) }}
+      {{- errorf "Invalid next article %s for %s" . $slug }}
+    {{- end }}
+    {{- $recommendations = $recommendations | append $article }}
+    {{- $seen = $seen | append $article.RelPermalink }}
+  {{- end }}
+{{- end }}
+
+{{- /* Curated topic membership comes from the same data that builds the topic pages. A topic's
+       three main articles lead on to each other in order, starting with the one after this. */}}
 {{- range site.Data.collections }}
-  {{- if in (apply .articles "index" "." "slug") $slug }}
+  {{- $main := apply .articles "index" "." "slug" }}
+  {{- if in $main $slug }}
     {{- $collections = $collections | append (site.GetPage (printf "/topics/%s" .id)) }}
-    {{- range .articles }}
+    {{- $position := 0 }}
+    {{- range $i, $s := $main }}{{ if eq $s $slug }}{{ $position = add $i 1 }}{{ end }}{{ end }}
+    {{- range append (first $position .articles) (after $position .articles) }}
       {{- with index $bySlug .slug }}
         {{- if and (not .Params.retired) (not (in $seen .RelPermalink)) }}
           {{- $recommendations = $recommendations | append . }}
@@ -18,10 +33,21 @@
         {{- end }}
       {{- end }}
     {{- end }}
+  {{- else if in (apply .more "index" "." "slug") $slug }}
+    {{- $collections = $collections | append (site.GetPage (printf "/topics/%s" .id)) }}
   {{- end }}
 {{- end }}
 
-{{- /* Keep Hugo's relevance ordering within each tier. */}}
+{{- /* Then the closest articles by subject, from scripts/build_related.py */}}
+{{- range index site.Data.related $slug }}
+  {{- $article := partial "curated-article.html" (dict "articles" $bySlug "slug" . "source" "data/related.yaml") }}
+  {{- if and (not $article.Params.retired) (not (in $seen $article.RelPermalink)) }}
+    {{- $recommendations = $recommendations | append $article }}
+    {{- $seen = $seen | append $article.RelPermalink }}
+  {{- end }}
+{{- end }}
+
+{{- /* For a post that isn't in that file yet: keep Hugo's relevance ordering within each tier. */}}
 {{- $related := $posts.Related . }}
 {{- $categories := .GetTerms "categories" }}
 {{- $sameCategory := slice }}
@@ -65,8 +91,9 @@
   <ul class="reading-next-list">
     {{- range first 3 $recommendations }}
     <li>
-      <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+      <h3><a href="{{ .RelPermalink }}">{{ .Title }}{{ partial "article/icon.html" "arrow" }}</a></h3>
       <p>{{ partial "description.html" . }}</p>
+      <p class="home-meta">{{ .ReadingTime }} min read{{ with index site.Data.practice_lists (path.Base .RelPermalink) }} · {{ if .pick }}Pick one{{ else }}Checklist{{ end }}{{ end }}</p>
     </li>
     {{- end }}
   </ul>

@@ -1,0 +1,22 @@
+{{- /* Match only curated links and reuse Jordan's disclosure from Tools. */ -}}
+{{- $html := string .html -}}
+{{- $terms := findRE `Links marked \*\*Affiliate link\*\* [^.]+\.` (site.GetPage "/tools").RawContent 1 -}}
+{{- if not $terms }}{{ errorf "Missing affiliate disclosure on Tools" }}{{ end -}}
+{{- $marker := `<span class="review-mark" aria-hidden="true" title="Affiliate link">✳</span>` -}}
+{{- $notice := replace (string (index $terms 0 | markdownify)) "</strong>" (print $marker "</strong>") -}}
+{{- $found := false -}}
+{{- range findRESubmatch `(?s)<a( [^>]*?)? href="([^"]+)">(.*?)</a>` $html | uniq -}}
+  {{- $url := index . 2 | htmlUnescape -}}
+  {{- $target := index ($.referrals | default dict) $url -}}
+  {{- if findRE `^https://logos\.sjv\.io/jshirk(?:\?.*)?$` $url }}{{ $target = $url }}{{ end -}}
+  {{- if $target -}}
+    {{- $found = true -}}
+    {{- $link := printf `<a%s href="%s" rel="sponsored" aria-describedby="review-disclosure">%s%s</a>` (index . 1) (htmlEscape $target) (index . 3) $marker -}}
+    {{- $html = replace $html (index . 0) $link -}}
+  {{- end -}}
+{{- end -}}
+{{- if not $found }}{{ errorf "Review has no matching referral links" }}{{ end -}}
+{{- range .referrals -}}
+  {{- if not (in $html (htmlEscape .)) }}{{ errorf "Missing referral link %s" . }}{{ end -}}
+{{- end -}}
+{{- return (printf `<p class="review-disclosure" id="review-disclosure">%s</p>%s` $notice $html | safeHTML) -}}

@@ -1,5 +1,6 @@
 ---
 title: Why The Internet Can’t Validate Me (But I Try to Let it Anyway)
+description: "I share things online to help, but underneath I often want to be told I'm good. Why no amount of likes can give the joy only Jesus can bring."
 author: Jordan Shirkman
 type: post
 date: 2015-11-09T10:00:58+00:00

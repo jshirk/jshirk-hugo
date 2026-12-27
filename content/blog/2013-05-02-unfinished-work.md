@@ -1,5 +1,6 @@
 ---
 title: Understanding and Dealing With Work That Is Never Finished
+description: "When your work is people and ideas, it can feel like you’re never done. How I’m learning to ship what I can and rest easy."
 author: Jordan Shirkman
 type: post
 date: 2013-05-02T09:00:00+00:00

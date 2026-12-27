@@ -13,9 +13,7 @@ What good could drawing a red &#8220;X&#8221; on my hand possibly do?
 
 How could that help? How could it make a difference?
 
-<p style="text-align: center;">
-  ![Image](/images/END_IT_X.jpeg)
-</p>
+![Image](/images/END_IT_X.jpeg)
 
 According to the [End It Movement](http://enditmovement.com/), an awareness group and coalition of anti-slavery organizations, there are 27 million slaves in the world. More in sheer number than any other time in human history. Forty percent of those slaves are sex slaves.
 

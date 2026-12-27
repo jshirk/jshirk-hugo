@@ -120,3 +120,12 @@ to `main`. Jordan reviews each Netlify deploy preview and merges.
 - Newsletter tests must not create real subscribers: intercept requests to
   `app.kit.com/forms/*/subscriptions` and answer them locally.
 - Write each PR description with: what changed, why, how it was verified, and whether the change is visible.
+
+### Backlog — illustrations with white backgrounds
+
+Start with the white surround on the Chemex brewer in `/blog/chemex-instructions/`.
+Audit the archive for isolated products and drawings on white. Keep the originals and
+review transparent derivatives against the actual page surface in both themes and on
+an alternate paper color. Preserve glass, shadows, intentional whites and text. Leave
+photographs and screenshots alone unless individually reviewed. Avoid a global filter
+that would change the subject too. No asset changes are part of the navigation pass.

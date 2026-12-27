@@ -1,5 +1,6 @@
 ---
 title: 10 Tips to Craft a Mind-Blowing Marriage Proposal
+description: "Ours started with a scavenger hunt in Ohio and ended 30 hours later on a Florida beach. Ten tips for planning yours (just not on Valentine's Day)."
 author: Jordan Shirkman
 type: post
 date: 2013-02-11T11:00:45+00:00

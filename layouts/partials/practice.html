@@ -1,0 +1,13 @@
+{{- /* One step to take from the article, in Jordan's words (data/practice.yaml). The build fails
+       if the sentence is no longer in the article, so the two can't drift apart. */ -}}
+{{- $slug := path.Base .RelPermalink }}
+{{- with index site.Data.practice $slug }}
+  {{- $plain := $.Content | plainify | htmlUnescape | replaceRE `[“”]` `"` | replaceRE `[‘’]` `'` | replaceRE `[\s\p{Z}]+` " " }}
+  {{- if not (in $plain (. | replaceRE `[“”]` `"` | replaceRE `[‘’]` `'`)) }}
+    {{- errorf "data/practice.yaml: the step for %q is not a sentence in that article" $slug }}
+  {{- end }}
+<aside class="practice" aria-labelledby="practice-title">
+  <h2 id="practice-title">Put it into practice</h2>
+  <p>{{ . }}</p>
+</aside>
+{{- end -}}

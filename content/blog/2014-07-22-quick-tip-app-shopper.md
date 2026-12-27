@@ -27,7 +27,7 @@ Here’s a screenshot of my some apps currently on my wish list.
 
 &nbsp;
 
-![Image](https://jshirk.com/blog/images/Attachment-1-576x1024.jpeg) 
+![Image](/images/Attachment-1-576x1024.jpeg)
 
 &nbsp;
 

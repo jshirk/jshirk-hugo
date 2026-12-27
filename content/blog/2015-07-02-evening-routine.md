@@ -1,5 +1,6 @@
 ---
 title: Starting an Evening Routine
+description: "Two reminders, three steps. The simple evening routine I’m starting so I stop throwing away my nights."
 author: Jordan Shirkman
 type: post
 date: 2015-07-02T09:00:02+00:00
@@ -19,7 +20,7 @@ That’s pretty weak as far as good habits and meaningful ends to a day go.
 
 ![Image](/images/evening-clock.jpeg) 
 
-I’ve been challenged by [Shawn Blanc’s](http://shawnblanc.net) _[The Focus Course](http://thefocuscourse.com)_ to start being more intentional in the way I live. One of the first assignments in the 40-day course is to simply set out your outfit for the next day.
+I’ve been challenged by [Shawn Blanc’s](http://shawnblanc.net) _[The Focus Course](https://thefocuscourse.com/course/)_ to start being more intentional in the way I live. One of the first assignments in the 40-day course is to simply set out your outfit for the next day.
 
 I often experience decision fatigue, and even making minor decisions the night before–like what I’ll wear the next day and what we’ll eat for breakfast–help my morning start off more smoothly.
 

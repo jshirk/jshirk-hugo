@@ -1,5 +1,6 @@
 ---
 title: Three Tiny Steps to Building Lasting Habits
+description: "Most of what we do each day we've done hundreds of times before. Three tiny steps for making those repeats work for you."
 author: Jordan Shirkman
 type: post
 date: 2015-08-14T09:00:31+00:00

@@ -1,5 +1,6 @@
 ---
 title: Martin Luther’s Meditation Recipe
+description: "If I start my morning by wasting time, it’s hard to recover. How Martin Luther’s recipe helps me start with prayer instead."
 author: Jordan Shirkman
 type: post
 date: 2015-03-06T10:00:30+00:00

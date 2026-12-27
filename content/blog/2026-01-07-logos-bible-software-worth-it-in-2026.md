@@ -1,5 +1,6 @@
 ---
-title: "Logos Bible Software--Is It Worth It in 2026?"
+title: "Logos Bible Software—Is It Worth It in 2026?"
+description: "Who Logos is for, how I use it every day, the best way to start, and the software's limitations."
 author: "Jordan Shirkman"
 type: post
 date: 2026-01-07T00:00:01+00:00
@@ -55,13 +56,17 @@ To take the analogy one step further, having less high-octane fuel (high-quality
 
 If you want access to all of the tools in Logos, you need to have a subscription. The AI-enabled search alone makes a Logos subscription worth the money if you're really digging into Biblical texts with a desire to reference commentaries, dictionaries, and other resources.
 
-Here's a breakdown of the subscription tiers and what's included:
+Here's a breakdown of the [subscription tiers and what's included](https://www.logos.com/configure/subscriptions).
 
-![Image](/images/2-logos-subscription-tiers.jpeg)
+| Subscription | Monthly | Annually |
+|:---|---:|---:|
+| Premium | $10.99 | $109.99 |
+| Pro | $16.49 | $164.99 |
+| Max | $21.99 | $219.99 |
 
-There are three levels of subscriptions: Premium ($8.99 / month), Pro ($12.99 / month) and Max ($16.99 / month). Like most subscriptions, if you pay annually (or for two years upfront) instead of monthly, there's a greater discount. The best option is to use my affiliate link and [take Logos for a 60-day spin](https://logos.sjv.io/jshirk) and then decide if it's right for you. 
+Like most subscriptions, if you pay annually (or for two years upfront) instead of monthly, there's a greater discount. The best option is to use my affiliate link and [take Logos for a 60-day spin](https://logos.sjv.io/jshirk) and then decide if it's right for you.
 
-**Subscribers also get an additional 5% off books, a 5% credit from all they purchased in a calendar year via a discount code in February, and an extra free book per month.**
+**Subscribers also get an additional 5% off eligible books and an extra free book per month.** Pro and Max subscribers can also get a [5% credit on qualifying purchases](https://www.logos.com/subscription-faq) via a discount code in February.
 
 ## AI Tools
 
@@ -81,7 +86,7 @@ Researching things I couldn't otherwise without tremendous effort is perhaps the
 
 If you want to compare all the other specifics of each subscription, check out their [subscription page](https://www.logos.com/configure/subscriptions).
 
-Subscriptions also include more resources that you have temporary access to as long as you maintain your subscriptions. With the Logos Legacy Fallback license, after two years of subscribing, you get to keep all the non-AI tools (but not temporary resources) that Logos released in that period even if you end your subscription.
+Subscriptions also include more resources that you have temporary access to as long as you maintain your subscriptions. If you started earning the [Logos Legacy Fallback license](https://www.logos.com/subscription-faq) before December 7, 2026, you can still earn it by staying subscribed for 24 consecutive months. New subscribers can no longer earn it.
 
 ## Why Not Regular AI?
 

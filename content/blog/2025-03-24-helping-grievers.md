@@ -1,5 +1,6 @@
 ---
 title: "A Few Things Grieving People Want You to Know"
+description: "From our family's own loss: what to say, what not to say, and why silence is not an option."
 author: "Jordan Shirkman"
 type: post
 date: 2025-03-24T01:03:24+00:00

@@ -49,6 +49,15 @@ draft: false
 ---
 ```
 
+### Helping readers find and use it
+
+- **Read next:** run `python3 scripts/build_related.py` and commit `data/related.yaml`. It picks the
+  three closest articles for every post. A post that isn't in the file falls back to recent posts in
+  its category.
+- **Topic pages:** add the post's slug under a topic's `more:` list in `data/collections.yaml`.
+- **Put it into practice:** if the article asks the reader to do something, copy that sentence word
+  for word into `data/practice.yaml`. The build fails if the sentence isn't in the article.
+
 ## Deploying
 
 Netlify builds and publishes automatically when `main` changes on GitHub. Its build settings
