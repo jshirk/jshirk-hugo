@@ -1,4 +1,7 @@
 {{- $page := .page }}
+{{- if .actions.screenshotViewer }}
+  {{- partial "article/screenshot-viewer.html" . }}
+{{- end }}
 {{- with .actions.sections }}
 <div class="article-jumps">
   {{- range . }}

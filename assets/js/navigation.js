@@ -85,7 +85,7 @@
     let sequence = '';
     document.addEventListener('keydown', e => {
         if (e.repeat) return;
-        if (e.metaKey || e.ctrlKey || e.altKey || dialog.open || e.target.isContentEditable ||
+        if (e.metaKey || e.ctrlKey || e.altKey || document.querySelector('dialog[open]') || e.target.isContentEditable ||
             e.target.closest('input, textarea, select, [role="textbox"]')) {
             sequence = '';
             return;

@@ -1,0 +1,16 @@
+<dialog class="screen-viewer" aria-label="Screenshot viewer">
+  <form method="dialog">
+    <button type="button" data-zoom="out" aria-label="Zoom out" title="Zoom out">−</button>
+    <button type="button" data-zoom="fit" title="Fit to screen">Fit</button>
+    <button type="button" data-zoom="in" aria-label="Zoom in" title="Zoom in">+</button>
+    <button type="submit" class="screen-close" autofocus>
+      <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l10 10M5 15 15 5"/></svg>
+      Close
+    </button>
+  </form>
+  <div class="screen-stage" role="region" aria-label="Enlarged screenshot" tabindex="0">
+    <div class="screen-frame"></div>
+  </div>
+</dialog>
+{{- $js := resources.Get "js/screenshot-viewer.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
