@@ -12,8 +12,6 @@ Command + F is a helpful shortcut to remember; it allows you to search and find
 
 ![Image](/images/Command-F.jpeg) 
 
-![Image](/images/?-F.jpeg)![Image](/images/?-F.jpeg) 
-
 Normally, when I’m trying to refer back to a website, especially one that is poorly organized, I use Command + F to find text quickly. For a long time, I didn’t think this was possible on an iPhone or iPad because, well, there isn’t a Command button.
 
 Alas, I was sorely mistaken, and to my delight I discovered that you _can_ search and find words on a webpage via Safari with iOS. The feature name is “On This Page” but it’s hidden better than a pot of gold at the end of a rainbow.

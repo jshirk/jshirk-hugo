@@ -1,0 +1,15 @@
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  {{- if eq . "list" }}<path d="m3 6 1.6 1.6L8 4m-5 9 1.6 1.6L8 11m-5 9 1.6 1.6L8 18M12 6h9m-9 7h9m-9 7h9"/>
+  {{- else if eq . "shuffle" }}<path d="M3 6h2c6 0 7 12 13 12h3m-3-3 3 3-3 3M3 18h2q3 0 5-4m4-6q1-2 4-2h3m-3-3 3 3-3 3"/>
+  {{- else if eq . "reset" }}<path d="M3 11a9 9 0 1 1 2.5 7M3 5v6h6"/>
+  {{- else if eq . "print" }}<path d="M6 9V3h12v6M6 18H2V9h20v9h-4M6 14h12v7H6zM17 11.5h1"/>
+  {{- else if eq . "copy" }}<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H3V3h12v2"/>
+  {{- else if eq . "book" }}<path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/>
+  {{- else if eq . "external" }}<path d="M14 4h6v6m0-6L9 15m1-10H4v15h15v-6"/>
+  {{- else if eq . "download" }}<path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/>
+  {{- else if eq . "play" }}<circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4z"/>
+  {{- else if eq . "down" }}<path d="M12 4v16m-6-6 6 6 6-6"/>
+  {{- else if eq . "people" }}<circle cx="9" cy="8" r="3.5"/><path d="M2 20v-1a7 6 0 0 1 14 0v1M16 5a3 3 0 0 1 0 6m2 3q4 1 4 6"/>
+  {{- else }}<path d="M4 12h16m-6-6 6 6-6 6"/>
+  {{- end }}
+</svg>

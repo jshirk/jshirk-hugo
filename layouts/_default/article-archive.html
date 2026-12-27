@@ -5,6 +5,7 @@
   <p>{{ .Description }}</p>
 </header>
 
+{{ partial "article/directory.html" . }}
 <div class="article-directory">
   {{- range $posts.GroupByDate "2006" "desc" }}
   <section aria-labelledby="year-{{ .Key }}">

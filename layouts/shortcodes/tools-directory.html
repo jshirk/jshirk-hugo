@@ -31,11 +31,11 @@
           {{- end }}
           <p class="tool-links">
             {{- if .url }}
-            <a href="{{ .url }}"{{ if .affiliate }} rel="sponsored"{{ end }}>{{ .cta | default (printf "Visit %s" .name) }}</a>
+            <a class="action-link" href="{{ .url }}"{{ if .affiliate }} rel="sponsored"{{ end }}>{{ partial "article/icon.html" "external" }}{{ .cta | default (printf "Visit %s" .name) }}</a>
             {{- if .affiliate }} <span class="tool-disclosure">Affiliate link</span>{{ end }}
             {{- end }}
             {{- with $guide }}
-            <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+            <a class="action-link" href="{{ .RelPermalink }}">{{ partial "article/icon.html" "book" }}{{ .Title }}</a>
             {{- end }}
           </p>
         </div>

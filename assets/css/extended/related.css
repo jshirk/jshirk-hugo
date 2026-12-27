@@ -33,8 +33,35 @@
 }
 
 .reading-next-list li {
-  padding-block-start: 0.75rem;
-  border-block-start: 1px solid var(--border);
+  position: relative;
+  padding: 1rem 1rem 3.5rem;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+}
+.reading-next-list li:is(:hover, :focus-within) {
+  border-color: var(--accent);
+  background: var(--paper-2);
+}
+.reading-next-list a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 12px;
+}
+.reading-next-list svg {
+  position: absolute;
+  right: .85rem;
+  bottom: .7rem;
+  width: 2rem;
+  height: 2rem;
+  padding: .38rem;
+  border-radius: 50%;
+  background: var(--paper-2);
+  color: var(--accent);
+}
+.reading-next-list li:is(:hover, :focus-within) svg {
+  background: var(--accent);
+  color: var(--accent-ink);
 }
 
 /* Titles in the body face, like the homepage lists: easier to scan than three columns of small caps */
@@ -54,7 +81,11 @@
 }
 
 .reading-next-list p.home-meta {
-  margin-block-start: 0.35rem;
+  position: absolute;
+  bottom: .93rem;
+  right: 3.25rem;
+  left: 1rem;
+  line-height: 1.25;
   font-size: 0.8125rem;
 }
 

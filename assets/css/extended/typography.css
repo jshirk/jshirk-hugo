@@ -80,11 +80,17 @@ h1, h2, h3, h4, h5, h6, .site-logo,
   margin-inline: auto;
 }
 
-.post-content a:not(.anchor):not(.site-button) {
+.post-content a:where(:not(.anchor, .site-button, .action-link)) {
   color: var(--accent);
   text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 60%, transparent);
+  text-decoration-thickness: .075em;
   text-underline-offset: 0.18em;
   box-shadow: none;
+}
+.post-content a:where(:not(.anchor, .site-button, .action-link)):is(:hover, :focus-visible) {
+  text-decoration-color: currentColor;
+  text-decoration-thickness: .12em;
 }
 
 .post-content blockquote {

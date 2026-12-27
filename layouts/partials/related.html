@@ -91,9 +91,9 @@
   <ul class="reading-next-list">
     {{- range first 3 $recommendations }}
     <li>
-      <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+      <h3><a href="{{ .RelPermalink }}">{{ .Title }}{{ partial "article/icon.html" "arrow" }}</a></h3>
       <p>{{ partial "description.html" . }}</p>
-      <p class="home-meta">{{ .ReadingTime }} min read</p>
+      <p class="home-meta">{{ .ReadingTime }} min read{{ with index site.Data.practice_lists (path.Base .RelPermalink) }} · {{ if .pick }}Pick one{{ else }}Checklist{{ end }}{{ end }}</p>
     </li>
     {{- end }}
   </ul>

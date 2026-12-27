@@ -1,0 +1,36 @@
+{{- $bySlug := partialCached "blog-by-slug.html" site }}
+{{- $groups := site.Data.collections | append (dict "title" "Relationships" "id" "relationships") }}
+{{- $total := 0 }}
+<section class="practice-directory" id="practice" aria-labelledby="practice-title">
+  <h2 id="practice-title">Put it into practice</h2>
+  {{- range $groups }}
+    {{- $group := . }}
+    {{- $articles := slice }}
+    {{- range $slug, $spec := site.Data.practice_lists }}
+      {{- if eq $group.id $spec.topic }}
+        {{- $post := partial "curated-article.html" (dict "articles" $bySlug "slug" $slug "source" "data/practice_lists.yaml") }}
+        {{- if $post.Params.retired }}{{ errorf "Retired practice list %s" $slug }}{{ end }}
+        {{- $articles = $articles | append (dict "title" $post.Title "url" $post.RelPermalink "pick" $spec.pick "count" $spec.count) }}
+      {{- end }}
+    {{- end }}
+    {{- $total = add $total (len $articles) }}
+    {{- with $articles }}
+    <details>
+      <summary>
+        {{- if eq $group.id "relationships" }}{{ partial "article/icon.html" "people" }}{{ else }}{{ partial "home/icon.html" $group.id }}{{ end -}}
+        {{ $group.title }}<span>{{ len . }}</span>
+      </summary>
+      <ul>
+        {{- range sort . "title" }}
+        <li><a href="{{ .url }}#practice-list">
+          <span>{{ .title }}</span>
+          <small>{{ if .pick }}{{ partial "article/icon.html" "shuffle" }}Pick one{{ else }}{{ partial "article/icon.html" "list" }}Checklist{{ end }} · {{ .count }}</small>
+          {{ partial "article/icon.html" "arrow" }}
+        </a></li>
+        {{- end }}
+      </ul>
+    </details>
+    {{- end }}
+  {{- end }}
+</section>
+{{- if ne $total (len site.Data.practice_lists) }}{{ errorf "Missing practice topic in archive" }}{{ end }}

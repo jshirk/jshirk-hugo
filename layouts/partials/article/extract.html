@@ -1,0 +1,38 @@
+{{- /* Select reviewed, flat blocks from the rendered article. Use its own
+       fragment when available and give list items stable jump targets. */ -}}
+{{- $spec := .spec -}}
+{{- $html := string .html -}}
+{{- $chunk := $html -}}
+{{- $pattern := "" -}}
+{{- if in (slice "h2" "h3" "h4") $spec.source -}}
+  {{- $pattern = printf `(?s)<%s(?: [^>]*)?>(.*?)</%s>` $spec.source $spec.source -}}
+{{- else if in (slice "list" "lead") $spec.source -}}
+  {{- $lists := findRE `(?s)<ol>.*?</ol>` $html -}}
+  {{- $chunk = index $lists (default 0 $spec.list) -}}
+  {{- $pattern = `(?s)<li>(.*?)</li>` -}}
+  {{- if eq $spec.source "lead" }}{{ $pattern = `(?s)<li>\s*<strong>(.*?)</strong>` }}{{ end -}}
+{{- else if eq $spec.source "numbered" -}}
+  {{- $pattern = `(?s)<strong>(\d+\..*?)</strong>` -}}
+{{- else if eq $spec.source "bold" -}}
+  {{- $pattern = `(?s)<strong>(.*?)</strong>` -}}
+{{- else -}}
+  {{- errorf "Unknown list source %s on %s" $spec.source .url -}}
+{{- end -}}
+{{- $blocks := first $spec.count (after (default 0 $spec.skip) (findRESubmatch $pattern $chunk)) -}}
+{{- if ne (len $blocks) $spec.count }}{{ errorf "%s needs %d items, found %d" .url $spec.count (len $blocks) }}{{ end -}}
+{{- $items := slice -}}
+{{- $result := $chunk -}}
+{{- range $index, $block := $blocks -}}
+  {{- $raw := index $block 0 -}}
+  {{- $title := index $block 1 | replaceRE `(?s)<sup\b.*?</sup>` "" | plainify | htmlUnescape | replaceRE `[\s\p{Z}]+` " " | strings.TrimSpace -}}
+  {{- if not $title }}{{ errorf "Blank list item %d on %s" $index $.url }}{{ end -}}
+  {{- $id := printf "step-%d" (add $index 1) -}}
+  {{- with findRESubmatch `^<[^>]+ id="([^"]+)"` $raw 1 -}}
+    {{- $id = index . 0 1 -}}
+  {{- else -}}
+    {{- $linkable := replaceRE `^<(\w+)` (printf `<$1 id="%s"` $id) $raw -}}
+    {{- $result = replace $result $raw $linkable 1 -}}
+  {{- end -}}
+  {{- $items = $items | append (dict "id" $id "title" $title) -}}
+{{- end -}}
+{{- return (dict "items" $items "html" (replace $html $chunk $result 1 | safeHTML)) -}}

@@ -19,17 +19,5 @@
 /blog/2010/11/water/
 /blog/about
 /blog/book-musings
-/blog/guest
-/blog/images/Attachment-1-576x1024.jpeg
-/blog/images/Creating-public-link.gif
-/blog/images/Empty-Pocket.jpg
-/blog/images/Gump.png
-/blog/images/Setting-up-Photo-Stream.gif
-/blog/images/delayedgratification.jpg
-/blog/images/img_1401.jpeg
-/blog/images/img_1402.jpeg
-/blog/images/img_1404.png
-/blog/ministry/
 /blog/reflecting-on-2014/
 /blog/tag/charity-water
-/images/

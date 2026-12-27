@@ -38,7 +38,7 @@ It means we don't expect our boss to have all the answers. It means the big kahu
 
 We second guess things. We wait for approval on things we already know the answer to. We downplay our ability to think critically.
 
-<div id="_mcePaste">
+<div>
   You can make decisions. You have the power. You have the resources. You have the ability. Now you have to do it.
 </div>
 
@@ -46,7 +46,7 @@ Here are seven reasons why you're more qualified than your boss to make tough de
 
 1. **You're closer to the problem.** If your customer has a concern, you know him better than your boss does. You intimately know your clients, and interact with them on a regular basis; your boss just hears about them in weekly updates. Do what's right for your customer&#8211;you know them best.
 
-<div id="_mcePaste">
+<div>
   2. <strong>It's your job.</strong> You've been hired for a reason. Your boss' job is to manage people. Your job is to solve problems.
 </div>
 
