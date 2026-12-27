@@ -31,11 +31,6 @@
 /blog/book-musings          /blog/book-musing/              301
 /blog/reflecting-on-2014    /blog/reflecting-on-the-year/   301
 
-# The conversation simulator moved off this site. 302 (temporary) until its new home is
-# known; then point this at the new address and make it a 301.
-/conversations              /                               302
-/conversations/*            /                               302
-
 # Preserve direct links to the old inline photos and downloads.
 /blog/images/Attachment-1-576x1024.jpeg    /images/Attachment-1-576x1024.jpeg    301
 /blog/images/Creating-public-link.gif    /images/Creating-public-link.gif    301

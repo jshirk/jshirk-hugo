@@ -58,3 +58,10 @@
       affiliate: true
       cta: Get it on Amazon
   note: Curious what I’m reading lately? [Discover more on Goodreads](https://www.goodreads.com/user/show/17519772-jordan-shirkman).
+
+- id: communication
+  title: Conversation practice
+  tools:
+    - name: Conversation Crucible
+      description: Practice difficult conversations, replay a turning point and choose one move to try in real life.
+      url: /conversations/
