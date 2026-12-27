@@ -1,0 +1,22 @@
+# Curated exceptions. Section links use the article's heading IDs, never a second
+# set of titles. "next" takes priority over automatically suggested reading.
+the-focus-course:
+  sections: [who-is-it-for, how-long-does-it-take, favorite-aspects]
+  next: [create-your-manifesto, how-we-work, actual-constraints]
+  review: true
+
+logos-bible-software-review:
+  sections: [where-do-i-start-and-is-it-for-me, how-i-use-logos, a-few-quirks-and-tips]
+  next: [luther-meditation, meditate-day-night, family-worship]
+  review: true
+
+answering-question:
+  next: [asking-vs-answering, how-to-talk-to-anyone, stop-praying-for-people]
+
+christian-buying-guide:
+  questions: questions-to-ask-before-purchases
+  next: [hedonic-treadmill, subscription-limitation, high-cost]
+
+voice-memo-transcription:
+  prompt: true
+  next: [why-words-matter, simplify-workflow, automating-intentionality]

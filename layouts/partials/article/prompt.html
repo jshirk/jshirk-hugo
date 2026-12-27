@@ -1,0 +1,23 @@
+{{- /* Keep the old fragment, but show the title only once. The existing
+       instructions are the single source for reading and copying. */ -}}
+{{- $html := string .html -}}
+{{- $title := findRESubmatch `^<h2 id="([^"]+)">([^<]+)</h2>` $html 1 -}}
+{{- if and $title (eq (htmlUnescape (index $title 0 2)) .page.Title) -}}
+  {{- $html = replace $html (index $title 0 0) (printf `<span id="%s"></span>` (index $title 0 1)) 1 -}}
+{{- end -}}
+{{- $html = replaceRE `<p>(Step-by-Step Guide to Transcribe and Clean Up Your Voice Memo)</p>` `<h2 id="steps">$1</h2>` $html -}}
+{{- $html = replaceRE `<a href="(https://www.icloud.com/shortcuts/[^"]+)">` `<a id="shortcut" href="$1">` $html -}}
+{{- $prompt := findRESubmatch `(?s)<p>(Instructions for ChatGPT:)</p>\s*(<ol>.*?</ol>)` $html 1 -}}
+{{- if or (not $prompt) (not (in $html `id="steps"`)) (not (in $html `id="shortcut"`)) -}}
+  {{- errorf "Missing Voice Memos steps, instructions or shortcut" -}}
+{{- end -}}
+{{- /* Labels from “Copy Transcript” here and “copied to your clipboard” in
+       /blog/language-learning-tech/. Only copy the seven instructions. */ -}}
+{{- $panel := printf `<section class="article-prompt" aria-labelledby="instructions">
+  <div class="prompt-heading"><h2 id="instructions">%s</h2>
+    <button type="button" class="article-copy" hidden aria-describedby="instructions" data-copied="copied">
+      <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="11" rx="1.5"/><path d="M4.5 13H3V2h10v2.5"/></svg>
+      <span aria-live="polite">Copy</span>
+    </button>
+  </div>%s</section>` (index $prompt 0 1) (index $prompt 0 2) -}}
+{{- return (replace $html (index $prompt 0 0) $panel 1 | safeHTML) -}}

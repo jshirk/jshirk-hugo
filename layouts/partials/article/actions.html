@@ -1,0 +1,46 @@
+{{- $page := .page }}
+{{- with .actions.sections }}
+<div class="article-jumps">
+  {{- range . }}
+    {{- with index $page.Fragments.HeadingsMap . }}
+    <a href="{{ $page.RelPermalink }}#{{ .ID }}">{{ .Title | plainify | htmlUnescape }}</a>
+    {{- else }}{{ errorf "Missing section %s in %s" . $page.RelPermalink }}{{ end }}
+  {{- end }}
+</div>
+{{- end }}
+{{- if .actions.prompt }}
+<div class="article-jumps">
+  <a href="{{ $page.RelPermalink }}#steps">Step-by-Step Guide</a>
+  <a href="{{ $page.RelPermalink }}#instructions">Instructions for ChatGPT</a>
+  <a href="{{ $page.RelPermalink }}#shortcut">iOS shortcut</a>
+</div>
+{{- end }}
+{{- with .actions.questions }}
+  {{- $section := index $page.Fragments.HeadingsMap . }}
+  {{- if not $section.Headings }}{{ errorf "No questions under %s in %s" . $page.RelPermalink }}{{ end }}
+<details class="article-questions">
+  <summary>
+    <span>{{ $section.Title | plainify | htmlUnescape }}</span>
+    <span class="question-count" hidden><output>0</output> / {{ len $section.Headings }}</span>
+  </summary>
+  <ol>
+    {{- range $section.Headings }}
+    <li>
+      <label><input type="checkbox" autocomplete="off"><span id="item-{{ .ID }}">{{ .Title | plainify | htmlUnescape }}</span></label>
+      <a href="{{ $page.RelPermalink }}#{{ .ID }}" aria-labelledby="item-{{ .ID }}">
+        <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v5a3 3 0 0 0 3 3h9m-4-4 4 4-4 4"/></svg>
+      </a>
+    </li>
+    {{- end }}
+  </ol>
+  {{- /* Button text from /blog/not-social-media/. */}}
+  <button type="button" class="article-print" hidden>
+    <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M5 7V2h10v5M5 15H2V7h16v8h-3M5 12h10v6H5zM14 9.5h2"/></svg>
+    Print this list
+  </button>
+</details>
+{{- end }}
+{{- if or .actions.prompt .actions.questions }}
+  {{- $js := resources.Get "js/article-actions.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{- end }}

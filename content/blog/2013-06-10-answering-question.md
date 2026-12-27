@@ -62,9 +62,9 @@ There are countless Christian blogs, podcasts and YouTube videos that can help y
 
 A few of my favorite resources are:
 
-  * **[Desiring God](http://desiringgod.org)**The first place I go to see what one of my favorite pastors and teachers, John Piper, says about my questions.
-  * **[The One Minute Apologist](http://www.youtube.com/user/oneminuteapologist)**The quick videos on this YouTube channel are helpful.
-  * **[EveryStudent.com](http://everystudent.com)**A Cru website with a bunch of solid articles on faith in Jesus.
+  * **[Desiring God](https://www.desiringgod.org/)** The first place I go to see what one of my favorite pastors and teachers, John Piper, says about my questions.
+  * **[The One Minute Apologist](https://www.youtube.com/user/oneminuteapologist)** The quick videos on this YouTube channel are helpful.
+  * **[EveryStudent.com](https://www.everystudent.com/)** A Cru website with a bunch of solid articles on faith in Jesus.
 
 ### 5. Read Solid Apologetic Books
 
