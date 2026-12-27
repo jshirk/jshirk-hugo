@@ -26,6 +26,7 @@ the-focus-course:
   next: [create-your-manifesto, how-we-work, actual-constraints]
 
 logos-bible-software-review:
+  screenshotViewer: true
   # Impact's sub IDs identify the page and the offer, never a reader.
   referrals:
     https://www.logos.com/product/202041/logos-8-starter-legacy-library: https://logos.sjv.io/c/6135297/2524153/26054?subId1=logos-review&subId2=starter&u=https://www.logos.com/product/202041/logos-8-starter-legacy-library

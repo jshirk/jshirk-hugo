@@ -47,16 +47,6 @@
 .logos-guide summary { cursor: pointer; color: var(--accent); font-weight: 600; padding-block: .6rem; }
 .logos-guide ul { columns: 12rem; }
 .logos-guide li { break-inside: avoid; }
-.post-content a:has(> img[data-product="screen"]) {
-  display: block;
-  width: fit-content;
-  margin-inline: auto;
-  cursor: zoom-in;
-}
-.post-content img[data-product="screen"][src$="/5-logos-prioritized-books.jpeg"] {
-  width: auto;
-  max-height: min(65vh, 36rem);
-}
 @media (max-width: 560px) {
   .logos-start .action-link { width: 100%; }
   .logos-start + .article-jumps { display: grid; grid-template-columns: repeat(2, 1fr); }
