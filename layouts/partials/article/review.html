@@ -1,0 +1,11 @@
+{{- /* Reuse the disclosure on Tools. Only the two reviewed referral destinations
+       get its symbol. Ordinary links to the vendors have no paid relationship. */ -}}
+{{- $html := string . -}}
+{{- $terms := findRE `Links marked \*\*Affiliate link\*\* [^.]+\.` (site.GetPage "/tools").RawContent 1 -}}
+{{- if not $terms }}{{ errorf "Missing affiliate disclosure on Tools" }}{{ end -}}
+{{- $marker := `<span class="review-mark" aria-hidden="true" title="Affiliate link">✳</span>` -}}
+{{- $notice := replace (string (index $terms 0 | markdownify)) "</strong>" (print $marker "</strong>") -}}
+{{- $pattern := `(?s)<a href="(https://(?:logos\.sjv\.io/jshirk(?:\?[^"]*)?|thefocuscourse\.com/\?ref=4))">(.*?)</a>` -}}
+{{- if not (findRE $pattern $html) }}{{ errorf "Review has no matching referral links" }}{{ end -}}
+{{- $html = replaceRE $pattern (printf `<a href="$1" rel="sponsored" aria-describedby="review-disclosure">$2%s</a>` $marker) $html -}}
+{{- return (printf `<p class="review-disclosure" id="review-disclosure">%s</p>%s` $notice $html | safeHTML) -}}

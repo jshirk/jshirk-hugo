@@ -6,6 +6,17 @@
 {{- $recommendations := slice }}
 {{- $seen := slice $post.RelPermalink }}
 
+{{- with index site.Data.article_actions $slug }}
+  {{- range .next }}
+    {{- $article := partial "curated-article.html" (dict "articles" $bySlug "slug" . "source" "data/article_actions.yaml") }}
+    {{- if or $article.Params.retired (in $seen $article.RelPermalink) }}
+      {{- errorf "Invalid next article %s for %s" . $slug }}
+    {{- end }}
+    {{- $recommendations = $recommendations | append $article }}
+    {{- $seen = $seen | append $article.RelPermalink }}
+  {{- end }}
+{{- end }}
+
 {{- /* Curated topic membership comes from the same data that builds the topic pages. A topic's
        three main articles lead on to each other in order, starting with the one after this. */}}
 {{- range site.Data.collections }}

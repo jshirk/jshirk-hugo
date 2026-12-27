@@ -1,0 +1,146 @@
+/* A short route into a guide, using the article’s own headings. */
+.article-jumps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.35rem;
+  margin: 0 0 1.4rem;
+  padding-block: .35rem;
+  border-block: 1px solid var(--rule);
+}
+.article-jumps a {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  min-block-size: 44px;
+  color: var(--accent);
+  font-size: .9375rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.article-jumps a::before, .article-questions summary::after {
+  content: "";
+  flex: none;
+  width: .43rem;
+  height: .43rem;
+  border: solid currentColor;
+  border-width: 0 1.6px 1.6px 0;
+  transform: translateY(-.1rem) rotate(45deg);
+  margin-inline: .15rem;
+}
+.article-jumps a:hover, .article-questions summary:hover > span:first-child {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.review-disclosure {
+  color: var(--secondary);
+  font-size: .9375rem;
+  line-height: 1.45;
+}
+.review-mark {
+  color: var(--accent);
+  font: normal 700 .8rem/1 system-ui;
+  vertical-align: super;
+  margin-inline-start: .12em;
+}
+
+.article-questions, .article-prompt {
+  margin: 0 auto 1.75rem;
+  background: var(--paper-2);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  padding-inline: clamp(.85rem, 3vw, 1.5rem);
+}
+.article-questions summary, .prompt-heading {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+  padding-block: 1rem;
+  list-style: none;
+  color: var(--accent);
+}
+.article-questions summary { cursor: pointer; }
+.article-questions summary::-webkit-details-marker { display: none; }
+.article-questions[open] summary::after { transform: translateY(.1rem) rotate(225deg); }
+.article-questions summary > span:first-child, .post-content .prompt-heading h2 {
+  margin: 0 auto 0 0;
+  font: italic 400 clamp(1.25rem, 3vw, 1.55rem)/1.2 'Playfair Display SC', Georgia, serif;
+  color: var(--primary);
+}
+.question-count {
+  font-size: .9rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.article-questions ol, .article-prompt ol {
+  padding: 0;
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.article-questions ol { list-style: none; }
+.article-questions li, .article-questions label, .article-questions li a {
+  display: flex;
+  align-items: center;
+}
+.article-questions li {
+  border-block-start: 1px solid var(--rule);
+}
+.article-questions label {
+  flex: 1;
+  cursor: pointer;
+  gap: .8rem;
+  min-height: 48px;
+  padding-block: .7rem;
+}
+.article-questions input {
+  flex: none;
+  margin: 0;
+  width: 1.15rem;
+  height: 1.15rem;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+.article-questions input:checked + span { color: var(--accent); }
+.article-questions li a {
+  color: var(--accent);
+  width: 44px;
+  height: 44px;
+  justify-content: center;
+  border-radius: 50%;
+}
+.article-questions li a:hover { background: var(--paper); }
+.article-print:not([hidden]), .article-copy:not([hidden]) {
+  display: inline-flex;
+  gap: .5rem;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  padding-inline: .85rem;
+  font: 600 .9375rem/1.35 system-ui, sans-serif;
+  border-radius: 6px;
+}
+.article-print { margin-block: .5rem 1rem; }
+.article-copy { flex: none; min-width: 7rem; text-transform: capitalize; }
+.article-prompt ol {
+  padding: 0 0 1rem 1.6rem;
+  border-block-start: 1px solid var(--rule);
+}
+.article-prompt li { padding: .35rem 0 0 .25rem; }
+.article-prompt li::marker { font-weight: 650; color: var(--accent); }
+@media (max-width: 540px) {
+  .article-jumps { gap: 0; flex-direction: column; align-items: flex-start; }
+  .prompt-heading { flex-wrap: wrap; }
+}
+@media print {
+  .article-jumps, .article-questions, .article-copy, .article-print { display: none !important; }
+  .print-questions .post-single > :not(.article-questions),
+  .print-questions .article-questions :is(a, .question-count),
+  .print-questions .article-questions summary::after { display: none; }
+  .print-questions .article-questions { display: block !important; border: 0; margin: 0; padding: 0; }
+  .print-questions .article-questions label { padding-block: 7pt; min-height: 0; }
+  .print-questions .article-questions ol { font-size: 11pt; }
+  .print-questions .article-questions li { break-inside: avoid; }
+}

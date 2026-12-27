@@ -46,12 +46,20 @@
   {{- end }}
 
   {{- if .Content }}
+  {{- $actions := and (eq .Section "blog") (not .Params.retired) (index site.Data.article_actions (path.Base .RelPermalink)) }}
+  {{- if $actions }}
+    {{- partial "article/actions.html" (dict "page" . "actions" $actions) }}
+  {{- end }}
   <div class="post-content">
     {{- /* Optional portrait beside the opening paragraphs (e.g. About): front matter `portrait` and `portraitAlt` */}}
     {{- with .Params.portrait }}
     <img class="page-portrait" src="{{ . | relURL }}" alt="{{ $.Params.portraitAlt }}" width="132" height="132" decoding="async">
     {{- end }}
     {{- $content := partial "post-content.html" .Content | partial "amazon-links.html" }}
+    {{- if $actions }}
+      {{- if $actions.review }}{{ $content = partial "article/review.html" $content }}{{ end }}
+      {{- if $actions.prompt }}{{ $content = partial "article/prompt.html" (dict "page" . "html" $content) }}{{ end }}
+    {{- end }}
     {{- if not (.Param "disableAnchoredHeadings") }}
     {{- partial "anchored_headings.html" $content -}}
     {{- else }}{{ $content }}{{ end }}
