@@ -100,7 +100,7 @@ _Oh, I switch to Twitter and only go through some emails instead of methodically
 
 I think the best way to do this is by turning to Uncle Google and searching how to do _this_ better.
 
-**SHAMELESS PLUG:** [Subscribing](https://jshirk.com/blog/subscribe) to this blog is another way to find awesome ways to do things better.
+**SHAMELESS PLUG:** [Subscribing](#weekly) to this blog is another way to find awesome ways to do things better.
 
 _Oh, this new app, [Mailbox](http://www.mailboxapp.com), allows me to do something with every email (like respond, archive or delay with a quick swipe). If I'm really far behind, I can check out [Triage](http://www.triage.cc) that is a super fast way to process a crap-ton of email._
 

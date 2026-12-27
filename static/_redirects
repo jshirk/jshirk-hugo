@@ -24,6 +24,7 @@
 # Old WordPress page URLs under /blog/
 /blog/about                 /about/                         301
 /blog/contact               /contact/                       301
+/blog/subscribe             /#weekly                        301
 
 # Posts whose slug changed; old links in Jordan's own posts still point at these
 /blog/1-password            /blog/1password/                301

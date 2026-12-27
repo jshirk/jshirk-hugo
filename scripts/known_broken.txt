@@ -31,6 +31,5 @@
 /blog/images/img_1404.png
 /blog/ministry/
 /blog/reflecting-on-2014/
-/blog/subscribe
 /blog/tag/charity-water
 /images/
