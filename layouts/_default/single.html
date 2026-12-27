@@ -59,7 +59,9 @@
       {{- $content = $sheet.html }}
       {{- partial "article/sheet.html" (dict "page" . "spec" $spec "items" $sheet.items) }}
     {{- end }}
-    {{- if $actions.review }}{{ $content = partial "article/review.html" $content }}{{ end }}
+    {{- if or $actions.review $actions.referrals }}
+      {{- $content = partial "article/review.html" (dict "html" $content "referrals" $actions.referrals) }}
+    {{- end }}
     {{- if $actions.prompt }}{{ $content = partial "article/prompt.html" (dict "page" . "html" $content) }}{{ end }}
   {{- end }}
   <div class="post-content">

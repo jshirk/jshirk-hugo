@@ -75,7 +75,12 @@
       <guid>{{ .Permalink }}</guid>
       <description>{{ with .Description | html }}{{ . }}{{ else }}{{ partial "summary.html" . | html }}{{ end -}}</description>
       {{- if and site.Params.ShowFullTextinRSS .Content }}
-      <content:encoded>{{ (printf "<![CDATA[%s]]>" (partial "post-content.html" .Content)) | safeHTML }}</content:encoded>
+      {{- $content := partial "post-content.html" .Content }}
+      {{- $actions := index site.Data.article_actions (path.Base .RelPermalink) | default dict }}
+      {{- if or $actions.review $actions.referrals }}
+        {{- $content = partial "article/review.html" (dict "html" $content "referrals" $actions.referrals) }}
+      {{- end }}
+      <content:encoded>{{ (printf "<![CDATA[%s]]>" $content) | safeHTML }}</content:encoded>
       {{- end }}
     </item>
     {{- end }}

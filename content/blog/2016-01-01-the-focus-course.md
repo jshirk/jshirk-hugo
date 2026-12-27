@@ -16,13 +16,19 @@ Jim Elliot’s quote continues to resonate with me.
 
 > Wherever you are, be all there.
 
-I haven’t come close to fully living that out yet. But I’m working on it, with a lot of help from _[The Focus Course](https://thefocuscourse.com/?ref=4)_ by Shawn Blanc. [Shawn](http://shawnblanc.net) is a prolific writer about creativity, focus, intentionality and runs a few of my favorite websites: [Tools and Toys](http://toolsandtoys.net) and [The Sweet Setup](http://thesweetsetup.com).
+I haven’t come close to fully living that out yet. But I’m working on it, with a lot of help from _[The Focus Course](https://thefocuscourse.com/course/)_ by Shawn Blanc. [Shawn](http://shawnblanc.net) is a prolific writer about creativity, focus, intentionality and runs a few of my favorite websites: [Tools and Toys](http://toolsandtoys.net) and [The Sweet Setup](http://thesweetsetup.com).
 
 ![Image](/images/the-focus-course.jpeg) 
 
 ## What is _The Focus Course_?
 
-The version of [_The Focus Course_](https://thefocuscourse.com/?ref=4) I took was a 40-day online course that helps you:
+{{< focus-course >}}
+
+If you know you’ll want to come back to The Focus Course over time and work at your own pace, buying it outright for $497 is your best bet.
+
+If you’d rather work through the material quickly and don’t need lifetime access, Focus Accelerator might be a better fit at $99 a month. You could finish the course in a month, but you’re signing up for at least three. If you cancel, you’ll lose access at the end of your billing cycle.
+
+The version of [_The Focus Course_](https://thefocuscourse.com/course/) I took was a 40-day online course that helps you:
 
   * get clarity about what you want to be doing
   * get real about what you’ve actually been doing
@@ -49,7 +55,7 @@ I'm grateful I took this course as a young professional with a newborn (I starte
 
 I'll retake this course as I grow in my career, my marriage, my relationships. As I start side projects and tackle areas of my life I want to continue to grow in.
 
-Basically, if you have a pulse and want to increase your focus, make a difference, and live a more &nbsp;purposeful life, _[The Focus Course](https://thefocuscourse.com/?ref=4)_ is for you.
+Basically, if you have a pulse and want to increase your focus, make a difference, and live a more &nbsp;purposeful life, _[The Focus Course](https://thefocuscourse.com/course/)_ is for you.
 
 ## How Long Does It Take?
 
@@ -77,7 +83,7 @@ The course drips with authenticity, attention to detail, and beautiful design. I
 
 I'm a huge fan of the additional articles and assessments for increased productivity I mentioned above.
 
-I’ve started working through the [course](https://thefocuscourse.com/?ref=4) again to start 2016.
+I’ve started working through the [course](https://thefocuscourse.com/course/) again to start 2016.
 
 ## Is It Worth the Money?
 
@@ -93,4 +99,4 @@ If you aren’t sure you’re ready to invest&nbsp;a few hundred dollars on the 
 
 {{< article-resources >}}
 
-If you decide to sign up for The Focus Course, I’d be grateful if you use my [affiliate link](https://thefocuscourse.com/?ref=4). I can’t recommend the course highly enough, and I’d love to hear from you (jshirkman at gmail dot com) if you decide to check out the course.
+If you decide to sign up for The Focus Course, I’d be grateful if you use my [affiliate link](https://thefocuscourse.com/course/). I can’t recommend the course highly enough, and I’d love to hear from you (jshirkman at gmail dot com) if you decide to check out the course.
