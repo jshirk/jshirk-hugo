@@ -12,6 +12,7 @@ using-time:
 the-focus-course:
   referrals:
     https://thefocuscourse.com/course/: https://thefocuscourse.com/course/?campaign=jshirk-review&ref=4
+    "https://thefocuscourse.com/accelerator/#pricing": "https://thefocuscourse.com/accelerator/?ref=4#pricing"
     https://thefocuscourse.com/the-elements-of-focus/: https://thefocuscourse.com/the-elements-of-focus/?campaign=jshirk-elements&ref=4
   sections: [who-is-it-for, how-long-does-it-take]
   resourceTitle: The Elements of Focus
