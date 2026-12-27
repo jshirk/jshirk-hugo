@@ -19,7 +19,7 @@ In the end, however, all of our clocks will eventually strike midnight. The carr
 
 Day to day we are all equal, but how we spend our days is where the difference lies. A woman who dies at 60, who spent her days wisely, surely had a fuller life than a man who lives to 100 and squandered the majority of his days.
 
-In _[The Focus Course](http://thefocuscourse.com)_, Shawn Blanc reminds us of the reality that everyone is using their time somehow.
+In _[The Focus Course](https://thefocuscourse.com/course/)_, Shawn Blanc reminds us of the reality that everyone is using their time somehow.
 
 > Next time you go to the store, look around at everyone you see. Each one of those people has been spending all 168 hours of their week ever since they were born. I’ve been spending all 168 hours of my week, every week, since I was born. And so have you. You don’t get to not spend your time doing anything while you wait to decide what it is you want to spend your time on. Those moments will be spent, one way or another.
 

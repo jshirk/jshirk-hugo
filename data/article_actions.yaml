@@ -1,6 +1,18 @@
 # Curated exceptions. Section links use the article's heading IDs, never a second
 # set of titles. "next" takes priority over automatically suggested reading.
+# Use the full URLs issued by the affiliate dashboard, one campaign per source.
+evening-routine:
+  referrals:
+    https://thefocuscourse.com/course/: https://thefocuscourse.com/course/?campaign=jshirk-evening-routine&ref=4
+
+using-time:
+  referrals:
+    https://thefocuscourse.com/course/: https://thefocuscourse.com/course/?campaign=jshirk-using-time&ref=4
+
 the-focus-course:
+  referrals:
+    https://thefocuscourse.com/course/: https://thefocuscourse.com/course/?campaign=jshirk-review&ref=4
+    https://thefocuscourse.com/the-elements-of-focus/: https://thefocuscourse.com/the-elements-of-focus/?campaign=jshirk-elements&ref=4
   sections: [who-is-it-for, how-long-does-it-take]
   resourceTitle: The Elements of Focus
   resources:
@@ -11,7 +23,6 @@ the-focus-course:
       icon: download
       url: https://thefocuscourse.com/elements/box/The-Elements-of-Focus-Why-We-Need-a-Focused-Life.pdf
   next: [create-your-manifesto, how-we-work, actual-constraints]
-  review: true
 
 logos-bible-software-review:
   sections: [where-do-i-start-and-is-it-for-me, subscriptions-vs-libraries, how-i-use-logos]

@@ -34,6 +34,24 @@
 .article-jumps svg { width: 17px; }
 .review-disclosure { color: var(--secondary); font-size: .9375rem; line-height: 1.5; }
 .review-mark { color: var(--accent); font: normal 700 .8rem/1 system-ui; vertical-align: super; margin-inline-start: .12em; }
+.course-options {
+  margin-bottom: 1.5rem;
+  padding: clamp(.85rem, 3vw, 1.3rem);
+  background: var(--paper-2);
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+.post-content .course-options dl { display: block; margin: 0 0 1rem; }
+.course-options dl div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .1rem 1rem; }
+.course-options dl div + div { margin-top: .5rem; border-top: 1px solid var(--rule); padding-top: .5rem; }
+.post-content .course-options dt { font-weight: 600; }
+.post-content .course-options :is(dt, dd, .article-jumps) { width: auto; margin: 0; padding: 0; }
+@media (max-width: 560px) {
+  .course-options dt { flex-basis: 100%; }
+  .course-options .action-link { width: 100%; }
+}
 
 .article-questions, .article-prompt {
   margin: 0 auto 1.65rem;
