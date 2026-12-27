@@ -79,24 +79,22 @@ Adjust accordingly.
 
 These five items are listed in order of importance. Picking them all up will set you back around $215, which is no tiny investment.
 
-I suggest getting started with the [Chemex and filters](http://amzn.to/1OmDhZ7) along with a [kitchen scale](http://amzn.to/1Oyznet), so that you can accurately brew. That combination will set you back $90, assuming you already have a way to heat water via a standard tea kettle or electric kettle, and you'll have to grind the beans at the store or shop you purchase them in.
+I suggest getting started with the [Chemex](http://amzn.to/1OmD2NC) and [filters](http://amzn.to/1YU2T0N) along with a [kitchen scale](https://www.amazon.com/dp/B0113UZJE2), so that you can accurately brew. That combination will set you back $90, assuming you already have a way to heat water via a standard tea kettle or electric kettle, and you'll have to grind the beans at the store or shop you purchase them in.
 
 ## Chemex and Filters
 
 ![Image](/images/611hnIvWOkL._SL1200_.jpeg)  
 Surprisingly, if you want to use a Chemex, you need to have one in your possession.
 
-For $70 you can snag the [classic 8-cup Chemex](http://amzn.to/1OmDhZ7) (for the thirsty / party people out there) and a pack of 100 filters.
+You can snag the [classic 8-cup Chemex](http://amzn.to/1OmD2NC) (for the thirsty / party people out there) and a [pack of 100 filters](http://amzn.to/1YU2T0N).
 
 It’s way cheaper to buy filters at a local hipster coffee joint (normally around $10 / box of 100) or World Market (shocking, right?). Amazon, for some reason, rarely has fair prices for filters.
 
 If we’re getting particular, I like the [square unbleached filters](http://amzn.to/1YU2T0N) because they look cooler and are easier to grab and chuck in the trash when you’re done brewing.
 
-[Chemex Bundle: 8-cup Classic Glass Coffeemaker and 100 Circle Filters for $69 at Amazon](http://amzn.to/1OmDhZ7)
+[Chemex 8-cup Coffeemaker at Amazon](http://amzn.to/1OmD2NC)
 
-[Chemex 8-cup Coffeemaker for $60 at Amazon](http://amzn.to/1OmD2NC)
-
-[100 Square Non-Bleached Filters for $18 at Amazon](http://amzn.to/1YU2T0N)
+[100 Square Non-Bleached Filters at Amazon](http://amzn.to/1YU2T0N)
 
 ### Kitchen Scale
 
@@ -105,18 +103,18 @@ To start, hands down, you 100% should buy a cheap kitchen scale. It will take yo
 
 Any scale with a decently wide base will do–just make sure the Chemex can rest safely on it. I also prefer a scale that measures in grams, but hey, whatever mass-measuring system that floats your boat will do. The 8-cup Chemex fits perfectly on the EatSmart Precision Pro Digital Kitchen Scale.
 
-[EatSmart Precision Pro Digital Kitchen Scale $20 at Amazon](http://amzn.to/1Oyznet)
+Alternative: [Etekcity EK6015 Digital Kitchen Scale at Amazon](https://www.amazon.com/dp/B0113UZJE2)
 
 ## Thermometer
 
 ![Image](/images/51D5UdnoCRL._SL1200_.jpeg)  
 This may seem silly, but burning your coffee is easy to do. Please, for the love, don’t pour boiling water over your grounds. That’s just wrong.
 
-This [$10 Weber one](http://amzn.to/1JZl5ot) has served us well, but be careful not to submerge it fully under the water.
+This $10 Weber one has served us well, but be careful not to submerge it fully under the water.
 
 As a bonus, it works as a meat thermometer too.
 
-[Weber 6492 Original Instant-Read Thermometer $10 at Amazon](http://amzn.to/1JZl5ot)
+Alternative: [ThermoPro TP03 Instant-Read Thermometer at Amazon](https://www.amazon.com/dp/B01IHHLB3W)
 
 ## A Burr Grinder
 
@@ -146,14 +144,16 @@ It’s a big step forward to dive into a coffee apparatus that takes more time t
 
 ## Barebones Chemex Equipment ($90)
 
-  * [Chemex Bundle: 8-cup Classic Glass Coffeemaker and 100 Circle Filters for $69 at Amazon](http://amzn.to/1OmDhZ7)
-  * [EatSmart Precision Pro Digital Kitchen Scale $20 at Amazon](http://amzn.to/1Oyznet)
+  * [Chemex 8-cup Coffeemaker at Amazon](http://amzn.to/1OmD2NC)
+  * [100 Square Non-Bleached Filters at Amazon](http://amzn.to/1YU2T0N)
+  * [Etekcity EK6015 Digital Kitchen Scale at Amazon](https://www.amazon.com/dp/B0113UZJE2)
 
 ## All-In Chemex Equipment Setup ($206)
 
-  * [Chemex Bundle: 8-cup Classic Glass Coffeemaker and 100 Circle Filters for $69 at Amazon](http://amzn.to/1OmDhZ7)
-  * [EatSmart Precision Pro Digital Kitchen Scale $20 at Amazon](http://amzn.to/1Oyznet)
-  * [Weber 6492 Original Instant-Read Thermometer $10 at Amazon](http://amzn.to/1JZl5ot)
+  * [Chemex 8-cup Coffeemaker at Amazon](http://amzn.to/1OmD2NC)
+  * [100 Square Non-Bleached Filters at Amazon](http://amzn.to/1YU2T0N)
+  * [Etekcity EK6015 Digital Kitchen Scale at Amazon](https://www.amazon.com/dp/B0113UZJE2)
+  * [ThermoPro TP03 Instant-Read Thermometer at Amazon](https://www.amazon.com/dp/B01IHHLB3W)
   * [Cuisinart Burr Grinder $65 at Amazon](http://amzn.to/1YU3bVH)
   * [Hario V60 Gooseneck Kettle for $42 at Amazon](http://amzn.to/1OmCJCk)
 
