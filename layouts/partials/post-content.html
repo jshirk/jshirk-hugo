@@ -37,9 +37,6 @@
   {{- $html = replace $html . $img }}
 {{- end }}
 {{- $html = $html | replaceRE `\*\*([^*<>]{2,120}?)\*\*` "<strong>$1</strong>" }}
-{{- /* WordPress lists like "Research" in /blog/answering-question/ ran the
-       bold link and the following sentence together, leaving visible **. */}}
-{{- $html = $html | replaceRE `(<li>)\*\*(<a [^>]+>[^<]+</a>)\*\*([A-Z])` `$1<strong>$2</strong> $3` }}
 {{- $html = $html | replaceRE `<h[1-6][^>]*>\s*</h[1-6]>` "" }}
 {{- range $i, $sample := $code }}
   {{- $html = replace $html (printf "@@code-%d@@" $i) $sample 1 }}

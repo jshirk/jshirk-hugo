@@ -89,6 +89,6 @@ This is a course about intentionality, focus, productivity, making an impact, an
 
 I can honestly say the cash&nbsp;I dripped&nbsp;on _The Focus Course_ was far and away the best money I spent in 2015. I’m excited to get back into the course again this year.
 
-If you aren’t sure you’re ready to invest&nbsp;a few hundred dollars on the course, Shawn offers a free course called [The Elements of Focus](https://thefocuscourse.com/class/faq.html) with a 16-day email series that will give you a taste of the full Focus Course.
+If you aren’t sure you’re ready to invest&nbsp;a few hundred dollars on the course, Shawn offers a free course called [The Elements of Focus](https://thefocuscourse.com/the-elements-of-focus/) with a 16-day email series that will give you a taste of the full Focus Course.
 
 If you decide to sign up for The Focus Course, I’d be grateful if you use my [affiliate link](https://thefocuscourse.com/?ref=4). I can’t recommend the course highly enough, and I’d love to hear from you (jshirkman at gmail dot com) if you decide to check out the course.
