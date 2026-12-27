@@ -23,7 +23,7 @@ Delayed gratification isn’t something we excel at in America, and my generatio
 
 I think the hard part of delayed gratification is (wait for it, brilliance coming in _3&#8230;2&#8230;1&#8230;_) that the whole gratification process is delayed, as in not instant, not right away, not right this moment.
 
-[![Image](/images/delayedgratification.jpeg)](https://jshirk.com/blog/images/delayedgratification.jpg)
+[![Image](/images/delayedgratification.jpeg)](/images/delayedgratification.jpeg)
 
 It’s not as convenient to have to wait to go to a store to buy a CD to listen to a song as it is to download it on our phones _instantly._
 
@@ -43,4 +43,4 @@ The better treasures are the ones we’ll have forever, but they aren’t tangib
 
 But just close your eyes and try to to imagine how beautiful that will be. Let that moment when you exalt the King of kings, the Lord of lords, the God of the universe with the treasures you saved up just for Him drive you to say no to the immediate and yes to the ultimate.
 
-<pre>Image provided by <a href="http://www.sxc.hu/photo/1364065">stock.xchng</a></pre>
+<p class="wp-caption-text">Image provided by <a href="http://www.sxc.hu/photo/1364065">stock.xchng</a></p>

@@ -58,6 +58,15 @@ LEGACY = {
     "/blog/about": "/about/",
     "/blog/contact/": "/contact/",
     "/blog/subscribe": "/#weekly",
+    "/blog/images/Attachment-1-576x1024.jpeg": "/images/Attachment-1-576x1024.jpeg",
+    "/blog/images/Creating-public-link.gif": "/images/Creating-public-link.gif",
+    "/blog/images/Empty-Pocket.jpg": "/images/Empty-Pocket.jpeg",
+    "/blog/images/Gump.png": "/images/Gump.jpeg",
+    "/blog/images/Setting-up-Photo-Stream.gif": "/images/Setting-up-Photo-Stream.gif",
+    "/blog/images/delayedgratification.jpg": "/images/delayedgratification.jpeg",
+    "/blog/images/img_1401.jpeg": "/images/img_1401.jpeg",
+    "/blog/images/img_1402.jpeg": "/images/img_1402.jpeg",
+    "/blog/images/img_1404.png": "/images/img_1404.jpeg",
     "/wp-content/uploads/2010/11/rwanda_clean_well.jpg": "/images/rwanda_clean_well.jpg",
 }
 

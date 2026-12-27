@@ -1,0 +1,43 @@
+{{- /* Control labels drawn from the existing articles, including "Pick one"
+       and "Print this list" in /blog/not-social-media/. */ -}}
+{{- $page := .page }}
+{{- $pick := .spec.pick }}
+{{- $label := "Checklist" }}
+{{- with .spec.heading }}
+  {{- $label = (index $page.Fragments.HeadingsMap .).Title | plainify | htmlUnescape }}
+{{- end }}
+{{- if $pick }}
+<div class="article-questions idea-picker" id="practice-list" hidden>
+  <div class="sheet-actions">
+    <button type="button" class="site-button article-pick">{{ partial "article/icon.html" "shuffle" }}Pick one</button>
+    <button type="button" class="action-link article-print">{{ partial "article/icon.html" "print" }}Print this list</button>
+  </div>
+  <div class="picked-idea" aria-live="polite"></div>
+  <template>{{ partial "article/icon.html" "down" }}</template>
+{{- else }}
+<details class="article-questions" id="practice-list" data-version="{{ .items | jsonify | hash.FNV32a }}">
+  <summary>
+    {{ partial "article/icon.html" "list" }}
+    <span class="sheet-label">{{ $label }}</span>
+    <span class="question-count" hidden><output>0</output> / {{ len .items }}</span>
+  </summary>
+  <div class="sheet-actions" hidden>
+    <button type="button" class="action-link article-print">{{ partial "article/icon.html" "print" }}<span>Print<span class="print-detail"> this list</span></span></button>
+    <button type="button" class="action-link article-copy" data-copied="copied">{{ partial "article/icon.html" "copy" }}<span aria-live="polite">Copy</span></button>
+    <button type="button" class="action-link article-reset" disabled>{{ partial "article/icon.html" "reset" }}Reset</button>
+  </div>
+{{- end }}
+  <div class="print-title">{{ $page.Title }}</div>
+  <ol>
+    {{- range .items }}
+    <li>
+      {{- if $pick }}
+      <a href="{{ $page.RelPermalink }}#{{ .id }}">{{ .title }}</a>
+      {{- else }}
+      <label><input type="checkbox" autocomplete="off"><span id="item-{{ .id }}">{{ .title }}</span></label>
+      <a href="{{ $page.RelPermalink }}#{{ .id }}" aria-labelledby="item-{{ .id }}">{{ partial "article/icon.html" "down" }}</a>
+      {{- end }}
+    </li>
+    {{- end }}
+  </ol>
+{{- if $pick }}</div>{{ else }}</details>{{ end }}

@@ -2,6 +2,18 @@
   height: auto;
 }
 
+/* The WordPress export gives some captions a fixed inline width. */
+.post-content .wp-caption {
+  max-width: 100%;
+  margin-inline: auto;
+  overflow-wrap: anywhere;
+}
+.post-content .wp-caption-text {
+  color: var(--secondary);
+  font-size: .9rem;
+  line-height: 1.5;
+}
+
 /* Only reviewed article images receive these treatments. */
 .post-content img[data-product] {
   display: block;

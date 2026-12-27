@@ -59,7 +59,7 @@ Now that you have a quick idea on how to use it, here area a few ideas for what 
 
 9. **Books and albums to buy.**  I have a running list of music I want to buy and books I want to read in Evernote that I can reference and see if the prices have gone down and buy when the time is right.
 
-10. **Planning.** I have a monsterous note saved on questions to answer about the [movement we're building in Slovenia](https://jshirk.com/blog/ministry/). I also have our top priorities for the year saved for my reference. I plan blog posts and things like my days and weeks too.
+10. **Planning.** I have a monsterous note saved on questions to answer about the [movement we're building in Slovenia](https://www.theshirkmans.com/). I also have our top priorities for the year saved for my reference. I plan blog posts and things like my days and weeks too.
 
 11. **Language learning.** As I wade through the marsh of learning Slovene, I save helpful tips, conversations I've had and good websites and resources to use later.
 

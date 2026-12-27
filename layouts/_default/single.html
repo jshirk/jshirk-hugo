@@ -46,19 +46,26 @@
   {{- end }}
 
   {{- if .Content }}
-  {{- $actions := and (eq .Section "blog") (not .Params.retired) (index site.Data.article_actions (path.Base .RelPermalink)) }}
-  {{- if $actions }}
-    {{- partial "article/actions.html" (dict "page" . "actions" $actions) }}
+  {{- $slug := path.Base .RelPermalink }}
+  {{- $content := partial "post-content.html" .Content | partial "amazon-links.html" }}
+  {{- if and (eq .Section "blog") (not .Params.retired) }}
+    {{- $actions := index site.Data.article_actions $slug | default dict }}
+    {{- $spec := index site.Data.practice_lists $slug }}
+    {{- if or $actions $spec }}
+      {{- partial "article/actions.html" (dict "page" . "actions" $actions "spec" $spec) }}
+    {{- end }}
+    {{- if $spec }}
+      {{- $sheet := partial "article/extract.html" (dict "spec" $spec "html" $content "url" .RelPermalink) }}
+      {{- $content = $sheet.html }}
+      {{- partial "article/sheet.html" (dict "page" . "spec" $spec "items" $sheet.items) }}
+    {{- end }}
+    {{- if $actions.review }}{{ $content = partial "article/review.html" $content }}{{ end }}
+    {{- if $actions.prompt }}{{ $content = partial "article/prompt.html" (dict "page" . "html" $content) }}{{ end }}
   {{- end }}
   <div class="post-content">
     {{- /* Optional portrait beside the opening paragraphs (e.g. About): front matter `portrait` and `portraitAlt` */}}
     {{- with .Params.portrait }}
     <img class="page-portrait" src="{{ . | relURL }}" alt="{{ $.Params.portraitAlt }}" width="132" height="132" decoding="async">
-    {{- end }}
-    {{- $content := partial "post-content.html" .Content | partial "amazon-links.html" }}
-    {{- if $actions }}
-      {{- if $actions.review }}{{ $content = partial "article/review.html" $content }}{{ end }}
-      {{- if $actions.prompt }}{{ $content = partial "article/prompt.html" (dict "page" . "html" $content) }}{{ end }}
     {{- end }}
     {{- if not (.Param "disableAnchoredHeadings") }}
     {{- partial "anchored_headings.html" $content -}}

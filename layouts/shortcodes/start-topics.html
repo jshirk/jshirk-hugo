@@ -1,6 +1,7 @@
 {{- /* Start Here: every topic collection from data/collections.yaml, with its quote and the
        three articles to read first. Fails the build if a slug doesn't resolve. */ -}}
 {{- $bySlug := partialCached "blog-by-slug.html" site }}
+<a class="action-link practice-browse" href="{{ (site.GetPage "/archive").RelPermalink }}#practice">{{ partial "article/icon.html" "list" }}Put it into practice {{ partial "article/icon.html" "arrow" }}</a>
 <div class="start-topics">
   {{- range $collection := site.Data.collections }}
   <section class="start-topic" aria-labelledby="start-{{ .id }}">

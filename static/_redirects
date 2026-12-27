@@ -36,6 +36,17 @@
 /conversations              /                               302
 /conversations/*            /                               302
 
+# Preserve direct links to the old inline photos and downloads.
+/blog/images/Attachment-1-576x1024.jpeg    /images/Attachment-1-576x1024.jpeg    301
+/blog/images/Creating-public-link.gif    /images/Creating-public-link.gif    301
+/blog/images/Empty-Pocket.jpg    /images/Empty-Pocket.jpeg    301
+/blog/images/Gump.png    /images/Gump.jpeg    301
+/blog/images/Setting-up-Photo-Stream.gif    /images/Setting-up-Photo-Stream.gif    301
+/blog/images/delayedgratification.jpg    /images/delayedgratification.jpeg    301
+/blog/images/img_1401.jpeg    /images/img_1401.jpeg    301
+/blog/images/img_1402.jpeg    /images/img_1402.jpeg    301
+/blog/images/img_1404.png    /images/img_1404.jpeg    301
+
 # Uploaded files: WordPress stored them by year and month; Hugo serves them from /images/
 /wp-content/uploads/:year/:month/:file    /images/:file    301
 
