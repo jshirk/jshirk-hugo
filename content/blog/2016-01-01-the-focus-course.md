@@ -26,7 +26,11 @@ I haven’t come close to fully living that out yet. But I’m working on it, wi
 
 If you know you’ll want to come back to The Focus Course over time and work at your own pace, buying it outright for $497 is your best bet.
 
-If you’d rather work through the material quickly and don’t need lifetime access, Focus Accelerator might be a better fit at $99 a month. You could finish the course in a month, but you’re signing up for at least three. If you cancel, you’ll lose access at the end of your billing cycle.
+If you’d rather work through the material quickly and don’t need lifetime access, Focus Accelerator (listed as [Focus Club](https://thefocuscourse.com/accelerator/#pricing)) might be a better fit. You’ll get access to every course in their catalog.
+
+There’s a three-month commitment. The offer lists $1 for the first month and $99 a month for the next two. **Double-check the first month’s price before you pay.** The checkout page showed $49 instead of $1.
+
+After three months, your membership renews at $99 a month, and you can cancel anytime. If you cancel, you’ll lose access at the end of your billing cycle.
 
 The version of [_The Focus Course_](https://thefocuscourse.com/course/) I took was a 40-day online course that helps you:
 
