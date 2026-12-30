@@ -25,6 +25,22 @@
     <circle cx="35" cy="17" r="5"/>
     <path d="M3 34v-6a6 6 0 0 1 6-6h5c4 0 6 2 9 2l6-1a2.8 2.8 0 0 1 1 5l-7 1.5-5-1V34M30 28v6M32 26h6a6 6 0 0 1 6 6v2"/>
     <path class="prayer-heart" stroke-width="2" d="M24 12c-1-1-5-3.5-5-6a2.8 2.8 0 0 1 5-1.6A2.8 2.8 0 0 1 29 6c0 2.5-4 5-5 6Z"/>
+  {{- else if eq . "leaf" }}
+    <path d="M23 42V23M8 42h32M23 31Q6 30 6 13Q23 13 23 31ZM23 24Q22 6 42 5Q42 22 23 24ZM23 31l-9-10m9 3 11-11"/>
+  {{- else if eq . "clock" }}
+    <path d="M44 25a19 19 0 1 1-38 0 19 19 0 1 1 38 0ZM25 12v13l9 5M6 8l6-5m25 0 6 5"/>
+  {{- else if eq . "wallet" }}
+    <path d="M40 17V12H8a4 4 0 0 0-4 4v21q0 4 4 4h32V30M6 12 33 4l2 8M43 20H32a5 5 0 0 0 0 10h11ZM33 25h1"/>
+  {{- else if eq . "phone" }}
+    <path d="M12 9a5 5 0 0 1 5-5h14a5 5 0 0 1 5 5v30q0 5-5 5H17q-5 0-5-5ZM20 8h8m-7 32h6M18 21v5m4-10v14m4-12v10m4-7v4"/>
+  {{- else if eq . "rocket" }}
+    <path d="M13 25Q21 5 43 5Q43 27 23 35ZM17 17H9L3 28l10-3m18 6v8l-11 6 3-10M9 33l-5 5m10-1-6 6M34 17a4 4 0 1 1-8 0 4 4 0 1 1 8 0Z"/>
+  {{- else if eq . "home" }}
+    <path d="M3 23 24 5l21 18M9 20v22h30V20M24 33l-6-6a3.6 3.6 0 0 1 6-4 3.6 3.6 0 0 1 6 4Z"/>
+  {{- else if eq . "sun" }}
+    <path d="M3 33h42M13 33a11 11 0 0 1 22 0M24 15V7M11 20l-5-5m31 5 5-5M9 39h30M17 44h14"/>
+  {{- else if eq . "book" }}
+    <path d="M24 12Q15 6 4 9v29q10-3 20 3 10-6 20-3V9q-11-3-20 3v29M31 9v14l4-3 4 3V9M10 17l8 1m-8 5 8 1"/>
   {{- else }}
     <path d="M32 8V7a3 3 0 0 0-3-3H10a3 3 0 0 0-3 3v26a3 3 0 0 0 3 3h19a3 3 0 0 0 3-3v-2M14 12h10M14 18h6"/>
     <path class="written-line" d="M14 29h4"/>

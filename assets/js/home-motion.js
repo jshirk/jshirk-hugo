@@ -15,13 +15,6 @@ for (const event of ['pointerenter', 'pointerdown', 'focus']) {
     logo.addEventListener(event, () => play(logoVisual));
 }
 
-const topics = document.querySelector('.home-topics');
-topics?.addEventListener('change', event => play(event.target.nextElementSibling));
-topics?.addEventListener('click', event => {
-    const label = event.target.closest('label');
-    if (label?.control?.checked) play(label);
-});
-
 const letter = document.querySelector('[data-home-letter]');
 if (letter) {
     const button = document.createElement('button');
@@ -41,52 +34,45 @@ if (letter) {
     syncMotion();
 }
 
-const band = document.querySelector('.home-quote-band');
+const band = document.getElementById('quotes');
 if (band) {
-    const stack = band.querySelector('.quote-stack');
-    const pages = [...stack.children];
-    const dots = [...band.querySelectorAll('.quote-dot')];
+    const pages = [...band.querySelectorAll('figure')];
+    const stack = band.querySelector('.selections');
+    const nav = band.querySelector('.quote-nav');
     let index = 0;
-    let reading = false;
-    let visible = false;
-    let hovering = false;
-    let timer;
-    function schedule() {
-        clearTimeout(timer);
-        const auto = visible && motion.matches && !hovering && !reading && !document.hidden;
-        stack.setAttribute('aria-live', auto ? 'off' : 'polite');
-        if (auto) {
-            timer = setTimeout(() => select(index + 1), 9000);
+
+    // Draw without replacement. Manual browsing doesn't consume future openings.
+    function opening() {
+        const key = 'useful-life.openings';
+        const ids = pages.map(page => page.querySelector('a').pathname);
+        let history = [];
+        try {
+            const saved = JSON.parse(localStorage.getItem(key));
+            if (Array.isArray(saved)) history = saved.filter(id => ids.includes(id));
+        } catch { /* Storage is optional. */ }
+        let choices = ids.filter(id => !history.includes(id));
+        if (!choices.length) {
+            choices = ids.filter(id => id !== history.at(-1));
+            history = [];
         }
+        const id = choices[Math.floor(Math.random() * choices.length)] || ids[0];
+        try { localStorage.setItem(key, JSON.stringify([...history, id])); } catch {}
+        return ids.indexOf(id);
     }
+
     function select(next) {
         index = (next + pages.length) % pages.length;
-        schedule();
-        pages.forEach((page, i) => {
-            page.setAttribute('aria-hidden', String(i !== index));
-            dots[i].setAttribute('aria-pressed', String(i === index));
-        });
+        pages.forEach((page, i) => page.setAttribute('aria-hidden', i !== index));
+        nav.querySelector('.counter').textContent = String(index + 1).padStart(2, '0') + ' / ' + pages.length;
     }
-    dots.forEach((dot, i) => dot.addEventListener('click', e => {
-        select(i);
-        dot.focus({preventScroll: true});
-        if (e.detail) { reading = false; schedule(); }
-    }));
-    band.addEventListener('keydown', e => {
-        if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
-        e.preventDefault();
-        select(index + (e.key === 'ArrowLeft' ? -1 : 1));
-        dots[index].focus({preventScroll: true});
+    nav.firstElementChild.onclick = () => select(index - 1);
+    nav.lastElementChild.onclick = () => select(index + 1);
+    band.addEventListener('keydown', event => {
+        if (!['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
+        event.preventDefault();
+        select(index + (event.key === 'ArrowRight' ? 1 : -1));
+        if (stack.contains(event.target)) pages[index].querySelector('a').focus({preventScroll: true});
     });
-    band.addEventListener('focusin', e => {
-        reading = stack.contains(e.target) || e.target.matches(':focus-visible');
-        schedule();
-    });
-    band.addEventListener('focusout', () => { reading = false; schedule(); });
-    stack.addEventListener('pointerenter', e => {
-        if (e.pointerType === 'mouse') { hovering = true; schedule(); }
-    });
-    stack.addEventListener('pointerleave', () => { hovering = false; schedule(); });
     let start;
     stack.addEventListener('touchstart', e => { start = e.touches.length === 1 ? e.touches[0] : null; }, { passive: true });
     stack.addEventListener('touchend', e => {
@@ -96,13 +82,7 @@ if (band) {
         if (Math.abs(dx) > Math.max(40, 1.5 * Math.abs(dy))) select(index + (dx < 0 ? 1 : -1));
         start = null;
     });
-    motion.addEventListener('change', schedule);
-    document.addEventListener('visibilitychange', schedule);
-    new IntersectionObserver(([entry]) => {
-        visible = entry.intersectionRatio >= 0.4;
-        band.classList.toggle('in-view', visible);
-        schedule();
-    }, { threshold: 0.4 }).observe(band);
-    band.querySelector('.quote-controls').hidden = false;
-    schedule();
+    select(opening());
+    nav.hidden = false;
+    window.addEventListener('pageshow', event => { if (event.persisted) select(opening()); });
 }
