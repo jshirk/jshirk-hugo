@@ -20,7 +20,7 @@ Leading overseas is exactly like leading in your home country. Except you don't 
 
 After living in Slovenia for the last 6 months and leading a team of incredible friends as we trust God for a student-led movement following Jesus, I've learned a few things. This is the advice I'd give if I could give a pep-talk to my pre-departure self.
 
-![Image](/images/leaders-hands-in.jpeg) 
+![Many people reaching their hands together into the center.](/images/leaders-hands-in.jpeg) 
 
 ## 1. Acknowledge that you are under-qualified.
 
@@ -96,7 +96,7 @@ It is, however, an incredible opportunity to learn because you're American, and,
 
 Do it often.
 
-You need to find ways that don't work to find ways that _do_ work. As Thomas Edison says,
+You need to find ways that don't work to find ways that _do_ work. As a quote attributed to Thomas Edison puts it,
 
 > ## “I have not failed. I've just found 10,000 ways that won't work.”
 

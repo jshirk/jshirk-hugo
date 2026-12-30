@@ -19,7 +19,7 @@ I called Apple to see if they could send me a replacement battery, as my compute
 And that was that.
 
 <div style="width: 442px" class="wp-caption aligncenter">
-  ![Image](/images/1174715_40241555.jpg)
+  ![A row of feet in colorful sneakers standing on a stone ledge.](/images/1174715_40241555.jpg)
   
   <p class="wp-caption-text">
     Photo Provided by Mattox

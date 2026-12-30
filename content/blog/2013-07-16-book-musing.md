@@ -29,7 +29,7 @@ _[Full disclosure: A couple books are pretty short, around 100 pages, so that's 
 
 So, I thought it was time for some musings on books.
 
-[![Image](/images/old-books-in-library.jpeg)](https://jshirk.com/blog/book-musing/)
+[![A shelf of old leather-bound books.](/images/old-books-in-library.jpeg)](https://jshirk.com/blog/book-musing/)
 
 <!--more-->
 

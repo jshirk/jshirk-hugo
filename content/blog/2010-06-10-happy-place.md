@@ -19,7 +19,7 @@ _Dear journal, Wednesday, June 9, 2010 was the laziest day of my life._
 I fully intended on doing a whole lot of things, but simply never got around to it. [I chalked it up to rain and Akron](http://twitter.com/jshirk/status/15802096283), but at the heart of it was a lack of motivation and the comforts of my home.
 
 I simply can't get things done at home.  
-![Image](/images/1118694763_88a9d50b4e.jpg) 
+![A coffee and tea shop with green walls and shelves of metal canisters.](/images/1118694763_88a9d50b4e.jpg) 
 
 Have you ever just been in the zone and cranked out a ton of work in a short period of time? That's never happened at my house. **It's like a black hole of productivity.**
 

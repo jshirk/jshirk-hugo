@@ -15,7 +15,7 @@ categories:
 In the world of work, everyone chastises procrastinators. They're lazy. They wait until the last minute. They put things off. They're the ones stapling the paper, adding the last image to the PowerPoint, or making that phone call seconds before the deadline.
 
 <div style="width: 510px" class="wp-caption aligncenter">
-  ![Image](/images/3679797125_129820a4f8.jpg)
+  ![A man holding up two fingers in a peace sign.](/images/3679797125_129820a4f8.jpg)
   
   <p class="wp-caption-text">
     Photo provided by http://www.flickr.com/photos/ktiqui/

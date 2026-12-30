@@ -33,7 +33,7 @@ I'm anxious. I'm nervous. I'm worried ([against my own sound advice](https://jsh
 
 <div>
   <div style="width: 403px" class="wp-caption aligncenter">
-    ![Image](/images/498474_88753320.jpg)
+    ![A pink eraser.](/images/498474_88753320.jpg)
     
     <p class="wp-caption-text">
       Photo Provided by allenp

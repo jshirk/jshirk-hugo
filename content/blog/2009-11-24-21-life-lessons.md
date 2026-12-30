@@ -12,7 +12,7 @@ categories:
   - Methodology
 
 ---
-_Saturday, November 20<sup>th</sup>, 2009, 11:05 pm_
+_Friday, November 20<sup>th</sup>, 2009, 11:05 pm_
 
 This is a surreal moment.
 

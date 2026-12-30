@@ -28,7 +28,7 @@ I love designing invitations, advertisements, t-shirts, thank-you cards and docu
 &nbsp;
 
 <p style="text-align: center;">
-  ![Image](/images/teach-yourself-design.jpeg)
+  ![“Teach Yourself Design” in white lettering on dark gray.](/images/teach-yourself-design.jpeg)
 </p>
 
 &nbsp;
@@ -77,7 +77,7 @@ Every time I encounter a blog element or design I like online, I screenshot the 
 &nbsp;
 
 <p style="text-align: center;">
-  ![Image](/images/Chris-Brogan-Landing-Page1.jpeg)
+  ![Chris Brogan’s home page with the headline “Work Better, Be Brave, and Tell Bigger Stories.”](/images/Chris-Brogan-Landing-Page1.jpeg)
 </p>
 
 &nbsp;
@@ -100,7 +100,7 @@ You don't even have to be good at color coordination yourself. Just use [Design 
 
 ## 11. Remake something you see online.
 
-> ### Good artists copy, great artists steal. &#8211; Pablo Picasso {#span-stylecolor-999999good-artists-copy-great-artists-steal-8211-pablo-picassospan}
+> ### Good artists copy, great artists steal. &#8211; Attributed to Pablo Picasso {#span-stylecolor-999999good-artists-copy-great-artists-steal-8211-pablo-picassospan}
 
 **Start with copying, move on to stealing.** Try to find a simple image and just recreate it on your own in Photoshop.
 
@@ -150,7 +150,7 @@ This is ridiculously easy and an awesome gateway drug to design. Here's an examp
 &nbsp;
 
 <p style="text-align: center;">
-  ![Image](/images/retreat-image-fixed.jpeg)
+  ![A Slovene banner for a spring retreat in Millstatt, Austria, over a photo of a lake town.](/images/retreat-image-fixed.jpeg)
 </p>
 
 &nbsp;
@@ -164,7 +164,7 @@ If you have a good picture, throwing text on it and lining things up is super si
 &nbsp;
 
 <p style="text-align: center;">
-  ![Image](/images/Old-Awful-Header.jpeg)
+  ![An old blog header with “The Point of Impact” over red and black scribbles.](/images/Old-Awful-Header.jpeg)
 </p>
 
 _Yikes_. This hurts my spleen. It's _awful_. Someday, I'll think my current blog design is the worst ever, but it's a progression. You don't ever arrive in design; it's a continuum of improvement that you grow in.
@@ -182,7 +182,7 @@ A bit more details on this: the more dots (DPI or dots per inch) the larger some
 &nbsp;
 
 <p style="text-align: center;">
-  ![Image](/images/bake-sale-slide.jpeg)
+  ![“Bridges Bake Sale” over a drawing of a sprinkled donut on yellow.](/images/bake-sale-slide.jpeg)
 </p>
 
 &nbsp;
@@ -216,7 +216,7 @@ Here's a basketball advertisement I made. The top font I used reminds me of writ
 &nbsp;
 
 <p style="text-align: center;">
-  ![Image](/images/basketball-slide.jpeg)
+  ![A “Saturday Afternoon Basketball” slide with a black-and-white basketball.](/images/basketball-slide.jpeg)
 </p>
 
 **I'm not brilliant, I'm just practical.** Connect things that work well together.
@@ -238,7 +238,7 @@ Finally, to up my street cred a bit, here's a gallery of some of my other creati
 <div id='gallery-1' class='gallery galleryid-2370 gallery-columns-3 gallery-size-thumbnail'>
   <dl class='gallery-item'>
     <dt class='gallery-icon portrait'>
-      ![Image](/images/slovenia-summer-project.jpeg)
+      ![Slovenia Summer Project 2013 logo with three mountain peaks.](/images/slovenia-summer-project.jpeg)
     </dt>
     
     <dd class='wp-caption-text gallery-caption' id='gallery-1-2389'>
@@ -248,7 +248,7 @@ Finally, to up my street cred a bit, here's a gallery of some of my other creati
   
   <dl class='gallery-item'>
     <dt class='gallery-icon landscape'>
-      ![Image](/images/summer-project-black-t-shirt-design.jpeg)
+      ![A black Slovenia Summer Project T-shirt with mountain peaks on the front.](/images/summer-project-black-t-shirt-design.jpeg)
     </dt>
     
     <dd class='wp-caption-text gallery-caption' id='gallery-1-2392'>
@@ -258,7 +258,7 @@ Finally, to up my street cred a bit, here's a gallery of some of my other creati
   
   <dl class='gallery-item'>
     <dt class='gallery-icon portrait'>
-      ![Image](/images/180-t-shirt.jpeg)
+      ![Close-up of a gray T-shirt with “One Eighty” in large black letters.](/images/180-t-shirt.jpeg)
     </dt>
     
     <dd class='wp-caption-text gallery-caption' id='gallery-1-2387'>
@@ -270,7 +270,7 @@ Finally, to up my street cred a bit, here's a gallery of some of my other creati
   
   <dl class='gallery-item'>
     <dt class='gallery-icon landscape'>
-      ![Image](/images/radical-unity.jpeg)
+      ![“Radical Unity, Ephesians 4:1-6” in yellow beside a yellow sun.](/images/radical-unity.jpeg)
     </dt>
     
     <dd class='wp-caption-text gallery-caption' id='gallery-1-2388'>
@@ -280,7 +280,7 @@ Finally, to up my street cred a bit, here's a gallery of some of my other creati
   
   <dl class='gallery-item'>
     <dt class='gallery-icon landscape'>
-      ![Image](/images/gods-that-fail.jpeg)
+      ![“Gods That Fail” on black beside three red icons.](/images/gods-that-fail.jpeg)
     </dt>
     
     <dd class='wp-caption-text gallery-caption' id='gallery-1-2394'>
@@ -290,7 +290,7 @@ Finally, to up my street cred a bit, here's a gallery of some of my other creati
   
   <dl class='gallery-item'>
     <dt class='gallery-icon landscape'>
-      ![Image](/images/Christmas-Card-2011.jpeg)
+      ![A “Merry Christmas” card from the Shirkmans with a photo of Jordan and Niki.](/images/Christmas-Card-2011.jpeg)
     </dt>
     
     <dd class='wp-caption-text gallery-caption' id='gallery-1-2391'>
@@ -302,7 +302,7 @@ Finally, to up my street cred a bit, here's a gallery of some of my other creati
   
   <dl class='gallery-item'>
     <dt class='gallery-icon landscape'>
-      ![Image](/images/Christmas-Card-2012.jpeg)
+      ![A “Merry Christmas” card with a photo of Jordan and Niki and “With love from Slovenia.”](/images/Christmas-Card-2012.jpeg)
     </dt>
     
     <dd class='wp-caption-text gallery-caption' id='gallery-1-2393'>
@@ -312,7 +312,7 @@ Finally, to up my street cred a bit, here's a gallery of some of my other creati
   
   <dl class='gallery-item'>
     <dt class='gallery-icon portrait'>
-      ![Image](/images/charity-water-infographic.jpeg)
+      ![charity: water infographic with the totals from Jordan’s fundraising project.](/images/charity-water-infographic.jpeg)
     </dt>
     
     <dd class='wp-caption-text gallery-caption' id='gallery-1-2390'>
@@ -322,7 +322,7 @@ Finally, to up my street cred a bit, here's a gallery of some of my other creati
   
   <dl class='gallery-item'>
     <dt class='gallery-icon portrait'>
-      ![Image](/images/Cost-of-College-Infographic.jpeg)
+      ![An infographic titled “The Truth About College Costs.”](/images/Cost-of-College-Infographic.jpeg)
     </dt>
     
     <dd class='wp-caption-text gallery-caption' id='gallery-1-2395'>
@@ -334,7 +334,7 @@ Finally, to up my street cred a bit, here's a gallery of some of my other creati
   
   <dl class='gallery-item'>
     <dt class='gallery-icon landscape'>
-      ![Image](/images/easter-party-header.jpeg)
+      ![An “Easter Party” banner in pastel blue and purple.](/images/easter-party-header.jpeg)
     </dt>
     
     <dd class='wp-caption-text gallery-caption' id='gallery-1-2405'>

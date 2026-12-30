@@ -22,7 +22,7 @@ And the day after that. And the day after that.
 It takes everything out of you. Mentally, physically, emotionally&#8211;**you are drained**.
 
 <div style="width: 424px" class="wp-caption aligncenter">
-  ![Image](/images/1210701_89603694.jpg)
+  ![A cyclist resting on a seawall beside a bike.](/images/1210701_89603694.jpg)
   
   <p class="wp-caption-text">
     Photo Provided by jard_jard

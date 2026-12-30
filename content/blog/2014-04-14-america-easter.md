@@ -17,7 +17,7 @@ Christmas has even spawned its own mini-celebrations of consumerism in Black Fri
 
 Americans can get behind Christmas because no one is offended by a baby being born in Bethlehem 2,000 years ago.
 
-![Image](/images/america-easter.jpeg) 
+![“Why America Doesn’t Love Easter” over overlapping pastel geometric shapes.](/images/america-easter.jpeg) 
 
 We can say things about Christmas like,
 

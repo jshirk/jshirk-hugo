@@ -15,7 +15,7 @@ I was talking with a friend last week who was sending out &#8220;email blasts&#8
 He asked for insight about a certain way of following up with someone, so for background, I asked how he got the names of the clients.
 
 <p style="text-align: center;">
-  ![Image](/images/264285948_c54c55ec31.jpg)
+  ![A blue Spam truck with a picture of a Spam burger on the side.](/images/264285948_c54c55ec31.jpg)
 </p>
 
 _&#8220;Our company buys lists of email addresses and then we 'email blast' them and ask if they need help with social media&#8221;_

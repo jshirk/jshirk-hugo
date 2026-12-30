@@ -19,7 +19,7 @@ Can you learn from it? Sure. But a “loss” isn’t always a loss&#8211;many t
 So let’s clearly define a victory to clear up the confusion of losing.
 
 <div style="width: 387px" class="wp-caption aligncenter">
-  ![Image](/images/1038332_winners_podium_2.jpg)
+  ![A white winners’ podium numbered one, two, and three.](/images/1038332_winners_podium_2.jpg)
   
   <p class="wp-caption-text">
     Photo provided by svilen001

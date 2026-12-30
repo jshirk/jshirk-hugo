@@ -30,7 +30,7 @@ I've printed this list out to read through each morning, before I do anything el
 
 Feel free to remind me when you see me forgetting these things. Also, I'd love to hear if you do anything to remind yourself of truth you need to hear each morning.
 
-[![Image](/images/morning-manifesto1.jpeg)](https://jshirk.com/blog/morning-manifesto/)
+[![“Morning Manifesto” in white lettering over typewriter keys.](/images/morning-manifesto1.jpeg)](https://jshirk.com/blog/morning-manifesto/)
 
 <!--more-->
 

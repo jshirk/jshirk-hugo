@@ -21,7 +21,7 @@ But David Allen insists that those who use GTD to its full potential are faithfu
 
 **The weekly review is the time for you to get caught up, process everything, and prepare for the week ahead.** Go into your office, shut the door, turn off your phone and close off communication to the rest of the world. Make sure you’re on the right path and that you’re not just grinding things out without knowing why you’re doing your work.
 
-[![Image](/images/Holding-Map.jpeg)](https://jshirk.com/blog/weekly-review/)
+[![A man consulting a paper map on a dirt road beside a parked car.](/images/Holding-Map.jpeg)](https://jshirk.com/blog/weekly-review/)
 
 &nbsp;
 
@@ -38,7 +38,7 @@ Below is my template for my weekly review. Here’s the [Evernote note](https://
 
 ### 1. Review all of my open loops.
 
-This is just a quick look at all the things I have on my plate, straight from David Allen’s recommendations. These things are all listed in Omnifocus for me.
+This is just a quick look at all the things I have on my plate, straight from David Allen’s recommendations. These things are all listed in OmniFocus for me.
 
   * **Active projects** – projects that are still in process and unfinished
   * **Next actions** – what I still need to do in each project

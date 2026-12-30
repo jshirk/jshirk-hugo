@@ -14,7 +14,7 @@ The fear of how other people will respond can be paralyzing. So you have to deci
 
 As if the paralysis of human response wasn’t enough for a blog, I’ve started another project: a podcast.
 
-[![Image](/images/microphone.jpeg)](https://jshirk.com/blog/announcing-unpacked/)
+[![A vintage microphone and headphones beside an old radio.](/images/microphone.jpeg)](https://jshirk.com/blog/announcing-unpacked/)
 
 <h6 style="text-align: center;">
   Photo provided by <a href="http://gratisography.com">Gratisography</a>
@@ -28,11 +28,11 @@ We wanted to craft a show we wanted to listen to. In each episode, we share our 
 
 If you’re encouraged, if you get a laugh, if you feel empowered to start a conversation about things that matter, then we’ve accomplished what we set out to do.
 
-[![Image](/images/1500px-Mailchimp-Unpacked-Header.jpeg)](https://podcasts.apple.com/us/podcast/podcast-the-shirkmans/id887182955)
+[![The Unpacked Podcast logo beside a blue three-dimensional cube.](/images/1500px-Mailchimp-Unpacked-Header.jpeg)](https://podcasts.apple.com/us/podcast/podcast-the-shirkmans/id887182955)
 
 We released [Episode 0 – Why Start a Podcast](https://podcasts.apple.com/us/podcast/podcast-the-shirkmans/id887182955) where we take a stab at why we started a podcast and [Episode 1 – The B Word: Budgeting](https://podcasts.apple.com/us/podcast/podcast-the-shirkmans/id887182955) today.
 
-We will release two episodes a month to start, on the second and fourth Wednesday of every month. That’s a strange schedule, but it’s what’s possible for a hobby in the midst of preparing to move overseas and do everything else we’ve committed to well. To subscribe to the podcast, you can [click here](http://eepurl.com/WFWlf) to receive updates by email or [here](http://feeds.feedburner.com/UnpackedPodcast) to subscribe in your podcatcher of choice.
+We will release two episodes a month to start, on the second and fourth Wednesday of every month. That’s a strange schedule, but it’s what’s possible for a hobby in the midst of preparing to move overseas and do everything else we’ve committed to well. You can [click here](http://feeds.feedburner.com/UnpackedPodcast) to subscribe in your podcatcher of choice.
 
 If you like our show, it would mean the world to us if you’d rate our podcast in [iTunes](https://itunes.apple.com/us/podcast/the-unpacked-podcast/id887182955), because that’s how other people can find us.
 

@@ -17,7 +17,7 @@ Today, you have a boatload of things to accomplish. Projects to finish, errands 
 **You have two options.** First, you can worry.
 
 <p style="text-align: center;">
-  ![Image](/images/304347_9167.jpg)
+  ![Black-and-white photo of a boy with a worried look.](/images/304347_9167.jpg)
 </p>
 
 You can stress out about not getting them done.

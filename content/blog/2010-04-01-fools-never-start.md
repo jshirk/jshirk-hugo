@@ -16,7 +16,7 @@ We've all heard the cliche &#8220;Fools rush in (where angels fear to tread).&#8
 It seems like sound advice, but I feel all too often &#8220;Fools never start.&#8221; We calculate, analyze, triple check, and stew over. We hypothesize, procrastinate, dream and don't take action.
 
 <div style="width: 510px" class="wp-caption aligncenter">
-  ![Image](/images/4450543831_c27f73d0bf.jpg)
+  ![A white banner with “Start” in red letters.](/images/4450543831_c27f73d0bf.jpg)
   
   <p class="wp-caption-text">
     Photo provided by http://www.flickr.com/photos/jayneandd/

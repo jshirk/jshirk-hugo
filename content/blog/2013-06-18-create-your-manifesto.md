@@ -22,7 +22,7 @@ I think it's a great practice to keep our priorities at the forefront of what we
 
 Once you make your manifesto, could you share it with us in the comments? I'd love to see what you came up with.
 
-[![Image](/images/pen-on-paper.jpeg)](https://jshirk.com/blog/create-your-manifesto/)
+[![A fountain pen nib on a page of handwritten text.](/images/pen-on-paper.jpeg)](https://jshirk.com/blog/create-your-manifesto/)
 
 ## <!--more-->How to Create Your Own Morning Manifesto
 

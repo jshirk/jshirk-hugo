@@ -13,7 +13,7 @@ Last week I attended a simulcast of the Global Leadership Summit. Here is practi
 
 My jaw hurts from all of the leadership information I've been chewing on.
 
-![Image](/images/conference.jpeg) 
+![A concert crowd silhouetted against bright stage lights.](/images/conference.jpeg) 
 
 As I was midway through the two-day conference, I thought to myself,
 

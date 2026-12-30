@@ -9,11 +9,11 @@ categories:
   - Technology
 
 ---
-_Looking for the quick-and-dirty winner? It’s Backblaze for speed and price. [Get a free month by using this link](https://www.backblaze.com/cloud-backup/personal) to give it a shot._
+_Looking for the quick-and-dirty winner? It’s Backblaze for speed and price._
 
 No one needs a backup until they need a backup. It’s kind of like buying insurance–completely unnecessary until something goes wrong.
 
-![Image](/images/backblaze-v-crashplan.jpeg) 
+![Backblaze and CrashPlan logos, one above the other.](/images/backblaze-v-crashplan.jpeg) 
 
 Something most definitely broke when I spilled coffee on my laptop. Despite my best efforts to resuscitate it, [footnote]I did everything short of mouth-to-mouth, and if it had worked, I probably would have tried that too[/footnote] my laptop was cooked. The silver lining is I was able to clean it up, disassemble the beast and sell the parts–with the disclaimer that I baptized them in coffee–for some cash to mitigate the disaster.
 
@@ -99,8 +99,6 @@ CrashPlan doesn’t, even though there is a wonky workaround for it.
 
 Backblaze is the winner by a score of 6 to 1 (unless you’ve got 3 or more computers or you have more than 128 GB of backups, then it’s a bit closer, but I still give the edge to Backblaze).
 
-You can check out [Backblaze here](https://www.backblaze.com/cloud-backup/personal) and get a month for free!
-
 Finally, for those of you still unsure about online backups, let me help eliminate any fears you may have.
 
 ## Common Objections to Online Backup
@@ -131,4 +129,4 @@ Again, that’s a huge reason I love Backblaze–there’s no limit on how fast 
 
 Do you back up _every single day_? That’s the beauty of online backup–no effort, no thinking–it just happens in the background, automatically. No one can be as diligent as these cloud services, because they are always working.
 
-Resistance is futile. Online backup is totally necessary, and I can’t recommend [Backblaze](https://www.backblaze.com/cloud-backup/personal) highly enough.
+Resistance is futile. Online backup is totally necessary, and I can’t recommend Backblaze highly enough.

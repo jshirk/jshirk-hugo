@@ -17,7 +17,7 @@ When you're presented with an opportunity, do you ask why not try it or why shou
 When you are considering trying something new (blogging, skiing, college, career change), are you asking why put in the effort or why not give it a whirl?
 
 <p style="text-align: center;">
-  ![Image](/images/264245_8285.jpg)
+  ![A hand drawing a red question mark with a marker.](/images/264245_8285.jpg)
 </p>
 
 When you're asking if you should reach out to someone, are you asking why waste my time or why miss this connection?

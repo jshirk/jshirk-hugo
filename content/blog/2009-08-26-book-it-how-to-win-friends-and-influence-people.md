@@ -13,7 +13,7 @@ categories:
 If I had a list of books that should be required reading for all human beings, _[How to Win Friends and Influence People](http://www.amazon.com/How-Win-Friends-Influence-People/dp/0671723650)_ would be at the top.  It’s been over 70 years since its first publication, but [Dale Carnegie](http://en.wikipedia.org/wiki/Dale_Carnegie)’s timeless gem is still providing insight in the 21<sup>st</sup> century.
 
 <p style="text-align:center;">
-  ![Image](/images/how_to_win_friends_and_influence_people.jpg)
+  ![How to Win Friends and Influence People cover by Dale Carnegie.](/images/how_to_win_friends_and_influence_people.jpg)
 </p>
 
 Carnegie created the content for the book by giving talks in New York about public speaking.  The talks evolved into how to deal with people in different circumstances.  As Carnegie began providing more and more insight (and realized how little people really know about talking to one another) a publisher convinced him not everyone had time for a 14-week course on his valuable information.  So a stenographer took notes, and the book was born.

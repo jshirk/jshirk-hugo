@@ -20,7 +20,7 @@ For many of us who are knowledge workers,[footnote]That is to say, basically any
 
 Stephen Covey broadly popularized an idea originally attributed to President Dwight Eisenhower. It’s a matrix of the urgent and the important.
 
-![Image](/images/Urgent-imporant.jpeg) 
+![A four-quadrant time-management chart organized by urgency and importance.](/images/Urgent-imporant.jpeg) 
 
 Quadrants 1 and 3 are where many of us spend most of our time–dealing with problems that need fixed immediately and then bouncing from that to dealing with unimportant problems that someone thinks also need solved immediately. <!--more-->
 

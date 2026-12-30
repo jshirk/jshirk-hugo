@@ -26,7 +26,7 @@ They gave you a new perspective that changed your views.
 After any of the above, imagine just throwing them a &#8220;Thumbs up&#8221;.
 
 <p style="text-align: center;">
-  ![Image](/images/4459530001_7b32189d7f_o.jpg)
+  ![Black-and-white photo of a man on a country road holding a sign that reads “Du Pays de Galles.”](/images/4459530001_7b32189d7f_o.jpg)
 </p>
 
 No comment. No reaction. **You simply stare at them like a hitchhiker**.

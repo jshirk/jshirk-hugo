@@ -17,7 +17,7 @@ My wife and I joke about who spends more money on their favorite things–me on 
 
 To stretch my app budget as far as possible, I keep an eye on apps and snag them when they are on sale.
 
-![Image](/images/quick-tip-logo.jpeg) 
+![QuickTip wordmark, with blue lightning bolts among the letters.](/images/quick-tip-logo.jpeg) 
 
 The best way I’ve found to track apps and be alerted at discounts is through the app and website App Shopper.
 
@@ -27,7 +27,7 @@ Here’s a screenshot of some apps currently on my wish list.
 
 &nbsp;
 
-![Image](/images/Attachment-1-576x1024.jpeg)
+![AppShopper wish list showing tracked apps, prices, and ratings.](/images/Attachment-1-576x1024.jpeg)
 
 &nbsp;
 
@@ -37,7 +37,7 @@ Here’s the recent app activity for 1Password for iOS. You can find it on the r
 
 &nbsp;
 
-![Image](/images/Screen-Shot-2014-07-15-at-1.51.30-PM.jpeg) 
+![AppShopper’s history of price changes and updates for one app.](/images/Screen-Shot-2014-07-15-at-1.51.30-PM.jpeg) 
 
 &nbsp;
 

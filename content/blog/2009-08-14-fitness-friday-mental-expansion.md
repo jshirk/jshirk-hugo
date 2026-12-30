@@ -13,7 +13,7 @@ categories:
 It’s only the second week of Fitness Friday, and I’m already using the topic loosely.  This week, I’ve decided to touch on mental fitness through reading (I warned you it was coming) in a post that’s a bit more succinct than I’m used to.  It’s tough to keep people's attention for 800 words about something they want to know about, let alone something that’s my opinion.  So, I’m going to hit you with some out-of-this-world advice in half as many words.  Twice the wit. Double the kick.  Half the words.  All at the same great price.  Welcome to The Point of Impact.  Moving on.
 
 <p style="text-align:center;">
-  ![Image](/images/2103723-2-book-store.jpg)
+  ![Black-and-white photo of a row of books in a bookstore.](/images/2103723-2-book-store.jpg)
 </p>
 
 I love reading.  Right now, I’m in the middle of five books (see “Reading List”), and I’m going to chalk that up to my constant quest for knowledge and my tendency to get bored with anything short of constant spontaneity.  My interests are all over the board—faith, leadership, relationships, entrepreneurship, sports.  There are literally **thousands** of books on each of those subjects—and that’s just what _I_ like.  My “Planning on Reading” list is at least twice as long as my “Have Read” list. I love that.  It keeps me motivated.  There's always more to learn.

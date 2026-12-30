@@ -17,7 +17,7 @@ I rarely condone taking the advice of musicians who repeatedly make terribly ina
 This is most certainly a paraphrase because John took the liberty of rambling and all but worshipping his guitar, but at the very core of his message, I agree with him.
 
 <div style="width: 510px" class="wp-caption aligncenter">
-  ![Image](/images/3156977955_031c06623f.jpg)
+  ![Grass and rocks beside the sea at dusk.](/images/3156977955_031c06623f.jpg)
   
   <p class="wp-caption-text">
     Photo provided by http://flickr.com/photos/wili

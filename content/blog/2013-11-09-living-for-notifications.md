@@ -17,7 +17,7 @@ Another like, favorite, retweet or comment.
 Someone else used my referral link!  
 A free set of razor blades or a book or extra space in Dropbox.
 
-[![Image](/images/notifications1.jpeg)](https://jshirk.com/blog/living-for-notifications/)
+[![Messages, Mailbox, Facebook, and Phone icons with red notification badges.](/images/notifications1.jpeg)](https://jshirk.com/blog/living-for-notifications/)
 
 **They are cheap substitutes for actual interaction. And I'm practically addicted to them.**
 

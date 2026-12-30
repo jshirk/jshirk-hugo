@@ -21,7 +21,7 @@ Everyone has their own idea of [the best way to use Twitter](https://jshirk.com/
 
 You don't need to follow all of these tips, but if you want to gain followers, be helpful, and use this tool for maximum impact, I highly suggest taking this advice to heart. There's no condemnation if you decide to eschew the rules of Twitter engagement below, but consider yourself warned: it will be really hard for me (or anyone else) to follow you if you're tweeting all crazy.
 
-![Image](/images/twitter-stop1.jpeg) 
+![Twitter’s white bird and a stop sign in speech bubbles on blue.](/images/twitter-stop1.jpeg) 
 
 <!--more-->
 
@@ -69,7 +69,7 @@ The beauty of Twitter is passing along valuable information. Do this often.
 
 If it's not one of those things, send a text message of it to yourself and let that be the end of it. Like this.
 
-![Image](/images/Screen-Shot-2013-02-23-at-7.48.38-PM.jpeg) 
+![An iPhone text conversation where “I’m getting a haircut!” is sent and repeated back.](/images/Screen-Shot-2013-02-23-at-7.48.38-PM.jpeg) 
 
 ## **10. If you share from Instagram, make sure the caption isn't cut off.**
 

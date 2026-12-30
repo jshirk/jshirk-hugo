@@ -15,7 +15,7 @@ A few months ago I attended a session at school on [Servant Leadership](http://e
 > _At the end of your life, the only thing that makes you different from anyone else is the relationships you’ve had and the books you’ve read._
 
 <p style="text-align:center;">
-  ![Image](/images/helpinghand.jpg)
+  ![Two silhouetted hands reaching toward each other against a pale blue sky.](/images/helpinghand.jpg)
 </p>
 
 I’m certain I’ll elaborate on the value of a little mind stimulation via printed ink on a page at some point, but today I’m going to use my cyber pulpit to preach about the importance of relationship building.

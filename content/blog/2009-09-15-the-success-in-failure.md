@@ -15,7 +15,7 @@ Over the past few days, the idea of embracing failure has been pounded into my h
 I’m taking an entrepreneurship class and the professor told us that falling short in a startup business is by no means a failure.  He said as long as you learn from your experience there’s nothing to be ashamed of.  _Why isn’t that our approach to everything?_
 
 <p style="text-align:center;">
-  <em>![Image](/images/risk%2520blocks.jpg)<br /> </em>
+  <em>![Four red blocks stacked to spell the word “risk.”](/images/risk%2520blocks.jpg)<br /> </em>
 </p>
 
 **To fail, you have to take a risk.** You risked not doing your homework, so you got an F.  You risked not finishing a project, so you were fired from your job.  Those are bad risks.  They don’t make sense, but **we take them every day.**

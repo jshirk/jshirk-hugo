@@ -21,7 +21,7 @@ When I post something, I assume it's perfect. Then I re-read it, scoff at the gl
 Until I find another error. Rinse and repeat.
 
 <div style="width: 460px" class="wp-caption aligncenter">
-  ![Image](/images/178950842_20e2919e85.jpg)
+  ![A brick wall covered in graffiti, including an archer aiming at a target.](/images/178950842_20e2919e85.jpg)
   
   <p class="wp-caption-text">
     Photo provided by cauchisavona: http://www.flickr.com/photos/cheekyneedle/

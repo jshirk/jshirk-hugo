@@ -57,6 +57,7 @@ def load_posts():
         _, front, body = re.split(r"^---[ \t]*$", open(path, encoding="utf-8").read(), maxsplit=2, flags=re.M)
         if field(front, "draft") == "true":
             continue
+        body = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", body)  # alt text describes the picture, not the topic
         body = html.unescape(re.sub(r"<[^>]+>|\]\([^)]*\)|https?://\S+", " ", body))
         lists = " ".join(re.findall(r"^\s+-\s+(.*)$", front, re.M))
         title = field(front, "title")

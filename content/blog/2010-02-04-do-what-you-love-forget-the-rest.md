@@ -15,7 +15,7 @@ Do you love everything you do each day? I hope you do, but it’s unlikely.
 Now, if you don’t love what you’re doing, why don’t you change it?
 
 <div style="width: 410px" class="wp-caption aligncenter">
-  ![Image](/images/3346378735_97bb6c9eb1.jpg)
+  ![A “One Way” street sign in front of a rocky hill.](/images/3346378735_97bb6c9eb1.jpg)
   
   <p class="wp-caption-text">
     Photo provided by 00hCaffiene http://www.flickr.com/photos/unmundane/

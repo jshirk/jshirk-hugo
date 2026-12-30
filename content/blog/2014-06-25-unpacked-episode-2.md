@@ -14,7 +14,7 @@ You probably wouldn’t attend a peace talk from Vladimir Putin or read a financ
 
 So why listen to a podcast from a technophile on being present and putting his phone down?
 
-![Image](/images/Being-Present.jpeg) 
+![Overhead view of hands using a phone beside headphones on a white desk.](/images/Being-Present.jpeg) 
 
 ###### Image provided by [Death to the Stock Photo](http://deathtothestockphoto.com)
 

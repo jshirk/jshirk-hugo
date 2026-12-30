@@ -27,7 +27,7 @@ I've fallen in love with learning over the last few years. I always have somethi
 
 Below, I've compiled a list of my favorite ways to destroy boredom.
 
-![Image](/images/destroy-boredom.jpeg) 
+![“Destroy Boredom” in dark lettering over a pile of ice.](/images/destroy-boredom.jpeg) 
 
 <!--more-->
 

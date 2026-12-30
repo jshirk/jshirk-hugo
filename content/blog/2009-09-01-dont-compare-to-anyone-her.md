@@ -15,7 +15,7 @@ Growing up as an only child, I didn't have anyone comparing me. I never heard, &
 I was constantly comparing myself to others. They had better grades than me or a nicer car. They had more Pokemon Cards or a bigger Power Ranger collection. I was never content when I was looking at what others had or what they were accomplishing.
 
 <p style="text-align:center;">
-  ![Image](/images/comparing-apples-and-oranges.jpg)
+  ![An apple and an orange balanced on either end of a scale.](/images/comparing-apples-and-oranges.jpg)
 </p>
 
 What's the solution to unhealthy competition, discontentment, and all-around disappointment? Don't compare yourself to others. If we don't have a standard of other people to compare ourselves to, how can we know when we fail?  Why would we be disappointed with what we own if we weren't comparing to what others have?

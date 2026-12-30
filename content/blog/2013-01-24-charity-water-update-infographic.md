@@ -25,7 +25,7 @@ Here are a few exciting facts about the projects:
 
   * **Location:** two wells in Malawi and one in Ethiopia
 
-  * **People:** 546 people served in Africa
+  * **People:** 534 people served in Africa
 
   * **Raised:** $5,004 from my project.
 
@@ -44,7 +44,7 @@ Here are a few exciting facts about the projects:
       * Mode: $22
       * 83 donations for $22
 
-Originally we hoped to help 250 people with $5,000. Actually, we helped 546 people (in combination with others) through $8,546.48.
+Originally we hoped to help 250 people with $5,000. Actually, we helped 534 people (in combination with others) through $8,546.48.
 
 Honestly, I hadn't thought much about the project until I received an email with project updates.
 
@@ -55,7 +55,7 @@ I didn't do this on my own. It didn't happen because I'm special. In fact, I did
 Nonetheless, thanks to the grace of God, lives were still changed, people contributed to something that saved lives, and we all got to be a part of something really special.
 
 <div id="attachment_1520" style="width: 560px" class="wp-caption aligncenter">
-  ![Image](/images/charity-water-infographic.jpeg)
+  ![charity: water infographic with the totals from Jordan’s fundraising project.](/images/charity-water-infographic.jpeg)
   
   <p id="caption-attachment-1520" class="wp-caption-text">
     charity: water project infographic

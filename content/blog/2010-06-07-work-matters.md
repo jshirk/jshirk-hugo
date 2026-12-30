@@ -24,7 +24,7 @@ Things we loved doing become tiring, dull and cumbersome.
 
 <p style="text-align: center;">
   <p style="text-align: center;">
-    <strong>![Image](/images/2941504858_92423577d0_b.jpg)<br /> </strong>
+    <strong>![A galaxy glowing blue and red against the stars.](/images/2941504858_92423577d0_b.jpg)<br /> </strong>
   </p>
   
   <h1>

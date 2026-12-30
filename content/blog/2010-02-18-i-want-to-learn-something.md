@@ -16,7 +16,7 @@ He's totally right, but it doesn't stop with tweets.
 
 <p style="text-align:center;">
   <div style="width: 410px" class="wp-caption aligncenter">
-    ![Image](/images/154640125_900b749340.jpg)
+    ![Two people in business clothes talking on park benches.](/images/154640125_900b749340.jpg)
     
     <p class="wp-caption-text">
       Photo provided by *clairity* http://www.flickr.com/photos/clairity/

@@ -15,7 +15,7 @@ You have a ton of things to do today. You've got post-it notes up to your eyebal
 I've been there. So, while it's [totally unlike me](http://www.personalitypage.com/ENTP.html) to do something so organized, I've become a list maker.
 
 <div style="width: 510px" class="wp-caption alignnone">
-  ![Image](/images/3874169787_636bd328d1.jpg)
+  ![A hand covered in yellow sticky notes filled with handwriting.](/images/3874169787_636bd328d1.jpg)
   
   <p class="wp-caption-text">
     Photo provided by Ali Nassiri: http://www.flickr.com/photos/alinassiri/

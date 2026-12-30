@@ -18,7 +18,7 @@ _&#8220;It's ok to eat that whole cake–I walked on the treadmill for 15 minute
 _&#8220;It's ok to spend money I don't have–I should be getting a bonus soon.&#8221;_  
 _&#8220;It's ok to buy the latest, greatest whatever–my current one is going to die soon anyway.&#8221;_
 
-[![Image](/images/turned-back.jpeg)](https://jshirk.com/blog/rationalization/)
+[![A person in a red jacket looking away from the camera on a city street.](/images/turned-back.jpeg)](https://jshirk.com/blog/rationalization/)
 
 Some of these lies are worse than others. But we rarely admit to ourselves that we're lying. We turn our backs on truth and logic. Instead of facing truth or guilt head-on, we rationalize.
 

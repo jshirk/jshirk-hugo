@@ -14,7 +14,7 @@ Responsive design, web design that enables websites to automatically resize and 
 >   A full-sized, desktop-oriented web page displayed on my much smaller phone screen makes standard web font turn into an eye exam.
 > </p>
 
-[![Image](/images/responsive-screens.jpeg)](https://jshirk.com/blog/responsive-ministry/)
+[![A tablet, laptop, and phone shown together on a coral background.](/images/responsive-screens.jpeg)](https://jshirk.com/blog/responsive-ministry/)
 
 Practically any major website you can think of has responsive design enabled, and even mom-and-pop sites (like this one) can figure out responsive design with a template or a few simple coding tweaks. Nearly a third of all traffic to my blog comes from mobile devices, and serving up content on a mobile device the same way I would to someone using a laptop or desktop computer is frustrating for the user. It communicates, &#8220;I know this looks like crap, but it's better than nothing.&#8221;
 

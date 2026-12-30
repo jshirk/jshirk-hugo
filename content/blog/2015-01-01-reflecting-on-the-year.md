@@ -12,7 +12,7 @@ I see the value of reflection, but I rarely set aside the time to do it properly
 
 However, inspired by the end of the year, I decided to block out time to review 2014, remember the highs and lows, and save it in a [Day One](https://dayoneapp.com/) journal entry for future reference.
 
-![Image](/images/Reflecting.jpeg) 
+![A blurred person leaning against a wall covered in colorful graffiti.](/images/Reflecting.jpeg) 
 
 If you missed the boat on reflecting on 2014 when it was still 2014, fear not! It's not too late to get your rearview glances in, and I'm sharing the 7 steps I took to give the year a thorough pat-down.
 

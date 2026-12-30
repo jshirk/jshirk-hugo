@@ -17,7 +17,7 @@ Each and every day bad decisions are made. Most of the time, you realize it's ba
 So what is this bad decision you don't know you're making? **The sunk cost decision.**
 
 <p style="text-align: center;">
-  <strong>![Image](/images/71495546_a7d49e28bb_o.jpg)<br /> </strong>
+  <strong>![Water swirling down a drain.](/images/71495546_a7d49e28bb_o.jpg)<br /> </strong>
 </p>
 
 Sunk cost is one of the most commonly referred to economic principles. It's a cost that has already been incurred and cannot be recovered. Think of it as a non-refundable deposit. You've already fronted the resources, and there is no getting them back.

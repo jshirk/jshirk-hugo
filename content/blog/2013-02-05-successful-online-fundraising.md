@@ -21,7 +21,7 @@ I recently [gave an update on a charity: water project](https://jshirk.com/blog/
 
 Some of you may wonder how it happened. Outside of a lot of prayer and generosity, it was simply telling a compelling story (over and over again) that people wanted to be a part of. Below are the 12 steps I took to create a successful online fundraising campaign.
 
-![Image](/images/successful-fundraising.jpeg) 
+![“Successful Online Fundraising” in white beside overlapping colored circles.](/images/successful-fundraising.jpeg) 
 
 Some of these steps may be out of your control, some may need to be tweaked for your campaign, and some may need to be thrown out altogether. Nonetheless, best of luck on your exciting adventure. <!--more-->
 

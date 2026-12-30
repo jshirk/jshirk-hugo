@@ -19,7 +19,7 @@ So how do you attract more followers (the real life kind, most importantly, but 
 **Authenticity and Engagement.**
 
 <div style="width: 412px" class="wp-caption aligncenter">
-  ![Image](/images/1228264_46871429.jpg)
+  ![A chain stretching out of focus into the distance.](/images/1228264_46871429.jpg)
   
   <p class="wp-caption-text">
     Photo provided by Odyar

@@ -14,7 +14,7 @@ But there’s a new brew method in my life, and we’ve been going steady for ne
 
 Meet the Chemex.
 
-![Image](/images/CHEMEX_Classic_8_cup_Right.jpeg) 
+![A Chemex glass coffee maker with a wooden collar.](/images/CHEMEX_Classic_8_cup_Right.jpeg) 
 
 If we were judging brewers by their covers, there’s no doubt the Chemex could win a beauty contest.
 
@@ -56,7 +56,7 @@ Don’t get too zealous with your pouring. It’ll ruin everything.
 
 I do things in this order:
 
-  1. Heat the water in (electric) kettle
+  1. Heat the water in a kettle
   2. Measure whole beans on a scale
   3. Grind the beans coarsely
   4. Wet the filter and put in Chemex
@@ -83,7 +83,7 @@ I suggest getting started with the [Chemex](http://amzn.to/1OmD2NC) and [filters
 
 ## Chemex and Filters
 
-![Image](/images/611hnIvWOkL._SL1200_.jpeg)  
+![Chemex glass coffee maker shown alongside a box of Chemex paper filters.](/images/611hnIvWOkL._SL1200_.jpeg)  
 Surprisingly, if you want to use a Chemex, you need to have one in your possession.
 
 You can snag the [classic 8-cup Chemex](http://amzn.to/1OmD2NC) (for the thirsty / party people out there) and a [pack of 100 filters](http://amzn.to/1YU2T0N).
@@ -98,7 +98,7 @@ If we’re getting particular, I like the [square unbleached filters](http://amz
 
 ### Kitchen Scale
 
-![Image](/images/71w8HaoTzL._SL1500_.jpeg)  
+![Black digital kitchen scale with a round silver weighing platform.](/images/71w8HaoTzL._SL1500_.jpeg)  
 To start, hands down, you 100% should buy a cheap kitchen scale. It will take your coffee game to the next level overnight.
 
 Any scale with a decently wide base will do–just make sure the Chemex can rest safely on it. I also prefer a scale that measures in grams, but hey, whatever mass-measuring system floats your boat will do. The 8-cup Chemex fits perfectly on the EatSmart Precision Pro Digital Kitchen Scale.
@@ -107,7 +107,7 @@ Alternative: [Etekcity EK6015 Digital Kitchen Scale at Amazon](https://www.amazo
 
 ## Thermometer
 
-![Image](/images/51D5UdnoCRL._SL1200_.jpeg)  
+![Digital probe thermometer beside its storage sleeve.](/images/51D5UdnoCRL._SL1200_.jpeg)  
 This may seem silly, but burning your coffee is easy to do. Please, for the love, don’t pour boiling water over your grounds. That’s just wrong.
 
 This $10 Weber one has served us well, but be careful not to submerge it fully under the water.
@@ -118,7 +118,7 @@ Alternative: [ThermoPro TP03 Instant-Read Thermometer at Amazon](https://www.ama
 
 ## A Burr Grinder
 
-![Image](/images/71LwzvR0HL._SL1500_.jpeg)  
+![Cuisinart coffee grinder with a clear hopper and a black base.](/images/71LwzvR0HL._SL1500_.jpeg)  
 Fancy burr grinders can set you back hundreds. If you want to start with a more reasonably priced grinder and you’re not afraid to use a little elbow grease, this [$22 Hario hand grinder](http://amzn.to/1OmEK1C) will get you going.
 
 We’ve been using this low-end[footnote]as far as burr grinders go[/footnote] [Cuisinart Burr Grinder](http://amzn.to/1YU3bVH) for _years_. It’s not good enough for a coffee shop or espresso, but for the Chemex you’ll be just fine.
@@ -129,7 +129,7 @@ We’ve been using this low-end[footnote]as far as burr grinders go[/footnote] [
 
 ## Gooseneck Kettle
 
-![Image](/images/51ZPeFEe2GL._SL1100_.jpeg)  
+![Stainless-steel gooseneck kettle with a black handle and lid knob.](/images/51ZPeFEe2GL._SL1100_.jpeg)  
 For just over $40 you can add the most unnecessary yet somehow life-altering tool to your coffee-crafting collection: a [gooseneck kettle](http://amzn.to/1OmCJCk).
 
 Most kettles have a normal spout and pour from the top, meaning you end up with about half of the water you brewed on the floor, counter, and your toes (if you brew barefoot).
@@ -159,13 +159,13 @@ It’s a big step forward to dive into a coffee apparatus that takes more time t
 
 ## Simple Chemex Instructions and Recipe
 
-20:1 ratio, water to coffee | 195° F brew temperature | 3 cups = 35 grams of coffee grounds and 700 grams of water
+15:1 ratio, water to coffee | 195° F brew temperature | 3 cups = 50 grams of coffee grounds and 750 grams of water
 
-  1. Heat the water in (electric) kettle
+  1. Heat the water in a kettle
   2. Measure whole beans on a scale
   3. Grind the beans coarsely
   4. Wet the filter and put in Chemex
   5. Add coarse coffee to Chemex
   6. Check temperature of water and begin adding when it hits 195° F
-  7. Add water 150 &#8211; 200 grams at a time, using a ratio of 20 grams of water to 1 gram of coffee grounds
+  7. Add water 150 &#8211; 200 grams at a time, using a ratio of 15 grams of water to 1 gram of coffee grounds
   8. Drink like a champion

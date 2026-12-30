@@ -11,7 +11,7 @@ format: link
 ---
 [Jordan and Niki discuss developing habits](https://podcasts.apple.com/us/podcast/podcast-the-shirkmans/id887182955), finding keystone habits in your life, and giving grace when we inevitably fall short. Chock-full of book recommendations and quotatious quotes.
 
-[![Image](/images/Cogs.jpeg)](https://podcasts.apple.com/us/podcast/podcast-the-shirkmans/id887182955)
+[![Close-up of interlocking metal gears.](/images/Cogs.jpeg)](https://podcasts.apple.com/us/podcast/podcast-the-shirkmans/id887182955)
 
 You'll hear quotes like, &#8220;I didn't grow up in the floss&#8221; and hear about the newly conceived Donut Willpower Theory.
 

@@ -17,7 +17,7 @@ categories:
 In the 1940s before the invention of the barcode, there was a problem with people switching the sticker price tags of items in retail stores. These half-thieves would pull the price sticker off of something like a Hershey bar and place it over top of something more expensive. The result? A whole lot of toasters being sold for a nickel and a huge loss for the store.
 
 <p style="text-align: center;">
-  ![Image](/images/3186783884_1912928de8.jpg)
+  ![A price tag marked $49.50 with a $49.99 sticker above it.](/images/3186783884_1912928de8.jpg)
 </p>
 
 Along came a new employee&#8211;an undergraduate college student named Sally. Sally had a photographic memory and memorized the prices of all of the items in the store. Then, when someone would pull the switch-a-roo, she'd quickly alert them the item was mismarked, request full payment for the item, and save the store a whole boatload of money.

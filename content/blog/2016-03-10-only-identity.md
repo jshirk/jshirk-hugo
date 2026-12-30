@@ -13,7 +13,7 @@ Who are you?
 
 That’s a broad question. Perhaps a narrower but maybe not easier-to-answer question is, “Where do you primarily find your identity?”
 
-![Image](/images/identity-700x467.jpeg)
+![A silhouetted person at the edge of a misty lake.](/images/identity-700x467.jpeg)
 
 Here are some options:
 

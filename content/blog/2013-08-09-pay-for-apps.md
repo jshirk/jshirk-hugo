@@ -15,7 +15,7 @@ In the process, I've spent my fair share of digital cash on apps and software. A
 
 Sticking with free apps is absolutely their prerogative (and there are _lots_ of good ones out there), but here are a few reasons why I regularly pay for apps.
 
-![Image](/images/app-store.jpeg) 
+![The blue App Store icon with a white stylized letter A.](/images/app-store.jpeg) 
 
 ## <!--more-->1. If you don't buy the product, you (probably) are the product.
 

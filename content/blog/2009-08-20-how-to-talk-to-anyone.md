@@ -15,7 +15,7 @@ categories:
 Why is it that we go through thirteen years of school (at least) learning things like Calculus and Latin roots, doing geometry proofs and memorizing the molecular structure of chemicals we’ll never see again, but no one ever really teaches us how to interact with people?  Our education system shoves us in a room with blocks and blankets at the ripe old age of six and says, “Go play with these other kids you don’t know and try to talk to them.  You’ll figure it out.”  But in all reality, how many people do you know that can’t hold a conversation with their best friend, let alone a complete stranger?  We’re given so little instruction on the art of conversation.  I’ve searched high and low and come up empty on quality resources that teach you how to master small talk (and the conversation that follows).
 
 <p style="text-align:center;">
-  ![Image](/images/small_talk1.png)
+  ![An xkcd comic about a stick figure who overthinks the question “What’s up?”](/images/small_talk1.png)
 </p>
 
 So, my friends, let me share with you some insight I’ve picked up along the way.  If there’s one thing I’m good at, it’s talking.  But really, what’s funny about this whole small talk thing is that it’s not really about you talking, as you’ll soon find out.  So, here we go.  I've got tips for sparking a conversation and then how to stoke the fire to keep it going.  Grab your pen and paper or mental notebook and get ready to rock the socks off the next stranger you see.

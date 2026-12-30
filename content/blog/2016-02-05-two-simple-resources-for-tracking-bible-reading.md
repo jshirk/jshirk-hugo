@@ -21,7 +21,7 @@ Reading Plan is a free, simple app for starting a Bible reading plan. You can cu
   * which app the passage will open up in on your device
   * alerts and reminders for reading
 
-&nbsp;[![Image](/images/img_1404.jpeg)](/images/img_1404.jpeg)&nbsp;\
+&nbsp;[![M’Cheyne reading plan listing the Bible chapters for each day.](/images/img_1404.jpeg)](/images/img_1404.jpeg)&nbsp;\
 It's not the prettiest app, but it gets the job done.&nbsp;
 
 There are hundreds of plans available to download through the application.
@@ -39,7 +39,7 @@ I’ve been using the [M’Cheyne Bible reading plan](http://static.esvmedia.org
 
 Fortunately, I have a smart friend named Big Al who googled “how to add extra ribbons to your Bible” and made me an aftermarket ribbon marker and now my Bible looks like this.
 
-&nbsp;[![Image](/images/img_1402.jpeg)](/images/img_1402.jpeg)&nbsp;\
+&nbsp;[![An open Bible with green, blue, black, and red ribbon bookmarks.](/images/img_1402.jpeg)](/images/img_1402.jpeg)&nbsp;\
 Here’s what you need to make your own:
 
   * a Bible with a binding (i.e. leather is ideal, but basically not a paperback)
@@ -61,5 +61,5 @@ Here’s what you need to make your own:
 
 Here’s a shot of the card sliding into the binding.
 
-&nbsp;[![Image](/images/img_1401.jpeg)](/images/img_1401.jpeg)&nbsp;\
+&nbsp;[![A card with ribbons attached sliding into the binding of a Bible.](/images/img_1401.jpeg)](/images/img_1401.jpeg)&nbsp;\
 Anything I can do to reduce the friction of actually opening up my Bible is worth that effort.

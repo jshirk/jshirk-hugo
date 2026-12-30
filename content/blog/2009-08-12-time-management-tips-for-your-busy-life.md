@@ -13,7 +13,7 @@ categories:
 I’m not sure I’ve ever talked to anyone who admitted they weren’t busy.  What I love about busyness is that it is **totally relative**.  If you asked me my freshman year of college, when I went to one meeting and attended about eight hours of class per week, I would have told you I was busy.  And I wouldn’t have been lying.  You see, I didn’t know any different.  How can we possibly imagine being any busier than we’ve been at our most hectic point in life?  No matter how busy we are, we use all of our 24 hours doing _something_.
 
 <p style="text-align:center;">
-  ![Image](/images/time-management-clock.jpg)
+  ![Close-up of a clock face with the hands just before noon.](/images/time-management-clock.jpg)
 </p>
 
 This fall, two years removed from my “busy” baptism into the wonderful world of higher education, I’m taking twenty credit hours (of classes that I’m stoked for, mind you).  For people who are too old to remember how college credits work or too young to know what they are, at [Ohio University](http://www.ohio.edu) each credit hour (normally) translates into an hour’s worth of class per week.  It’s a full schedule, but I’m a nerd and I can’t wait to learn.  Each week, I have seven roughly hour-long meetings that are pretty much non-negotiable.  I’ll be doing [research](https://www.ohio.edu/voinovich-school) on [tech companies](http://www.techgrowthohio.com/) (and getting paid for it) 10 hours a week.  For more pocket augmentation, I’ll be working remotely for [Cardinal Health](http://www.cardinal.com) another 10 hours.  And I’m training for a [marathon](https://www.runrocknroll.com/arizona).  No really.

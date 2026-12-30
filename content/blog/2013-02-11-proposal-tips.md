@@ -26,7 +26,7 @@ Here's  my version of our engagement to show I'm qualified to give you insight:
 
 &nbsp;
 
-![Image](/images/proposal.jpeg) 
+![A smiling couple taking a selfie by the ocean.](/images/proposal.jpeg) 
 
 If you want the full details from Niki, here's [her perspective](https://sites.google.com/site/shirkmans/home).
 

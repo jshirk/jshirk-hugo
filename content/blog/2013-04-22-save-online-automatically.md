@@ -23,7 +23,7 @@ I like finding deals.  I'm not much for yard sales because I can't stand siftin
   1. **Sign up for a ton of services where I get a penny back for every thousand dollars I spend.** I know that works for some people, but it's just not worth my time.
   2. **Buy crap I don't need.** This defeats the purpose of saving money buying things online. If I wasn't going to buy something in the first place, I'm not going to buy it just because it's on sale. You didn't save any money if you bought something you didn't need. So if you were hoping for a post with pictures of me holding a coupon purse with an online shopping cart full of 300 packages of toilet paper and 10 cases of Heinz ketchup, I'm sorry to disappoint you.</p> 
 
-![Image](/images/save-money-automatically.jpeg)
+![“Save Money Automatically” in white and black lettering on green.](/images/save-money-automatically.jpeg)
 
 With those disclaimers out of the way, here's where I turn and how I work when it comes to finding a good deal.<!--more-->
 
@@ -43,7 +43,7 @@ I hate getting a ton of deal emails that I have to sift through. So, I use Gmail
 
 I use this specifically to generate an email from an RSS feed. Basically, if there's a deal site that I don't want to check regularly but I want to get notified immediately of certain deals (like Amazon gift cards sold at a discount, Starbucks deals, etc.) I can have IFTTT send an email when it sees certain terms in a post. Here's an example I set up for when airlines have a credit card deal for lots of free bonus miles (read: free flights).
 
-![Image](/images/IFTTT1.jpeg) 
+![IFTTT recipe that sends an email when Slickdeals posts a credit card deal.](/images/IFTTT1.jpeg) 
 
 **Everyday products at [slickdeals.net](https://slickdeals.net/)**
 

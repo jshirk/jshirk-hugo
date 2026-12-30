@@ -19,7 +19,7 @@ I was in a rush to get to the gym because I had a lot of things I wanted to acco
 I went out to my car and realized there was frost coating the windows. I didn’t have a scraper, so I proceeded to roll down my windows, blast the heater, and spray the windshield with washer fluid as I drove.
 
 <p style="text-align:center;">
-  ![Image](/images/DSC04533.jpg)
+  ![Feathery frost patterns on a windshield.](/images/DSC04533.jpg)
 </p>
 
 I ended up leaning my head out of the window to see where I was going, gasping for breath as the cold air berated my face.<!--more-->

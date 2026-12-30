@@ -16,7 +16,7 @@ There are hand signals for bringing attention to awkwardness.
 There are websites dedicated to awkwardness.  
 Awkward is the strange love child of American culture.
 
-![Image](/images/awkward.jpeg) 
+![A person wearing a paper bag over their head and holding a cat.](/images/awkward.jpeg) 
 
 We've made it all-encompassing.
 

@@ -11,7 +11,7 @@ categories:
 ---
 Mediocrity is the new &#8220;world changing&#8221;. Not everyone has the gusto to strive for this type of life, but for those who have the courage to not make a difference, here's how to get started.
 
-[![Image](/images/mediocrity.jpeg)](https://jshirk.com/blog/mediocrity-guide/)
+[![“A Starter Guide to Mediocrity” on an orange background with a white seal.](/images/mediocrity.jpeg)](https://jshirk.com/blog/mediocrity-guide/)
 
 ## Get into debt
 

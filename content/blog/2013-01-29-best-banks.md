@@ -23,7 +23,7 @@ Unless you're a caveman, you probably put your money in some type of bank. You m
 
 I consider myself a bit of a bank connoisseur. Currently, we have five financial institutions at our disposal, and yes, that is too many. If it wasn't for my rational wife, we'd have even more because I'm a bank addict (further confirming I'm an absolute nerd).
 
-![Image](/images/schwab-ally.jpeg) 
+![Charles Schwab Bank and Ally logos side by side.](/images/schwab-ally.jpeg) 
 
 From purely anecdotal evidence, lots of people have banks they are moderately happy or even unhappy with, but they don't know what their other options are or don't have time to research new options. Friends, your banking problem is about to get solved.
 
@@ -46,7 +46,7 @@ It takes a half hour to set up a new account with Schwab online. Another 30-60 m
 
 **&#8220;They have good technology.&#8221;**
 
-It's 2012. Every bank except your local 3-branch, 1-teller piggybank has practically the same technology, you just don't realize it. [If you still have an account with a small local bank, that's great! We do too. It makes depositing cash easier when you need to do that if you use mostly online banks as we do. However, it's really hard to use only a local bank, especially when living abroad, in which case said bank is no longer _local_].
+Nowadays, every bank except your local 3-branch, 1-teller piggybank has practically the same technology, you just don't realize it. [If you still have an account with a small local bank, that's great! We do too. It makes depositing cash easier when you need to do that if you use mostly online banks as we do. However, it's really hard to use only a local bank, especially when living abroad, in which case said bank is no longer _local_].
 
 **&#8220;I have a credit card with them, so I might as well have my bank with them.&#8221;**
 

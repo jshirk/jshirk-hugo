@@ -16,12 +16,12 @@ What are you dreading most today?
 
 Is it that tedious project that's hanging over your head? Or a mile-high status report for your boss?  Is it getting to the gym?
 
-Whatever it is, do it first. Wake up, hop out of bed, grab your cup of joe and dive into your worst task. Mark Twain said it best:
+Whatever it is, do it first. Wake up, hop out of bed, grab your cup of joe and dive into your worst task. As the saying goes:
 
 > ## “Eat a live frog every morning, and nothing worse will happen to you the rest of the day.”
 
 <div style="width: 510px" class="wp-caption aligncenter">
-  ![Image](/images/110593290_214c573cb9.jpg)
+  ![A red frog with pale stripes.](/images/110593290_214c573cb9.jpg)
   
   <p class="wp-caption-text">
     Photo provided by deepinon: http://flickr.com/deepinon

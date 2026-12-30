@@ -14,7 +14,7 @@ I follow a fair number of blogs using RSS, which is a bit uncommon in 2015. The 
 I’m old school, so I thought I’d share how I read, follow, and share the best posts I find.
 
 <div id="attachment_3658" style="width: 710px" class="wp-caption aligncenter">
-  ![Image](/images/reading-blogs.jpeg)
+  ![Hand-drawn icons showing Twitter to Readability to Reeder, and RSS to Feedly to Reeder.](/images/reading-blogs.jpeg)
   
   <p id="caption-attachment-3658" class="wp-caption-text">
     A simple workflow of following blogs and saving articles: Twitter > Readability > Reader | RSS > Feedly > Reader
@@ -33,9 +33,9 @@ The only time I log in to Feedly is if I come across a blog I want to subscribe 
 
 I read the blogs I follow exclusively on iOS. I use [Reeder](https://reederapp.com/) ($5, universal iOS app) because it’s beautiful, connects with all my services,[footnote]Evernote, Pinboard, etc.[/footnote] and does more than I need to do without a clunky interface getting in the way of reading.
 
-![Image](/images/IMG_0669.jpeg) 
+![An article open on an iPad in Reeder, with the sharing menu showing.](/images/IMG_0669.jpeg) 
 
-![Image](/images/IMG_0668.jpeg) 
+![Reeder on an iPad with a list of articles beside an open one.](/images/IMG_0668.jpeg) 
 
 I don’t use any apps to read on my Mac. The reading experience on an iPad is better because I can quickly navigate by tapping a screen to move between blogs instead of clicking around. When I read, I want to read a bunch of posts, all at once, and it feels cumbersome without a touch interface.
 
@@ -55,7 +55,7 @@ My favorite way to go through my saved articles from Readability is to plop down
 
 When I set aside large chunks of time to read posts, I start from the bottom of my list and work my way to the top (that is to say from the oldest to the newest articles). I use the arrows in Reeder to go from one article to the next and I try not to skip over any. This is the only way I can actually clear out my reading list.
 
-If there’s something worth saving or referencing again _soon_, I’ll send it to myself via email. If it’s something I want to act on, I send it to my task manager, [Omnifocus](https://www.omnigroup.com/omnifocus/). If it’s something I want to reference in the future or re-read later, I’ll send it to [Pinboard](http://pinboard.in). I’d probably share it on Twitter if it falls into one of those three categories too.
+If there’s something worth saving or referencing again _soon_, I’ll send it to myself via email. If it’s something I want to act on, I send it to my task manager, [OmniFocus](https://www.omnigroup.com/omnifocus/). If it’s something I want to reference in the future or re-read later, I’ll send it to [Pinboard](http://pinboard.in). I’d probably share it on Twitter if it falls into one of those three categories too.
 
 ## Pinboard for Later Reference
 

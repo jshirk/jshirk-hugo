@@ -13,7 +13,7 @@ categories:
 I'm currently enjoying a week of sun and fun in Fort Myers, Florida for Spring Break. It's been fantastic, but I just can't seem to get anything done. I know, I should be enjoying my vacation (and don't worry party patrol, I am!), but I still have a number of things I'd like to accomplish this week. Unfortunately, a lack of motivation is stifling all productivity.
 
 <div style="width: 410px" class="wp-caption aligncenter">
-  ![Image](/images/103895441_d9a80dd607.jpg)
+  ![A rusty padlock and chain on an old wooden door.](/images/103895441_d9a80dd607.jpg)
   
   <p class="wp-caption-text">
     Photo provided by http://www.flickr.com/photos/ericmcgregor/

@@ -15,7 +15,7 @@ categories:
 I suppose the inaugural “this-is-why-I’m-blogging” post is in order—less than a rite of passage but much more than a necessary evil.  In a world where we have more control than ever over what we want in the media, where people turn to Twitter before their televisions for information and insight, I felt it was time I stepped into the blogosphere.  I am by no means an expert in anything; I won’t even pretend to be a jack-of-all-trades.  Luckily, from what I’ve heard, I don’t have to be.
 
 <p style="text-align:center;">
-  ![Image](/images/blogosphere-sketch.png)
+  ![A tangled black network of thin lines branching out from a dense center.](/images/blogosphere-sketch.png)
 </p>
 
 I won’t pretend that my insight is going to be revolutionary. In fact, much of it you may have heard before.  I hope this can be a place where I can share my thoughts, my encounters, and my opinions in an effort to make this world a better place, one reader at a time.

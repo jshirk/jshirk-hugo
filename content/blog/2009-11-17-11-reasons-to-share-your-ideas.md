@@ -10,9 +10,7 @@ categories:
   - Methodology
 
 ---
-&#8220;Everything that can be invented has been invented.&#8221;—Charles H. Duell, U.S. Commissioner of Patents, 1899
-
-We all know Mr. Duell was slightly off in his assumption about the future. It seems more difficult than ever to come up with great new ideas because we think everything has been invented, but that is by no means the case. **There are millions of problems in the world that still need to be solved, and we aren’t even close to the end of innovation until all of life's  little  nuances are taken care of.**
+It seems more difficult than ever to come up with great new ideas because we think everything has been invented, but that is by no means the case. **There are millions of problems in the world that still need to be solved, and we aren’t even close to the end of innovation until all of life's  little  nuances are taken care of.**
 
 <p style="text-align:center;">
 </p>

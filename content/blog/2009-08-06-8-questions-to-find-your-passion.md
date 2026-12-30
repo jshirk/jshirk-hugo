@@ -15,7 +15,7 @@ categories:
 I officially retired from my unofficial career in journalism this past June. As far as I was concerned, I accomplished all I had hoped to in my time at [WOUB](http://www.woub.org). I made it onto TV, thoroughly enjoyed my time on air and the great people I worked with, but realized the news industry wasn’t for me. I was in it for the wrong reasons. In fact, I found that I rather hated news. I wanted to be on the small screen so that I could say I was on TV. It was vain. It was wrong. It was a poor career choice. Luckily, I righted my wrong.
 
 <p style="text-align: center;">
-  ![Image](/images/questions.jpg)
+  ![A red question mark standing among rows of gray question marks.](/images/questions.jpg)
 </p>
 
 I realized that journalism wasn’t my career passion. Now, don’t get me wrong, if I didn’t enjoy writing, you wouldn’t be here. I prefer it as a hobby. I call the shots. I write when I want to. I’m in charge. It’s a control issue, I know—I’m working on it. At any rate, through some soul-searching, prayer, conversations, and internal struggles, I realized that while journalism may not be my greatest passion, I have plenty of other things I’m passionate about: faith, people, school, business, technology, fitness, etc. For a long time I struggled to answer the question: “What’s your passion?” If you’re having the same problem—maybe you’re looking for a career path or justification for investing in a hobby—ask yourself these eight questions to find out where your heart is.

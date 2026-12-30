@@ -16,7 +16,7 @@ Now don't get me wrong, I think a day of rest each week is critical, but every d
 
 The thing about each day you wake up is that it's more important than yesterday and tomorrow. The past can't be changed and the future isn't guaranteed. All you can do is make the most of what you've been given.
 
-![Image](/images/4343987976_62c5cf7bc8.jpg) 
+![Small handmade figures in bright clothing beside taller clay figures.](/images/4343987976_62c5cf7bc8.jpg) 
 
 ## The 11 Things
 

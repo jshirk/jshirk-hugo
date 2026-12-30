@@ -19,7 +19,7 @@ Every time you walk behind one, enter a building where one is lighting up outsid
 You smell them. They stand out. You can't miss them. You can't ignore them. They are unmistakable. It's impossible for them to pass by without you noticing them.
 
 <div style="width: 410px" class="wp-caption aligncenter">
-  ![Image](/images/3595175373_ef206c8130.jpg)
+  ![Two young women, one of them smoking a cigarette.](/images/3595175373_ef206c8130.jpg)
   
   <p class="wp-caption-text">
     Photo provided by saneboy http://flickr.com/photos/saneboy

@@ -17,7 +17,7 @@ categories:
 We live in an economy of abundance. In the United States, the vast majority of people have all of their physical needs met. Many have disposable income, some have so much they aren’t sure what to do with it.
 
 <p style="text-align: left;">
-  ![Image](/images/4444576795_108f15ae9e.jpg)<br /> Even in the midst of economic downturns, companies like Exxon Mobil and Wal-Mart break profit records year after year. We have shifted from an economy reliant on production and manufacturing during the Industrial Revolution to a services economy chock-full of consumers. No longer can this nation rely on manufacturing to provide jobs; we must now provide world-class services to compete in a global market.<strong></strong>
+  ![A shopkeeper walking past shelves packed with folded clothes.](/images/4444576795_108f15ae9e.jpg)<br /> Even in the midst of economic downturns, companies like Exxon Mobil and Wal-Mart break profit records year after year. We have shifted from an economy reliant on production and manufacturing during the Industrial Revolution to a services economy chock-full of consumers. No longer can this nation rely on manufacturing to provide jobs; we must now provide world-class services to compete in a global market.<strong></strong>
 </p>
 
 The only way we can compete is through superior sales and marketing; in fact, our free-market economy relies on it. The market has pushed the price of production lower and lower, but the amount consumers and businesses are willing to spend on service that goes above and beyond, service that reaches out and makes a connection, service that builds relationships that better the consumer will continue to be more valuable.

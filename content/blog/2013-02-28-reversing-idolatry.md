@@ -20,7 +20,7 @@ There are two analogies that have helped students I work with understand how God
 
 To start, God must become our first priority. Before we meet God, our priorities are all out of line. We live for money, travel, massive homes, and then our spouse and maybe our children fall in line later.
 
-![Image](/images/me-first.jpeg) 
+![A numbered row of icons: money, the world, a home, a person, and people.](/images/me-first.jpeg) 
 
 If we live primarily for something or someone other than God, our god can (and will) be stripped away from us. If our spouse is our god, our god can die, or leave us. If our career is our god, we could lose our job and thus lose our god.
 
@@ -35,16 +35,16 @@ When we fall in love with Jesus, God helps us move everything that was ahead of 
 
 Then God takes over the throne of our lives, and all the pegs begin to match up with the correct holes. God is first, then our spouse, children, helping others, then our career. This is a process, but it's inevitable.
 
-![Image](/images/god-first.jpeg) 
+![A numbered row of icons: God, a person, people, the world, and money.](/images/god-first.jpeg) 
 
 Unfortunately, when looking at only this isolated example, it may seem God is only required to take the first place in our lives.
 
-In reality, however, He is to be the all-consuming Lord of every area of our lives. So while God is first, He is also imminent over the rest of our lives. Everything we do, every person we meet, every area of our lives should be affected by our relationship with God.
+In reality, however, He is to be the all-consuming Lord of every area of our lives. So while God is first, He is also immanent over the rest of our lives. Everything we do, every person we meet, every area of our lives should be affected by our relationship with God.
 
-![Image](/images/god-is-imminent.jpeg) 
+![A diagram with God at the center connected to people, the world, a home, and money.](/images/god-is-imminent.jpeg) 
 
 &nbsp;
 
-These two diagrams together clarify who God is and what he does in our lives when we surrender ourselves to Him. God is first and God is imminent. He requires all of us and he affects all we are.
+These two diagrams together clarify who God is and what he does in our lives when we surrender ourselves to Him. God is first and God is immanent. He requires all of us and he affects all we are.
 
 ## Question: What are your favorite analogies for helping others understand how God affects our lives?

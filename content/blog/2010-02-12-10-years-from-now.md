@@ -17,7 +17,7 @@ _I want to go get a job in a profession I'm not really crazy about, suffer for e
 I ask a lot of people what they want to do with their lives. Most of the people I know who are planning on pursuing a career in the business field give me a response like the one above (at least that's what I hear).
 
 <div style="width: 387px" class="wp-caption aligncenter">
-  ![Image](/images/759309122_0bb2671c95.jpg)
+  ![Two cupped hands holding a small globe.](/images/759309122_0bb2671c95.jpg)
   
   <p class="wp-caption-text">
     Photo provided by aussiegall http://www.flickr.com/photos/aussiegall/

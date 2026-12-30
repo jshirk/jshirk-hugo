@@ -17,7 +17,7 @@ We are bombarded with advertising from all angles every day.  Television.  Rad
 In his book _[Purple Cow](http://www.sethgodin.com/purple/)_ (which is absolutely _filled with truth_ and will certainly be mentioned in many posts to come), [Seth Godin](http://www.sethgodin.com) points out that advertising today isn’t as effective as it was 30 years ago.  Marketing an ordinary product with tons of great ads doesn’t cut it anymore.
 
 <p style="text-align:center;">
-  ![Image](/images/277887.jpg)
+  ![A purple and black cow standing in a green field.](/images/277887.jpg)
 </p>
 
 If you want to sell something, you must have a remarkable product.  You can’t just create something ordinary and market it until the cows come home (no pun intended).

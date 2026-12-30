@@ -1,6 +1,6 @@
 ---
 title: "Hopping Off the Hedonic Treadmill"
-description: "Lottery winners and accident victims reported similar happiness six months later. What that means for the things you want."
+description: "Lottery winners and accident victims ended up essentially equally happy. What that means for the things you want."
 author: "Jordan Shirkman"
 type: post
 date: 2025-05-12T01:01:22+00:00
@@ -23,11 +23,11 @@ A friend recently got a new phone, and I asked, "Did it make your life better in
 
 There's a concept called the hedonic treadmill (or hedonic adaptation, maybe more accurate but definitely less visual). It says **our happiness levels always normalize after some change (positive or negative).**
 
-In 1978, researchers Brickman, Coates, and Janoff-Bulman conducted a study and published their findings in the article "Lottery Winners and Accident Victims: Is Happiness Relative?" The researchers interviewed two *very* different groups: people who won at least $100,000 in the lottery and people who became permanently paralyzed due to an accident. 
+In 1978, researchers Brickman, Coates, and Janoff-Bulman conducted a study and published their findings in the article "Lottery Winners and Accident Victims: Is Happiness Relative?" The researchers interviewed two *very* different groups: people who won at least $50,000 in the lottery and people who became permanently paralyzed due to an accident. 
 
-**What they found was shocking.** Six months later, both groups reported about the same level of happiness.
+**What they found was shocking.** In the end, both groups were essentially equally happy.
 
-Imagine winning $100,000—or losing the use of your legs. Six months later, you'll feel about the same either way.
+Imagine winning $50,000—or losing the use of your legs. In the end, you'll feel about the same either way.
 
 That can’t be right. 
 
@@ -46,9 +46,7 @@ No one is going to pick a wheelchair over a sack of money. But one of them isn't
 
 You know how sometimes we eat just because we're bored? We're not hungry, we're restless. Crunching on a bag of chips temporarily scratches our itch of boredom, but only until we shake the last few crumbs out.
 
-We're constantly trying to satisfy our deepest longings, but we tend to reach for the low-hanging fruit instead of what will actually satisfy us. C.S. Lewis spoke to this when he said,
-
-> If I find in myself desires which nothing in this world can satisfy, the only logical explanation is that I was made for another world.
+We're constantly trying to satisfy our deepest longings, but we tend to reach for the low-hanging fruit instead of what will actually satisfy us. C.S. Lewis said something like this: If I find in myself desires which nothing in this world can satisfy, the only logical explanation is that I was made for another world.
 
 The things we are looking to for satisfaction are often stand-ins for deeper needs. They aren't bad—*if* we use them for their intended purpose. 
 

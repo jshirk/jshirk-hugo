@@ -26,7 +26,7 @@ Here's what I do. This process is for anyone using Gmail or a Google Apps accoun
 
 I'll share the general guidelines first and then get into the nitty-gritty.
 
-![Image](/images/email-key.jpeg)
+![A black key on top of a blue envelope icon.](/images/email-key.jpeg)
 
 ## Regaining Control of Your Inbox Through Filters and Labels
 
@@ -42,7 +42,7 @@ Only leave email that needs a response or some type of follow-up in your actual 
 
 I filter every email from brands, businesses, blog subscriptions, receipts, etc. into one label (essentially a folder) I call _Newsletters_. You can call it whatever you want.
 
-![Image](/images/Screen-Shot-2013-06-12-at-8.47.51-PM.jpeg) 
+![Gmail’s sidebar with a Compose button and mail folders.](/images/Screen-Shot-2013-06-12-at-8.47.51-PM.jpeg) 
 
 I use filters (which I'll explain shortly) to send everything that's not a direct personal communication from another human being into this Newsletters label. Those emails skip my inbox and go directly to this label, so I'm not interrupted by deals from Southwest.
 
@@ -50,7 +50,7 @@ To create a label, which in this situation will work as a folder for emails, fol
 
 &nbsp;
 
-![Image](/images/Screen-Shot-2013-06-12-at-8.48.46-PM.jpeg) 
+![Gmail’s gear menu with “Settings” highlighted.](/images/Screen-Shot-2013-06-12-at-8.48.46-PM.jpeg) 
 
 &nbsp;
 
@@ -74,7 +74,7 @@ Let's say a random business newsletter that _by law_ requires an option to unsub
 
 &nbsp;
 
-![Image](/images/unsubscribe.jpeg) 
+![Gmail’s search box with “unsubscribe” typed in.](/images/unsubscribe.jpeg) 
 
 &nbsp;
 
@@ -84,7 +84,7 @@ Let's say a random business newsletter that _by law_ requires an option to unsub
 
 &nbsp;
 
-![Image](/images/Screen-Shot-2013-06-12-at-8.55.07-PM.jpeg) 
+![Gmail’s search form with “unsubscribe” in the “Has the words” field.](/images/Screen-Shot-2013-06-12-at-8.55.07-PM.jpeg) 
 
 &nbsp;
 

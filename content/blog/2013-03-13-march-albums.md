@@ -23,7 +23,7 @@ tags:
 ---
 I like making my ears happy. You may enjoy making your ears happy too. Here's my (eclectic) mix of what's on my digital turntable, bringing sweet joy to all who listen. Click the album images for a link to Amazon MP3s.
 
-[![Image](/images/hillsong-united-zion.jpeg)](http://www.amazon.com/Zion-Deluxe-Edition/dp/B00BA5CCSW/ref=ntt_mus_ep_dpi_1)
+[![Hillsong United’s Zion album cover, a red field below mountains at sunset.](/images/hillsong-united-zion.jpeg)](http://www.amazon.com/Zion-Deluxe-Edition/dp/B00BA5CCSW/ref=ntt_mus_ep_dpi_1)
 
 ## Zion &#8211; Hillsong United
 
@@ -37,7 +37,7 @@ I've always preferred Hillsong United's studio albums (like _Aftermath_) to thei
 
 &nbsp;
 
-## [![Image](/images/kb-weight-glory.jpeg)](http://www.amazon.com/Weight-Glory/dp/B008FGLRSK/ref=sr_shvl_album_1?ie=UTF8&qid=1362511985&sr=301-1)
+## [![KB’s Weight & Glory album cover with pale green lettering over a dark photo.](/images/kb-weight-glory.jpeg)](http://www.amazon.com/Weight-Glory/dp/B008FGLRSK/ref=sr_shvl_album_1?ie=UTF8&qid=1362511985&sr=301-1) {#imageimageskb-weight-gloryjpeghttpwwwamazoncomweight-glorydpb008fglrskrefsr_shvl_album_1ieutf8qid1362511985sr301-1}
 
 ## **Weight & Glory &#8211; KB**
 
@@ -53,7 +53,7 @@ A partner in the 116 Clique with Lecrae, KB rapped on a handful of other singles
 
 &nbsp;
 
-## [![Image](/images/alt-j-awesome-wave.jpeg)](http://www.amazon.com/An-Awesome-Wave/dp/B00BK5D95C/ref=sr_shvl_album_1?ie=UTF8&qid=1362512005&sr=301-1)
+## [![alt-J’s An Awesome Wave album cover with winding blue, green, and orange lines.](/images/alt-j-awesome-wave.jpeg)](http://www.amazon.com/An-Awesome-Wave/dp/B00BK5D95C/ref=sr_shvl_album_1?ie=UTF8&qid=1362512005&sr=301-1) {#imageimagesalt-j-awesome-wavejpeghttpwwwamazoncoman-awesome-wavedpb00bk5d95crefsr_shvl_album_1ieutf8qid1362512005sr301-1}
 
 ## An Awesome Wave &#8211; alt-J
 
@@ -67,7 +67,7 @@ One of my favorite Alternative albums from last year. This is alt-J's debut albu
 
 &nbsp;
 
-## [![Image](/images/ben-howard-every-kingdom.jpeg)](http://www.amazon.com/Every-Kingdom/dp/B009ZRY0IC/ref=sr_shvl_album_2?ie=UTF8&qid=1362512033&sr=301-2)
+## [![Ben Howard’s Every Kingdom album cover with a figure underwater.](/images/ben-howard-every-kingdom.jpeg)](http://www.amazon.com/Every-Kingdom/dp/B009ZRY0IC/ref=sr_shvl_album_2?ie=UTF8&qid=1362512033&sr=301-2) {#imageimagesben-howard-every-kingdomjpeghttpwwwamazoncomevery-kingdomdpb009zry0icrefsr_shvl_album_2ieutf8qid1362512033sr301-2}
 
 ## Every Kingdom &#8211; Ben Howard
 
@@ -83,7 +83,7 @@ Beware of this album: it will make you wish it was summertime in a heartbeat. Gr
 
 &nbsp;
 
-[![Image](/images/geographer-myth.jpeg)](http://www.amazon.com/Myth/dp/B0078R6SAO/ref=sr_shvl_album_1?ie=UTF8&qid=1362512055&sr=301-1)
+[![Geographer’s Myth album cover with abstract orange, black, and white shapes.](/images/geographer-myth.jpeg)](http://www.amazon.com/Myth/dp/B0078R6SAO/ref=sr_shvl_album_1?ie=UTF8&qid=1362512055&sr=301-1)
 
 ## Myth &#8211; Geographer
 

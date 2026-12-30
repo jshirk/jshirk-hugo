@@ -20,7 +20,7 @@ Conversely, 13 percent of Americans expected their boss to know it all.
 
 <div>
   <div style="width: 310px" class="wp-caption aligncenter">
-    ![Image](/images/3534516458_48e4e8595f.jpg)
+    ![A silhouetted statue of a person with a question mark for a head.](/images/3534516458_48e4e8595f.jpg)
     
     <p class="wp-caption-text">
       Photo provided by: Marco Bellucci http://www.flickr.com/photos/marcobellucci/

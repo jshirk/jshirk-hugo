@@ -23,7 +23,7 @@ There are always alternatives. You could read this halfway through, reread it, p
 **Leaders refuse to answer to an ultimatum**; they have the ability to create more possibilities.
 
 <div style="width: 220px" class="wp-caption aligncenter">
-  ![Image](/images/492545_88044264.jpg)
+  ![A pencil resting on a multiple-choice answer sheet.](/images/492545_88044264.jpg)
   
   <p class="wp-caption-text">
     Photo provided by arroclint

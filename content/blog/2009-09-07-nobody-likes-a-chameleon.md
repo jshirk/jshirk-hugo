@@ -19,7 +19,7 @@ Yesterday I was asked the question, “So do you party at night and then get up 
 I responded by saying, “I don’t, but people do.  I don’t recommend it, and I certainly don’t wish that upon anyone.”   Tough is _such_ an understatement, my friends.
 
 <p style="text-align: center;">
-  ![Image](/images/588850-3-chameleon.jpg)
+  ![A rainbow-colored chameleon perched on a green leaf.](/images/588850-3-chameleon.jpg)
 </p>
 
 I tried to be that guy who was friends with everyone—the guy who acted a certain way around some people, and acted a different way around other people.  I was a fake and a fraud—a total phony. I lived a double life, and I hated it.  I had to put on a different mask wherever I went and hoped that I didn’t see anyone who knew me as one person while I was acting like a different one.  It was a nightmare.  _It tore me up._

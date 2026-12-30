@@ -17,7 +17,7 @@ If people are discouraged, your efforts to lead them are going to be fruitless.
 Vision is important.  Action without vision is like running with no direction: you'll end up somewhere, but that doesn't mean it's where you want to be.
 
 <p style="text-align: center;">
-  ![Image](/images/vision.jpg)
+  ![An open hand holding a small key against a cloudy sky.](/images/vision.jpg)
 </p>
 
 It's easy for leaders to get caught up in the motions of &#8220;leading&#8221; without having a plan of where to go.  **Whether you know it or not, you're heading somewhere with every single decision you make.** You are either moving closer to your goal or you are moving in the wrong direction.

@@ -13,7 +13,7 @@ draft: false
 
 Newtonian physics worked pretty well for a few hundred years, even though Einstein showed that Newton didn't get everything quite right (I'm guessing plenty of physicists will say that's an understatement, but I'm not a physicist).
 
-The first iPhone didn't have a camera and the newest version takes pictures we could only dream of from a camera that fits in your pocket (!) just a few decades ago.
+The first iPhone had a terrible camera with no flash, zoom, or video, and the newest version takes pictures we could only dream of from a camera that fits in your pocket (!) just a few decades ago.
 
 As the kids say,
 

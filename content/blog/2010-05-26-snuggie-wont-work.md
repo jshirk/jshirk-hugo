@@ -14,7 +14,7 @@ categories:
 ---
 You know that feeling after your payment has been processed for an _<span style="color: var(--error);">As Seen On TV</span>_ product that you can't get the money for shipping back on? You just got a box on your doorstep with a [Slap Chop](http://www.youtube.com/watch?v=UWRyj5cHIQA) that didn't change your life and you found out the Brillo pad they made your Snuggie out of gives you a rash?
 
-![Image](/images/181882590_da865ac06d.jpg) 
+![A seated person beside a red “As Seen on TV” sign.](/images/181882590_da865ac06d.jpg) 
 
 It's deflating.
 

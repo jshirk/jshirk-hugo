@@ -15,7 +15,7 @@ categories:
 At some point in your life, you will probably be part of a team—a sports team, a work team, a school project.  Somewhere along the line, you’re going to have to work with other people (scary, I know) and achieve something.  I’ve worked in plenty of teams, some vastly more exciting to be a part of than others.  Along the way, I’ve learned what makes a great contributor.  Here are my 11 tips to turn into the Scottie Pippen of your team.
 
 <p style="text-align:center;">
-  ![Image](/images/bulls9596-jordan.pippen-rod.jpg)
+  ![Dennis Rodman, Scottie Pippen, and Michael Jordan in Chicago Bulls uniforms.](/images/bulls9596-jordan.pippen-rod.jpg)
 </p>
 
   1. **Think team first.** You are all in this together.  It’s not all about you (reread those last two sentences over and over).  Act in a way that is best for the team, even if that’s not the best for you (in your opinion).

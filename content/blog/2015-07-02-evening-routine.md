@@ -18,7 +18,7 @@ Normally my evening routine has been to watch an episode of _The West Wing_ with
 
 That’s pretty weak as far as good habits and meaningful ends to a day go.
 
-![Image](/images/evening-clock.jpeg) 
+![An alarm clock on a rough gray surface against a black background.](/images/evening-clock.jpeg) 
 
 I’ve been challenged by [Shawn Blanc’s](http://shawnblanc.net) _[The Focus Course](https://thefocuscourse.com/course/)_ to start being more intentional in the way I live. One of the first assignments in the 40-day course is to simply set out your outfit for the next day.
 

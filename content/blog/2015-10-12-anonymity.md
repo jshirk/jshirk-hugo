@@ -18,7 +18,7 @@ And why is that?
 
 **Because it's anonymous.** [footnote]Ok, not really 100% anonymous, but anonymous enough to be the right-hand man of foolishness.[/footnote]
 
-![Image](/images/traffic.jpeg) 
+![A red tow truck and yellow cabs at a city intersection.](/images/traffic.jpeg) 
 
 It's the same reason that we wish the most horrible kinds of evil on that person who cut us off in traffic.
 
