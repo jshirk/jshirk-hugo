@@ -1,17 +1,4 @@
 headline: What makes a life useful?
-description: That’s the question I’ve been asking myself for decades. I don’t have it all figured out, but I do know that the more I apply the teachings of Jesus to my life, the more useful my life becomes.
-application: I write at the intersection of three things I’m passionate about—[theology](/categories/theology/), [technology](/categories/technology/), and [methodology](/categories/methodology/). I’m trying to work out what it looks like to love God and my neighbor today.
-# One line under the introduction, chosen by the reader's own clock (layouts/partials/home/moment.html).
-# The first that fits is shown. `days` are 0 (Sunday) to 6 (Saturday), `from` and `to` are hours.
-# The last one has no hours: it shows when nothing else fits, and to anyone without JavaScript.
-moments:
-  - { label: "Sunday evening", slug: weekly-review, days: [0], from: 16, to: 23 }
-  - { label: "Saturday morning", slug: chemex-instructions, days: [6], from: 5, to: 12 }
-  - { label: "This morning", slug: morning-manifesto, from: 5, to: 12 }
-  - { label: "This evening", slug: evening-routine, from: 17, to: 23 }
-  - { label: "Still up?", slug: peace-in-uncertainty, from: 23, to: 5 }
-  - { label: "Today", slug: using-time }
-# Pick posts that aren't already on the homepage (topic panels, quote band, recent list)
 favorites:
   - slug: highlight-reels
     label: Comparison
@@ -23,20 +10,63 @@ favorites:
     label: Thinking
     description: I thought my kids were keeping us from getting out the door on time. Turns out I was in a hurry for no good reason.
 quotes:
-  - slug: helping-grievers
-    text: Say something. Show up. Don’t try to fix anything.
+  - slug: one-more-step
     drawing: chairs
+    text: "Are you asking a friend to sit with you, or are you physically pulling up a chair for them?"
+  - slug: automating-intentionality
+    drawing: leaf
+    text: "Important things are worth remembering. And remembering helps us love people."
   - slug: how-we-work
-    text: No one has ever changed the world by being a speedy email responder.
     drawing: flight
-  - slug: stop-praying-for-people
-    text: Stop praying for people. And start praying with them.
+    text: "No one has ever changed the world by being a speedy email responder."
+  - slug: peace-in-uncertainty
+    drawing: sun
+    text: "If I base my peace on how well life is going or how much control I feel, I’ll never actually have peace."
+  - slug: actual-constraints
+    drawing: home
+    text: "I often want to get out the door faster than five little pairs of legs can move."
+  - slug: internet-validation
+    drawing: phone
+    text: "I don’t want to publicly share my gratitude for my wife so that people will be amazed at my gratitude."
+  - slug: tiny-seeds
+    drawing: leaf
+    text: "you don’t reap what you wish—you reap what you plant."
+  - slug: helping-grievers
+    drawing: chairs
+    text: "You can’t fix anyone’s grief. You also shouldn’t try."
+  - slug: washer-click
+    drawing: home
+    text: "Misplaced doesn’t mean useless."
+  - slug: a-praying-life
     drawing: prayer
-  - slug: 5-years
-    text: Write to make a difference. Write to be helpful. Write to love your neighbor.
+    text: "When someone frustrates or angers or disappoints me, instead of lashing out or jumping to correct them, I pray."
+  - slug: using-time
+    drawing: clock
+    text: "Time may be money but money is not time. At the end of our lives, we can’t pay to tack on a few more hours or days of life."
+  - slug: one-sentence-life
     drawing: pen
-about:
-  title: Hey there
-  description: I’m Jordan, a husband and father living in Ljubljana, Slovenia. I’m trying to help others live the life they were created for.
-  more: I have more ideas than time, and I’m much better at building things than I am at maintaining them.
-  writing: I write to figure out what I think, and when I find something that helps me, I can’t help but share it with others.
+    text: "What keeps you up at night because enough people don’t know the truth about it?"
+  - slug: cant-change-alone
+    drawing: prayer
+    text: "You can’t change alone. The good news is, you don’t have to."
+  - slug: ai-rocket
+    drawing: rocket
+    text: "Fast doesn’t mean right, and it definitely doesn’t mean better."
+  - slug: fathers-help
+    drawing: home
+    text: "His job is caring for us, our job is trusting Him to care for us."
+  - slug: iterating
+    drawing: pen
+    text: "You can’t optimize a blank slate."
+  - slug: the-style-of-servant-leadership
+    drawing: chairs
+    text: "You can serve people without loving them, but you cannot love people without serving them."
+  - slug: living-for-notifications
+    drawing: phone
+    text: "Focus on real-life relationships because social media will always be there, but the people we love won’t always be with us."
+  - slug: morning-manifesto
+    drawing: book
+    text: "Love God, love people, do important things and stop wasting your time."
+  - slug: 5-years
+    drawing: pen
+    text: "Write to make a difference. Write to be helpful. Write to love your neighbor."

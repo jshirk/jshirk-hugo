@@ -2,43 +2,56 @@
 {{- $blog := site.GetPage "/blog" }}
 {{- $bySlug := partialCached "blog-by-slug.html" site }}
 
-<section class="home-hero home-wrap">
-  <h1 id="moving-from-chaos-to-clarity-through-decisive-action">{{ $home.headline }}</h1>
-  <p>{{ $home.description }}</p>
-  <p>{{ $home.application | markdownify }}</p>
-  {{ partial "home/moment.html" . }}
-</section>
-
-<div class="home-wrap home-section home-split">
-  <section class="home-about" id="about" aria-labelledby="home-about">
-    {{- $about := (site.GetPage "/about").RelPermalink }}
-    <div class="home-greeting">
-      <a class="portrait-link" href="{{ $about }}" aria-label="About Jordan Shirkman">
-        <img src="{{ "images/jordan-shirkman.webp" | relURL }}" alt="" width="96" height="96" decoding="async">
-      </a>
-      <h2 id="home-about">{{ $home.about.title }}</h2>
-    </div>
-    <p>{{ $home.about.description }}</p>
-    <p>{{ $home.about.more }}</p>
-    <p>{{ $home.about.writing }}</p>
-    <a class="site-button" href="{{ $about }}">More about me</a>
-  </section>
-
-  <section id="recent" aria-labelledby="home-recent">
-    <h2 id="home-recent">Recently published</h2>
-    <ul class="home-recent">
-      {{- range first 5 .articles }}
-        <li>
-          <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-          <p class="home-meta">{{ with .Params.categories }}{{ delimit . " · " }} · {{ end }}{{ .ReadingTime }} min read</p>
-        </li>
+<section class="home-wrap home-hero">
+  <h1 class="home-visually-hidden" id="moving-from-chaos-to-clarity-through-decisive-action">The Useful Life</h1>
+  <div class="intro" id="about">
+    <a href="{{ "about/" | relURL }}"><img src="{{ "images/jordan-shirkman.webp" | relURL }}" width="56" height="56" alt="About Jordan Shirkman"></a>
+    <div>Hey, <a href="{{ "about/" | relURL }}"><strong>I’m Jordan.</strong></a> I’m trying to follow Jesus in a way that makes the people around me glad I do. I hope what I share here helps you discover the life you were created for.</div>
+  </div>
+  <div id="quotes" role="region" aria-label="From the essays" aria-roledescription="carousel">
+    <div class="selections" aria-live="polite">
+      {{- range $i, $quote := $home.quotes }}
+        {{- $post := partial "curated-article.html" (dict "articles" $bySlug "slug" .slug "source" "homepage quotes") }}
+        {{- if $post.Params.retired }}{{ errorf "Retired quote source %s" .slug }}{{ end }}
+        <figure aria-hidden="{{ if $i }}true{{ else }}false{{ end }}">
+          <div class="ornament"><div class="drawing">{{ partial "home/illustration.html" .drawing }}</div></div>
+          <blockquote class="{{ if gt (strings.RuneCount .text) 97 }}long{{ else if lt (strings.RuneCount .text) 49 }}short{{ end }}">“{{ .text }}”</blockquote>
+          <figcaption><a href="{{ $post.RelPermalink }}">{{ $post.Title }}&nbsp;→</a></figcaption>
+        </figure>
       {{- end }}
-    </ul>
-    <a class="site-button" href="{{ $blog.RelPermalink }}">Browse all {{ len .articles }} posts</a>
+    </div>
+    <div class="quote-nav" hidden>
+      {{- range slice "Previous" "Next" }}
+        <button type="button" aria-label="{{ . }} quote"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+        {{ if eq . "Previous" }}<span class="counter"></span>{{ end }}
+      {{- end }}
+    </div>
+  </div>
+  <div class="strip">
+    {{ with index .articles 0 }}
+      <div><b>Latest</b> <a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Description }}<small>{{ . }}</small>{{ end }}</div>
+    {{ end }}
+    <a class="site-button" href="{{ $blog.RelPermalink }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M3 5v15m4-17v17m4-14v14m4-16 6 15"/></svg>Browse all {{ len .articles }} posts</a>
+  </div>
+</section>
+<div class="home-wrap" id="discovery">
+  {{ partial "home/collections.html" $bySlug }}
+  <section id="recent">
+    <h2>Recently published</h2>
+    <ul>{{ range first 4 (after 1 .articles) }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>
   </section>
 </div>
+<div class="home-wrap">
 
-{{ partial "home/collections.html" $bySlug }}
+
+  <p class="home-browse"><span>Browse by category</span>
+    {{- range $name := slice "Theology" "Technology" "Methodology" }}
+      {{- with site.GetPage (printf "/categories/%s" (lower $name)) }}
+        <span><a href="{{ .RelPermalink }}">{{ $name }}</a> <span class="home-meta">{{ len (where .RegularPages "Params.retired" "ne" true) }}</span></span>
+      {{- end }}
+    {{- end }}
+  </p>
+</div>
 
 <section class="home-wrap home-section" id="favorites" aria-labelledby="home-favorites">
   <h2 id="home-favorites">Reader favorites</h2>
@@ -54,28 +67,6 @@
         </article>
       {{- end }}
     {{- end }}
-  </div>
-</section>
-
-<section id="quotes" class="home-quote-band" aria-label="From the essays" aria-roledescription="carousel">
-  <div class="home-wrap">
-    <div class="quote-stack">
-      {{- range $i, $quote := $home.quotes }}
-      {{- $post := partial "curated-article.html" (dict "articles" $bySlug "slug" .slug "source" "data/home.yaml quotes") }}
-      <figure class="quote-page" aria-hidden="{{ if $i }}true{{ else }}false{{ end }}">
-        {{ partial "home/illustration.html" .drawing }}
-        <div>
-          <blockquote>“{{ .text }}”</blockquote>
-          <figcaption>From <a href="{{ $post.RelPermalink }}">{{ $post.Title }}</a> · {{ $post.ReadingTime }}&nbsp;min&nbsp;read</figcaption>
-        </div>
-      </figure>
-      {{- end }}
-    </div>
-    <div class="quote-controls" hidden>
-      {{- range $i, $quote := $home.quotes }}
-      <button type="button" class="quote-dot" aria-label="Quote {{ add $i 1 }} of {{ len $home.quotes }}: {{ .text }}" aria-pressed="{{ if $i }}false{{ else }}true{{ end }}"></button>
-      {{- end }}
-    </div>
   </div>
 </section>
 
