@@ -1,5 +1,5 @@
 ---
-title: "You're Gonna Be Sore"
+title: "You’re Gonna Be Sore"
 author: Jordan Shirkman
 type: post
 date: 2010-01-21T13:08:06+00:00

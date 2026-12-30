@@ -5,7 +5,7 @@ author: Jordan Shirkman
 type: post
 date: 2013-03-25T09:00:59+00:00
 slug: /teach-yourself-design/
-description: "All you'll ever need to learn about graphic design for print and web creations."
+description: "All you’ll ever need to learn about graphic design for print and web creations."
 categories:
   - Methodology
 tags:
@@ -100,7 +100,7 @@ You don't even have to be good at color coordination yourself. Just use [Design 
 
 ## 11. Remake something you see online.
 
-> ### <span style="color: #999999;">Good artists copy, great artists steal. &#8211; Pablo Picasso</span>
+> ### Good artists copy, great artists steal. &#8211; Pablo Picasso {#span-stylecolor-999999good-artists-copy-great-artists-steal-8211-pablo-picassospan}
 
 **Start with copying, move on to stealing.** Try to find a simple image and just recreate it on your own in Photoshop.
 
@@ -205,7 +205,7 @@ Repeat colors, repeat style, repeat themes. The more you repeat similar elements
 
 Cmd-Z. Use it frequently.
 
-## 25. Don't _**get**_ <span style="color: #ff0000;"><del>CRAZY</del></span> <span style="color: #0000ff;">funky</span> with font styling.
+## 25. Don't _**get**_ <span style="color: var(--error);"><del>CRAZY</del></span> <span style="color: light-dark(#0000ff, #8ab4ff);">funky</span> with font styling. {#25-dont-_get_-span-stylecolor-ff0000delcrazydelspan-span-stylecolor-0000fffunkyspan-with-font-styling}
 
 If you bold, underline and italicize everything, **you'll break the Internet** and you effectively emphasized nothing.
 

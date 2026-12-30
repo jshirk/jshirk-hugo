@@ -1,5 +1,5 @@
 ---
-title: "Don't Compare (to Anyone Here)"
+title: "Don’t Compare (to Anyone Here)"
 author: Jordan Shirkman
 type: post
 date: 2009-09-01T13:18:28+00:00

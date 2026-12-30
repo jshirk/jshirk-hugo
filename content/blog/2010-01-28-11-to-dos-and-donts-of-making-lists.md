@@ -1,5 +1,5 @@
 ---
-title: "11 To-Dos and Don'ts of Making Lists"
+title: "11 To-Dos and Don’ts of Making Lists"
 author: Jordan Shirkman
 type: post
 date: 2010-01-28T18:50:58+00:00

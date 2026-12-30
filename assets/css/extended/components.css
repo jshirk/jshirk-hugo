@@ -169,6 +169,8 @@ html {
 .footer-nav a {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
+  min-inline-size: 28px;
   min-block-size: 28px;
 }
 

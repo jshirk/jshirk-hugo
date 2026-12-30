@@ -4,7 +4,7 @@ author: Jordan Shirkman
 type: post
 date: 2013-05-17T09:00:46+00:00
 slug: /roller-coaster/
-description: "Dave Ramsey's sage advice for finances and life in general."
+description: "Dave Ramsey’s sage advice for finances and life in general."
 categories:
   - Methodology
 tags:

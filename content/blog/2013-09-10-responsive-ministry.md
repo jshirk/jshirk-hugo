@@ -60,6 +60,6 @@ This isn't a new idea<sup>2</sup>, just a new category for thinking about delive
   &#8212;&#8212;&#8212;&#8212;
 </p>
 
-<span style="color: #888888;"><sup>1.</sup> It could be argued that the Audience is the same, and in essence they are in the sense that they don't (yet) believe Jesus is the Messiah, but worldviews iterate and change over time, so the route to their heart is at least slightly different.</span>
+<sup>1.</sup> It could be argued that the Audience is the same, and in essence they are in the sense that they don't (yet) believe Jesus is the Messiah, but worldviews iterate and change over time, so the route to their heart is at least slightly different.
 
-<span style="color: #888888;"><sup>2. </sup>In fact, it's very much a riff off of Keith's superb model.</span>
+<sup>2. </sup>In fact, it's very much a riff off of Keith's superb model.

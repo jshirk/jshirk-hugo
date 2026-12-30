@@ -4,7 +4,7 @@ author: Jordan Shirkman
 type: post
 date: 2013-03-13T10:00:08+00:00
 slug: /march-albums/
-description: "Top five albums I'm listening to as of March 2013."
+description: "Top five albums I’m listening to as of March 2013."
 categories:
   - Technology
 tags:

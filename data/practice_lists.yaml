@@ -6,22 +6,22 @@ three-step-budget: {topic: money, source: numbered, count: 20}
 sticky-budget: {topic: money, source: h2, count: 5}
 
 family-worship: {topic: faith, source: lead, count: 4}
-luther-meditation: {topic: faith, source: h3, count: 5}
+luther-meditation: {topic: faith, source: h2, count: 5}
 answering-question: {topic: faith, source: h3, count: 7}
 stop-praying-for-people: {topic: faith, source: lead, count: 6}
-rationalization: {topic: faith, source: h4, count: 4}
+rationalization: {topic: faith, source: h3, skip: 1, count: 4}
 frustration-process: {topic: faith, source: h2, skip: 1, count: 7}
 
 journaling: {topic: habits, source: list, count: 4}
 evening-routine: {topic: habits, source: lead, count: 3}
-create-your-manifesto: {topic: habits, source: h3, count: 7}
+create-your-manifesto: {topic: habits, source: h2, count: 7}
 11-easy-ways-to-make-today-matter-more: {topic: habits, source: numbered, count: 11, pick: true}
 12-easy-things: {topic: habits, source: h2, count: 12, pick: true}
 chemex-instructions: {topic: habits, source: list, count: 8}
 aeropress: {topic: habits, source: list, list: 1, count: 6}
 
 7-steps-weekly-schedule: {topic: focus, source: bold, count: 7}
-weekly-review: {topic: focus, source: h3, count: 3}
+weekly-review: {topic: focus, source: h2, count: 3}
 how-we-work: {topic: focus, source: h3, count: 4}
 using-time: {topic: focus, source: h3, count: 3}
 actual-constraints: {topic: focus, source: lead, count: 4}

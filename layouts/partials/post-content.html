@@ -10,7 +10,13 @@
   - HTML that was indented in the Markdown file, which Goldmark takes for a code sample, is
     shown as HTML. Only blocks that open with a tag for text count; a real sample belongs in a
     fenced block (three backticks), which this never touches.
-  - Empty headings, which screen readers announce as blank, are removed.
+  - Empty headings, which screen readers announce as blank, are removed. So are empty paragraphs,
+    which leave uneven gaps.
+  - Headings step down from the title without skipping a level: an article that used only ### gets
+    h2s, and so does one that used # for its sections. Ids stay the same, so links to a
+    section keep working. ###### was only ever used for photo credits and other fine print, so
+    it becomes a small paragraph.
+  - An image in a paragraph of its own is marked, so CSS can center it like the captioned ones.
   Usage: partial "post-content.html" .Content
 */ -}}
 {{- $html := string . | replaceRE `\[tweetmeme[^\]]*\]` "" }}
@@ -38,9 +44,27 @@
 {{- end }}
 {{- $html = $html | replaceRE `\*\*([^*<>]{2,120}?)\*\*` "<strong>$1</strong>" }}
 {{- $html = $html | replaceRE `<h[1-6][^>]*>\s*</h[1-6]>` "" }}
+{{- $html = $html | replaceRE `(?:<(?:strong|em|b|i)>\s*</(?:strong|em|b|i)>)` "" }}
+{{- $html = $html | replaceRE `<p(?: [^>]*)?>(?:\s|&nbsp;|&#160;|\x{00a0}|<br ?/?>)*</p>` "" }}
+{{- $html = $html | replaceRE `(?s)<h6([^>]*)>(.*?)</h6>` `<p class="fine-print"$1>$2</p>` }}
+{{- $html = $html | replaceRE `<p>(\s*(?:<a [^>]*>)?\s*<img [^>]*>\s*(?:</a>)?\s*)</p>` `<p class="solo-image">$1</p>` }}
+{{- /* Each heading keeps its place in the outline: `$open` holds the headings it sits under, as
+       written and as shown. The @ marks a heading as done. */}}
+{{- $open := slice }}
+{{- range findRESubmatch `(?s)<h([1-5])([ >].*?)</h[1-5]>` $html }}
+  {{- $level := int (index . 1) }}
+  {{- $above := slice }}
+  {{- range $open }}{{ if lt .written $level }}{{ $above = $above | append . }}{{ end }}{{ end }}
+  {{- $show := add 2 (len $above) }}
+  {{- $open = $above | append (dict "written" $level "show" $show) }}
+  {{- $html = replace $html (index . 0) (printf `<@h%d%s</@h%d>` $show (index . 2) $show) 1 }}
+{{- end }}
+{{- $html = $html | replaceRE `<(/?)@h` `<${1}h` }}
 {{- range $i, $sample := $code }}
   {{- $html = replace $html (printf "@@code-%d@@" $i) $sample 1 }}
 {{- end }}
+{{- /* The number goes right after the word or punctuation it belongs to, then a space */}}
+{{- $html = $html | replaceRE `(?:\s|&nbsp;|&#160;|\x{00a0})+\[footnote\]` "[footnote]" | replaceRE `\[/footnote\](\pL)` "[/footnote] $1" }}
 {{- with findRE `(?s)\[footnote\].*?\[/footnote\]` $html }}
   {{- $items := slice }}
   {{- range $i, $raw := . }}

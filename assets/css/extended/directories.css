@@ -81,7 +81,8 @@
   margin-block: 1.5rem;
 }
 
-.category-description {
+/* Descriptions are short, so show all of each one instead of cutting it off */
+.post-entry .entry-content {
   display: block;
 }
 
