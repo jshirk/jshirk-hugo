@@ -1,0 +1,72 @@
+/* The bookshelf (content/books.md). Spines are links, and :target shows the review that was picked. */
+.bookcase { --row: 13.5rem; --board: .7rem; }
+.shelf + .shelf { margin-block-start: 3rem; }
+.shelf h2 { margin-block-end: 1rem; }
+
+.post-content .spines {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0 .5rem;
+  list-style: none;
+  /* One board under every row, however many rows the books need */
+  background: repeating-linear-gradient(to bottom, transparent 0 calc(var(--row) - var(--board)), var(--rule) calc(var(--row) - var(--board)) var(--row));
+}
+.post-content .spines li {
+  display: flex;
+  align-items: flex-end;
+  height: var(--row);
+  margin: 0;
+  padding: 0 0 var(--board);
+}
+.post-content .spine {
+  display: flex;
+  align-items: center;
+  height: var(--h);
+  min-width: 2.75rem;
+  max-height: 100%;
+  padding: .7rem .45rem;
+  border-radius: 2px;
+  box-shadow: inset 3px 0 0 rgb(255 255 255 / .12), inset -2px 0 0 rgb(0 0 0 / .16), inset 0 .5rem 0 -.42rem rgb(255 255 255 / .5), inset 0 -.5rem 0 -.42rem rgb(255 255 255 / .5);
+  background: var(--spine);
+  color: #F7F3EB;
+  font-size: .82rem;
+  font-weight: 600;
+  line-height: 1.15;
+  text-decoration: none;
+  text-wrap: balance;
+  writing-mode: vertical-rl;
+  text-orientation: sideways;
+}
+.tone-0 { --spine: #4A5D3B; }
+.tone-1 { --spine: #7A4632; }
+.tone-2 { --spine: #3D5260; }
+.tone-3 { --spine: #75591C; }
+.tone-4 { --spine: #5F4150; }
+.tone-5 { --spine: #46433D; }
+.post-content .spine:is(:hover, :focus-visible) { color: #fff; text-decoration: underline; text-underline-offset: .2em; }
+.post-content .spine:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; z-index: 1; }
+/* The last book leans on the others */
+.post-content .spines li:last-child:nth-child(n + 4) .spine { margin-left: 1rem; transform: rotate(-5deg); transform-origin: bottom left; }
+
+.book { display: none; margin-block-start: 1.25rem; padding: 1.1rem 1.25rem 1.25rem; border-radius: 10px; background: var(--paper-2); scroll-margin-block-start: min(22rem, 45vh); }
+.book.is-pick, .book:target, .bookcase:target .book { display: block; }
+.shelf:has(.book:target) .is-pick:not(:target) { display: none; }
+.bookcase { scroll-margin-block-start: 5rem; }
+.post-content .book h3 { margin: 0; font-size: 1.55rem; line-height: 1.15; }
+.post-content .book p { margin: 0; }
+.post-content .book .book-author { margin-block-start: .25rem; color: var(--secondary); font-size: .95rem; }
+.post-content .book blockquote { margin: .9rem 0; }
+.post-content .book blockquote p + p { margin-block-start: .6rem; }
+.post-content .book-links, .post-content .shelf-more { display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; font-size: .95rem; }
+.post-content .shelf-more { margin-block-start: 2.5rem; font-size: 1rem; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .post-content .spine { transition: transform .18s ease-out; }
+  .post-content .spine:is(:hover, :focus-visible) { transform: translateY(-.5rem); }
+  .post-content .spines li:last-child:nth-child(n + 4) .spine:is(:hover, :focus-visible) { transform: translateY(-.4rem) rotate(-5deg); }
+}
+@media print {
+  .spines, .shelf-more { display: none !important; }
+  .book { display: block !important; break-inside: avoid; }
+}

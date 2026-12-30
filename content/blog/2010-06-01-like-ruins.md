@@ -19,14 +19,14 @@ Imagine witnessing a friend do something absolutely awe-inspiring.
 They caught a fly ball that was unreachable.  
 They jumped over a river.  
 They kickflipped over a shed.  
-They disapproved E=MC<sup>2</sup>.  
+They disproved E=MC<sup>2</sup>.  
 They shed light onto an idea you never understood before.  
 They gave you a new perspective that changed your views.
 
 After any of the above, imagine just throwing them a &#8220;Thumbs up&#8221;.
 
 <p style="text-align: center;">
-  ![Image](http://farm5.static.flickr.com/4038/4459530001_7b32189d7f_o.jpg)
+  ![Black-and-white photo of a man on a country road holding a sign that reads “Du Pays de Galles.”](/images/4459530001_7b32189d7f_o.jpg)
 </p>
 
 No comment. No reaction. **You simply stare at them like a hitchhiker**.
@@ -57,13 +57,13 @@ Liking is lazy. It's worthless. It adds no value. If you like something, tell us
 
 Anyone can retweet a post on Twitter. Few take the effort to add a sentence or two and pose a question at the bottom of a post.
 
-The author may appreciate you linking to their post, but in my experience it has very little effect on overall page views. In fact, my most retweeted post ever had less clicks than posts that had no retweets at all.
+The author may appreciate you linking to their post, but in my experience it has very little effect on overall page views. In fact, my most retweeted post ever had fewer clicks than posts that had no retweets at all.
 
-Linking and liking don't help ideas spreads: discussion does.  
+Linking and liking don't help [ideas](https://jshirk.com/blog/11-reasons-to-share-your-ideas/) spread: discussion does.  
 Spark something up.  
 Poke the fire.  
 Fan the flame.  
-**Don't just look stare at it; show someone where it is and tell them what you think about it.**
+**Don't just stare at it; show someone where it is and tell them what you think about it.**
 
 # The Fix
 
@@ -76,7 +76,7 @@ Take a moment, move your hand away from the mouse, and think through what someon
 
 #### Here's my commitment: I won't tweet, post or publish a single link to a blog without commenting first.
 
-Yes, it will take more time. It might mean I'll share less links. But the ones I do share will show up with my opinion, and they will add more value to the blogger and those in the comment community.
+Yes, it will take more time. It might mean I'll share fewer links. But the ones I do share will show up with my opinion, and they will add more value to the blogger and those in the comment community.
 
 (As an aside, I think posting a comment before a retweet is okay, but I think taking the time to comment in addition is significantly more valuable.)  
 

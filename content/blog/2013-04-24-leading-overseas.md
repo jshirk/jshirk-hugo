@@ -20,7 +20,7 @@ Leading overseas is exactly like leading in your home country. Except you don't 
 
 After living in Slovenia for the last 6 months and leading a team of incredible friends as we trust God for a student-led movement following Jesus, I've learned a few things. This is the advice I'd give if I could give a pep-talk to my pre-departure self.
 
-![Image](/images/leaders-hands-in.jpeg) 
+![Many people reaching their hands together into the center.](/images/leaders-hands-in.jpeg) 
 
 ## 1. Acknowledge that you are under-qualified.
 
@@ -62,9 +62,9 @@ For most of the year, I thought everything had to be all business. I was complet
 
 ## 7. Keep vision at the front.
 
-Remind yourself, your team and your students why you're doing what you're doing. **You can't over-hype your vision. **
+Remind yourself, your team and your students why you're doing what you're doing. **You can't over-hype your [vision](https://jshirk.com/blog/leading-with-vision/).**
 
-It's like driving from the midwest to Disney World. If you think you're only on the highway to stop at dirty rest stops and eat at hole-in-the-wall diners, you're going to want to turn around before you reach the halfway point.
+It's like driving from the Midwest to Disney World. If you think you're only on the highway to stop at dirty rest stops and eat at hole-in-the-wall diners, you're going to want to turn around before you reach the halfway point.
 
 **If you remember the prize at the end of the drive, you'll keep your foot on the pedal.**
 
@@ -76,14 +76,13 @@ Take every opportunity you can to tell someone what you see in them or how grate
 
 ## 9. Admit when you're wrong, often.
 
-Be quick to do this and your team will follow suit. **Your team knows when you screw up. **You aren't fooling anyone by trying to brush things under the rug. Nothing kills momentum like an incompetent leader.
+Be quick to do this and your team will follow suit. **Your team knows when you screw up.** You aren't fooling anyone by trying to brush things under the rug. Nothing kills momentum like an incompetent leader.
 
 A leader willing to humbly admit his incompetence, however, is a leader others can follow.
 
 ## 10. Let go of control.
 
-Admit you can't fix every problem. Acknowledge your plans will fail. Accept the fact that you can do everything right and things will _still_ go wrong.**  
-** 
+Admit you can't fix every problem. Acknowledge your plans will fail. Accept the fact that you can do everything right and things will _still_ go wrong.
 
 **Make good decisions, seek the Lord, and trust that He knows best.**
 
@@ -97,11 +96,11 @@ It is, however, an incredible opportunity to learn because you're American, and,
 
 Do it often.
 
-You need to find ways that don't work to find ways that _do_ work. As Thomas Edison says,
+You need to find ways that don't work to find ways that _do_ work. As a quote attributed to Thomas Edison puts it,
 
 > ## “I have not failed. I've just found 10,000 ways that won't work.”
 
-I'm not sure when or where failure becomes the most horrifying thing on the planet (my guess is between Kindergarten and your Bachelor's Degree), but it should be celebrated in the context of learning. Few events sting or teach as swiftly as failure.
+I'm not sure when or where [failure](https://jshirk.com/blog/the-success-in-failure/) becomes the most horrifying thing on the planet (my guess is between Kindergarten and your Bachelor's Degree), but it should be celebrated in the context of learning. Few events sting or teach as swiftly as failure.
 
 Don't fail for the sake of failing, but fail for the sake of learning. Fail forward, as in, do what you think is best, and if it doesn't work, then you're well on your way to finding a solution.
 
@@ -119,8 +118,8 @@ Not students. Not your team. Not someone with a ton of potential. **Just Jesus.*
 
 There is no one riding in on a white horse to save you but your Savior. There is no fail-proof plan, no silver-bullet solution.
 
-You're hope is not in your performance, your success, or your final outcomes. Be faithful. Do all you can. Try all you can. Hope all you can in God alone.
+Your hope is not in your performance, your success, or your final outcomes. Be faithful. Do all you can. Try all you can. Hope all you can in God alone.
 
 ## Question: What are some of your favorite experience-taught leadership lessons?
 
-###### Photo by [http://www.sxc.hu/profile/Eastop](http://www.sxc.hu/profile/Eastop)
+###### Photo by Eastop

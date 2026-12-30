@@ -1,6 +1,6 @@
 ---
 title: "Peace in Uncertainty"
-description: "Planning can't guarantee outcomes. Where lasting peace comes from when life won't hold still."
+description: "Planning can’t guarantee outcomes. Where lasting peace comes from when life won’t hold still."
 author: "Jordan Shirkman"
 type: post
 date: 2025-07-01T00:00:01+00:00
@@ -17,7 +17,7 @@ Two other friends had major changes this week, too—reminders that our lives ar
 
 We live on the edge of global instability. Uncertainty is everywhere.
 
-And I like certainty. I like to plan and prepare so everything turns out the way I imagined. It's probably because anxiety swells where certainty recedes.
+And I like certainty. I like to plan and prepare so everything turns out the way I imagined. It's probably because [anxiety](https://jshirk.com/blog/worry-wont-work/) swells where certainty recedes.
 
 But no amount of planning or preparing can give me peace in a world that is broken and unpredictable. I can control some inputs, but I can’t guarantee the outcomes. None of us can.
 
@@ -31,7 +31,7 @@ I need a peace that doesn’t dissipate at the slightest change.
 I have to keep re-learning that peace doesn’t come from:
 
 - how much money I have in the bank
-- my ability to control a situation
+- my ability to [control a situation](https://jshirk.com/blog/actual-constraints/)
 - how predictable my life is
 - if things are all going well
 - how organized I am
@@ -43,14 +43,14 @@ Real peace has to come from something, or *Someone*, unchanging.
 
 Jesus Christ is the same yesterday, today, and forever. He doesn’t change. "He is before all things, and in him all things hold together" (Colossians 1:17), even when we don’t understand what he’s doing.
 
-He is the prince of peace who gives us his very own peace
+He is the Prince of Peace who gives us his very own peace:
 
 > Peace I leave with you; my peace I give to you. Not as the world gives do I give to you. Let not your hearts be troubled, neither let them be afraid.
 > —John 14:27
 
 He offers us "the peace of God, which surpasses all understanding" that "will guard your hearts and your minds in Christ Jesus" (Philippians 4:7).
 
-This is the peace our hearts desperately need in uncertain times. This is the peace the world longs for. This is the peace that was shattered in Eden when a couple people listened the Peace Stealer instead of the Peace Giver.
+This is the peace our hearts desperately need in uncertain times. This is the peace the world longs for. This is the peace that was shattered in Eden when a couple of people listened to the Peace Stealer instead of the Peace Giver.
 
 ## How Can We Get This Peace?
 

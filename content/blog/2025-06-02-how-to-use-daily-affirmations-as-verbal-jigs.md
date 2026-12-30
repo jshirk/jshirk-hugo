@@ -10,7 +10,7 @@ categories:
 draft: false
 ---
 
-Almost a decade ago, I wrote a [morning manifesto](https://jshirk.com/blog/morning-manifesto). I don't reference it daily, but I’ve made only minor edits since—mostly adding kids’ names as we’ve deepened our commitment to the cultural mandate.
+Almost a decade ago, I wrote a [morning manifesto](https://jshirk.com/blog/morning-manifesto/). I don't reference it daily, but I’ve made only minor edits since—mostly adding kids’ names as we’ve deepened our commitment to the cultural mandate.
   
 What I wrote then still reflects who I want to become.
 
@@ -40,9 +40,9 @@ And finally, he reminds us where transformation starts:
 
 What we think about, the voices we listen to, and the stories we tell ourselves all shape our actions.
 
-**Affirmations align our actions with our (ideal) identity.** 
+**Affirmations align our actions with our (ideal) [identity](https://jshirk.com/blog/only-identity/).** 
 
-Jesus modeled this. He lived perfectly from his identity as the beloved Son.
+[Jesus modeled this](https://jshirk.com/blog/how-jesus/). He lived perfectly from his identity as the beloved Son.
 
 He regularly withdrew to quiet places to hear his Father’s voice and stay rooted in his identity.
 
@@ -74,7 +74,7 @@ You can either react in your old, automatic way…
 Or respond in the new way you’ve practiced:
 
 - **When my kids misbehave**, I’ll remember that _it’s the kindness of the Lord that leads to repentance_.
-- **When I’m in a rush and my kids aren’t**, I’ll remind myself that it’s probably an [apparent constraint](https://jshirk.com/blog/actual-constraints), not an actual one.
+- **When I’m in a rush and my kids aren’t**, I’ll remind myself that it’s probably an [apparent constraint](https://jshirk.com/blog/actual-constraints/), not an actual one.
 - **When a coworker drops the ball**, I’ll remember how often I fall short—and calmly clarify what we need to move forward.
 
 The jig doesn’t make the cut or the hole for you. But it _guides_ your hand. **Affirmations act as verbal jigs to guide your mind into your ideal response.**

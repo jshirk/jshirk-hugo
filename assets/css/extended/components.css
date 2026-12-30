@@ -1,5 +1,6 @@
 :where(a, button, input, select, textarea, summary):focus-visible,
-#searchResults a:focus-visible {
+#searchResults a:focus-visible,
+.toc summary:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
 }
@@ -169,6 +170,8 @@ html {
 .footer-nav a {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
+  min-inline-size: 28px;
   min-block-size: 28px;
 }
 

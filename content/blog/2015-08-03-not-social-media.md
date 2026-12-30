@@ -12,17 +12,17 @@ This list is more for me than it is for you.
 
 I’m a chronic checker of email and social media, and though these things can be beneficial, they can also be an absolutely ridiculous waste of time.
 
-So I came up with a list of things I can do instead of checking my email or Twitter or Facebook. I hope it’ll be helpful.
+So I came up with a [list of things](https://jshirk.com/blog/fix-long-lists/) I can do instead of checking my email or Twitter or Facebook. I hope it’ll be helpful.
 
-![Image](/images/34ACZSYTOF.jpeg) 
+![A cup of coffee dusted with cocoa beside a white iPhone.](/images/34ACZSYTOF.jpeg) 
 
-It’s hard to flat out stop something, so let that _checky urge_ be a cue for you to do something different. Also, it can’t be too hard of a thing or you won’t do it instead.
+It’s hard to flat-out stop something, so let that _checky urge_ be a cue for you to do something different. Also, it can’t be too hard of a thing or you won’t do it instead.
 
-So, turn your phone face&nbsp;down (unless the task tells you otherwise) and give something on this list a shot when you’re tempted to waste time on the social network de jour.
+So, turn your phone face&nbsp;down (unless the task tells you otherwise) and give something on this list a shot when you’re tempted to waste time on the social network du jour.
 
 Save the good ones. Print this list. Add it to your home screen. Steal it and add your own. However you want to use it, it’s yours.[footnote]Bonus points and high fives all around if you do all of them in one day and don't check social media at all.[/footnote]
 
-  1. Pray for [wisdom](http://bib.ly/Jm1.5.ESV).
+  1. Pray for [wisdom](https://www.biblegateway.com/passage/?search=James+1%3A5&version=ESV).
   2. Text a friend to encourage them.
   3. Read one page of a book.
   4. Drink a glass of water.
@@ -46,7 +46,7 @@ Save the good ones. Print this list. Add it to your home screen. Steal it and ad
  22. Start that thing you don’t want to start.
  23. Find a piece of clutter to give away.
  24. Write a note to someone, just because.
- 25. Do a push up.
+ 25. Do a push-up.
  26. Clean something small–like your glasses or computer screen or water bottle.
  27. Pick one thing you have to get done today and start it.
  28. Read a quote you’ve saved.

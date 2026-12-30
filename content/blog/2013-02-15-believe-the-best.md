@@ -18,7 +18,7 @@ tags:
   - tips
 
 ---
-During our pre-marital counseling, our pastor shared  a key question that has changed nearly every relationship in my life.
+During our [pre-marital counseling](https://jshirk.com/blog/on-marriage-and-commitment/), our pastor shared  a key question that has changed nearly every relationship in my life.
 
 The question is simple.
 

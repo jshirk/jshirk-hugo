@@ -19,7 +19,7 @@ The idea of creating a budget turns people into TSA Agents because they are not 
 
 Budgeting carries negative connotations because it is restricting and difficult (like eating healthy food and exercising regularly, another _awful_ thing smart people suggest).
 
-[![Image](/images/overruled-budgeting-myths.jpeg)](https://jshirk.com/blog/budgeting-objections)
+[![A wooden judge’s gavel and sound block.](/images/overruled-budgeting-myths.jpeg)](https://jshirk.com/blog/budgeting-objections/)
 
 **We don't like doing hard things**. So of course budgeting is something we are _absolutely not_ interested in.
 
@@ -33,7 +33,7 @@ They say things like,
 > 
 > &#8220;A budget is constricting, like an anaconda wrapped around an armadillo.&#8221;
 
-I can see where they are coming from. But I disagree for a number of reasons, listed below. As promised, the budgeting myths are body slammed with enough force to put the Kardashian's on a cash-flow plan.
+I can see where they are coming from. But I disagree for a number of reasons, listed below. As promised, the budgeting myths are body slammed with enough force to put the Kardashians on a cash-flow plan.
 
 I feel especially adept at answering these objections because I've reasoned with the false logic behind them myself in the past.
 
@@ -69,7 +69,7 @@ _Truth: You'll give less if you're not on a budget._
 
 One of my favorite stories from the budgeting king Dave Ramsey is about a guy who was in his 60s and realized he and his wife weren't saving enough for retirement. When Dave asked him why, the man said,
 
-> &#8220;We don't have a retirement fund because we've been _eating it._&#8220;
+> &#8220;We don't have a retirement fund because we've been _eating it._&#8221;
 
 The man and his wife were spending hundreds of dollars each month at restaurants, so they hadn't saved much for retirement.
 
@@ -81,9 +81,9 @@ _Truth: You'll be constantly trying to figure out where your money is going if y
 
 Without attaching categories to how you're spending each dollar, you can become emotionally attached to how much you have instead of how that money should be spent.
 
-It's pay day? _Go crazy, the account is (relatively) sky high!_
+It's payday? _Go crazy, the account is (relatively) sky high!_
 
-Pay day isn't for two weeks? _You're eating rice for the next 42 meals._
+Payday isn't for two weeks? _You're eating rice for the next 42 meals._
 
 If you designate how every dollar you make will be spent, you'll have a constant, truthful financial picture.
 
@@ -113,7 +113,7 @@ _Truth: Budgeting increases marital communication and practically eliminates the
 
 That's called living in denial. If you are just throwing things you want on a credit card all willy-nilly, you are wrecking your financial future, and, if you can't pay the bills, you're a cheat.
 
-Part of putting on your big-boy pants means participating in delayed gratification. You save for things you want, make wise choices, and then you get to enjoy the fruit of your restraint.
+Part of putting on your big-boy pants means participating in [delayed gratification](https://jshirk.com/blog/delayed-gratification/). You save for things you want, make wise choices, and then you get to enjoy the fruit of your restraint.
 
 _Truth: Budgeting allows you to do the things you want at the cost of sacrifice in the short-term for long-term benefits._
 

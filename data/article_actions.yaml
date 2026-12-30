@@ -1,6 +1,28 @@
 # Curated exceptions. Section links use the article's heading IDs, never a second
 # set of titles. "next" takes priority over automatically suggested reading.
 # Use the full URLs issued by the affiliate dashboard, one campaign per source.
+# A link that is already a referral link maps to itself, so it gets the mark and the disclosure.
+ynab:
+  referrals:
+    https://www.ynab.com/referral?ref=hjtGScdNtYEwmP9n: https://www.ynab.com/referral?ref=hjtGScdNtYEwmP9n
+
+sticky-budget:
+  referrals:
+    https://www.ynab.com/referral?ref=hjtGScdNtYEwmP9n: https://www.ynab.com/referral?ref=hjtGScdNtYEwmP9n
+
+my-favorite-things:
+  referrals:
+    https://www.ynab.com/referral?ref=hjtGScdNtYEwmP9n: https://www.ynab.com/referral?ref=hjtGScdNtYEwmP9n
+    https://i.refs.cc/i6gtEHC8: https://i.refs.cc/i6gtEHC8
+
+privacy-com-review:
+  referrals:
+    https://app.privacy.com/join/QVUJP: https://app.privacy.com/join/QVUJP
+
+quantified-life:
+  referrals:
+    https://www.ynab.com/: https://www.ynab.com/referral?ref=hjtGScdNtYEwmP9n
+
 evening-routine:
   referrals:
     https://thefocuscourse.com/course/: https://thefocuscourse.com/course/?campaign=jshirk-evening-routine&ref=4

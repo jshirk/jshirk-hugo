@@ -4,7 +4,7 @@ author: Jordan Shirkman
 type: post
 date: 2013-05-17T09:00:46+00:00
 slug: /roller-coaster/
-description: "Dave Ramsey's sage advice for finances and life in general."
+description: "Dave Ramsey’s sage advice for finances and life in general."
 categories:
   - Methodology
 tags:
@@ -27,7 +27,7 @@ Dave (yep, we're on a first-name basis) was discussing the stock market crash in
 
 &nbsp;
 
-[![Image](/images/roller-coaster.jpeg)](https://jshirk.com/blog/roller-coaster)
+[![“The only people who get hurt on a roller coaster are the ones who jump off,” above a roller coaster train.](/images/roller-coaster.jpeg)](https://jshirk.com/blog/roller-coaster/)
 
 ## Don't sell your stocks. Don't believe the sky is falling. Hold on. You're in the middle of the ride. Don't jump now.
 
@@ -45,7 +45,7 @@ _Click. Clank. Click. Clank._
 
 You're heading up, but you don't know how high you'll go or if you're ready for what's on the other side of the hill.
 
-**Ride it out.** Enjoy the highs, stay aboard through the lows. Bring people you care about along in the ride of life so you're not a single rider contemplating hopping off.
+**Ride it out.** Enjoy the highs, stay aboard through the lows. Bring people you care about along on the ride of life so you're not a single rider contemplating hopping off.
 
 This principle applies in finances, career, motivation, personal development, and especially relationships.
 
@@ -55,7 +55,7 @@ Tim Keller discusses the issue of &#8220;selling low&#8221; or jumping off in th
 
 Relationships, just like life, consist of ups and downs. Nothing continues going up forever. The gravity of life, tough conversations, and burdens we bear cause relationships to dip downward, but that's no reason to jump off the ride.
 
-We can't simply cut our losses.The price we pay in ending a marriage is far too high. We lose a part of ourself we can never get back. We destroy a covenant relationship that is designed to last as long as we live.
+We can't simply cut our losses. The price we pay in ending a [marriage](https://jshirk.com/blog/on-marriage-and-commitment/) is far too high. We lose a part of ourselves we can never get back. We destroy a covenant relationship that is designed to last as long as we live.
 
 If your marriage is barely holding on by a thread, that thread is enough to begin rebuilding. Don't jump.
 

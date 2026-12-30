@@ -1,4 +1,5 @@
 ---
+retired: true
 title: Happy Thanksgiving to You
 author: Jordan Shirkman
 type: post

@@ -1,6 +1,16 @@
 headline: What makes a life useful?
 description: That’s the question I’ve been asking myself for decades. I don’t have it all figured out, but I do know that the more I apply the teachings of Jesus to my life, the more useful my life becomes.
 application: I write at the intersection of three things I’m passionate about—[theology](/categories/theology/), [technology](/categories/technology/), and [methodology](/categories/methodology/). I’m trying to work out what it looks like to love God and my neighbor today.
+# One line under the introduction, chosen by the reader's own clock (layouts/partials/home/moment.html).
+# The first that fits is shown. `days` are 0 (Sunday) to 6 (Saturday), `from` and `to` are hours.
+# The last one has no hours: it shows when nothing else fits, and to anyone without JavaScript.
+moments:
+  - { label: "Sunday evening", slug: weekly-review, days: [0], from: 16, to: 23 }
+  - { label: "Saturday morning", slug: chemex-instructions, days: [6], from: 5, to: 12 }
+  - { label: "This morning", slug: morning-manifesto, from: 5, to: 12 }
+  - { label: "This evening", slug: evening-routine, from: 17, to: 23 }
+  - { label: "Still up?", slug: peace-in-uncertainty, from: 23, to: 5 }
+  - { label: "Today", slug: using-time }
 # Pick posts that aren't already on the homepage (topic panels, quote band, recent list)
 favorites:
   - slug: highlight-reels

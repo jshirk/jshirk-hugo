@@ -13,7 +13,7 @@ Every so often, I have the *sanctifying joy* of disassembling our Bosch front-lo
 
 Here's the thing: it's my family's fault. We have a tendency to keep copious amounts of change and a large amount of lint in our pockets, which all gets rattled out in the wash and then promptly stuck in the too-small-for-change-and-homemade-lint-creatures drain pipe. The tiny pipe is a design flaw, to say the least, because you have to literally remove half of the exterior of the washer and a fair amount of the interior to extract whatever abandoned your pockets, all while contorting yourself like a Cirque du Soleil understudy.
 
-Because we haven't learned our lesson, I’ve gotten fairly good at this whole song and dance. In fact, I was just about to set a personal speed record on disassembly and reassembly when, as it does, pride came before the fall. (My smugness was caught in my throat in a similar way to the lint in the drain).
+Because we haven't learned our lesson, I’ve gotten fairly good at this whole song and dance. In fact, I was just about to set a personal speed record on disassembly and reassembly when, as it does, pride came before the fall. (My smugness was caught in my throat in a similar way to the lint in the drain.)
 
 I had just extracted the sopping-wet lint blob from the drain and was ready to reinsert the dozen screws and variety of plastic pieces back into a functional washer.
 
@@ -27,9 +27,9 @@ Its shape instantly befuddled me. I had no idea where it came from. It didn’t 
 
 So, I did what any modern DIY repairman does:
 - scoured the internet
-- debated with ChatGPT
+- debated with [ChatGPT](https://jshirk.com/blog/ai-rocket/)
 - dissected unclear instruction manual diagrams
-- Contacted Bosch customer support from *four different countries*
+- contacted Bosch customer support from *four different countries*
 
 The best customer service response I got?
 
@@ -55,7 +55,7 @@ Something *finally* finding the place it was destined to go.
 
 I promptly removed the piece, [started recording a video](https://youtube.com/shorts/FO12qi3u9XY), and clicked it back into place again to send it to my dad and Bosch support.
 
-There’s a few morals to the story beyond don’t buy a Bosch washer or expect their support to be of any help.
+There are a few morals to the story beyond don’t buy a Bosch washer or expect their support to be of any help.
 
 Things are designed for a purpose.
 
@@ -65,7 +65,7 @@ Sometimes finding the purpose something was made for takes a lot longer than we 
 
 I don’t want to over-spiritualize a washer repair. But there is something here worth noticing.
 
-There are parts of our lives that feel like that extra—maybe even unnecessary—pieces. They *must* go somewhere, but we can’t for the life of us figure out where.
+There are parts of our lives that feel like that extra—maybe even unnecessary—piece. They *must* go somewhere, but we can’t for the life of us figure out where.
 
 There are parts of *us* like that too. The talent that's gone undeveloped. The longing that hasn't been satisfied. The wound that you don't know how to heal from.
 
@@ -79,11 +79,11 @@ Finding where things go, and how things in our life are supposed to fit together
 
 • **Misplaced doesn’t mean useless.** Just because you can’t see the fit yet doesn’t mean it doesn't go somewhere or doesn't serve a function.
 
-• **Design takes time.** Sometimes God takes His time aligning us with the good works he has prepared in advance (Ephesians 2:10). Stay patient. Keep fiddling. 
+• **Design takes time.** Sometimes God takes His time aligning us with the good works He has prepared in advance (Ephesians 2:10). Stay patient. Keep fiddling. 
 
 • **Don’t settle for “good enough.”** I almost wedged that piece behind a pipe and called it good. But I wouldn’t have had peace. And I would’ve missed the joy of that click. (And certainly my washer wouldn't have continued to function the way it was designed to.)
 
-If you’re in a season of questioning your place—vocationally, relationally, spiritually—write down what you *do* know.
+If you’re in a season of questioning your place—[vocationally](https://jshirk.com/blog/work-matters/), relationally, spiritually—write down what you *do* know.
 
 - What’s true of your design? 
 - What brings you life? 

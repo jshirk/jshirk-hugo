@@ -48,7 +48,7 @@ categories:
 </div>
 
 <div>
-  When you ask your boss how the project should be done, who to talk to, how to present it, how long the presentation should be, and where he'll be when you have more questions, you're asking for a map.
+  When you ask [your boss](https://jshirk.com/blog/7-reasons-youre-more-qualified/) how the project should be done, who to talk to, how to present it, how long the presentation should be, and where he'll be when you have more questions, you're asking for a map.
 </div>
 
 <div>
@@ -63,7 +63,7 @@ categories:
 </div>
 
 <div>
-  Anyone can follow a map. Anyone can ask to be steered down a path, so you become just another cog in the wheel of mediocrity.
+  Anyone can follow a map. Anyone can ask to be steered down a path, so you become just another cog in the wheel of [mediocrity](https://jshirk.com/blog/mediocrity-guide/).
 </div>
 
 <div>

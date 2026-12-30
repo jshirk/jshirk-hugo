@@ -14,7 +14,7 @@ My mornings are often the strongest indicator of how successfully[footnote]Whate
 I’m currently making my way through Timothy Keller’s excellent book _[Prayer](https://www.amazon.com/Prayer-Experiencing-Awe-Intimacy-God-ebook/dp/B00INIXGIO/ref=as_sl_pc_ss_til?tag=thepoiofimp-20&linkCode=w01&linkId=JYDXJLGBIN5CPEIO&creativeASIN=B00INIXGIO)_. One idea that I’ve already put into practice comes from our Reforming friend Martin Luther.
 
 <div id="attachment_3676" style="width: 710px" class="wp-caption aligncenter">
-  ![Image](/images/not-martin-luther.jpeg)
+  ![A person sitting alone at a café table by a window.](/images/not-martin-luther.jpeg)
   
   <p id="caption-attachment-3676" class="wp-caption-text">
     Note: I'm pretty sure this isn't Marty in a coffee shop, but I bet this guy is meditating on the Word.
@@ -33,7 +33,7 @@ Luther’s Recipe for starting your day with prayer:&nbsp;<!--more-->
 
 ### 1. Choose a passage for meditation.
 
-I’m currently reading through the Bible in a year with the [M’Cheyne Bible Reading Plan](http://www.edginet.org/mcheyne/year_classic_single_letter.pdf), and I read from 4 different chapters of the Bible each day. That gives me plenty of material to choose a single verse or two to meditate on for the next day. This is the biggest key for me: have the next day’s passage written down, bookmarked, or highlighted so that when the morning begins, I’m ready to dig in.
+I’m currently [reading through the Bible](https://jshirk.com/blog/two-simple-resources-for-tracking-bible-reading/) in a year with the [M’Cheyne Bible Reading Plan](http://www.edginet.org/mcheyne/year_classic_single_letter.pdf), and I read from 4 different chapters of the Bible each day. That gives me plenty of material to choose a single verse or two to meditate on for the next day. This is the biggest key for me: have the next day’s passage written down, bookmarked, or highlighted so that when the morning begins, I’m ready to dig in.
 
 ### 2. Think of the instruction in the passage
 
@@ -51,4 +51,4 @@ Repent of what I don’t do, what I’m failing to believe, where I fall short, 
 
 Praise God and his character, pray for the grace to follow the instruction, and pray that I would truly repent of the areas in which I’m not being obedient.
 
-There’s a two-fold benefit here for me. I start by spending time with the Lord and I know how I’ll do that, but I’m also starting off with prayer which propels me through the morning. I’m not just reading and taking the role of an academic or casual pursuer of the Bible. I’m taking an active role as a participant, listener of, and respondent to the Word of God.
+There’s a twofold benefit here for me. I start by spending time with the Lord and I know how I’ll do that, but I’m also starting off with prayer, which propels me through the morning. I’m not just reading and taking the role of an academic or casual pursuer of the Bible. I’m taking an active role as a participant, listener of, and respondent to the Word of God.

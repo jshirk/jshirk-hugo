@@ -116,6 +116,23 @@
   position: relative;
   background: linear-gradient(var(--accent),var(--accent)) no-repeat left bottom / var(--progress,0) 3px;
 }
+.sheet-status { margin: 0; padding-block: .85rem 1rem; border-block-start: 1px solid var(--rule); color: var(--ink-2); font-size: .9375rem; line-height: 1.45; }
+.article-questions.is-complete .sheet-status {
+  display: inline-block;
+  padding-block-end: .9rem;
+  border: 0;
+  color: var(--accent);
+  font: italic 700 1.75rem/1.2 'Playfair Display SC', Georgia, serif;
+  font-variant-ligatures: no-common-ligatures;
+}
+.sheet-why { display: inline-flex; align-items: center; min-height: 44px; margin-inline-start: .75rem; color: var(--accent); font-size: .9375rem; text-decoration: underline; text-underline-offset: .2em; }
+/* The packing list: a plane taxis along the progress line, then takes off by the last item */
+.is-plane summary { padding-block-end: 1.9rem; }
+.sheet-plane { position: absolute; bottom: 1px; left: max(0px, calc(var(--progress, 0%) - 26px)); height: 26px; color: var(--accent); }
+.sheet-plane svg { width: 26px; height: 26px; }
+.is-complete .sheet-plane { visibility: hidden; }
+.sheet-takeoff { display: inline-block; margin-inline-start: .75rem; color: var(--accent); }
+.sheet-takeoff svg { display: block; width: 34px; height: 34px; transform: translateY(-.1rem) rotate(-14deg); }
 .article-questions.is-complete .question-count { background: var(--accent); color: var(--accent-ink); border-radius: 2rem; padding: .2rem .55rem; }
 .article-questions ol, .article-prompt ol { margin: 0; font-size: 1rem; line-height: 1.5; }
 .article-questions ol { list-style: none; padding: 0; }
@@ -199,6 +216,17 @@
 @media (prefers-reduced-motion: no-preference) {
   .article-questions input::after { transition: transform .16s ease-out; }
   .article-questions summary { transition: background-size .2s ease-out; }
+  .sheet-plane { transition: left .35s ease-out; }
+  /* The last piece snaps into place */
+  .just-finished .sheet-status { animation: snap-in .32s cubic-bezier(.3, 1.6, .5, 1); }
+  @keyframes snap-in { 0% { opacity: 0; transform: translateX(1.1rem); } 60% { opacity: 1; } 100% { transform: none; } }
+  .just-finished .sheet-takeoff svg { animation: take-off 1.5s cubic-bezier(.45, 0, .3, 1); }
+  @keyframes take-off {
+    0% { transform: translate(-9rem, .8rem); opacity: 0; }
+    15% { opacity: 1; }
+    60% { transform: translate(-2rem, .8rem); }
+    100% { transform: translateY(-.1rem) rotate(-14deg); }
+  }
   .picked-idea a { animation: pick-in .22s ease-out; }
   @keyframes pick-in { from { opacity: 0; transform: translateY(.3rem); } }
 }

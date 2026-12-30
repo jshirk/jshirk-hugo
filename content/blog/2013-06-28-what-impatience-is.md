@@ -20,9 +20,9 @@ _People who do things the wrong way are fools and people who get in my way are e
 
 That's a nasty thought, but it's undoubtedly one that crosses my mind more often than I'd care to admit. [It looks worse in text than it does when it runs through my mind, but we all know it's equally horrifying either way.]
 
-I've long-confessed that I'm impatient. My honesty about my lack of patience made my feel ok that I was a ticking time bomb.
+I've long confessed that I'm impatient. My honesty about my lack of patience made me feel ok that I was a ticking time bomb.
 
-![Image](/images/impatient-kid.jpeg) 
+![A boy shouting with his arms out in the surf.](/images/impatient-kid.jpeg) 
 
 As I reflected back on [my time overseas](https://jshirk.com/blog/leading-overseas/) in Slovenia, I realized that one blatant sin that summed up my whole year was _impatience_.
 
@@ -32,7 +32,7 @@ As I reflected back on [my time overseas](https://jshirk.com/blog/leading-overse
   * Impatience with God when he didn't answer prayers according to my timing.
   * Impatience with myself when sin continued to creep up or self-improvement didn't come as quickly as I hoped.
 
-I listened to a sermon that is as old as I am (nearly to the day!) by John Piper entitled, _&#8220;[Battling the Unbelief of Impatience](http://www.desiringgod.org/resource-library/sermons/battling-the-unbelief-of-impatience).&#8221;_
+I listened to a sermon that is as old as I am (nearly to the day!) by John Piper entitled, _&#8220;[Battling the Unbelief of Impatience](https://www.desiringgod.org/messages/battling-the-unbelief-of-impatience).&#8221;_
 
 The title alone struck me. I had never heard impatience framed that way&#8211;not believing faithfully in God.
 
@@ -40,7 +40,9 @@ Here's a quote from Piper to set the tone.
 
 > &#8220;Patience in doing the will of God is not an optional Christian virtue because faith is not optional and impatience is the fruit of unbelief. It is no minor skirmish.&#8221;
 
-_Ouch._ Impatience is a big deal. **It's a faith issue.<!--more-->**
+_Ouch._ Impatience is a big deal. **It's a faith issue.**
+
+<!--more-->
 
 Piper goes on to explain that impatience appears in two primary ways.
 
@@ -61,9 +63,9 @@ Ok, so now we know what impatience looks like, but that's just the outward respo
 
 ## Finding the Root of Impatience
 
-**I've realized, for myself, that my impatience is actually rooted in pride&#8211;I believe I can solve problems more effectively than those who are creating the problems for me.**
+**I've realized, for myself, that my impatience is actually rooted in [pride](https://jshirk.com/blog/i-have-a-pride-issue/)&#8211;I believe I can solve problems more effectively than those who are creating the problems for me.**
 
-When someone does something the _wrong_ way (pretty much _any way_ other than how I would go about it), I get frustrated. My pride leads to impatience&#8211;pride leading to a lack of belief and faith.
+When someone does something the _wrong_ way (pretty much _any way_ other than how I would go about it), I get [frustrated](https://jshirk.com/blog/frustration-process/). My pride leads to impatience&#8211;pride leading to a lack of belief and faith.
 
 If I really [believed the best](https://jshirk.com/blog/believe-the-best/) about others, I would realize they are rational beings trying to make the best decision based on their experience and knowledge.
 
@@ -95,11 +97,11 @@ Isaiah 64:4b
 > no eye has seen a God besides you,  
 > _who acts for those who wait for him._
 
-Piper's final exhortation is to preach to ourselves.
+Piper's final exhortation is to [preach to ourselves](https://jshirk.com/blog/affirmations-as-jigs/).
 
 > Everybody should be a preacher. Stand outside yourself and look back at your soul and say,
 > 
-> &#8220;Soul! Did you see what happened to Israel when they were impatient and went to Egypt seeking help? You don't want that do you? Did you read on? Did you see what happens for those who wait? For those who trust in God? Do you see that soul?
+> &#8220;Soul! Did you see what happened to Israel when they were impatient and went to Egypt seeking help? You don't want that, do you? Did you read on? Did you see what happens for those who wait? For those who trust in God? Do you see that soul?
 > 
 > And did you see in verse 18 that there is blessing in the waiting? Did you see what he said in Isaiah 49:23 &#8211; that everyone who waits on the Lord will not be put to shame?
 > 

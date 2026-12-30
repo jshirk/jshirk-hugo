@@ -1,0 +1,8 @@
+{{- /* "What I'd say now", at the top of an older article: Jordan's own words from data/now.yaml.
+       Nothing shows until he writes some. */ -}}
+{{- with index (site.Data.now | default dict) (path.Base .RelPermalink) }}
+<aside class="now-note" aria-labelledby="now-title">
+  <h2 id="now-title">What I’d say now</h2>
+  {{ . | markdownify | printf "<p>%s</p>" | replaceRE `<p>(<p>(?s:.*)</p>)\s*</p>` "$1" | safeHTML }}
+</aside>
+{{- end -}}

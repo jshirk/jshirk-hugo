@@ -10,7 +10,7 @@
     --accent: #000;
   }
 
-  .header, .footer, .top-link, .breadcrumbs, .weekly, .reading-next, .author-note,
+  .header, .footer, .top-link, .breadcrumbs, .weekly, .reading-next, .author-note, .write-back, .break-invite,
   .post-footer, .toc, .copy-code {
     display: none !important;
   }

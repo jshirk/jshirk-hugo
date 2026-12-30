@@ -1,0 +1,136 @@
+/* Search in the top bar (layouts/partials/header.html, assets/js/navigation.js) */
+.search-open span, .search-open kbd { display: none; }
+
+.bar-search {
+  grid-area: 1 / 1 / 2 / -1;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-inline-size: 0;
+}
+.bar-search[hidden] { display: none; }
+.is-searching > :not(.bar-search) { visibility: hidden; }
+
+.bar-search label {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.bar-search input {
+  flex: 1;
+  min-inline-size: 0;
+  block-size: 44px;
+  padding-inline: 14px;
+  border: 1px solid var(--ink-2);
+  border-radius: 6px;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1rem;
+  text-overflow: ellipsis;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.bar-search input:focus-visible { outline: 2px solid var(--accent); outline-offset: 0; border-color: var(--accent); }
+.bar-search input::placeholder { color: var(--ink-2); opacity: 1; }
+.bar-search input::-webkit-search-cancel-button { display: none; }
+.bar-search > button { flex: none; }
+
+.bar-panel {
+  position: absolute;
+  inset-block-start: 100%;
+  inset-inline: 0;
+  max-inline-size: calc(var(--nav-width) + var(--gap) * 2);
+  max-block-size: min(var(--bar-room, 80vh), 40rem);
+  margin-inline: auto;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--paper);
+}
+.bar-panel:has([role="status"]:not(:empty)) {
+  padding: 10px var(--gap) 14px;
+  border: 1px solid var(--rule);
+  border-block-start: 0;
+  border-end-start-radius: 8px;
+  border-end-end-radius: 8px;
+  box-shadow: 0 16px 28px -12px rgb(0 0 0 / .28);
+}
+.bar-panel p { color: var(--ink-2); font-size: .875rem; }
+.bar-panel ul { list-style: none; margin: 6px 0 0; padding: 0; }
+.bar-panel li a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 2px 16px;
+  margin-inline: -12px;
+  padding: 9px 12px;
+  border-radius: 6px;
+}
+.bar-panel li b { font-size: 1.0625rem; font-weight: 600; line-height: 1.35; }
+.bar-panel li small { grid-area: 1 / 2; color: var(--ink-2); font-size: .8125rem; line-height: 1.75; white-space: nowrap; }
+.bar-panel li span {
+  grid-column: 1 / -1;
+  overflow: hidden;
+  color: var(--ink-2);
+  font-size: .9375rem;
+  line-height: 1.45;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.bar-panel [aria-selected="true"] a { background: var(--paper-2); }
+.bar-panel [aria-selected="true"] b { color: var(--accent); text-decoration: underline; text-underline-offset: .2em; }
+.bar-more {
+  min-block-size: 44px;
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+/* With room to spare, the icon reads as a search field and shows its shortcut */
+@media (min-width: 860px) {
+  .search-open {
+    grid-template-columns: auto auto auto;
+    justify-content: start;
+    gap: 8px;
+    inline-size: auto;
+    block-size: 38px;
+    margin-inline: 14px 6px;
+    padding-inline: 11px 9px;
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    font-size: .9375rem;
+  }
+  .search-open svg { inline-size: 18px; block-size: 18px; }
+  .search-open span { display: block; }
+}
+@media (min-width: 860px) and (hover: hover) and (pointer: fine) {
+  .search-open kbd {
+    display: block;
+    min-inline-size: 3.4em;
+    visibility: hidden;
+    color: var(--ink-2);
+    font: inherit;
+    font-size: .8125rem;
+    text-align: end;
+  }
+  .search-open [data-shortcut="ready"] { visibility: visible; }
+}
+
+/* Line the results up with the field, whose side padding changes with the header's */
+@media (max-width: 719px) {
+  .bar-panel:has([role="status"]:not(:empty)) { padding-inline: clamp(1.125rem, 5vw, 2rem); }
+}
+@media (min-width: 540px) and (max-width: 579px) {
+  .bar-panel:has([role="status"]:not(:empty)) { padding-inline: 12px; }
+}
+@media (max-width: 389px) {
+  .bar-panel:has([role="status"]:not(:empty)) { padding-inline: 10px; }
+}
+
+@media (max-width: 539px) {
+  .bar-panel li span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; white-space: normal; }
+}

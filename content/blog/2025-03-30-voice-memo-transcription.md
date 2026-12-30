@@ -20,7 +20,7 @@ So, I found a workaround that (mostly) eliminates these two issues.
 
 By using the built-in Voice Memos app on iOS, your phone auto-generates a transcript, and you’ll also have the recording as a backup, in case something gets missed or misunderstood. 
 
-**But here’s the real magic trick:** I run my transcript through ChatGPT for cleanup and formatting. It’s like having an endlessly patient, always-ready editor on standby to fix grammar, cut the “ums” and “ahs,” and even adjust the tone.
+**But here’s the real magic trick:** I run my transcript through [ChatGPT](https://jshirk.com/blog/ai-rocket/) for cleanup and formatting. It’s like having an endlessly patient, always-ready editor on standby to fix grammar, cut the “ums” and “ahs,” and even adjust the tone.
 
 More than once, I’ve been pleasantly surprised when ChatGPT not only tidied up my phrasing but also made my tone sound a whole lot warmer than it came off my lips. So here’s the quick and easy guide for you, with a bonus shortcut to make the process even faster.
 
@@ -30,7 +30,7 @@ Step-by-Step Guide to Transcribe and Clean Up Your Voice Memo
 1.	Open the Voice Memos app.
 2.	Record your voice memo, then hit stop when you’re done.
 3.	Tap the three dots to the right of the memo and tap “Copy Transcript.”
-4.	Paste the transcript into ChatGPT (or your AI robot of choice) and ask it to clean it up with specific instructions (see below)
+4.	Paste the transcript into ChatGPT (or your AI robot of choice) and ask it to clean it up with specific instructions (see below).
 5.	Enjoy your polished, ready-to-send message. No extra tweaks required!
 
 For Step 4, here’s the magic editing spell I use:

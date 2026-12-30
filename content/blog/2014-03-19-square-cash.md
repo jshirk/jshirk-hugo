@@ -10,13 +10,13 @@ categories:
   - Technology
 
 ---
-We live in a world where cash is on it's way out the door. While I'm still a fan of using cash envelopes for budgeting, over half of the things we budget for are done electronically (like paying rent, giving to our church and other organizations, utility bills, etc.) While it's easy to pay companies with debit cards and online bill pay, writing your friend a check for a dinner you split or tickets to a game feels ridiculous and clumsy.
+We live in a world where cash is on its way out the door. While I'm still a fan of using cash envelopes for budgeting, over half of the things we budget for are done electronically (like paying rent, giving to our church and other organizations, utility bills, etc.). While it's easy to pay companies with debit cards and online bill pay, writing your friend a check for a dinner you split or tickets to a game feels ridiculous and clumsy.
 
 > ### In the second decade of the 21st century, peer-to-peer payments should be easy, quick, and free–like cash without the hassle of carrying around exact change.
 
 Enter [Square Cash](http://square.com/cash).
 
-[![Image](/images/photo-3.jpeg)](https://jshirk.com/blog/square-cash/)
+[![Square Cash screen that says it’s safe to use, free to send and receive, and direct to your bank.](/images/photo-3.jpeg)](https://jshirk.com/blog/square-cash/)
 
 You can now pay your friends with a simple email, processed by one of the leaders in mobile payments–[Square][3].
 
@@ -24,7 +24,7 @@ All you need is a _debit_ card. A credit card won't work because your card must 
 
 Here's how it works. <!--more-->
 
-Say you're splitting a utility bill with your roommate and you owe him $36.41 (which would be a very complicated cash payment and, if you're under 30, you might not even have a checkbook.)
+Say you're splitting a utility bill with your roommate and you owe him $36.41 (which would be a very complicated cash payment and, if you're under 30, you might not even have a checkbook).
 
 All you need for Square Cash is a debit card, an email account, and potentially a Facebook account.
 
@@ -50,7 +50,7 @@ I normally explain what the payment is for (January Utilities).
 
 <div id="attachment_3192" class="wp-caption aligncenter">
 
-![Image](/images/photo-1.jpeg)
+![An email that pays a roommate $36.41 by copying Square Cash.](/images/photo-1.jpeg)
 
   <p id="caption-attachment-3192" class="wp-caption-text">
     Your email paying a friend with Square Cash.
@@ -67,7 +67,7 @@ The first time through you'll get an email from Square asking you to register (a
 
 You'll plug in your debit card info and then be asked to link your account with your Facebook account (which I recommend because it allows you to go above the normal $250 transfer limit). If you don't have Facebook, you'll be limited in how much you can transfer.
 
-![Image](/images/photo-2.jpeg) 
+![Square Cash screen for sending $1, with a “Link Debit Card” button.](/images/photo-2.jpeg) 
 
 ### 8. Confirm the payment
 
@@ -77,4 +77,4 @@ You can download the [Square Cash](https://itunes.apple.com/us/app/square-cash/i
 
 ## Question: Have you used Square Cash? What's your experience been?
 
- [3]: square.com
+ [3]: https://squareup.com/

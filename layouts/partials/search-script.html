@@ -1,0 +1,4 @@
+{{- /* The search engine and its results: loaded by the search page, and by the field in the top
+       bar the first time someone opens it. */}}
+{{- $app := resources.Get "js/fastsearch.js" | js.Build (dict "params" (dict "fuseOpts" site.Params.fuseOpts)) | resources.Minify }}
+{{- return (slice (resources.Get "js/fuse.basic.min.js") (resources.Get "js/license.js") $app | resources.Concat "assets/js/search.js" | fingerprint) }}

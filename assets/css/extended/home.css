@@ -27,6 +27,15 @@
   font-size: clamp(1.0625rem, 1.65vw, 1.25rem);
 }
 
+/* One post for this time of day */
+.home-hero .home-moment {
+  margin-block-start: 1.1rem;
+  padding-block-start: 1rem;
+  border-block-start: 1px solid var(--rule);
+  font-size: 1.0625rem;
+}
+.home-moment b { color: var(--ink); font-weight: 600; }
+
 .home-section-head {
   display: flex;
   flex-wrap: wrap;
@@ -208,8 +217,16 @@
 }
 
 .home-browse {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .35rem 1.1rem;
   margin-block-start: 1rem;
   font-size: 0.9375rem;
+}
+
+@media (max-width: 519px) {
+  .home-browse > span:first-child { flex-basis: 100%; text-align: center; }
 }
 
 .home-favorites, .home-split {
@@ -299,8 +316,14 @@
   margin: 0;
 }
 
+/* Padding, not a margin on the card: a margin collapses out of <main> and the card ends up
+   touching the footer. */
+.home-weekly {
+  padding-block: 1.5rem 3rem;
+}
+
 .home-weekly .weekly {
-  margin-block: 1.5rem 3rem;
+  margin-block: 0;
 }
 
 .home-weekly .weekly-band {
@@ -419,7 +442,7 @@
   }
 }
 
-#home-topics, #home-favorites, .home-browse { text-align: center; }
+#home-topics, #home-favorites { text-align: center; }
 
 /* Keep the existing dark surfaces. Only the light homepage uses the sage palette. */
 html:not(.dark) .main-home:has(.home-hero) {

@@ -1,4 +1,5 @@
 ---
+retired: true
 title: Connectedness in 2009
 author: Jordan Shirkman
 type: post
@@ -22,7 +23,7 @@ In flight.
 
 Technology today has surpassed what most of us could have ever imagined. We are connected everywhere, all the time, nonstop.
 
-Not only can we have technology everwhere all the time, but we are able to connect with others everywhere all the time.
+Not only can we have technology everywhere all the time, but we are able to connect with others everywhere all the time.
 
 I could call a friend overseas on this flight or text a friend at home and tell him our flight is on time.
 
@@ -30,7 +31,7 @@ Even more impressive is the ability to find answers.
 
 One of my &#8220;friends&#8221; (and I use that term on Facebook loosely) posted a status update with the lyrics of a song. Moments later, someone asked the name of the song. A third party then chimed in and responded with the song title.
 
-But that's not what's impressive. What's impressive is that it all in a matter of seconds.
+But that's not what's impressive. What's impressive is that it all happened in a matter of seconds.
 
 What we have is a gift&#8211;a toolbox of opportunities to leverage information and communication.
 

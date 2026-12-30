@@ -12,7 +12,7 @@ categories:
 ---
 …when it comes to social media.
 
-Twitter is **not** __about _your_ lunch.  
+Twitter is **not** about _your_ lunch.  
 YouTube wasn’t designed to make _you_ famous.  
 LinkedIn isn’t for _you_ to get a job.
 
@@ -27,8 +27,8 @@ Providing an outlet for more information
 Linking your fans together
 
 **In your personal life it’s about…**  
-Helping spread ideas  
-Developing relationships through a different channel  
+Helping [spread ideas](https://jshirk.com/blog/11-reasons-to-share-your-ideas/)  
+[Developing relationships](https://jshirk.com/blog/invest-in-people/) through a different channel  
 Inspiring knowledge-seekers with insight  
 Drawing connections others wouldn’t see
 

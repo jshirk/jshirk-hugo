@@ -4,7 +4,7 @@ author: Jordan Shirkman
 type: post
 date: 2013-06-10T09:00:44+00:00
 slug: /answering-question/
-description: "A simple procedure for finding the answers to difficulty questions in faith."
+description: "A simple procedure for finding the answers to difficult questions in faith."
 categories:
   - Theology
 tags:
@@ -25,14 +25,14 @@ This isn't a perfect process, but it is a way to equip yourself in answering qu
 Instead of answering specific questions, I'd rather share ways to prepare to answer tough questions and pass along a few resources you can start checking out today.
 
 <p style="text-align: center;">
-  ![Image](/images/answering-questions.jpeg)
+  ![“Answering Tough Questions” in white and orange lettering on black.](/images/answering-questions.jpeg)
 </p>
 
 ## The Process<!--more-->
 
 ### 1. Read the Bible
 
-If we believe the Bible is the only completely inerrant book ever written, it would probably be a good idea to get familiar with it. The more I read the Bible, the more answers I find to questions, and the more confident I am that it is the true Word of God.
+If we believe the Bible is the only completely inerrant book ever written, it would probably be a good idea to get familiar with it. The more I [read the Bible](https://jshirk.com/blog/two-simple-resources-for-tracking-bible-reading/), the more answers I find to questions, and the more confident I am that it is the true Word of God.
 
 As Hebrews 4:12 says,
 
@@ -68,7 +68,7 @@ A few of my favorite resources are:
 
 ### 5. Read Solid Apologetic Books
 
-Mere Christianity by C.S. Lewis and The Reason for God by Tim Keller are a couple of my favorite books because they do such a good job of explaining the rationale behind our faith and provide tons of analogies.
+[Mere Christianity](https://www.amazon.com/dp/0060652926) by C.S. Lewis and [The Reason for God](https://www.amazon.com/dp/1594483493) by Tim Keller are a couple of my favorite books because they do such a good job of explaining the rationale behind our faith and provide tons of analogies.
 
 Really smart Christians think about really hard questions and then write books about the answers. That's great news for us.
 
@@ -90,4 +90,4 @@ For some of us, we have to get the boat closer than others. Some people are just
 
 That's not a cop-out to say, &#8220;Just believe&#8221; and have no answers. **It's a statement that frees us from having to know exactly why God does everything the way He does and simply trusting that He knows best.**
 
-## Question: How do you approach answer tough questions about Christianity? What are some of your favorite resources?
+## Question: How do you approach answering tough questions about Christianity? What are some of your favorite resources? {#question-how-do-you-approach-answer-tough-questions-about-christianity-what-are-some-of-your-favorite-resources}

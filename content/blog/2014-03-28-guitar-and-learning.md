@@ -4,30 +4,30 @@ author: Jordan Shirkman
 type: post
 date: 2014-03-28T09:00:10+00:00
 slug: /guitar-and-learning/
-description: "How I finally began to actually learn to play guitar, and what I've learned about learning."
+description: "How I finally began to actually learn to play guitar, and what I’ve learned about learning."
 categories:
   - Methodology
 
 ---
 I've tried to learn guitar a half-dozen times. By <em style="line-height: 18px;">try</em>, I mean I've pulled my guitar out of its case at least once a year. And by <em style="line-height: 18px;">learn</em> I mean I want to instantly be able to play any song like an expert.
 
-The furthest I've ever made it was three days in a row of practice. My new record is 5 weeks (and counting!)
+The furthest I've ever made it was three days in a row of practice. My new record is 5 weeks (and counting!).
 
 <p style="text-align: center;">
-  ![Image](/images/guitar.jpeg)
+  ![An acoustic guitar against a red wall.](/images/guitar.jpeg)
 </p>
 
 What changed? Well for one, my level of effort. For the rest, these are my lessons of learning guitar that apply to pretty much anything.
 
 ### 1. Replace a bad habit with a good habit
 
-Every morning I used to wake up, check Twitter, Facebook, email and my RSS feeds. I'd blink and an hour had gone by, and at that point I was definitely awake.
+Every morning I used to wake up, [check Twitter](https://jshirk.com/blog/not-social-media/), Facebook, email and my RSS feeds. I'd blink and an hour had gone by, and at that point I was definitely awake.
 
 I hated wasting time in the morning–which is definitely my most productive time of day.
 
 So I decided that I'd spend that half hour each day practicing guitar instead of milling through gobbledygook 140 characters at a time.
 
-If you're interested in habits, I recommend [The Power of Habit](http://www.amazon.com/gp/product/081298160X/ref=as_li_ss_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=081298160X&linkCode=as2&tag=thepoiofimp-20). The audiobook version is fantastic. <!--more-->
+If you're interested in [habits](https://jshirk.com/blog/build-habits/), I recommend [The Power of Habit](http://www.amazon.com/gp/product/081298160X/ref=as_li_ss_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=081298160X&linkCode=as2&tag=thepoiofimp-20). The audiobook version is fantastic. <!--more-->
 
 ### 2. Don't break the chain
 
@@ -51,17 +51,17 @@ $2 for a Learn Guitar app
 $2 for a chord app  
 $0 for a dozen library books on how to learn guitar
 
-I've decided that as I get better, I can invest more. Too often I've spent money on things I didn't continue to pursue. Let your reward for your commitment upgraded gear for your hobby. But start small. Borrow from friends.
+I've decided that as I get better, I can invest more. Too often I've spent money on things I didn't continue to pursue. Let your reward for your commitment be upgraded gear for your hobby. But start small. Borrow from friends.
 
 ### 5. Ask an expert (or watch YouTube videos)
 
 My cousin plays guitar (not the one who ended up with the subs) and he showed me some basics, made sure I was doing a few things right, and gave me some pointers. That was super helpful.
 
-Also, I found out about this great site called YouTube. People post videos on there that are sometimes helpful (normally determined by the amount of views and thumbs-up-to-thumbs-down ratio.) I search YouTube all the time when I get stuck.
+Also, I found out about this great site called YouTube. People post videos on there that are sometimes helpful (normally determined by the number of views and thumbs-up-to-thumbs-down ratio). I search YouTube all the time when I get stuck.
 
 ### 6. Get really good at the fundamentals
 
-I want to learn to play hammer ons, and solos and every single chord. But if I can't play clean chords, have a smooth strumming rhythm, or transition between chords quickly, none of the fancy stuff matters. That's hard for me.
+I want to learn to play hammer-ons and solos and every single chord. But if I can't play clean chords, have a smooth strumming rhythm, or transition between chords quickly, none of the fancy stuff matters. That's hard for me.
 
 **I want to be John Mayer on the guitar without being able to play _Twinkle, Twinkle Little Star_.**
 
@@ -77,7 +77,7 @@ A helpful book on the beginning stages of learning anything and how to maximize 
 
 ### 8. Pursue accountability and encouragement
 
-Every day Niki asks me if I played the guitar. She says she loves hearing me play (even though _I_ don't even love hearing me play). Knowing I've got someone rooting for me, and holding me accountable makes practicing that much easier.
+Every day Niki asks me if I played the guitar. She says she loves hearing me play (even though _I_ don't even love hearing me play). Knowing I've got someone rooting for me, and holding me [accountable](https://jshirk.com/blog/cant-change-alone/) makes practicing that much easier.
 
 ### 9. Learn for a reason
 
@@ -87,4 +87,4 @@ It's putting into practice [Starting with Why](https://www.youtube.com/watch?v=
 
 ## Question: What has been most helpful for you learning new skills and hobbies?
 
-###### Photo provided by [Sydesignn](http://www.sxc.hu/profile/SYdesignn)
+###### Photo provided by Sydesignn

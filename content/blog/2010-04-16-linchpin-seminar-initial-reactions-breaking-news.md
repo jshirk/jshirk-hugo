@@ -1,4 +1,5 @@
 ---
+retired: true
 title: 'Linchpin Seminar – Initial Reactions & Breaking News'
 author: Jordan Shirkman
 type: post
@@ -12,7 +13,7 @@ categories:
 ---
 Many of you know I had an incredible opportunity to attend an invitation-only seminar by Seth Godin this morning.
 
-There will undoubtedly tons of posts to follow on this unbelievable experience, but here's my initial reaction and my baptism into video blogging.
+There will undoubtedly be tons of posts to follow on this unbelievable experience, but here's my initial reaction and my baptism into video blogging.
 
 Oh, and some breaking news about Seth's future.
 

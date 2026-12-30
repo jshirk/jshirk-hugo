@@ -18,7 +18,7 @@ At its core, Goodreads is an app to manage books you’ve read, are reading, or 
 
 Goodreads encourages you to rate what you’ve read on a five-star scale, and after you rate 20 books, it starts suggesting other books in similar genres that you may enjoy.
 
-It’s highly integrated with Amazon reviews and syncs with your Kindle highlights too, thanks to its acquisition by our favorite online retailer in 2013.
+It’s highly integrated with Amazon reviews and syncs with your [Kindle highlights](https://jshirk.com/blog/kindle-ibooks-highlights/) too, thanks to its acquisition by our favorite online retailer in 2013.
 
 ## A Simple System for Sorting (and Discovering) Books
 
@@ -31,7 +31,7 @@ There are tons of other goodies inside of Goodreads. A few of my favorite featur
 - Setting a reading challenge for a calendar year and helping you track your goal
 - Following your favorite authors
 
-Maybe these features sound interesting, but joining another social network doesn’t seem worth it and adding all of your books is overwhelming. But you can start small and still enjoy the benefits of Goodreads.
+Maybe these features sound interesting, but joining another social network doesn’t seem worth it and adding all of your books is overwhelming. But you can [start small](https://jshirk.com/blog/fitness-friday-youve-gotta-start-somewhere/) and still enjoy the benefits of Goodreads.
 
 ## Getting Started
 
@@ -52,7 +52,7 @@ The last feature, comparing books, is probably my favorite. To see how your read
 
 ## Wrapping Up
 
-I know I’m late to this reader’s social paradise, but maybe you tried Goodreads and gave up or haven’t given it a shot yet. I think you should check it out. I’ve read more because of Goodreads, and it’s proven a whole lot more edifying than most of my time on social media.
+I know I’m late to this reader’s social paradise, but maybe you tried Goodreads and gave up or haven’t given it a shot yet. I think you should check it out. I’ve [read more](https://jshirk.com/blog/more-books/) because of Goodreads, and it’s proven a whole lot more edifying than most of my time on [social media](https://jshirk.com/blog/christian-social-media/).
 
 One final suggestion: take time to write a simple review—even just a few sentences—on why you liked or disliked a book. Leaving a short review forces me to personally process what I thought about a book. I’m also more inclined to start reading a book that a friend reviewed.
 

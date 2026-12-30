@@ -1,6 +1,6 @@
 ---
 title: "Iterating: First Walk, Then Run"
-description: "You have to start something before you can perfect it. Why iteration is the key, and why you can't optimize a blank slate."
+description: "You have to start something before you can perfect it. Why iteration is the key, and why you can’t optimize a blank slate."
 author: "Jordan Shirkman"
 type: post
 date: 2025-06-09T00:00:01+00:00
@@ -13,7 +13,7 @@ draft: false
 
 Newtonian physics worked pretty well for a few hundred years, even though Einstein showed that Newton didn't get everything quite right (I'm guessing plenty of physicists will say that's an understatement, but I'm not a physicist).
 
-The first iPhone didn't have a camera and the newest version takes pictures we could only dream of from a camera that fits in your pocket (!) just a few decades ago.
+The first iPhone had a terrible camera with no flash, zoom, or video, and the newest version takes pictures we could only dream of from a camera that fits in your pocket (!) just a few decades ago.
 
 As the kids say,
 
@@ -27,11 +27,11 @@ But we have to start with what we've got to move forward.
 
 You have to start something before you can perfect it. The amazing thing about life is that you get to keep improving as you go along (that's why we keep having kids—not to have better kids, but so I can be a better dad).
 
-It's hard to start something. It's not such a big deal to tweak something you're already doing. The steering wheel moves smoothly if you're in motion, but it's stuck if you aren't moving.
+It's hard to [start something](https://jshirk.com/blog/fools-never-start/). It's not such a big deal to tweak something you're already doing. The steering wheel moves smoothly if you're in motion, but it's stuck if you aren't moving.
 
-It's hard to start working out. It's easy to change what lifts you do.
+It's [hard to start working](https://jshirk.com/blog/resistance/) out. It's easy to change what lifts you do.
 
-It's hard to develop a new habit. It's not hard to add something small (what James Clear calls "habit stacking" in his fantastic book [Atomic Habits](https://www.amazon.com/dp/0735211299?tag=thepoiofimp-20]) to something you already do, like saying, "After I start the coffee maker, I will do 10 push-ups."
+It's hard to develop a new habit. It's not hard to add something small (what James Clear calls "habit stacking" in his fantastic book [Atomic Habits](https://www.amazon.com/dp/0735211299?tag=thepoiofimp-20])) to something you already do, like saying, "After I start the coffee maker, I will do 10 push-ups."
 
 It's hard to learn piano. But once you start and gain a bit of skill, learning new chords is cake.
 
@@ -46,6 +46,6 @@ Want to get in shape? Start with a walk.
 
 You can't optimize a blank slate.
 
-Start with the smallest version step toward it—a rough, ugly first draft. A *Monopoly* if you will.
+Start with the smallest step toward it—a rough, ugly [first draft](https://jshirk.com/blog/always-be-willing-to-edit/). A *Monopoly*, if you will.
 
 Iteration only happens once you’ve started. So start.

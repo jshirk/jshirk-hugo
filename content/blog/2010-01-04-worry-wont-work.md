@@ -12,25 +12,25 @@ categories:
   - Methodology
 
 ---
-Today, you have a boatload of things to accomplish. Projects to finish, errands to run, resolutions you (already) have to get back on track.
+Today, you have a boatload of things to accomplish. Projects to finish, errands to run, [resolutions](https://jshirk.com/blog/resolutions/) you (already) have to get back on track.
 
 **You have two options.** First, you can worry.
 
 <p style="text-align: center;">
-  ![Image](http://www.sxc.hu/pic/l/q/qu/qute/304347_9167.jpg)
+  ![Black-and-white photo of a boy with a worried look.](/images/304347_9167.jpg)
 </p>
 
 You can stress out about not getting them done.
 
 You can think about all of the consequences of failing to finish what you _have_ to complete today.
 
-You can theorize about all of the terrible things that will happen if you don’t pick up a gallon of milk before the day is over. Tomorrow morning you won’t be able to eat your Coco Puffs effectively crashing your schedule into a brick wall and wasting another day this week.
+You can theorize about all of the terrible things that will happen if you don’t pick up a gallon of milk before the day is over. Tomorrow morning you won’t be able to eat your Cocoa Puffs, effectively crashing your schedule into a brick wall and wasting another day this week.
 
 You might as well chalk the first full week of the New Year up as a loss if your first two working days are already down the tubes.
 
 The second option? **Take action. <span style="font-weight: normal;"></span>**
 
-The day hasn’t even started yet—what are you worrying for? **Decide what has to be completed today and make moves to ensure completion**. If you have long term goals (like running a marathon), get your butt out of bed, get to the gym, and don’t stop ‘till you get enough.
+The day hasn’t even started yet—what are you worrying for? **Decide what has to be completed today and make moves to ensure completion**. If you have long-term goals (like [running a marathon](https://jshirk.com/blog/fitness-friday-the-art-of-motivation/)), get your butt out of bed, get to the gym, and don’t stop ’til you get enough.
 
 What’s the sense in worrying about running? Just do it.
 

@@ -1,5 +1,5 @@
 ---
-title: "Don't Compare (to Anyone Here)"
+title: "Don’t Compare (to Anyone Here)"
 author: Jordan Shirkman
 type: post
 date: 2009-09-01T13:18:28+00:00
@@ -12,13 +12,13 @@ categories:
 ---
 Growing up as an only child, I didn't have anyone comparing me. I never heard, &#8220;Why can't you be more like your brother?&#8221; or &#8220;Your older sister wouldn't do that.&#8221; Nevertheless, through some [birth-order](http://www.childdevelopmentinfo.com/development/birth_order.htm) anomaly, I became super competitive.
 
-I was constantly comparing myself to others. They had better grades than me or a nicer car. They had more Pokemon Cards or a bigger Power Ranger collection. I was never content when I was looking at what others had or what they were accomplishing.
+I was constantly [comparing myself](https://jshirk.com/blog/highlight-reels/) to others. They had better grades than me or a nicer car. They had more Pokemon Cards or a bigger Power Ranger collection. I was never content when I was looking at what others had or what they were accomplishing.
 
 <p style="text-align:center;">
-  ![Image](http://thevoiceforschoolchoice.files.wordpress.com/2008/08/comparing-apples-and-oranges.jpg)
+  ![An apple and an orange balanced on either end of a scale.](/images/comparing-apples-and-oranges.jpg)
 </p>
 
-What's the solution to unhealthy competition, discontentment, and all-around disappointment? Don't compare yourself to others. If we don't have a standard of other people to compare ourselves to, how can we know when we fail?  Why would we be disappointed with what we own if we weren't comparing to what others have?
+What's the solution to unhealthy competition, [discontentment](https://jshirk.com/blog/be-content-wherever-you-are/), and all-around disappointment? Don't compare yourself to others. If we don't have a standard of other people to compare ourselves to, how can we know when we fail?  Why would we be disappointed with what we own if we weren't comparing to what others have?
 
 There's not a single person on this planet we should be comparing ourselves to. They have their own problems, their own faults, their own issues and their own debt (whether you can see it all or not).  **Comparison is what robs us of our joy** (Thanks for that quote, Sara Potter).
 
@@ -34,4 +34,4 @@ We shouldn't compare ourselves to each other because it makes us foolish, but we
 
 You (yes, you!) are one of a kind.  You've been given your own gifts, talents, and blessings because that was God's plan all along.  If the Creator of this universe isn't comparing you to over 6 billion other people, don't you think you should refrain from the compare game?
 
-Don't compare yourselves to others.  Compare yourself to Christ.  Compare yourself to the plan God has for your life.  Live out the perfect purpose for your own life, not the blueprint of someone else's.
+Don't compare yourself to others.  Compare yourself to Christ.  Compare yourself to the plan God has for your life.  Live out the perfect purpose for your own life, not the blueprint of someone else's.

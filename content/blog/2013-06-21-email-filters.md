@@ -20,13 +20,13 @@ tags:
 ---
 Email is a necessary evil and a wonderful tool for communication. It's not going anywhere anytime soon.
 
-I wanted email to waste less of my time and be more effective. I've created a system that I wanted to share to help you filter your email to save time, see the important stuff and still not miss out on good but less urgent things (like sales from your favorite brands).
+I wanted email to waste less of my time and be more effective. I've created a system that I wanted to share to help you filter your email to save time, see the important stuff and still not miss out on good but less [urgent](https://jshirk.com/blog/how-we-work/) things (like sales from your favorite brands).
 
 Here's what I do. This process is for anyone using Gmail or a Google Apps account, but I'd imagine (or hope) similar ideas could be applied to other email services.
 
-I'll share the general guidelines first and then get into the nitty gritty.
+I'll share the general guidelines first and then get into the nitty-gritty.
 
-![Image](/images/email-key.jpeg)
+![A black key on top of a blue envelope icon.](/images/email-key.jpeg)
 
 ## Regaining Control of Your Inbox Through Filters and Labels
 
@@ -36,13 +36,13 @@ If all of your email sits in your inbox, you lose track of what needs to be fini
 
 **Archiving simply moves your emails in your inbox to a virtual storage file in your email, ready for you to access whenever you need.** Not archiving is the real-world equivalent of leaving every paper you've ever touched on your desk (not archiving). Archiving is putting all those papers away once you're done with them. Bottom line: archiving rules.
 
-Only leave email that needs a response or some type of follow up in your actual inbox. My email inbox is a mini to-do list for me, completely clear of distractions from old emails which are safe and accessible in my archive (called _All Mail_ in Gmail) with a simple search.
+Only leave email that needs a response or some type of follow-up in your actual inbox. My email inbox is a mini to-do list for me, completely clear of distractions from old emails which are safe and accessible in my archive (called _All Mail_ in Gmail) with a simple search.
 
 ### 2. Create a &#8220;Newsletters&#8221; label
 
 I filter every email from brands, businesses, blog subscriptions, receipts, etc. into one label (essentially a folder) I call _Newsletters_. You can call it whatever you want.
 
-![Image](/images/Screen-Shot-2013-06-12-at-8.47.51-PM.jpeg) 
+![Gmail’s sidebar with a Compose button and mail folders.](/images/Screen-Shot-2013-06-12-at-8.47.51-PM.jpeg) 
 
 I use filters (which I'll explain shortly) to send everything that's not a direct personal communication from another human being into this Newsletters label. Those emails skip my inbox and go directly to this label, so I'm not interrupted by deals from Southwest.
 
@@ -50,7 +50,7 @@ To create a label, which in this situation will work as a folder for emails, fol
 
 &nbsp;
 
-![Image](/images/Screen-Shot-2013-06-12-at-8.48.46-PM.jpeg) 
+![Gmail’s gear menu with “Settings” highlighted.](/images/Screen-Shot-2013-06-12-at-8.48.46-PM.jpeg) 
 
 &nbsp;
 
@@ -64,7 +64,7 @@ Now you have a new label to send all of your less-important emails to.
 
 ### 3. Set up filters to keep _junk_ out of your inbox.
 
-_[This is step is a serious process, so hang tight. It's worth the 10 minutes it takes to set up. It will honestly save you endless hours in the future.]_
+_[This step is a serious process, so hang tight. It's worth the 10 minutes it takes to set up. It will honestly save you endless hours in the future.]_
 
 **A filter in email is the gatekeeper of your inbox&#8211;it decides what gets to you and what gets tossed somewhere else.**
 
@@ -74,7 +74,7 @@ Let's say a random business newsletter that _by law_ requires an option to unsub
 
 &nbsp;
 
-![Image](/images/unsubscribe.jpeg) 
+![Gmail’s search box with “unsubscribe” typed in.](/images/unsubscribe.jpeg) 
 
 &nbsp;
 
@@ -84,7 +84,7 @@ Let's say a random business newsletter that _by law_ requires an option to unsub
 
 &nbsp;
 
-![Image](/images/Screen-Shot-2013-06-12-at-8.55.07-PM.jpeg) 
+![Gmail’s search form with “unsubscribe” in the “Has the words” field.](/images/Screen-Shot-2013-06-12-at-8.55.07-PM.jpeg) 
 
 &nbsp;
 
@@ -96,7 +96,7 @@ In the next screen, you'll have about 10 options of what to do with it from dele
 
 Here's what I do for each filtered email that I want under the _Newsletters_ label:
 
-  * Check &#8220;Skip the Inbox (Archive it)&#8221; and Apply the label:&#8221; and pick _Newsletters_, the label we just created.
+  * Check &#8220;Skip the Inbox (Archive it)&#8221; and &#8220;Apply the label:&#8221; and pick _Newsletters_, the label we just created.
   * Check the box at the bottom that says &#8220;Also apply filter to matching conversations&#8221; (which retroactively moves your old emails containing the search into your Newsletters label too.)
   * To finish, click the blue Create Filter button.
 
@@ -126,11 +126,11 @@ That takes care of almost every newsletter. If any others sneak through, here's 
 
 &#8220;&#8221;@amazon.com
 
-Then create a filter from that search that skips the inbox and goes to your _Newsletters_ label. Anyone or anything that sends you an email from that domain name (you can swap Amazon for any website you get deals, offers or receipts from). The &#8220;&#8221; fills in the blank for any email address coming from that domain (like <joe@amazon.com> or <sales.deals.awesomeness@amazon.com>)
+Then create a filter from that search that skips the inbox and goes to your _Newsletters_ label. This works for anyone or anything that sends you an email from that domain name (you can swap Amazon for any website you get deals, offers or receipts from). The &#8220;&#8221; fills in the blank for any email address coming from that domain (like <joe@amazon.com> or <sales.deals.awesomeness@amazon.com>)
 
 ### 5. Saving relationships, one filter at a time
 
-One more filter tip. Tired of your uncle's email forwards but don't want to hurt his feelings and ask him to remove you from his spam list? Just filter his messages that have FWD in the subject line or contained in the body of the text. It would look like this
+One more filter tip. Tired of your uncle's email forwards but don't want to hurt his feelings and ask him to remove you from his spam list? Just filter his messages that have FWD in the subject line or contained in the body of the text. It would look like this:
 
 > From: <unclejoe@aol.com>
 > 
@@ -148,7 +148,7 @@ If the emails are pointless, unsubscribe completely. If they are valuable but no
 
 I have almost 100 filters. I didn't create them all overnight, but as pesky messages snuck through I'd just add them to the filter list. Then, they can't make it by my gatekeeper anymore.
 
-If I would have used the suggested 8 phrases I mentioned under point 4 above, I'd probably need closer to 10 than 100 filters, but no one gave me such awesome free insight.
+If I had used the suggested 8 phrases I mentioned under point 4 above, I'd probably need closer to 10 than 100 filters, but no one gave me such awesome free insight.
 
 _So_, if this was helpful, share it with someone else who needs to regain control of their email.
 

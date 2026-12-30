@@ -26,18 +26,18 @@ Often our processes slow us down and keep us from sharing what the world needs t
 Here's how to find and curate some of the most interesting links on the web, no matter what your interests are.
 
 <p style="text-align: center;">
-  ![Image](/images/magnifiying-glass.jpeg)
+  ![A blue magnifying glass icon on a gray background.](/images/magnifiying-glass.jpeg)
 </p>
 
 ## 1. [Twitter](http://twitter.com)
 
-This is where it all begins for me. **Twitter is, bar-none, the best tool for discovering great content.** Facebook is good for discovering who is having a bad day or who just got engaged, but as far as brain-stimulation, going to Facebook rather than Twitter to learn something is like going a circus instead of reading a book.
+This is where it all begins for me. **Twitter is, bar none, the best tool for discovering great content.** Facebook is good for discovering who is having a bad day or who just got engaged, but as far as brain stimulation, going to Facebook rather than Twitter to learn something is like going to a circus instead of reading a book.
 
 Here's how I curated [my list](https://jshirk.com/blog/getting-the-most-out-of-twitter/) of great people to follow on Twitter. I follow very sparingly, and I even have a more select, private list of people who share the best content, all the time.
 
 If you don't know any thought leaders in the area you're interested in, check out Twitter's [suggested list](https://twitter.com/who_to_follow/interests) of people to follow and work from there.
 
-You can also link your email account to Twitter to find people who interact with on the web. Don't assume that everyone you know is a good sharer on Twitter, but hopefully some sharp people you know are using the tool well.
+You can also link your email account to Twitter to find people you interact with on the web. Don't assume that everyone you know is a good sharer on Twitter, but hopefully some sharp people you know are using the tool well.
 
 <!--more-->
 
@@ -60,13 +60,13 @@ I like having different categories for blogs, so I can quickly find information 
 
 ## 3. [Instapaper](https://itunes.apple.com/us/app/instapaper/id288545208?mt=8&uo=4&at=11l4uN)
 
-I don't have time to read every article as soon as I come across it on Twitter or in Feedly. **Instapaper always me to click the link and save it for later to my personalized newspaper**. It saves an unlimited amount of articles, strips them of ads and the busyness of normal web pages and puts them into a clean interface for me to read later.
+I don't have time to read every article as soon as I come across it on Twitter or in Feedly. **Instapaper allows me to click the link and save it for later to my personalized newspaper**. It saves an unlimited amount of articles, strips them of ads and the busyness of normal web pages and puts them into a clean interface for me to read later.
 
-I sync my Instapaper account Tweetbot (the absolute best Twitter client for iOS) and Feedly. With a single click in either of those apps, the articles I'm interested in reading are saved. The next time I open up Instapaper, I have all of my saved articles download and ready for reading.
+I sync my Instapaper account with Tweetbot (the absolute best Twitter client for iOS) and Feedly. With a single click in either of those apps, the articles I'm interested in reading are saved. The next time I open up Instapaper, I have all of my saved articles downloaded and ready for reading.
 
 ## 4. [Buffer App](https://itunes.apple.com/us/app/buffer-for-twitter-facebook/id490474324?mt=8&uo=4&at=11l4uN)
 
-Once you read a great article in Instapaper, after curating it from Twitter or Feedly, I want to share it. The problem is, most of the time, I read a handful or dozen articles in one sitting, and sharing them all at the same time just creates noise.
+Once I read a great article in Instapaper, after curating it from Twitter or Feedly, I want to share it. The problem is, most of the time, I read a handful or a dozen articles in one sitting, and sharing them all at the same time just creates noise.
 
 So, I use Buffer to create some space (or _buffer_) between each tweet I shoot out with the article I'm sharing. **Buffer allows you to schedule up to 5 tweets at a time and pre-select times when you want them to be released to your followers.**
 
@@ -78,4 +78,4 @@ There you have it. **Curate a list of great tweeters and bloggers, save their be
 
 ## Question: How do you find and share great content?
 
-###### Photo courtesy of [jayofboy](http://www.sxc.hu/profile/jayofboy)
+###### Photo courtesy of jayofboy

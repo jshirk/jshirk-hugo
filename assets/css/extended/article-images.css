@@ -2,6 +2,16 @@
   height: auto;
 }
 
+/* An image on a line of its own sits in the middle of the column, with its credit below it. */
+.post-content .solo-image img {
+  display: block;
+  margin-inline: auto;
+}
+.post-content .solo-image + .fine-print {
+  margin-block-start: -.5rem;
+  text-align: center;
+}
+
 /* The WordPress export gives some captions a fixed inline width. */
 .post-content .wp-caption {
   max-width: 100%;

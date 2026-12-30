@@ -1,0 +1,53 @@
+{{- /* A small calculator inside an article: {{< calculator "coffee" >}}, "subscription" or "seed".
+       assets/js/calculator.js does the math and shows the card, so without JavaScript nothing
+       half-working appears. The numbers it starts from are the article's own. Feeds leave it out
+       (calculator.rss.xml). */ -}}
+{{- $kind := .Get 0 -}}
+{{- $js := resources.Get "js/calculator.js" | minify | fingerprint -}}
+<form class="calc calc-{{ $kind }}" data-calc="{{ $kind }}" aria-labelledby="calc-title" hidden>
+{{- if eq $kind "coffee" }}
+  <p class="calc-title" id="calc-title">How much coffee do I need?</p>
+  <fieldset class="calc-mugs">
+    <legend>Mugs</legend>
+    {{- range seq 4 }}
+    <label><input type="radio" name="mugs" value="{{ . }}"{{ if eq . 3 }} checked{{ end }}><svg viewBox="0 0 32 28" width="38" height="33" aria-hidden="true"><path class="mug-fill" d="M4 5h18v14q0 5-5 5H9q-5 0-5-5z"/><path d="M4 5h18v14q0 5-5 5H9q-5 0-5-5zM22 9h2.5q3.5 0 3.500 4t-3.5 4H22"/></svg><span>{{ . }}</span></label>
+    {{- end }}
+  </fieldset>
+  <dl class="calc-results" aria-live="polite">
+    <div><dt>Coffee</dt><dd><span data-out="coffee">50</span><small>grams</small></dd></div>
+    <div><dt>Water</dt><dd><span data-out="water">750</span><small>grams</small></dd></div>
+    <div><dt>Temperature</dt><dd>195° F<small>90.5° C</small></dd></div>
+  </dl>
+{{- else if eq $kind "subscription" }}
+  <p class="calc-title" id="calc-title">What does it really cost?</p>
+  <fieldset class="calc-modes">
+    <legend class="home-visually-hidden">How you pay for it</legend>
+    <label><input type="radio" name="mode" value="monthly" checked><span>I pay every month</span></label>
+    <label><input type="radio" name="mode" value="once"><span>I buy it once</span></label>
+  </fieldset>
+  <div class="calc-fields" data-mode="monthly">
+    <label>Dollars a month<input type="number" name="price" min="0" max="99999" step="any" inputmode="decimal" value="10"></label>
+    <label>Years<input type="number" name="years" min="0" max="99" step="any" inputmode="decimal" value="5"></label>
+  </div>
+  <div class="calc-fields" data-mode="once" hidden>
+    <label>Price in dollars<input type="number" name="price" min="0" max="999999" step="any" inputmode="decimal" value="120"></label>
+    <label>Years it will last<input type="number" name="years" min="0" max="99" step="any" inputmode="decimal" value="5"></label>
+  </div>
+  <p class="calc-answer" aria-live="polite"><strong data-out="total">$600</strong> <span data-out="note">over 5 years</span></p>
+{{- else if eq $kind "seed" }}
+  <p class="calc-title" id="calc-title">What will this seed grow into?</p>
+  <div class="seed-row">
+    <svg viewBox="0 0 60 72" width="60" height="72" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M8 68q22-7 44 0"/>
+      <g class="seed-plant"><path d="M30 64V14"/><path class="leaf" d="M30 54q-12 0-14-10 13-1 14 10z"/><path class="leaf" d="M30 45q12 0 14-10-13-1-14 10z"/><path class="leaf" d="M30 35q-11 0-13-9 12-1 13 9z"/><path class="leaf" d="M30 27q10 0 12-9-11-1-12 9z"/><path class="leaf" d="M30 16q-7-5 0-13 7 8 0 13z"/></g>
+    </svg>
+    <div>
+      <label for="calc-minutes">Minutes a day: <output data-out="minutes" for="calc-minutes">15</output></label>
+      <input type="range" id="calc-minutes" name="minutes" min="1" max="60" value="15">
+      <p class="calc-answer" aria-live="polite"><strong data-out="hours">91 hours</strong> <span data-out="note">in a year of doing it every day</span></p>
+    </div>
+  </div>
+{{- else }}{{ errorf "Unknown calculator %q on %s" $kind .Page.RelPermalink }}
+{{- end }}
+</form>
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>

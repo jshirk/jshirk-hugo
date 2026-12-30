@@ -18,9 +18,9 @@ Last Friday our Missional Team Leader for Campus Crusade for Christ, Brian McCol
 
 Jonathan asked this man to follow him into a wildly outnumbered battle.  The odds were stacked against them.  Despite the outlook from the follower’s view, he said yes—instantly—without hesitation.
 
-Are you the type of leader that can inspire followers to go with you into an incredible battle?  Will those your leading be with you “heart and soul?”
+Are you the type of [leader](https://jshirk.com/blog/the-style-of-servant-leadership/) that can inspire followers to go with you into an incredible battle?  Will those you’re leading be with you “heart and soul”?
 
-How confident are your followers about where they are being led?  Are you the kind of leader who is unsure of direction, [leading without vision](http://jshirkman.wordpress.com/2009/10/06/leading-with-vision/), unaware of what your followers are capable of?  Or are you a leader who has served followers and trusted in their abilities when times were tough?
+How confident are your followers about where they are being led?  Are you the kind of leader who is unsure of direction, [leading without vision](https://jshirk.com/blog/leading-with-vision/), unaware of what your followers are capable of?  Or are you a leader who has served followers and trusted in their abilities when times were tough?
 
 **The more effectively you lead your troops, the more their trust in you and loyalty to you will grow.** The odds may seem stacked against you, but if you are confident about your calling, your followers will be right behind you, saying yes to your requests without hesitation.
 

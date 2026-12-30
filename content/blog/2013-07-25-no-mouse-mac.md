@@ -14,13 +14,13 @@ tags:
   - time saver
 
 ---
-The mouse was a beautiful invention for the personal computer. But it's mostly unnecessary. I still use it quite often, but I'm trying to move more swiftly through the digital world, rocking the keyboard instead of the mouse. It's faster because you don't have to move your hands and waste time repositioning (wow, I'm a nerd).
+The mouse was a beautiful invention for the personal computer. But it's mostly unnecessary. I still use it quite often, but I'm trying to move more swiftly through the digital world, rocking the keyboard instead of the mouse. It's faster because you don't have to move your hands and [waste time](https://jshirk.com/blog/simplify-workflow/) repositioning (wow, I'm a nerd).
 
 _(Confession: I just used the mouse and now I'm kicking myself. I definitely haven't mastered this yet.)_
 
 If you're ready to be so fast and so furious, so you can get back to the things that matter, check out my favorite shortcuts below.
 
-[![Image](/images/keyboard.jpeg)](https://jshirk.com/blog/no-mouse-mac)
+[![Close-up of a low-profile white keyboard.](/images/keyboard.jpeg)](https://jshirk.com/blog/no-mouse-mac/)
 
 I haven't included every keyboard shortcut, but only the ones that I find the most helpful. I'd love to hear what some of your favorite shortcuts are in the comments.<!--more-->
 
@@ -66,7 +66,7 @@ Shift &#8211; Cmd &#8211; 3 &#8211; Screenshot
 
 Shift &#8211; Cmd &#8211; 4 &#8211; Screenshot with a cursor for selected text (you'll have to use your mouse here)
 
-Cmd &#8211; Shift &#8211; Open Spotlight (or [Alfred](http://alfredapp.com), if you change your preferences)
+Cmd &#8211; Space &#8211; Open Spotlight (or [Alfred](http://alfredapp.com), if you change your preferences)
 
 Option &#8211; arrow up/down &#8211; Move to the beginning / end of each paragraph in written text
 
@@ -76,7 +76,7 @@ Cmd &#8211; S &#8211; Save
 
 ## Evernote
 
-_Note: These shortcuts work if Evernote is running in background too and can be customized in Evernote preferences_
+_Note: These shortcuts work if Evernote is running in the background too and can be customized in Evernote preferences_
 
 Ctrl &#8211; Cmd &#8211; E &#8211; Search Evernote
 
@@ -110,8 +110,8 @@ r &#8211; Reply to message
 
 e &#8211; Archive
 
-If you want to get really fancy with keyboard shortcuts, I highly recommend the app [SizeUp](http://www.irradiatedsoftware.com/sizeup/) which allows you to use keyboard shortcuts to resize your windows. I'm a big fan and don't know how I lived without it before. It makes taking notes in one program while reading an article or watching a video in another an absolute breeze.
+If you want to get really fancy with keyboard shortcuts, I highly recommend the app [SizeUp](http://www.irradiatedsoftware.com/sizeup/), which allows you to use keyboard shortcuts to resize your windows. I'm a big fan and don't know how I lived without it before. It makes taking notes in one program while reading an article or watching a video in another an absolute breeze.
 
 ## Question: What are your favorite keyboard shortcuts?
 
-###### Photo provided by [milkkis](http://www.sxc.hu/profile/milkkis)
+###### Photo provided by milkkis

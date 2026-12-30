@@ -14,13 +14,13 @@ categories:
 ---
 **My name is Jordan, and I have a pride issue.** I’m glad I got that out there.  It feels _good_.  I’m going to keep at this.  I get too big for my britches, I think I’m better than I am, and I feel like I deserve what I have much more than I would ever care to admit.  I’m working on that.  _Pray for me._
 
-Yesterday I had an opportunity to chat with a friend of mine about pride, and we studied [Luke 18: 9 – 14](http://www.biblegateway.com/passage/?search=Luke%2018:%209-14&version=NIV).  The scripture is a parable about a Pharisee and a tax collector.  Essentially, the Pharisee is an arrogant, self-righteous, boasting dirtball (my words), who walks around with a sense of entitlement and thinks he deserves God’s grace and mercy.
+Yesterday I had an opportunity to chat with a friend of mine about pride, and we studied [Luke 18: 9 – 14](http://www.biblegateway.com/passage/?search=Luke%2018:%209-14&version=NIV).  The scripture is a parable about a [Pharisee](https://jshirk.com/blog/3-step-pharisee/) and a tax collector.  Essentially, the Pharisee is an arrogant, self-righteous, boasting dirtball (my words), who walks around with a sense of entitlement and thinks he deserves God’s grace and mercy.
 
 The tax collector is a humble servant who doesn’t even feel he is fit to be anywhere near the altar in the temple.  He realizes he’s soaked in sin, and he asks the Lord for mercy because he knows he’s unworthy of anything God gives him.
 
 Who are you in that parable?  Me—**I’m the Pharisee**.  I’m sorry if you were expecting a different answer.  I let things go to my head faster than you can say “Pharisee.”  It’s disgusting.  It’s shameful.  **It’s something I pray about daily.**
 
-Some people might not notice my pride, others might see that at times I’ve got a bigger head than [Stewie from Family Guy](http://en.wikipedia.org/wiki/Stewie_Griffin).  This post is by no means meant to illicit “I know people _way_ more prideful than you” responses.  I’m not comparing myself to them—that’s not where my standard is set.
+Some people might not notice my pride, others might see that at times I’ve got a bigger head than [Stewie from Family Guy](http://en.wikipedia.org/wiki/Stewie_Griffin).  This post is by no means meant to elicit “I know people _way_ more prideful than you” responses.  I’m not [comparing myself](https://jshirk.com/blog/highlight-reels/) to them—that’s not where my standard is set.
 
 John Calvin makes an eloquent analogy in _[The Institutes of the Christian Religion](http://www.ccel.org/ccel/calvin/institutes.iii.ii.html)_. Calvin says that when we compare ourselves to things on this earth, when we are looking down at this terrestrial place, we’re pretty pleased with our “own righteousness, wisdom and virtue; we address ourselves in the most flattering terms.”  It’s true—**when we set our eyes on the earth, it’s easy to become prideful—we’re comparing to something below us, something that can be attained.**
 

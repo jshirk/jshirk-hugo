@@ -4,7 +4,7 @@ author: Jordan Shirkman
 type: post
 date: 2013-10-02T09:00:24+00:00
 slug: /crazy-busy/
-description: "A look at Kevin DeYoung's latest book, Crazy Busy."
+description: "A look at Kevin DeYoung’s latest book, Crazy Busy."
 categories:
   - Theology
 tags:
@@ -17,13 +17,13 @@ I can't remember the last time I asked someone how they were doing and &#8220;bu
 
 Busyness is cool. It's a sign of importance. It says, &#8220;I have a demanding job, family, and life&#8221; and sometimes adds, &#8220;and I'm not afraid to let you know.&#8221; It's not always in pride. In reality, most of us _are_ busy. It's a badge of honor worn proudly, and we can't help but let people see it.
 
-[![Image](/images/crazy-busy.jpeg)](https://jshirk.com/blog/crazy-busy)
+[![Kevin DeYoung’s Crazy Busy cover, with a running figure on a green background.](/images/crazy-busy.jpeg)](https://jshirk.com/blog/crazy-busy/)
 
-[Kevin DeYoung](http://thegospelcoalition.org/blogs/kevindeyoung/), one of my favorite authors, has written a &#8220;mercifully short book&#8221; about busyness–_[Crazy Busy](http://goo.gl/CIrZzh)._
+[Kevin DeYoung](http://thegospelcoalition.org/blogs/kevindeyoung/), one of my favorite authors, has written a &#8220;mercifully short book&#8221; about busyness–_[Crazy Busy](https://www.amazon.com/dp/1433533383)._
 
-I appreciate DeYoung because although he's significantly smarter than me, he writes in a clear way, with well-thought through concepts that get to the heart of the matter. He's not afraid to share his own journey and struggles, which line the pages of _Crazy Busy_ in an honest and helpful way.
+I appreciate DeYoung because although he's significantly smarter than me, he writes in a clear way, with well-thought-through concepts that get to the heart of the matter. He's not afraid to share his own journey and struggles, which line the pages of _Crazy Busy_ in an honest and helpful way.
 
-Weighing in at just over 100 and some pages, _Crazy Busy_ is crazy short. It's made up of 10 chapters, with the majority of the book being seven diagnostic chapters that help us identify the roots of our busyness.<!--more-->
+Weighing in at 100 and some pages, _Crazy Busy_ is crazy short. It's made up of 10 chapters, with the majority of the book being seven diagnostic chapters that help us identify the roots of our busyness.<!--more-->
 
 The main seven diagnoses are:
 
@@ -37,9 +37,9 @@ The main seven diagnoses are:
 
 The greatest strength of the book is in the questions that are posed and the problems that lead to our busyness.
 
-While _Crazy Busy_ excels in diagnostics, it falls short in a lengthy list of practical applications. **DeYoung gives a simple solution to our busyness: sit at the feet of Jesus. Spend time in prayer and in His word. Connect with the Lord. That's it.**
+While _Crazy Busy_ excels in diagnostics, it falls short in a lengthy list of practical applications. **DeYoung gives a simple solution to our busyness: sit at the feet of Jesus. Spend time in [prayer](https://jshirk.com/blog/a-praying-life/) and in His word. Connect with the Lord. That's it.**
 
-[Others](http://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&ved=0CCsQFjAA&url=http%3A%2F%2Fwww.challies.com%2Fbook-reviews%2Fcrazy-busy&ei=7vBKUvz5JrH8yAGBmIDQBQ&usg=AFQjCNFk7upOWTuqOk54H6mJmo7SkaBGZA&bvm=bv.53371865,d.aWc) find fault with this conclusion to the book, but is the solution to a busy life adding lots of application points? **Will a 20-point checklist solve our dilemma of busyness?**
+[Others](http://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&ved=0CCsQFjAA&url=http%3A%2F%2Fwww.challies.com%2Fbook-reviews%2Fcrazy-busy&ei=7vBKUvz5JrH8yAGBmIDQBQ&usg=AFQjCNFk7upOWTuqOk54H6mJmo7SkaBGZA&bvm=bv.53371865,d.aWc) find fault with this conclusion to the book, but is the solution to a busy life adding lots of application points? **Will a 20-point [checklist](https://jshirk.com/blog/11-to-dos-and-donts-of-making-lists/) solve our dilemma of busyness?**
 
 I don't think so. And so, like a good doctor trying to cure the disease instead of simply eradicating the symptoms, DeYoung helps us by asking the right questions, getting to the root issue, and offering a simple solution: **we need more Jesus**.
 
@@ -51,7 +51,7 @@ More money, more problems. The constant upkeep of all of our stuff keeps us busy
 
 ### Busyness kills more Christians than bullets.
 
-It's certainly true in America. Busyness is a soul-strangler, and even if it doesn't kill us, it wears us down, causes us to sin, and helps us lose sight of Jesus.
+It's certainly true in America. [Busyness is a soul-strangler](https://jshirk.com/blog/fitness-friday-the-need-to-breathe/), and even if it doesn't kill us, it wears us down, causes us to [sin](https://jshirk.com/blog/sin-is-crime/), and helps us lose sight of Jesus.
 
 ### Busyness does not mean you are a faithful or fruitful Christian. It only means you are busy, just like everyone else.
 
@@ -67,7 +67,7 @@ Busyness isn't a sin. But let's be busy with the right things.
 
 ### Understand that people often say “I’m busy” because saying “I have many priorities in life and right now you aren’t one of them” would be too painful. Don’t think it rude if some people have less availability for you than you have for them. And don’t begrudge people the time you are so desperately fighting for. Unless we’re God, none of us deserve to be the priority for everyone else all the time.
 
-This is a tough truth to accept, but it's dead on. So don't be enraged when people don't make time for you by simply saying, &#8220;I'm busy.&#8221; It's an incomplete answer, but it's a euphemism you should embrace, because the full truth is hard and hurtful.
+This is a tough truth to accept, but it's dead-on. So don't be enraged when people don't make time for you by simply saying, &#8220;I'm busy.&#8221; It's an incomplete answer, but it's a euphemism you should embrace, because the full truth is hard and hurtful.
 
 ### What is wrong—and heartbreakingly foolish and wonderfully avoidable—is to live a life with more craziness than we want because we have less Jesus than we need.
 

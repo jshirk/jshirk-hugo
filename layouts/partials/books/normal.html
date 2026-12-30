@@ -1,0 +1,2 @@
+{{- /* Text without differences in quotes, dashes and spaces, to compare a line with its article. */ -}}
+{{- return (. | htmlUnescape | replaceRE `[‘’]` "'" | replaceRE `[“”]` `"` | replaceRE `[–—]` "-" | replaceRE `[\s\p{Z}]+` " " | strings.TrimSpace) -}}

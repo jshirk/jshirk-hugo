@@ -4,19 +4,19 @@ author: Jordan Shirkman
 type: post
 date: 2014-05-06T09:00:00+00:00
 slug: /marrying-nonchristian/
-description: "A list of blessings a Christian would miss out on by getting hitched to someone who doesn't follow Jesus."
+description: "A list of blessings a Christian would miss out on by getting hitched to someone who doesn’t follow Jesus."
 categories:
   - Theology
 
 ---
 My wife Niki loves Jesus. Really loves him. Loves him more than me, officially, and lives her life boldly for him. I couldn't be more grateful.
 
-But there are people in my life–friends, family members, acquaintances–who are Christians but who don't have a significant other that has a true relationship with Jesus.
+But there are people in my life–friends, family members, acquaintances–who are Christians but who don't have a significant other who has a true relationship with Jesus.
 
 Sometimes people are already married when they meet Jesus. This post is not for them.
 
 <div id="attachment_3237" style="width: 710px" class="wp-caption aligncenter">
-  ![Image](/images/wedding-hands.jpeg)
+  ![Black-and-white photo of a couple’s hands with wedding rings over a bouquet.](/images/wedding-hands.jpeg)
   
   <p id="caption-attachment-3237" class="wp-caption-text">
     Photo by Gregory Bodwell ©
@@ -29,7 +29,7 @@ The more I think about my relationship with the Lord, and with Niki, the more gr
 
 If you think all you'll be doing is disobeying God by marrying a non-Christian (and surely, as Paul reminds us in 2 Corinthians 6:14 [footnote]Do not be unequally yoked with unbelievers. For what partnership has righteousness with lawlessness? Or what fellowship has light with darkness?[/footnote] that should be reason enough to not sin), let me share with you what you won't experience by marrying a non-Christian.<!--more-->
 
-  1. Your spouse won't pray for you when you're overwhelmed and anxious.</p> 
+  1. Your spouse won't pray for you when you're overwhelmed and anxious. 
   2. Your spouse can't model a faithful walk with Jesus to encourage you in your own faith.
 
   3. Your spouse won't remind you of scripture that draws you to the Lord in difficult seasons.
@@ -38,7 +38,7 @@ If you think all you'll be doing is disobeying God by marrying a non-Christian (
 
   5. Your spouse won't understand why you want to give money to the Lord via your church or missions.
 
-  6. Your spouse won't be a part of your family worship.
+  6. Your spouse won't be a part of your [family worship](https://jshirk.com/blog/family-worship/).
 
   7. Your spouse won't sing with you as you worship the Lord.
 

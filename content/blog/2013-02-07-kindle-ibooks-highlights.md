@@ -18,13 +18,13 @@ tags:
   - workflow
 
 ---
-I still prefer physical books to eBooks, but one thing I love about eBooks is having all of my notes and highlights already digitally documented.
+I still prefer physical books to eBooks, but one thing I love about eBooks is having all of my [notes and highlights](https://jshirk.com/blog/book-maximizing/) already digitally documented.
 
 Unfortunately, Amazon and Apple don't make saving your notes in a clean format simple. Since I'm a fanatic when it comes to organization and digital hygiene, this is not acceptable (more on how to fix that later).
 
 If you are just looking to get all of your notes and save them in a document, PDF or paper copy (because you hate trees and have filing cabinets from the 1980s) here's the quick and dirty process.
 
-![Image](/images/kindle-ibooks-notes.jpeg) 
+![Apple Books and Kindle app icons side by side.](/images/kindle-ibooks-notes.jpeg) 
 
 <!--more-->
 
@@ -56,7 +56,7 @@ This is easiest to do from a laptop or desktop, but could be done from an iPad o
   * Click in the top right corner where it says _You have x highlighted passages. You have x notes._
   * Click and hold at the beginning of your first highlighted passage and scroll to the bottom of the book's highlights. If you want to highlight all of your books, just keep scrollin', baby.
   * Copy the selection and then paste into a document editor.
-  * Click Print if you don't know how to find documents you've previously save to your computer.
+  * Click Print if you don't know how to find documents you've previously saved to your computer.
 
 You now have your notes from Kindle or iBooks. However, they have all kinds of formatting junk around them. Let's cut out all of that extra stuff and make them presentable.
 
@@ -66,9 +66,7 @@ Find and replace will save your life here. (Moms, to use Find and Replace, open 
 
 ## **Formatting iBooks Notes**
 
-## 
-
-With iBooks, copy and paste the date and chapter title together and put it in Find portion of the box. (If you want to save the first instance of the chapter title for future reference, just change the title name from Chapter Nine to Chapter 9 or vice versa, depending on what the default format is).
+With iBooks, copy and paste the date and chapter title together and put it in the Find portion of the box. (If you want to save the first instance of the chapter title for future reference, just change the title name from Chapter Nine to Chapter 9 or vice versa, depending on what the default format is).
 
 For example, that's what I'm doing with Kevin DeYoung's _The Hole in Our Holiness._ The chapter title format is, &#8220;Chapter One: Minding the Gap&#8221;. I change the first instance to &#8220;Chapter **_1_**: Mind the Gap&#8221; and then copy and paste the next instance, along with the date highlighted, into the find and replace box.
 
@@ -90,8 +88,8 @@ You'll do a find and replace for each of these phrases (individually, because fo
   * Delete this highlight
   * Read more at location
 
-You'll notice there's still a bullet point and a location number listed at the end of each highlight. I was going to try to explain a way to partially remove those numbers, but that process would still leave the bullet point, and other numbers that are actually written in the book sometimes get removed to. So the last step, if you feel you must, is to individually delete out each bullet point and location number. Or you can just leave it and know the world won't stop turning.
+You'll notice there's still a bullet point and a location number listed at the end of each highlight. I was going to try to explain a way to partially remove those numbers, but that process would still leave the bullet point, and other numbers that are actually written in the book sometimes get removed too. So the last step, if you feel you must, is to individually delete out each bullet point and location number. Or you can just leave it and know the world won't stop turning.
 
-Now what do you do with those beautifully format highlights and notes? I've recently started saving these book notes into [Evernote](https://jshirk.com/blog/evernote-uses/) so I can retrieve them when I need them.
+Now what do you do with those beautifully formatted highlights and notes? I've recently started saving these book notes into [Evernote](https://jshirk.com/blog/evernote-uses/) so I can retrieve them when I need them.
 
 ### Questions: How do you keep your book highlights stored? Have you used this approach to saving eBook notes before? Any other suggestions?

@@ -9,15 +9,15 @@ categories:
   - Methodology
 
 ---
-Mediocrity is the new &#8220;world changing&#8221;. Not everyone has the gusto to strive for this type of life, but for those who have the courage to not make a difference here's how to get started.
+Mediocrity is the new &#8220;world changing&#8221;. Not everyone has the gusto to strive for this type of life, but for those who have the courage to not make a difference, here's how to get started.
 
-[![Image](/images/mediocrity.jpeg)](https://jshirk.com/blog/mediocrity-guide)
+[![“A Starter Guide to Mediocrity” on an orange background with a white seal.](/images/mediocrity.jpeg)](https://jshirk.com/blog/mediocrity-guide/)
 
 ## Get into debt
 
 Don't have enough cash to buy what you want right now? _No problem!_ Max out your credit cards (the reward points make it worth it), take out fat student loans so you can spring break with your friends, and once you graduate and get a big-girl job making more than you ever have in your life, buy a house with nothing down and snag a car on lease (so you can turn it in and get a newer model in a couple of years).
 
-Budgeting is for people who are dumb. Just keep a mental tab of how much is coming in and going out and loosely track the figures. If you end up maxing a card out, just do a balance transfer. _Easy peezy!_
+Budgeting is for people who are dumb. Just keep a mental tab of how much is coming in and going out and loosely track the figures. If you end up maxing a card out, just do a balance transfer. _Easy peasy!_
 
 ## Be stingy
 
@@ -33,11 +33,11 @@ Nice guys finish last. You have to break some hearts and crush some dreams on th
 
 ## Trust no one
 
-See above. Nobody cares about your well being. Don't let anyone in and nobody gets hurt.
+See above. Nobody cares about your well-being. Don't let anyone in and nobody gets hurt.
 
 ## Don't take responsibility
 
-Blame shift. Find scapegoats. Refuse to admit fault and _certainly_ don't apologize. If you take the fall at work, you're going to get fired. And when it comes to arguments with your spouse, you're going to lose all control if you admit you were wrong. Don't back down, especially when you know you were at fault.
+Blame shift. Find scapegoats. Refuse to admit fault and _certainly_ don't apologize. If you take the fall at work, you're going to get fired. And when it comes to [arguments with your spouse](https://jshirk.com/blog/on-marriage-and-commitment/), you're going to lose all control if you admit you were wrong. Don't back down, especially when you know you were at fault.
 
 ## Complain
 
@@ -45,11 +45,11 @@ Can't catch a break at work? Wife always nagging? Fantasy football team not perf
 
 ## Don't take risks&#8230;
 
-Play it safe. Have a great idea that could help a lot of people and really make a difference? File that away for when you're retired in the Bahamas and have nothing to lose. Besides, it will only get easier to take risks as life goes on, once you have a mortgage, family and increased responsibility, making the leap to your _genius_ idea will be far easier.
+[Play it safe](https://jshirk.com/blog/fools-never-start/). Have a great idea that could help a lot of people and really make a difference? File that away for when you're retired in the Bahamas and have nothing to lose. Besides, it will only get easier to take risks as life goes on. Once you have a mortgage, family and increased responsibility, making the leap to your _genius_ idea will be far easier.
 
 ## &#8230;Unless you're playing the lottery
 
-That's how you'll make it big! A $500 million jackpot is on the line? _Somebody _has to win. And you have to buy the tickets to have a chance. Don't miss out on this practically surefire way to rockstar status.
+That's how you'll make it big! A $500 million jackpot is on the line? _Somebody_ has to win. And you have to buy the tickets to have a chance. Don't miss out on this practically surefire way to rockstar status.
 
 ## Stop reading books
 
@@ -57,7 +57,7 @@ Why read a book when you can just watch the movie in less than half the time? Th
 
 ## Watch more TV
 
-How will you know what to buy if you don't see the ads? What will you talk about at the water cooler if you haven't seen the latest game, Miley Cirus' latest performance or find out the truth when Dr. Oz lifts the veil on the day's latest food scandal? Make sure you have a DVR to record when the best reality shows overlap.
+How will you know what to buy if you don't see the ads? What will you talk about at the water cooler if you haven't seen the latest game, Miley Cyrus' latest performance or found out the truth when Dr. Oz lifts the veil on the day's latest food scandal? Make sure you have a DVR to record when the best reality shows overlap.
 
 ## Put things off
 
@@ -65,7 +65,7 @@ If it can wait until tomorrow, let it. Why bother with getting things done today
 
 ## Reject faith
 
-Believing in God is for kids. This life is all there is so get all you can while you can. If you do decide to go to church, make sure you only attend services on Sunday and certainly don't believe the Bible&#8211;you're there to simply keep up appearances. That's just a book of out-of-date moral principles. Certainly don't go overboard and become some type of Jesus Freak. He was a good teacher, but he certainly wasn't the Son of God.
+Believing in God is for kids. This life is all there is, so get all you can while you can. If you do decide to go to church, make sure you only attend services on Sunday and certainly don't believe the Bible&#8211;you're there to simply keep up appearances. That's just a book of out-of-date moral principles. Certainly don't go overboard and become some type of Jesus Freak. He was a good teacher, but he certainly wasn't the Son of God.
 
 ## Cheat, scheme, and steal
 
@@ -73,11 +73,11 @@ Don't worry about paying taxes on those stacks of cash you made on the side. For
 
 ## Forget monogamy
 
-You know the Bible actually endorses polygamy. And human beings are _animals_. We're sexual creatures. If your marriage works out, ok. But if you have to cheat here and there, do what you have to do. A long-lasting relationship doesn't jive with a fulfilling life.
+You know the Bible actually endorses polygamy. And human beings are _animals_. We're sexual creatures. If your marriage works out, ok. But if you have to cheat here and there, do what you have to do. A long-lasting relationship doesn't jibe with a fulfilling life.
 
 ## Arrogance is underrated
 
-Puff out your chest, be sure everyone knows your accomplishments and be sure to mention your latest achievement in any conversation. People need to know that you're a big deal. (If you're not a big deal yet, fake it 'till you make it, get some leather-bound books and spray your apartment with a rich mahogany scent.)
+Puff out your chest, be sure everyone knows your accomplishments and be sure to mention your latest achievement in any conversation. People need to know that you're a big deal. (If you're not a big deal yet, fake it 'til you make it, get some leather-bound books and spray your apartment with a rich mahogany scent.)
 
 ## Stress over the small things
 
@@ -93,7 +93,7 @@ Do what other people tell you to do (especially if it _feels good_). Make sure e
 
 ## Gossip. A lot.
 
-Talk about how other people spend their money to make yourself feel better. Call people's character into question without so much as a an actual face-to-face conversation with them. Judge solely from outward appearances. When you run out of TV shows and sports games to talk about, the next most obvious topic is people you know and pretend to like.
+Talk about how other people spend their money to make yourself feel better. Call people's character into question without so much as an actual face-to-face conversation with them. Judge solely from outward appearances. When you run out of TV shows and sports games to talk about, the next most obvious topic is people you know and pretend to like.
 
 ## Always (and only) look out for number one
 

@@ -148,6 +148,39 @@
   color: var(--primary);
 }
 
+.write-back { margin-block-start: 1.75rem; }
+.write-back .site-button { gap: .6rem; border-radius: 2em; }
+.practice + .break-invite, .write-back + .practice { margin-block-start: 2rem; }
+
+/* A short read for people who finish a long one */
+.break-invite {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem 1rem;
+  margin-block-start: 2.5rem;
+  color: var(--secondary);
+}
+.break-invite[hidden] { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .break-invite button:is(:hover, :focus-visible) .steam { animation: drift-up 1.8s ease-out 2; }
+}
+
+/* "What I'd say now" at the top of an older article (data/now.yaml) */
+.now-note {
+  max-inline-size: 68ch;
+  margin: 0 auto 1.75rem;
+  padding: 1.1rem 1.35rem 1.2rem;
+  border: 1px solid var(--rule);
+  border-inline-start: 4px solid var(--accent);
+  border-radius: 8px;
+  background: var(--paper-2);
+}
+.now-note h2 { margin: 0 0 .4rem; font-size: 1.5rem; line-height: 1.2; }
+.now-note p { margin: 0; text-wrap: pretty; }
+.now-note p + p { margin-block-start: .75rem; }
+.now-note a { color: var(--accent); text-decoration: underline; text-underline-offset: .18em; }
+
 .author-note p a {
   color: var(--accent);
   text-decoration: underline;

@@ -19,7 +19,7 @@ So how do you attract more followers (the real life kind, most importantly, but 
 **Authenticity and Engagement.**
 
 <div style="width: 412px" class="wp-caption aligncenter">
-  ![Image](http://www.sxc.hu/pic/l/o/od/odyar/1228264_46871429.jpg)
+  ![A chain stretching out of focus into the distance.](/images/1228264_46871429.jpg)
   
   <p class="wp-caption-text">
     Photo provided by Odyar
@@ -27,7 +27,7 @@ So how do you attract more followers (the real life kind, most importantly, but 
 </div>
 
 <p style="text-align: left;">
-  Don't be afraid of who you are. Whoever you are, wherever your from, there are people who want to know the real you. Not everyone will give you a chance, and that's their loss. People crave authentic, engaging leaders.
+  Don't be afraid of who you are. Whoever you are, wherever you're from, there are people who want to know the real you. Not everyone will give you a chance, and that's their loss. People crave [authentic](https://jshirk.com/blog/authenticity/), engaging leaders.
 </p>
 
 ## The Two Keys
@@ -37,13 +37,13 @@ Don't hide who you are. Don't be embarrassed by your interests. Don't conform to
 
 It's clear when people are putting on an act. Be who you were created to be. Embrace your passion for stamp collecting or your obsession with scrapbooking. **There is no normal.** 
 
-****But there is a huge problem with trying to be what other people consider normal at the cost of your sincerity and authenticity.
+But there is a huge problem with trying to be what other people consider normal at the cost of your sincerity and authenticity.
 
 Do what you love. Lead people who are interested in what you're interested in. They need you.
 
 2. **Engagement**
 
-****You can't be a leader without followers. You won't have followers if they don't know who you are.
+You can't be a leader without followers. You won't have followers if they don't know who you are.
 
 When people reach out to you, you must respond. You have to comment when they say something interesting, you have to encourage when they do something spectacular.
 

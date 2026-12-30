@@ -20,19 +20,17 @@ tags:
   - unfollow
 
 ---
-<!--?xml version="1.0" encoding="UTF-8" standalone="no"?-->
-
 I gave up on major news outlets a long time ago. I haven't had cable in years. I am _not_ a neanderthal.
 
-I don't need news from traditional sources. I heard that Osama Bin Laden had been killed, about the tragedy at Sandy Hook, and that Ohio University beat Michigan in the NCAA Men's Basketball tournament in 2012&#8211;all from Twitter.
+I don't need news from traditional sources. I heard that Osama bin Laden had been killed, about the tragedy at Sandy Hook, and that Ohio University beat Michigan in the NCAA Men's Basketball tournament in 2012&#8211;all from Twitter.
 
-![Image](/images/getting-the-most-out-of-twitter2.jpeg) 
+![The former Twitter logo, a white bird on blue.](/images/getting-the-most-out-of-twitter2.jpeg) 
 
-I think most people give up on Twitter or dismiss it all together because they think it's best used to find out when your friends have to take a leak or to tweet pictures of omelets. I think if you use Twitter as an information gathering tool as I suggest below you'll find it will quickly become your favorite news and resource tool.
+I think most people give up on Twitter or dismiss it altogether because they think it's best used to find out when your friends have to take a leak or to tweet pictures of omelets. I think if you use Twitter as an information gathering tool, as I suggest below, you'll find it will quickly become your favorite news and resource tool.
 
   1. **Don't follow your &#8220;friends&#8221;.** They're the reason you hate Facebook. &#8220;Friends&#8221; online are not your friends in real life. They are acquaintances you've met once who post pictures of kissy faces in the mirror and complain about how school/work/their life sucks. Remember, Twitter isn't reciprocal like Facebook is. Just because someone follows you doesn't mean you should follow them. In fact, _don't_.<!--more--></p> 
 
-  2. **Start small.** Don't go crazy and follow 500 people. Start with 50 people that seem to post interesting things. It's easier to start by following quality users and add more fascinating people than to try and sift through your gigantic list of people you're following to separate the wheat from the chaff.
+  2. **Start small.** Don't go crazy and follow 500 people. Start with 50 people that seem to post interesting things. It's easier to start by following quality users and adding more fascinating people than to try and sift through your gigantic list of people you're following to separate the wheat from the chaff.
 
   3. **Follow a limited number of news outlets.** They all post the same fear-mongering garbage. I found out about major happenings because people that I follow will retweet (essentially share or repost what someone else said) the major news, so I'll hear about it from one of the people I follow rather than CNN or ABC.
 

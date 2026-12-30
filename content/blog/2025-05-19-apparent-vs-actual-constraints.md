@@ -1,6 +1,6 @@
 ---
 title: "Apparent Constraints vs. Actual Constraints"
-description: "What looks like it's holding you back is rarely the real problem. How to find the constraint you can actually change."
+description: "What looks like it’s holding you back is rarely the real problem. How to find the constraint you can actually change."
 author: "Jordan Shirkman"
 type: post
 date: 2025-05-19T12:01:22+00:00
@@ -69,7 +69,7 @@ Here's a process I've started using to help sort out what's going on inside of m
 1. **Clarify the goal.** What am I trying to do? 
 2. **Name the apparent constraint.** What do I *think* is keeping me from that goal?
 3. **Identify the actual constraint.** What is _truly_ keeping me from that goal? (Fear? Control?) It’s often our own internal narrative, and it usually has more to do with our heart than the situation.
-4. **Look for a better solution.**  It's not about fixing what someone else is doing. Instead, ask yourself, "What idol am I turning to for comfort? What outcome am I trying to force? What would it look like to surrender this instead of control it?"
+4. **Look for a better solution.**  It's not about fixing what someone else is doing. Instead, ask yourself, "What [idol](https://jshirk.com/blog/reversing-idolatry/) am I turning to for comfort? What outcome am I trying to force? What would it look like to surrender this instead of control it?"
 
 The process for identifying the actual constraint isn't complicated, but it does require honesty and dealing with the mess going on inside of us. 
 

@@ -4,7 +4,8 @@
 {{- if and (or hugo.IsProduction (eq site.Params.env "production")) (not .Params.robotsNoIndex) (or .Params.retired (partial "thin-tag.html" .)) }}
 <meta name="robots" content="noindex, follow">
 {{- else if hugo.IsProduction | or (eq site.Params.env "production") | and (ne .Params.robotsNoIndex true) }}
-<meta name="robots" content="index, follow">
+{{- /* Let search results show a large image and as much of the text as they like */}}
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 {{- else }}
 <meta name="robots" content="noindex, nofollow">
 {{- end }}
@@ -14,8 +15,11 @@
 {{- end }}
 
 {{- /* Title */}}
-{{- /* Home keeps the full site title; every other page is "Page title | The Useful Life" */}}
-<title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ with .Title }}{{ . }} | {{ end }}{{ site.Params.tagline | default site.Title }}{{ end }}</title>
+{{- /* Home keeps the full site title; every other page is "Page title | The Useful Life". Search
+       results cut titles off at about 60 characters, so a title over 45 goes without the site
+       name, which results show on its own line anyway. */}}
+{{- $siteName := site.Params.tagline | default site.Title }}
+<title>{{ if .IsHome }}{{ site.Title }}{{ else if not .Title }}{{ $siteName }}{{ else }}{{ .Title }}{{ if le (strings.RuneCount .Title) 45 }} | {{ $siteName }}{{ end }}{{ end }}</title>
 
 {{- /* Meta */}}
 {{- if .IsHome }}
@@ -67,7 +71,10 @@
 {{- $extensions := resources.Match "css/extended/*.css" }}
 {{- if .IsHome }}
   {{- $bundle = "assets/css/home-" }}
-  {{- $extensions = resources.Match "css/extended/{components,custom,home,home-motion,print,tokens,typography}.css" }}
+  {{- /* Leave out the theme's styles for articles and other pages the homepage doesn't have */}}
+  {{- $common = resources.Match "css/common/{footer,header,main,post-entry}.css" | resources.Concat "assets/css/home-common.css" }}
+  {{- $coreFiles = slice $theme_vars $reset $common }}
+  {{- $extensions = resources.Match "css/extended/{components,custom,home,home-motion,print,search-bar,tokens,typography}.css" }}
 {{- else }}
   {{- $coreFiles = $coreFiles | append (resources.Get "css/includes/chroma-styles.css") (resources.Get "css/includes/chroma-mod.css") }}
 {{- end }}
@@ -84,16 +91,8 @@
 
 {{- /* Search */}}
 {{- if (eq .Layout `search`) -}}
-{{- $fastsearch := resources.Get "js/fastsearch.js" | js.Build (dict "params" (dict "fuseOpts" site.Params.fuseOpts)) | resources.Minify }}
-{{- $fusejs := resources.Get "js/fuse.basic.min.js" }}
-{{- $license_js := resources.Get "js/license.js" }}
-{{- if not site.Params.assets.disableFingerprinting }}
-{{- $search := (slice $fusejs $license_js $fastsearch ) | resources.Concat "assets/js/search.js" | fingerprint }}
+{{- $search := partialCached "search-script.html" . }}
 <script defer crossorigin="anonymous" src="{{ $search.RelPermalink }}" integrity="{{ $search.Data.Integrity }}"></script>
-{{- else }}
-{{- $search := (slice $fusejs $fastsearch ) | resources.Concat "assets/js/search.js" }}
-<script defer crossorigin="anonymous" src="{{ $search.RelPermalink }}"></script>
-{{- end }}
 {{- end -}}
 
 {{- /* Favicons */}}

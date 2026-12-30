@@ -4,7 +4,7 @@ author: Jordan Shirkman
 type: post
 date: 2013-08-09T09:00:36+00:00
 slug: /pay-for-apps/
-description: "A compelling economic and privacy based case for shelling out a few bones for good software."
+description: "A compelling economic and privacy-based case for shelling out a few bones for good software."
 categories:
   - Technology
 
@@ -13,9 +13,9 @@ I'm always looking for the next best thing in terms of efficiency and effectiven
 
 In the process, I've spent my fair share of digital cash on apps and software. A lot of my friends and family proudly tell me they _never_ pay for apps. They own $600 unsubsidized smartphones and likely pay $75+ a month for them, but paying a buck or two for an app&#8211;come on! They aren't billionaires. _God bless irony._
 
-Sticking with free apps is absolutely their prerogative (and there are _lots_ of good ones out there), but here's a few reason why I regularly pay for apps.
+Sticking with free apps is absolutely their prerogative (and there are _lots_ of good ones out there), but here are a few reasons why I regularly pay for apps.
 
-![Image](/images/app-store.jpeg) 
+![The blue App Store icon with a white stylized letter A.](/images/app-store.jpeg) 
 
 ## <!--more-->1. If you don't buy the product, you (probably) are the product.
 
@@ -45,29 +45,29 @@ Do you work for free? Of course not. These developers deserve to earn their keep
 
 ## 3. The current model is broken
 
-As someone vehemently opposed to financial debt of all variety, (no, there's no such thing as &#8220;good debt&#8221; in my opinion. That's like having a good gunshot wound) I can't understand why a company with a good idea and quality product raises a crap-ton of &#8220;funding&#8221; (debt, in the form of equity) to support their business as they give away a free product in the hopes of _eventually_ selling out or finding a business model later.
+As someone vehemently opposed to financial debt of all varieties (no, there's no such thing as &#8220;good debt&#8221; in my opinion. That's like having a good gunshot wound), I can't understand why a company with a good idea and quality product raises a crap-ton of &#8220;funding&#8221; (debt, in the form of equity) to support their business as they give away a free product in the hopes of _eventually_ selling out or finding a business model later.
 
 I'm essentially the love child of the [Dave Ramsey](http://daveramsey.com) anti-debt brigade and the [37 Signals](http://37signals.com) philosophy of profitable businesses built (without debt or equity investors) over time that will still be around 100 years from now.
 
 Companies fail every day, everyone loses money and the apps lose support, are never updated again and are unable to be used because the backend falls apart.
 
-Or, best-case scenario, our little leveraged startup that could gets acquired by a behemoth and together they have _amazing_ plans for dominating the world and then the app gets axed from the mega acquirers road map (_RIP Sparrow_).
+Or, best-case scenario, our little leveraged startup that could gets acquired by a behemoth and together they have _amazing_ plans for dominating the world and then the app gets axed from the mega acquirer's road map (_RIP Sparrow_).
 
 I'd rather pay for a service worth using, that is sustainable, and that will be around 10 (or 100) years from now so I can keep rocking and rolling without the hassle of switching to a new system.
 
 ## 4. Freemium isn't sustainable long-term
 
-Lots of my favorite products and companies, like Evernote and Dropbox, operate on the freemium (a hybrid, like a Prius) model. **Free** for the majority (upwards of 99% in many cases) and pre**mium** (paid) for by the 1%. This model won't last long. In fact, I don't think it will even be around for another decade. The idea is to get market share, attract tons of users and then upsell those users once they are convinced of the value of the product.
+Lots of my favorite products and companies, like Evernote and Dropbox, operate on the freemium (a hybrid, like a Prius) model. **Free** for the majority (upwards of 99% in many cases) and pre**mium** (paid for) by the 1%. This model won't last long. In fact, I don't think it will even be around for another decade. The idea is to get market share, attract tons of users and then upsell those users once they are convinced of the value of the product.
 
-Limited free trials I understand and support. Taste and see and decide if it's worth your cash. But Freemium doesn't work that way.
+Limited free trials I understand and support. Taste and see and decide if it's worth your cash. But freemium doesn't work that way.
 
-The problem with the freemium model is that most people will never pay to upgrade. I suppose I'm a part of the 1% now because I recently snagged a Evernote Premium account (bundled with an Evernote Moleskine). I'm normally pro-paid but anti-subscription, because I don't want to _keep_ paying for something indefinitely and then be out of luck (or music, in the case of Spotify, et. al) when I cancel my subscription.
+The problem with the freemium model is that most people will never pay to upgrade. I suppose I'm a part of the 1% now because I recently snagged an Evernote Premium account (bundled with an Evernote Moleskine). I'm normally pro-paid but anti-subscription, because I don't want to _keep_ paying for something indefinitely and then be out of luck (or music, in the case of Spotify, et al.) when I cancel my subscription.
 
-I'd rather pay for a service and have _all_ the features, and have the company focus on building an even _better_ product instead of trying to upsell me as a free user. It's a hassle, the customer support is non-existent for free users, and development lags because there are 99 freeloaders for every one paid user. I don't even mind paying for upgrades when version 2.0 releases, especially if there is enough of an improvement in the software to make it worth paying for again.
+I'd rather pay for a service and have _all_ the features, and have the company focus on building an even _better_ product instead of trying to upsell me as a free user. It's a hassle, the customer support is non-existent for free users, and development lags because there are 99 freeloaders for every one paid user. I don't even mind [paying for upgrades](https://jshirk.com/blog/software-lessons/) when version 2.0 releases, especially if there is enough of an improvement in the software to make it worth paying for again.
 
 ## 5. Ads annoy the socks off me
 
-I can't take crap ads for online dating and stupid apps popping up on my screen. That's why I _hated_ Words With Friends but love LetterPress. Is the difference between two games with nearly identical ideas worth $1? **Yes,** because I'm never getting those 30 seconds back every time an ad for an app I'm not interested in crushes onto my screen like the Kool-Aid man.
+I can't take crap ads for online dating and stupid apps popping up on my screen. That's why I _hated_ Words With Friends but love LetterPress. Is the difference between two games with nearly identical ideas worth $1? **Yes,** because I'm never getting those 30 seconds back every time an ad for an app I'm not interested in crashes onto my screen like the Kool-Aid Man.
 
 If you pay, there are no ads. If you pay for an app and there are still ads, delete that app and find a new one. (That's one reason I can't take Hulu Plus&#8211;If I'm paying, I don't want to see an ad.)
 
@@ -75,9 +75,9 @@ If you pay, there are no ads. If you pay for an app and there are still ads, del
 
 A coffee anywhere, even McDonald's (heck, even ones made at home if you use a Keurig) costs more than some quality apps. I'll use that app for as long as I have my phone, but that coffee is going to end up in the toilet by the end of the day. And your Vanilla Bean Frappuccino? You could have bought practically any app for the price of that Venti, my friend.
 
-**We have a skewed view when it comes to paying for software because we think all digital things should be free. **
+**We have a skewed view when it comes to paying for software because we think all digital things should be free.**
 
-Don't drink coffee? Well that McDouble isn't as valuable as a $1 app either (even if it is &#8220;[the most bountiful food in human history](http://www.freakonomics.com/2013/03/21/the-most-bountiful-food-in-human-history/)&#8220;).
+Don't drink coffee? Well that McDouble isn't as valuable as a $1 app either (even if it is &#8220;[the most bountiful food in human history](http://www.freakonomics.com/2013/03/21/the-most-bountiful-food-in-human-history/)&#8221;).
 
 ## But I'm sure you use free apps
 
@@ -91,7 +91,7 @@ Those are the basic options for free. Not ideal.
 
 ## But aren't you a deal hawk?
 
-I am. So how do I balance all of this with my incessant need to find a deal? For Mac software, I'm quick to Google &#8220;X product&#8221; coupon code. For iOS apps, I always check the history on [AppShopper.com](http://appshopper.com), which tells me the price history of the app, and I can see if there's a chance the developer will drop the price at some point.
+I am. So how do I balance all of this with my incessant need to find a deal? For Mac software, I'm quick to Google &#8220;X product&#8221; coupon code. For iOS apps, I always check the history on AppShopper.com, which tells me the price history of the app, and I can see if there's a chance the developer will drop the price at some point.
 
 **Remember, my friends: there's no such thing as a free app.**
 

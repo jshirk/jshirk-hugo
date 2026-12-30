@@ -11,10 +11,10 @@ categories:
 ---
 Sticking to a plan is hard for me. I don’t like to be boxed in or [have limited options](https://jshirk.com/blog/both-ways/). But one thing I’ve successfully stuck to in the last three and a half years is a budget. Three years isn't exactly a &#8220;long haul&#8221; but in terms of budgeting, that's just shy of an eternity.
 
-[Last year](https://jshirk.com/blog/ynab/) I highlighted my favorite app for budgeting, [YNAB](https://www.ynab.com/referral?ref=hjtGScdNtYEwmP9n). I can’t imagine not using it, and I wouldn’t dream of switching to anything else at this point. It’s a perfect blend of ease, features, and delight. I still whole-heartedly recommend it as the hands-down-best-budgeting app.
+[Last year](https://jshirk.com/blog/ynab/) I highlighted my favorite app for budgeting, [YNAB](https://www.ynab.com/referral?ref=hjtGScdNtYEwmP9n). I can’t imagine not using it, and I wouldn’t dream of switching to anything else at this point. It’s a perfect blend of ease, features, and delight. I still wholeheartedly recommend it as the hands-down-best budgeting app.
 
 <p style="text-align: center;">
-  ![Image](/images/Sticky-Budget.jpeg)<em>Sticking to a budget. Bad, I know.</em>
+  ![A shoe stuck to pink gum on the pavement.](/images/Sticky-Budget.jpeg)<em>Sticking to a budget. Bad, I know.</em>
 </p>
 
 But a fancy app does not a budget make. You can have the best app in the world, but if you don’t have the desire and discipline to take control of your cash, it’s not going to happen.
@@ -45,7 +45,7 @@ Here are some major categories to get you started:
 
 When you are figuring out your budget, you want to plan with the year _in mind_, but without trying to tackle the whole year all at once.
 
-Here’s what that looks like practically. We save a bit of money every month for Christmas gifts. Saving a some each month is a lot easier than trying to find a few hundred extra dollars all in one month.
+Here’s what that looks like practically. We save a bit of money every month for Christmas gifts. Saving some each month is a lot easier than trying to find a few hundred extra dollars all in one month.
 
 At the same time, each month is different. We save for our car insurance all year round, even though we only pay once a year. But for other things, like vacations, we save some each month and then adjust as we get closer to the vacation and take money from other categories.
 
@@ -79,11 +79,11 @@ If you’re single, ask a trusted friend or family member to help hold you accou
 
 Discouragement will come. Our budget is at a point now where I know that it’s going to be tough to adjust things because I have it all finely tuned. **There are still days when I get frustrated with it and want to go on an Amazon rampage.**
 
-But it gets easier too! Now, our budget meetings last only five or ten minutes, and there is no yelling or crying, which feels like a mini-success all on its own. The hardest part is starting. It’s not all down hill from there, but it’s at least a gradual decline.
+But it gets easier too! Now, our budget meetings last only five or ten minutes, and there is no yelling or crying, which feels like a mini-success all on its own. The hardest part is starting. It’s not all downhill from there, but it’s at least a gradual decline.
 
 You don’t have to save every penny for retirement today. You don’t have to do things perfectly. You’ll make mistakes and budget poorly at times. Take heart–Lord willing, more dollars will flow in next month and you can keep going and adjusting.
 
-**A half-budget is better than a non-budget**. If it takes 3 months before you’re actually spending less than you earn, it’s better than figuring that out 20 years from now by ignoring the process all together.
+**A half-budget is better than a non-budget**. If it takes 3 months before you’re actually spending less than you earn, it’s better than figuring that out 20 years from now by ignoring the process altogether.
 
 ## Wrapping Up
 

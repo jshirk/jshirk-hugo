@@ -21,14 +21,14 @@ When I post something, I assume it's perfect. Then I re-read it, scoff at the gl
 Until I find another error. Rinse and repeat.
 
 <div style="width: 460px" class="wp-caption aligncenter">
-  ![Image](http://farm1.static.flickr.com/54/178950842_20e2919e85.jpg)
+  ![A brick wall covered in graffiti, including an archer aiming at a target.](/images/178950842_20e2919e85.jpg)
   
   <p class="wp-caption-text">
     Photo provided by cauchisavona: http://www.flickr.com/photos/cheekyneedle/
   </p>
 </div>
 
-That’s what’s great about something dynamic like a blog—you can change it whenever you need to fix something.
+That’s what’s great about something dynamic like a [blog](https://jshirk.com/blog/this-is-why-i-blog/)—you can change it whenever you need to fix something.
 
 Do you know what’s an even more dynamic piece of art that’s totally, 100 percent editable?
 
@@ -38,12 +38,12 @@ You can’t take back things once you’ve said them, but you can apologize when
 
 Why are we preconditioned to think everything we produce has to be perfect? We’re not the Mona Lisa. We’re more like a graffiti wall in a constant state of editing.
 
-Each and every day we make decisions we wish we could take back. Say things we shouldn’t have. And then we go back and edit
+Each and every day we make decisions we wish we could take back. Say things we shouldn’t have. And then we go back and edit.
 
 There’s  no reaching perfection here on Earth. You’ve got to put your best foot forward, and do whatever you can to give your best effort on your first attempt.
 
 It won’t be perfect. You’ll have glaring errors in your work, your relationships, your life. And then you edit.
 
-If you approached every day as if you had to live mistake free, there’d be no sense in getting out of bed.
+If you approached every day as if you had to live mistake-free, there’d be no sense in getting out of bed.
 
 Live your life. Do your best on the first pass. Feel free to make your mistakes. **Always be willing to edit.**

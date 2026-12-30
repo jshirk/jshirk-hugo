@@ -12,9 +12,9 @@ categories:
   - Theology
 
 ---
-Have you ever known someone who was so out there, so different, so distinctly contradictory to the norm that you wanted to know what was at their core—what they believed and why the acted the way they did?
+Have you ever known someone who was so out there, so different, so distinctly contradictory to the norm that you wanted to know what was at their core—what they believed and why they acted the way they did?
 
-Have you ever been that person?  Have you ever acted in a way so unselfishly, with such a servant’s heart that people said, “Why are you doing this?”
+Have you ever been that person?  Have you ever acted in a way so unselfishly, with such a [servant’s heart](https://jshirk.com/blog/the-style-of-servant-leadership/) that people said, “Why are you doing this?”
 
 What if we all acted that way?  What if for **one day** we put ourselves at the bottom of the totem pole?  What if we acted in _a love so unbelievable_ people noticed we were focused on something outside of ourselves?  What if we acted as if deep down in our hearts, at our innermost point, there was something so unshakeable that we could act radically different because of our faith in that?
 

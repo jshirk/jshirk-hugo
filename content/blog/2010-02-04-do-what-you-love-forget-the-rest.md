@@ -15,20 +15,20 @@ Do you love everything you do each day? I hope you do, but it’s unlikely.
 Now, if you don’t love what you’re doing, why don’t you change it?
 
 <div style="width: 410px" class="wp-caption aligncenter">
-  ![Image](http://farm4.static.flickr.com/3624/3346378735_97bb6c9eb1.jpg)
+  ![A “One Way” street sign in front of a rocky hill.](/images/3346378735_97bb6c9eb1.jpg)
   
   <p class="wp-caption-text">
     Photo provided by 00hCaffiene http://www.flickr.com/photos/unmundane/
   </p>
 </div>
 
-You’ve only got 24 hours to make things happen each day, so why waste your time doing something you’re not passionate about?
+You’ve only got [24 hours](https://jshirk.com/blog/using-time/) to make things happen each day, so why waste your time doing something you’re not passionate about?
 
 Is it because there’s an end in mind? If you hate school, do you suck it up because you think you need an education to get a “good” job (one that you might dislike even more than school, but that you go to because all the cool kids are doing it)? Or is it because someone told you the choice isn’t yours?
 
 If you’re doing something for a reason you’re unsure of—**figure out why you’re doing it or simply give up.**
 
-[Seth Godin](http://sethgodin.com/sg/) calls the point of deciding whether it’s worth pushing on our giving up the Dip.
+[Seth Godin](http://sethgodin.com/sg/) calls the point of deciding whether it’s worth pushing on or giving up the Dip.
 
 It’s the point at the bottom of the valley. The point where you either push harder or give up. **It’s the point where the majority walks away, but those who push through achieve greatness.**
 

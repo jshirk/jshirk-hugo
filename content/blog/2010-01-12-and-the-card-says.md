@@ -14,11 +14,11 @@ categories:
 ---
 Taboo: the game of unspeakable fun.
 
-Teams compete and individuals take turns describing a word on a card. On that card, along with the word you’re trying to get your teammates to guess, there are five words that are deemed _taboo_—you’re not allowed to use them.
+Teams compete and individuals take turns describing a word on a card. On that card, along with the word you’re trying to get your [teammates](https://jshirk.com/blog/11-tips-to-be-a-great-team-player/) to guess, there are five words that are deemed _taboo_—you’re not allowed to use them.
 
 For example, say you have to get your teammates to guess _baseball_, but can’t say _sport, game, pastime, hitter, pitcher_ or any part of the word _baseball_ itself.
 
-Now obviously there are plenty of other words you can use to describe _baseball_ (_HGH_ or _steroids_ could be used, likely with much success, unfortunately), but for the most part, those words don’t inherently describe it. In fact, the two words I’ve listed have polluted baseball and are often the first things that come to mind, making the word _baseball_ in games of Taboo produced before we knew (or accepted rather) that everyone was taking steroids a pretty simple one to describe.
+Now obviously there are plenty of other [words](https://jshirk.com/blog/why-words-matter/) you can use to describe _baseball_ (_HGH_ or _steroids_ could be used, likely with much success, unfortunately), but for the most part, those words don’t inherently describe it. In fact, the two words I’ve listed have polluted baseball and are often the first things that come to mind, making the word _baseball_ in games of Taboo produced before we knew (or accepted rather) that everyone was taking steroids a pretty simple one to describe.
 
 This is fun; let’s keep playing. Next card: _Tiger Woods_.
 

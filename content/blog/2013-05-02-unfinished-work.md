@@ -18,17 +18,17 @@ tags:
   - work
 
 ---
-As our working world shifts from assembly lines and manual labor to a knowledge economy where we get paid for ideas instead of physical tasks, there's an increasing likelihood you'll be taking your work home with you.
+As our working world shifts from assembly lines and manual labor to a knowledge economy where we [get paid for ideas](https://jshirk.com/blog/photographic-sally/) instead of physical tasks, there's an increasing likelihood you'll be taking your work home with you.
 
 When you work on an assembly line, there's not a whole lot you can do after hours. You might think about how you can process pieces faster or ways to be more efficient in your role, but you're not lugging home a press, conveyor belt or pneumatic drill. Work is at work. When you arrive home, work is no longer part of the equation.
 
-If you're in a career that involves anything interpersonal, any requirement to use email, or deadlines in general you probably don't get to leave work at work.
+If you're in a career that involves anything interpersonal, any requirement to use email, or deadlines in general, you probably don't get to leave work at work.
 
 > The boundaries between work and your personal life blur together into a hazy oblivion.
 
 That's not necessarily a _bad_ thing. No, don't let work get in the way of the most important things in life, but if you really love your work, bringing it home can be good (and even enjoyable).
 
-[![Image](/images/unfinished-building.jpeg)](https://jshirk.com/blog/unfinished-work)
+[![An unfinished stone building with no roof or windows on a green lawn.](/images/unfinished-building.jpeg)](https://jshirk.com/blog/unfinished-work/)
 
 Here's the main issue between the lines of work and life blurring together: when are you finished? I'm trying to answer that myself.
 
@@ -36,13 +36,13 @@ Here's the main issue between the lines of work and life blurring together: when
 
 It can feel like our jobs are never complete. Unfinishable. Completely void of any clear ending. That's tough. It's especially difficult in a profession where your &#8220;work&#8221; is people&#8211;like in ministry.
 
-When am I done? Is it when someone decides to follow Jesus? When they follow Jesus more closely? When they help others follow Jesus?
+When am I done? Is it when someone decides to [follow Jesus](https://jshirk.com/blog/authenticity/)? When they follow Jesus more closely? When they help others follow Jesus?
 
 Is it when I've talked with my &#8220;quota&#8221; of students for the day? If I've been on campus for 8 hours? If I have an empty inbox? Is it if I've spent extra time with a student or responded to an emergency or completed a graphic for an event?
 
 No, of course not. At the same time, yes, of course. Some of these things are the goals we're working toward. It's messy.
 
-> When you sign up to help people as your profession, you don't have projects, you have interactions. It's not all deadlines, sometimes it's being a life line.
+> When you sign up to help people as your profession, you don't have projects, you have interactions. It's not all deadlines, sometimes it's being a lifeline.
 
 Some days being successful in your work means you meet one of your friends&#8211;a student you work with&#8211;at midnight after his brother's face caught on fire taking a flaming shot that he didn't blow out (this is _college_ ministry, after all). Some days that means being rejected by everyone you approach to talk about spiritual things and just knowing you're going to have those days.
 
@@ -54,9 +54,9 @@ Let's break that down.
 
 ## How Can I Feel Like I Did Anything that Matters?
 
-**1. Set priorities based on vision.**
+**1. Set priorities based on [vision](https://jshirk.com/blog/leading-with-vision/).**
 
-I can't give you a perfect map for what doing good work looks like. But I can say this: let your organization's vision help you set priorities for what you're doing and how you're spending your time.
+I can't give you a perfect [map](https://jshirk.com/blog/stop-asking-for-a-map/) for what doing good work looks like. But I can say this: let your organization's vision help you set priorities for what you're doing and how you're spending your time.
 
 **2. Understand peaks and valleys.**
 
@@ -92,9 +92,9 @@ If you worked on things all day and nothing is complete, take a simple home task
 
 ## The Reality
 
-We're not moving back to a world where you punch your ticket at the end of the day because robots are taking those jobs (and robots need to eat too, _you guys_). Your boss can't always be looking over your shoulder, and you can fall into the ditches of laziness or becoming a workaholic which run parallel to the road of work that matters.
+We're not moving back to a world where you punch your ticket at the [end of the day](https://jshirk.com/blog/daily-success/) because robots are taking those jobs (and robots need to eat too, _you guys_). Your boss can't always be looking over your shoulder, and you can fall into the ditches of laziness or becoming a workaholic, which run parallel to the road of work that matters.
 
-Embrace ambiguity and unfishedness. Ship, complete what you can, and enjoy the task of throwing away receipts that you don't need any more when you need something tangible to cross off your check list.
+Embrace ambiguity and unfinishedness. Ship, complete what you can, and enjoy the task of throwing away receipts that you don't need anymore when you need something tangible to cross off your checklist.
 
 Learn, adjust, adapt. Perfect your craft, but know that your craft may never be finished.
 
@@ -102,4 +102,4 @@ Rest easy, friends, there's more work to do.
 
 ## Question: How do you deal with your work that's never finished?
 
-###### Photo provided by [cynthiab](http://www.sxc.hu/profile/cynthiab)
+###### Photo provided by cynthiab

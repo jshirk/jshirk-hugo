@@ -10,15 +10,7 @@ categories:
   - Methodology
 
 ---
-People lined the streets.Cheerleaders. Grandparents. Local celebrities. Average Joes. Outfits ranging from Santa hats to rockstars. Some knew racers. Most didn't. But you couldn't tell who was who because they were all going crazy.
-
-<div id="attachment_379" style="width: 465px" class="wp-caption aligncenter">
-  ![Image](http://jshirkman.files.wordpress.com/2010/01/screen-shot-2010-01-22-at-9-19-08-am.png)
-  
-  <p id="caption-attachment-379" class="wp-caption-text">
-    Photo Provided by Competitor Group: http://arizona.competitor.com/photos/
-  </p>
-</div>
+People lined the streets. Cheerleaders. Grandparents. Local celebrities. Average Joes. Outfits ranging from Santa hats to rockstars. Some knew racers. Most didn't. But you couldn't tell who was who because they were all going crazy.
 
 <p style="text-align:center;">
   <p>
@@ -38,11 +30,11 @@ People lined the streets.Cheerleaders. Grandparents. Local celebrities. Average 
   </p>
   
   <p>
-    They wanted to be there. Normal, average, everyday human beings coming out to support normal, average, everyday human beings trying to accomplish an extraordinary feat. People rooting on others to achieve a dream. They weren't their because the race was exciting. Trust me, I saw hundreds of people pass by me, and, to say the least, I was underwhelmed by that experience.
+    They wanted to be there. Normal, average, everyday human beings coming out to support normal, average, everyday human beings trying to accomplish an extraordinary feat. People rooting on others to achieve a dream. They weren't there because the race was exciting. Trust me, I saw hundreds of people pass by me, and, to say the least, I was underwhelmed by that experience.
   </p>
   
   <p>
-    These people were a blessing. They didn't know me. I didn't know them. But they supported me like we were friends since gradeschool.
+    These people were a blessing. They didn't know me. I didn't know them. But they supported me like we were friends since grade school.
   </p>
   
   <p>
@@ -50,7 +42,7 @@ People lined the streets.Cheerleaders. Grandparents. Local celebrities. Average 
   </p>
   
   <p>
-    What if we kept extra snacks in our car to hand out to homeless people to encourage them when we saw them. What if we told a stranger in class that they were going to do great on a test to boost their confidence. What if we told a coworker they were going to knock it out of the park with their presentation?
+    What if we kept extra snacks in our car to hand out to homeless people to encourage them when we saw them? What if we told a stranger in class that they were going to do great on a test to boost their confidence? What if we told a [coworker](https://jshirk.com/blog/encouragement-hot-seat/) they were going to knock it out of the park with their presentation?
   </p>
   
   <p>

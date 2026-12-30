@@ -9,9 +9,9 @@
     - slug: tiny-seeds
       description: “Dad can’t wait for me to do this myself.” That’s one lesson I don’t want my kids learning from me.
     - slug: build-habits
-      description: Most of what we do each day we've done hundreds of times before. Three tiny steps for making those repeats work for you.
+      description: Most of what we do each day we’ve done hundreds of times before. Three tiny steps for making those repeats work for you.
     - slug: morning-manifesto
-      description: "Four minutes each morning to remember what is easiest to forget: loving God and my wife, that I'll die, and that life is not a vacation."
+      description: "Four minutes each morning to remember what is easiest to forget: loving God and my wife, that I’ll die, and that life is not a vacation."
   more:
     - { slug: evening-routine }
     - { slug: journaling }
@@ -47,9 +47,9 @@
     - slug: stop-praying-for-people
       description: How I offer to pray with someone I just met, and what happened when I went back to the same restaurant almost a year later.
     - slug: peace-in-uncertainty
-      description: Planning can't guarantee outcomes. Where lasting peace comes from when life won't hold still.
+      description: Planning can’t guarantee outcomes. Where lasting peace comes from when life won’t hold still.
     - slug: only-identity
-      description: Where do you find your identity? The one answer that can't be taken from you.
+      description: Where do you find your identity? The one answer that can’t be taken from you.
   more:
     - { slug: helping-grievers }
     - { slug: luther-meditation }
@@ -79,7 +79,7 @@
   label: Tech
   title: Tech & Tools
   description: If a tool saves me an hour, what do I do with the hour?
-  quote: Fast doesn't mean right, and it definitely doesn't mean better.
+  quote: Fast doesn’t mean right, and it definitely doesn’t mean better.
   articles:
     - slug: ai-rocket
       description: If a computer is a bicycle for the mind and AI is a rocket, how many of us know how to fly one?

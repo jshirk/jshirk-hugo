@@ -12,10 +12,10 @@ categories:
   - Methodology
 
 ---
-In the world of work, everyone chastises procrastinators.[tweetmeme source=”jshirk.com” only_single=false http://jshirkman.wordpress.com/2010/04/21/http://jshirkman.wordpress.com/2010/04/21/procrastination-isnt-a-dirty-word/]They're lazy. They wait until the last minute. They put things off. They're the ones stapling the paper, adding the last image to the PowerPoint, or making that phone call seconds before the deadline.
+In the world of work, everyone chastises procrastinators. They're lazy. They wait until the last minute. They put things off. They're the ones stapling the paper, adding the last image to the PowerPoint, or making that phone call seconds before the deadline.
 
 <div style="width: 510px" class="wp-caption aligncenter">
-  ![Image](http://farm4.static.flickr.com/3586/3679797125_129820a4f8.jpg)
+  ![A man holding up two fingers in a peace sign.](/images/3679797125_129820a4f8.jpg)
   
   <p class="wp-caption-text">
     Photo provided by http://www.flickr.com/photos/ktiqui/
@@ -26,7 +26,7 @@ In the world of work, everyone chastises procrastinators.[tweetmeme source=”js
 
 I believe there's a negative connotation with the word, and I'm here to debunk it. **For me, procrastination is more or less more effective time management.** At the 11th hour, I don't have any choice but to make things happen. I can't tweet, browse Facebook, or read more blogs. I have to do the work. I don't stress about it, I just do it.
 
-I don't miss deadlines. If I say I'm going to do something, I do it. But, by all common definitions of the word, I'm a procrastinator.
+I don't miss deadlines. If I say I'm going to do something, I do it. But, by all common definitions of the word, I'm a [procrastinator](https://jshirk.com/blog/over-confidence/).
 
 Webster says this about procrastinating:
 

@@ -67,6 +67,30 @@ h1, h2, h3, h4, h5, h6, .site-logo,
   font-size: clamp(1.625rem, 3.5vw, 2rem);
 }
 
+/* Avoid a last line of one word */
+.post-content :is(h2, h3, h4) { text-wrap: balance; }
+.post-content :is(p, li), .post-description, .entry-content, .reading-next-list p,
+.start-topics p, .topic-reading-list p {
+  text-wrap: pretty;
+}
+
+/* The notice at the top of a retired article */
+.retired-note {
+  margin-block-end: 1.5rem;
+  padding: .85rem 1.1rem;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background: var(--paper-2);
+  font-size: 1rem;
+}
+
+/* Photo credits and disclosures (see partials/post-content.html) */
+.post-content .fine-print {
+  color: var(--secondary);
+  font-size: .9rem;
+  line-height: 1.5;
+}
+
 .post-content h3, .entry-header h2 {
   font-size: 1.5rem;
 }
@@ -103,8 +127,10 @@ h1, h2, h3, h4, h5, h6, .site-logo,
   line-height: 0;
 }
 
+/* A larger spot to tap than the number itself, without moving the line around it */
 .post-content .footnote-ref {
-  padding-inline: 0.1em;
+  padding: 0.5em 0.5em;
+  margin: -0.5em -0.4em;
   font-weight: 600;
   text-decoration: none;
 }

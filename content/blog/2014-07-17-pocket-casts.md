@@ -15,11 +15,11 @@ But, well, I kind of missed the prediction boat, so I’m going to hop on the po
 
 One of my favorite things about our current world is that we have unlimited choices.
 
-I choose not to listen to terrestrial radio[footnote]I've noted on our [podcast](http://unpacked.co) that I use the term &#8220;terrestrial radio&#8221; in a derogatory manner. That's not the term's original intent–it was used to differentiate between AM / FM and Satellite radio, but I prefer to use it as a diss.[/footnote]. I have no control over the song selection or content. The ads are rarely relevant. There are far more interesting things by lesser-known people who have more to say.
+I choose not to listen to terrestrial radio[footnote]I've noted on our [podcast](https://podcasts.apple.com/us/podcast/podcast-the-shirkmans/id887182955) that I use the term &#8220;terrestrial radio&#8221; in a derogatory manner. That's not the term's original intent–it was used to differentiate between AM / FM and Satellite radio, but I prefer to use it as a diss.[/footnote]. I have no control over the song selection or content. The ads are rarely relevant. There are far more interesting things by lesser-known people who have more to say.
 
 Instead, I mostly listen to podcasts.
 
-I’ve mentioned a few of my favorite podcasts [before](https://jshirk.com/blog/favorite-podcasts/), and we’ve even started a [podcast](http://unpacked.co), but I haven’t shared my favorite way to listen to them.
+I’ve mentioned a few of my favorite podcasts [before](https://jshirk.com/blog/favorite-podcasts/), and we’ve even started a [podcast](https://podcasts.apple.com/us/podcast/podcast-the-shirkmans/id887182955), but I haven’t shared my favorite way to listen to them.
 
 I nearly exclusively listen to podcasts on my iPhone. Some people listen on their laptop, but I’m often walking around, washing dishes, or commuting when I’m listening, making a phone the perfect solution. It’s loud enough that I don’t need headphones, convenient enough to pop in my pocket if I’m on the move, and portable and able to connect to a car stereo for my commutes.
 
@@ -31,7 +31,7 @@ This app is beautiful–completely stunning in every way. The design is what fir
 
 Pocket Casts incorporates the colors of the podcast artwork into the buttons and player for each show, which is a tiny but awesome design touch.
 
-![Image](/images/5by5@2x.jpeg) 
+![Five phones playing podcasts in Pocket Casts.](/images/5by5@2x.jpeg) 
 
 When you’re perusing your other podcasts but already have a ’cast playing, there’s a nice little bar at the bottom that enables you to return to your currently playing podcast, which is handy and convenient.
 
@@ -57,7 +57,7 @@ There’s even more than that, but I can’t imagine you'll find that Pocket Cas
 
 From the main screen, there’s a “+” in the upper right corner that with a simple tap enables you to find and add new podcasts. You can search, view top charts, browse categories and podcast networks.
 
-It’s easy to add new podcasts and search the iTunes directory. You can copy and paste a podcast feed link and it automagically asks if you want to add to add that to your podcast list.
+It’s easy to add new podcasts and search the iTunes directory. You can copy and paste a podcast feed link and it automagically asks if you want to add that to your podcast list.
 
 I’ve found a number of new podcasts by cruising through the beautiful podcast discovery interface in Pocket Casts, and it’s much easier to find new shows here than it is in the traditional Podcasts app.
 
@@ -73,6 +73,6 @@ Overall, Pocket Casts makes listening to podcasts on your iOS device an absolute
 
 **Pony up the $4 and snag [Pocket Casts](https://itunes.apple.com/us/app/pocket-casts/id414834813?mt=8&at=11l4uN), which is a universal app for all of your iOS devices.**
 
-If you ever decide to make a switch from Pocket Casts, the app gives you the ability to export all of your podcast subscriptions and bring them over to another player. Convenience is at this apps core.
+If you ever decide to make a switch from Pocket Casts, the app gives you the ability to export all of your podcast subscriptions and bring them over to another player. Convenience is at this app’s core.
 
-If you're looking for a podcast to test out Pocket Casts with, I heartily recommend [The Unpacked Podcast](http://unpacked.co).
+If you're looking for a podcast to test out Pocket Casts with, I heartily recommend [The Unpacked Podcast](https://podcasts.apple.com/us/podcast/podcast-the-shirkmans/id887182955).

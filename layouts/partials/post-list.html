@@ -25,18 +25,19 @@
       {{- end }}
     </h2>
   </header>
-  {{- if and (eq $.page.Kind "term") (eq $.page.Data.Plural "categories") }}
-  <div class="entry-content category-description">
-    <p>{{ partial "description.html" . }}</p>
-  </div>
-  {{- else if (ne (.Param "hideSummary") true) }}
+  {{- if ne (.Param "hideSummary") true }}
   <div class="entry-content">
-    <p>{{ with .Description }}{{ . }}{{ else }}{{ partial "summary.html" . | plainify | htmlUnescape }}{{ if .Truncated }}...{{ end }}{{ end }}</p>
+    <p>{{ partial "description.html" . }}</p>
   </div>
   {{- end }}
   {{- if not (.Param "hideMeta") }}
   <footer class="entry-footer">
-    {{- partial "post_meta.html" . -}}
+    {{- /* On a category's own page, its name on every card says nothing new */}}
+    {{- if and (eq $.page.Kind "term") (eq $.page.Data.Plural "categories") }}
+      {{- i18n "read_time" .ReadingTime | default (printf "%d min read" .ReadingTime) }}
+    {{- else }}
+      {{- partial "post_meta.html" . -}}
+    {{- end }}
   </footer>
   {{- end }}
   <a class="entry-link" aria-label="post link to {{ .Title | plainify }}" href="{{ .Permalink }}"></a>

@@ -12,7 +12,7 @@ categories:
   - Methodology
 
 ---
-In my involvement with [The Sales Centre](http://thesalescentre.com) (which has gotten a lot of action in my blog lately) I have the opportunity to meet with executives almost every week.
+In my involvement with The Sales Centre (which has gotten a lot of action in my blog lately) I have the opportunity to meet with [executives](https://jshirk.com/blog/executive-experience-dan-squiller/) almost every week.
 
 It’s a fantastic opportunity for me to learn from these executives, but my role, at the end of the day, is to tell them why investing in The Sales Centre is the best recruiting move they could possibly make. I, along with three other fantastic, motivated, dedicated students, essentially pitch the value of our organization to companies that fit well with our self-funded program.
 
@@ -32,9 +32,9 @@ After quickly giving in to negotiations with a cop who wanted to hear nothing ab
 
 I sprinted down three blocks in a full suit, skinny tie flapping in the wind, uncomfortable dress shoes hitting the uneven bricks as I pumped my arms in an effort to save the day.
 
-I met our client at the top of our student union, and we hustled back down the three blocks I had just clamored. As we arrived, the driver of the tow truck was putting the final touches on our client’s Fusion—checking to make sure the tires were locked into place and lifting the front of the vehicle into the perfect “I’m-going-to-drag-this-hunk-of-metal-over-ten-miles-away-and-absolutely-rip-you-off-to-when-you-ask-for-it-back” position.
+I met our client at the top of our student union, and we hustled back down the three blocks I had just clambered. As we arrived, the driver of the tow truck was putting the final touches on our client’s Fusion—checking to make sure the tires were locked into place and lifting the front of the vehicle into the perfect “I’m-going-to-drag-this-hunk-of-metal-over-ten-miles-away-and-absolutely-rip-you-off-when-you-ask-for-it-back” position.
 
-Luckily, we stopped the driver before he took off. He happily lowered the car for the one-time, ultra-low payment of $45 for merely jacking the car up ([but we got a free book light!](http://www.amazon.com/Snuggie-Blanket-Free-Booklight-Burgundy/dp/B001SSYGQC)), and we drove away happily ever after (or at least to a safer spot on campus).
+Luckily, we stopped the driver before he took off. He happily lowered the car for the one-time, ultra-low payment of $45 for merely jacking the car up (but we got a free book light!), and we drove away happily ever after (or at least to a safer spot on campus).
 
 **If you’re still reading, you’re probably wondering, what’s the moral of the story?**
 
@@ -46,4 +46,4 @@ What are the things in your life that you are committed to? How dedicated are yo
 
 I won’t claim that I’m dedicated to anything in my life if I’m not willing to sacrifice for it—first and foremost for my faith, and then my friends and family, and then my organizations.
 
-Going above and beyond to show your commitment to a cause is more than doing what’s expected. **It’s about running down the street in a two-piece suit for a cause.**
+Going [above and beyond](https://jshirk.com/blog/above-and-beyond/) to show your commitment to a cause is more than doing what’s expected. **It’s about running down the street in a two-piece suit for a cause.**

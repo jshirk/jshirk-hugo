@@ -13,17 +13,17 @@ It’s not hard to warm up in the summer.
 
 In fact, if you’re in a part of the world where air temperatures exceed body temperatures, you do everything you can to stay cool.
 
-But in the fall and spring and you see glorious sunlight through streaming through your window, it seems to be as warm as a summer day.
+But in the fall and spring, when you see glorious sunlight streaming through your window, it seems to be as warm as a summer day.
 
-![Image](/images/Wooden-sunlight.jpeg) 
+![Sunlight streaming between trees in a forest.](/images/Wooden-sunlight.jpeg) 
 
 When you head outside, however, you quickly find yourself deceived. The air is cooler than you anticipated and the sun isn’t quite as toasty as you hoped.
 
 But even on those days, if you can stand the coolness long enough, you begin to warm up. You feel the rays. Warmth slowly soaks into your pores.
 
-You can’t rush the process. You can’t make the sun warm you up any faster. But if you give it time, it happens. But there is no substitue for time–it’s the only way to truly feel the warmth.
+You can’t rush the process. You can’t make the sun warm you up any faster. But if you give it time, it happens. There is no substitute for time–it’s the only way to truly feel the warmth.
 
-Spending time reading the Bible is exactly the same. It is the Word of God. It warms us as it reveals who God is and who we are in light of him.
+Spending time [reading the Bible](https://jshirk.com/blog/two-simple-resources-for-tracking-bible-reading/) is exactly the same. It is the [Word of God](https://jshirk.com/blog/logos-bible-software-review/). It warms us as it reveals who God is and who we are in light of him.
 
 I often want to feel the warmth instantly. To see God revealed quickly. I want a microwave-type heat instead of the slow warmth that the Word offers.
 

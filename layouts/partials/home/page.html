@@ -6,6 +6,7 @@
   <h1 id="moving-from-chaos-to-clarity-through-decisive-action">{{ $home.headline }}</h1>
   <p>{{ $home.description }}</p>
   <p>{{ $home.application | markdownify }}</p>
+  {{ partial "home/moment.html" . }}
 </section>
 
 <div class="home-wrap home-section home-split">

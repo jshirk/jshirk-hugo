@@ -1,6 +1,6 @@
 ---
 title: 'My Morning Manifesto: How 4 Minutes Can Change Your Day'
-description: "Four minutes each morning to remember what is easiest to forget: loving God and my wife, that I'll die, and that life is not a vacation."
+description: "Four minutes each morning to remember what is easiest to forget: loving God and my wife, that I’ll die, and that life is not a vacation."
 author: Jordan Shirkman
 type: post
 date: 2013-04-30T09:00:48+00:00
@@ -30,7 +30,7 @@ I've printed this list out to read through each morning, before I do anything el
 
 Feel free to remind me when you see me forgetting these things. Also, I'd love to hear if you do anything to remind yourself of truth you need to hear each morning.
 
-[![Image](/images/morning-manifesto1.jpeg)](https://jshirk.com/blog/morning-manifesto)
+[![“Morning Manifesto” in white lettering over typewriter keys.](/images/morning-manifesto1.jpeg)](https://jshirk.com/blog/morning-manifesto/)
 
 <!--more-->
 
@@ -85,7 +85,7 @@ _For we do not wrestle against flesh and blood, but against the rulers, against 
 
 ## 7. You will die one day.
 
-Live like it. Love God, love people, do important things and stop wasting your time.
+Live like it. Love God, [love people](https://jshirk.com/blog/radical-love/), do important things and stop wasting your time.
 
 _Psalm 144:4_  
 _Man is like a breath; his days are like a passing shadow._
@@ -99,7 +99,7 @@ _For I consider that the sufferings of this present time are not worth comparing
 
 ## 9. People are broken.
 
-Don't yell at them, get frustrated with them, or do anything to hurt them. Love them. The enemy has blinded many of them. The others are your brothers and sisters.
+[Don't yell at them](https://jshirk.com/blog/what-impatience-is/), get frustrated with them, or do anything to hurt them. Love them. The enemy has blinded many of them. The others are your brothers and sisters.
 
 _II Corinthians 4:4_  
 _In their case the god of this world has blinded the minds of the unbelievers, to keep them from seeing the light of the gospel of the glory of Christ, who is the image of God._
@@ -127,4 +127,4 @@ _Go therefore and make disciples of all nations, baptizing them in the name of t
 
 ## Question: Is there any morning ritual you have to remind yourself of what you need to remember each morning?
 
-###### Photo credit: [nh313066](http://www.sxc.hu/profile/nh313066)
+###### Photo credit: nh313066

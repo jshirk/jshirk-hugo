@@ -1,6 +1,6 @@
 ---
 title: The Only Identity You Can’t Lose
-description: "Where do you find your identity? The one answer that can't be taken from you."
+description: "Where do you find your identity? The one answer that can’t be taken from you."
 author: Jordan Shirkman
 type: post
 date: 2016-03-10T10:00:54+00:00
@@ -13,7 +13,7 @@ Who are you?
 
 That’s a broad question. Perhaps a narrower but maybe not easier-to-answer question is, “Where do you primarily find your identity?”
 
-![Image](/images/identity-700x467.jpeg)
+![A silhouetted person at the edge of a misty lake.](/images/identity-700x467.jpeg)
 
 Here are some options:
 
@@ -35,13 +35,13 @@ Every person you know fits into one of those categories.
 
 The problem is, almost all of those identities can be taken from you.
 
-Your spouse can pass away or leave you. Your child, parents, and siblings can and most certainly will, one day die. You can lose your job and your wealth overnight. Your status is always in flux, and likely if you lose your spouse, job, or wealth, you’ll lose your status too.
+Your spouse can [pass away](https://jshirk.com/blog/helping-grievers/) or leave you. Your child, parents, and siblings can and most certainly will one day die. You can lose your job and your wealth overnight. Your status is always in flux, and likely if you lose your spouse, job, or wealth, you’ll lose your status too.
 
-Your power or influence over others will eventually wane and no matter how much you have, you’ll always want more, as with wealth and status. Your body won’t always look the way it does–gravity is undefeated in that battle–no matter what pop up ads and spam emails say.
+Your power or influence over others will eventually wane and no matter how much you have, you’ll always want more, as with wealth and status. Your body won’t always look the way it does–gravity is undefeated in that battle–no matter what pop-up ads and spam emails say.
 
 Your achievements will dim with time and will become less important. A corrupt government or invading force can axe your freedom. Your sexuality, over time, will impress fewer people and fulfill you less and less, especially in the pursuit of “sexual freedom.”
 
-The single thing identity that can’t be pried away is your faith.
+The single identity that can’t be pried away is your faith.
 
 Specifically for Christians, our identity is in Christ.
 
@@ -60,7 +60,7 @@ Jesus has defeated the final enemy. His victory has already been counted and est
 > When the perishable puts on the imperishable, and the mortal puts on immortality, then shall come to pass the saying that is written: “Death is swallowed up in victory.”  
 > 1 Corinthians 15:54
 
-If the Biblical claims and promises of Jesus are true[footnote]A big if for many, to be sure. But nevertheless an _if_ worth exploring.[/footnote] it is the only identity worth building your life upon.
+If the biblical claims and promises of Jesus are true[footnote]A big if for many, to be sure. But nevertheless an _if_ worth exploring.[/footnote] it is the only identity worth building your life upon.
 
 But death takes nothing from the one who already has eternal life.
 

@@ -12,13 +12,13 @@ categories:
 ---
 When you wake up each morning, why do you do what you do?
 
-From the coffee you drink to the friends you talk to. Decisions you stir over to the books you read. Why?
+From the coffee you drink to the friends you talk to. Decisions you stew over to the books you read. Why?
 
 Will you get more energy? More satisfaction? More money? More friends? More knowledge?
 
 **Every single act you perform has some motive behind it.**
 
-You eat because you’re hungry (or bored or depressed). You go to work to fulfill your purpose (or pay the bills or get out of the house). You go on vacation to spend time with family or friends (or relax or try to escape reality).
+You eat because you’re hungry (or bored or depressed). You go to work to [fulfill your purpose](https://jshirk.com/blog/washer-click/) (or pay the bills or get out of the house). You go on vacation to spend time with family or friends (or relax or try to escape reality).
 
 At the heart of _every_ single thing you do _every_ single day, there’s a driving force—a (potentially subconscious) factor that steers your choices.
 
