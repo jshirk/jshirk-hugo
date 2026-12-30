@@ -37,8 +37,6 @@ We use the envelope system, which means we take out cash at each paycheck and pu
 
 It’s freeing to know we’re allowed to go out to eat, to the movies, [to buy an app](https://jshirk.com/blog/best-apps/) we really want, or to have money set aside to be in our friends’ weddings. When you have a budget, your money is earmarked for certain things, and **it brings freedom and moderation to your life.**
 
-I’ve included the [spreadsheet](http://dl.dropbox.com/u/16521456/Dave%20Ramsey%20Budget%20Sheets.xls) we use for budgeting that’s been tweaked for your use. My favorite feature is the automatic currency denomination calculator (read: it tells you how many 1s, 5s, 10s, 20s and 50s to take out of the bank automatically) on the sheets labeled “Round 1” and “Round 2”. After you plug in the amounts you need to withdraw from the bank for each envelope, **the chart at the bottom automatically updates to tell you what denominations you need to take out of the bank so you can put the exact amounts in each envelope**. It’s a huge time saver and it makes me look like an Excel trapeze artist.
-
 If you want to start using the Dave Ramsey system but can’t take the Financial Peace class, I suggest buying and reading [Financial Peace Revisited](http://www.amazon.com/gp/product/0670032085/ref=as_li_ss_tl?ie=UTF8&tag=thepoiofimp-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=0670032085) as soon as possible.
 
 If you really want to get knee-deep into these things, here are some technical and practical things we do, which may not work for everyone (and Dave may not explicitly approve!)
