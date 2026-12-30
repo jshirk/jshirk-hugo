@@ -57,6 +57,20 @@ draft: false
 - **Topic pages:** add the post's slug under a topic's `more:` list in `data/collections.yaml`.
 - **Put it into practice:** if the article asks the reader to do something, copy that sentence word
   for word into `data/practice.yaml`. The build fails if the sentence isn't in the article.
+- **What I'd say now:** to put a short note at the top of an older article, add its slug and your text
+  to `data/now.yaml`. The date and the article stay as they are.
+- **Calculators:** `{{< calculator "coffee" >}}`, `"subscription"` or `"seed"` puts one in a post.
+- **Referral links:** list the link under the post's slug in `data/article_actions.yaml`. It then gets
+  the ✳ mark and the disclosure line.
+
+### The bookshelf
+
+`/books/` shows the books in `data/books.yaml`. To add your Goodreads books, ratings and reviews,
+export your library (My Books → Import and export → Export Library) and run:
+
+```bash
+python3 scripts/build_books.py goodreads_library_export.csv   # writes data/goodreads.yaml
+```
 
 ## Deploying
 
