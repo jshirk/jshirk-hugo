@@ -19,11 +19,11 @@ It's easy for me to think my way is the correct way (which is clearly linked to 
 
 When you're leading, I think the best way to empower team members is to give them clear expectations about where you're heading and what you hope to achieve (vision) while also giving them the freedom to work how they feel best (flexibility).
 
-Sometimes people do things in ways we don't think is best. That's when letting them stay flexible is hard. A sudden urge to micro-manage boils up when they say things we don't agree with. Or if they act in ways we wouldn't act.
+Sometimes people do things in ways we don't think are best. That's when letting them stay flexible is hard. A sudden urge to micromanage boils up when they say things we don't agree with. Or if they act in ways we wouldn't act.
 
 Sometimes they are wrong. They need to be corrected. Someone (you, if you're the leader) needs to talk with them.
 
-Other times the way they do or say something that gets under your skin. It bothers you and rubs you the wrong way. But it's actually not fundamentally wrong or hurtful or even in need of correction. It's just preference.<!--more-->
+Other times the way they do or say something gets under your skin. It bothers you and rubs you the wrong way. But it's actually not fundamentally wrong or hurtful or even in need of correction. It's just preference.<!--more-->
 
 **I've found that a key to leading is deciding what to correct and what to let go.** It's deciding if you need to swing a hammer to pound a nail a little deeper or letting it go in fear of splitting the wood. That's not always an easy balance to find.
 
@@ -33,7 +33,7 @@ So here's how I do it.
 
 ### 1. Will this approach still get the job done?
 
-If it won't then it needs to be corrected immediately. If it will, next question.
+If it won't, then it needs to be corrected immediately. If it will, next question.
 
 ### 2. Is this the best way to get things done?
 
@@ -61,4 +61,4 @@ If it's not just me that it's affecting, then I might take the opportunity to as
 
 ## Question: How do you decide what to help people fix and what to let go?
 
-###### Photo provided by [ItsMe1985](http://www.sxc.hu/profile/ItsMe1985)
+###### Photo provided by ItsMe1985

@@ -19,7 +19,7 @@ Matt Perman has written about productivity from a Christian perspective for year
   ![Image](/images/whats-best-next.jpeg)
 </p>
 
-[Note: This is one of my longest posts ever. If you trust my judgment, go buy _What's Best Next_ right now, at [Amazon](https://www.amazon.com/Whats-Best-Next-Gospel-Transforms/dp/0310494222/ref=sr_1_1?ie=UTF8&qid=1394130505&sr=8-1&keywords=what%27s+best+next) (affiliate) or [WTS Books](http://www.wtsbooks.com/index/page/product/product_id/10220/product_name/What%27s+Best+Next%3A+How+the+Gospel+Transforms+the+Way+You+Get+Things+Done?utm_source=jshirkman&utm_medium=blogpartners). Feel free to skim and scan this review to get a glimpse into why I loved the book.]
+[Note: This is one of my longest posts ever. If you trust my judgment, go buy _What's Best Next_ right now, at [Amazon](https://www.amazon.com/Whats-Best-Next-Gospel-Transforms/dp/0310494222/ref=sr_1_1?ie=UTF8&qid=1394130505&sr=8-1&keywords=what%27s+best+next) (affiliate) or [WTS Books](https://www.wtsbooks.com/collections/matthew-aaron-perman). Feel free to skim and scan this review to get a glimpse into why I loved the book.]
 
 ## The Aim
 
@@ -59,7 +59,7 @@ This review has in a large part been an opportunity for me to relive _WBN_. Here
   2. An encouraging reminder of the meaning of the work we do every day–from the menial to the most important.
   3. A practical guide on how to actually do work that matters with resources, tools and tips.
 
-One of the most valuable things Matt's done with _WBN_ is putting words and phrases to explain concept I've thought about but haven't been able to define properly. Here are a few of my favorites.
+One of the most valuable things Matt's done with _WBN_ is putting words and phrases to explain concepts I've thought about but haven't been able to define properly. Here are a few of my favorites.
 
 #### Gospel-Driven Productivity
 
@@ -67,7 +67,7 @@ One of the most valuable things Matt's done with _WBN_ is putting words and phra
 
 #### Common-grace wisdom
 
-Secular wisdom that aligns with the truth of God's word, even if they aren't explicitly written in the Bible.
+Secular wisdom that aligns with the truth of God's word, even if it isn't explicitly written in the Bible.
 
 For example, the Bible doesn't say delegating crappy tasks to your subordinates because you don't want to do them is a bad way to lead. But, anyone who has been on the receiving end of those jobs knows they don't have an overflowing respect for their boss. That's the essence of common-grace wisdom: truth that God has revealed to all people.
 
@@ -104,13 +104,13 @@ Simple enough, eh?
 
 #### Instead of procrastinating, do nothing
 
-> In cases in which you are most significantly tempted to procrastinate, the best thing to do is procrastinate positively: do nothing. Not something else, but nothing. This will help you avoid “procrastination in disguise,” which is when you do other things that are less important and less necessary. To avoid this, do nothing. You will find that you often become uneasy and then get to the task. Plus, this break can be good thinking time.&#8221;
+> In cases in which you are most significantly tempted to procrastinate, the best thing to do is procrastinate positively: do nothing. Not something else, but nothing. This will help you avoid “procrastination in disguise,” which is when you do other things that are less important and less necessary. To avoid this, do nothing. You will find that you often become uneasy and then get to the task. Plus, this break can be good thinking time.
 
 Talk about being driven to get things done. Nothing is the new Facebook.
 
 #### Schedule to 70%
 
-People try to be uber productive but have no margin when they schedule everything solid. That margin creates stress and leaves no flexibility for other issues that may come up. 70% is a healthy amount of pre-planned things with room for problem-solving or tasks that take longer.
+People try to be uber productive but have no margin when they schedule everything solid. That lack of margin creates stress and leaves no flexibility for other issues that may come up. 70% is a healthy amount of pre-planned things with room for problem-solving or tasks that take longer.
 
 #### No (calendar) white space means no brain space.
 
@@ -142,7 +142,7 @@ Ambiguity and overload: the two chief villains that make it hard to get things d
 
 &#8220;Maybe we've had enough retreats with Jesus. Maybe Jesus wants us to learn how to get things done.&#8221;
 
-&#8220;The ultimate in unproductively: gaining the entire world but losing yourself. Then what will you have?&#8221; (Luke 9:25)
+&#8220;The ultimate in unproductivity: gaining the entire world but losing yourself. Then what will you have?&#8221; (Luke 9:25)
 
 &#8220;It’s not enough to be diligent and work hard. Your work has to actually benefit people. And that means you have to know what you are doing. You are to be useful — and usefulness takes competence&#8221;
 
@@ -150,13 +150,13 @@ Ambiguity and overload: the two chief villains that make it hard to get things d
 
 ## Wrapping Up
 
-I think I could have made the review nearly as long as the book (and perhaps you feel I did!) I didn't even touch on Matt's cases for excellence, usability and many other things in productivity. At 350 pages, this book is a whopper, but it's _well_ worth the read.
+I think I could have made the review nearly as long as the book (and perhaps you feel I did!). I didn't even touch on Matt's cases for excellence, usability and many other things in productivity. At 350 pages, this book is a whopper, but it's _well_ worth the read.
 
 From beginning to end, _WBN_ is squarely centered on Jesus and practically driven to help us glorify him in all that we do.
 
-Matt says this book is written to Christians and not alike–and I agree. It's filled to the brim with practical advice centered on the truth of the Bible. And as he reiterates throughout, productivity makes the most sense when it is done in the context of eternity.
+Matt says this book is written to Christians and non-Christians alike–and I agree. It's filled to the brim with practical advice centered on the truth of the Bible. And as he reiterates throughout, productivity makes the most sense when it is done in the context of eternity.
 
-If you made it all the way through this review, do yourself a favor and buy _What's Best Next_, at [Amazon](https://www.amazon.com/Whats-Best-Next-Gospel-Transforms/dp/0310494222/ref=sr_1_1?ie=UTF8&qid=1394130505&sr=8-1&keywords=what%27s+best+next) (affiliate) or [WTS Books](http://www.wtsbooks.com/index/page/product/product_id/10220/product_name/What%27s+Best+Next%3A+How+the+Gospel+Transforms+the+Way+You+Get+Things+Done?utm_source=jshirkman&utm_medium=blogpartners). Here's a [sample](http://whatsbestnext.com/wp-content/uploads/sites/6/2014/02/WhatsBestNext-foreword-preface-intro-firstchapter.pdf) of the book to to check out too.
+If you made it all the way through this review, do yourself a favor and buy _What's Best Next_, at [Amazon](https://www.amazon.com/Whats-Best-Next-Gospel-Transforms/dp/0310494222/ref=sr_1_1?ie=UTF8&qid=1394130505&sr=8-1&keywords=what%27s+best+next) (affiliate) or [WTS Books](https://www.wtsbooks.com/collections/matthew-aaron-perman). Here's a [sample](http://whatsbestnext.com/wp-content/uploads/sites/6/2014/02/WhatsBestNext-foreword-preface-intro-firstchapter.pdf) of the book to check out too.
 
 And I'll let Matt's final exhortation in the book be mine as well:
 

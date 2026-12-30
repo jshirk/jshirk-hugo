@@ -13,7 +13,7 @@ I’ve long been a fan of [Kayak.com](http://kayak.com) for all of my flight b
 
 ![Image](/images/Hopper-Header-Image.jpeg) 
 
-[Hopper](https://itunes.apple.com/us/app/hopper-flight-research-predictions/id904052407?mt=8&at=11l4uNett) is a free iOS app that helps you find the best prices for flights. It’s a bit different from other apps and services because it uses algorithms to _constantly_ check flight prices. You can set “Watch Trips” which alerts you the minute prices drop or if Hopper thinks prices will go up soon. Other services only do daily searches and send email digests, while Hopper is at work constantly.
+[Hopper](https://itunes.apple.com/us/app/hopper-flight-research-predictions/id904052407?mt=8&at=11l4uNett) is a free iOS app that helps you find the best prices for flights. It’s a bit different from other apps and services because it uses algorithms to _constantly_ check flight prices. You can set “Watch Trips,” which alert you the minute prices drop or if Hopper thinks prices will go up soon. Other services only do daily searches and send email digests, while Hopper is at work constantly.
 
 Here’s what makes Hopper better than Kayak. <!--more-->
 
@@ -25,13 +25,13 @@ Hands down the best feature of Hopper is its ability to give tips on how to get 
   * changing the airport you depart from or arrive into
   * suggesting you pay a bit more for more desirable departure times
 
-The Tips feature makes Hopper _par excellence_ in the realm of finding the _best_ flights (whatever that means for you).[footnote]Kayak enables you to search for flights from “nearby” airports but it’s even close to as intuitive or easy to navigate as Hopper’s cut-and-dry Tips system.[/footnote]
+The Tips feature makes Hopper _par excellence_ in the realm of finding the _best_ flights (whatever that means for you).[footnote]Kayak enables you to search for flights from “nearby” airports but it’s not even close to as intuitive or easy to navigate as Hopper’s cut-and-dry Tips system.[/footnote]
 
 ### Interface
 
 We don’t have any air travel plans for the foreseeable future, but I’m so enthralled by Hopper’s interface that I can’t help but search for random flights for friends and family.
 
-Hopper color codes upcoming dates to show you when the cheapest and most expensive times to fly. The running rabbit while results load is mesmerizing, too.
+Hopper color codes upcoming dates to show you the cheapest and most expensive times to fly. The running rabbit while results load is mesmerizing, too.
 
 ![Image](/images/IMG_5432.jpeg) 
 
@@ -39,7 +39,7 @@ It’s incredibly easy to set your dates and adjust them. Adjusting dates to fin
 
 ### Prediction
 
-Depending on your flight pattern, Hopper estimates if prices are likely to rise or fall in the future, going as far as saying, “Prices will probably rise by $160 after May 6.” The proverbial question is, “When is the best time to buy,” and while it’s still not fully answered, Hopper gives you a better picture of the best buying window.
+Depending on your flight pattern, Hopper estimates if prices are likely to rise or fall in the future, going as far as saying, “Prices will probably rise by $160 after May 6.” The proverbial question is, “When is the best time to buy?” and while it’s still not fully answered, Hopper gives you a better picture of the best buying window.
 
 ![Image](/images/Hopper-Screenshot-08.jpeg) 
 
@@ -55,7 +55,7 @@ Hopper, with its suggestions, told me to snag a flight from Zagreb, Croatia (ZAG
 
 ### Drawbacks and Wrapping Up
 
-Right now it seems you can only book roundtrip flights (but they can be so cheap they could be _better_ than one way flights).
+Right now it seems you can only book roundtrip flights (but they can be so cheap they could be _better_ than one-way flights).
 
 Also, setting up alerts for flights isn’t the most intuitive process. You have to do a search and then click on Prediction to watch the flights.
 
@@ -63,7 +63,7 @@ Not all flight patterns have predictions available (especially from one tiny air
 
 Finally, Hopper kicks you out to other websites to book the actual flights, and at times the flights I found on Hopper didn’t appear on the third-party website. I wish you could book through Hopper, but for now it merely functions as a search engine, albeit a beautiful one.
 
-[Get Hopper free](https://itunes.apple.com/us/app/hopper-flight-research-predictions/id904052407?mt=8&amp;at=11l4uNett) on the App Store[footnote]and only has an iPhone version, but you can snag it for the iPad by changing to iPhone only search results[/footnote] but doesn’t have a full-featured website, so your locked into using your iOS device for now.
+[Get Hopper free](https://itunes.apple.com/us/app/hopper-flight-research-predictions/id904052407?mt=8&amp;at=11l4uNett) on the App Store[footnote]and only has an iPhone version, but you can snag it for the iPad by changing to iPhone only search results[/footnote] but it doesn’t have a full-featured website, so you’re locked into using your iOS device for now.
 
 I’ll still reference flights on Kayak, but Hopper is my new homeboy when it comes to flight booking.
 

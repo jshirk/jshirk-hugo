@@ -27,13 +27,13 @@ Prepare for the tricks of budgeting to be demystified as we pull back the curta
 
 ## The Pledge
 
-**Committing to changing your financial reality.<!--more-->**
+**Committing to changing your financial reality.**
 
 **1. The time.** Commit to spending 30 minutes to an hour to prepare to change your financial world.  
 **2. A pencil (because there will be lots of editing), paper (or spreadsheet) and a calculator.** To record everything from the start to a finished budget.  
-**3. Your exact amount of income each month.** If it varies, average the last 12 months, if possible. If you don't have 12 months worth of income information, go back as far as you can. Don't just estimate here&#8211;calculate your income to the nearest dollar.  
+**3. Your exact amount of income each month.** If it varies, average the last 12 months, if possible. If you don't have 12 months' worth of income information, go back as far as you can. Don't just estimate here&#8211;calculate your income to the nearest dollar.  
 **4. Calculate your fixed expenses.** Record every payment you must make each month: housing expenses, car costs, phone bills, other utilities, debt payments, insurances&#8211;anything that you get a bill for each month is recorded here.  
-**5. Guesstimate your variable expenses.** Shoot high on your estimation. Try to make an educated estimate about out how much you're spending on groceries, food, personal money, entertainment, etc. It would be really wise to review bank and credit card statements from the last three months to get a better idea of how much you spend each month.  
+**5. Guesstimate your variable expenses.** Shoot high on your estimation. Try to make an educated estimate about how much you're spending on groceries, food, personal money, entertainment, etc. It would be really wise to review bank and credit card statements from the last three months to get a better idea of how much you spend each month.  
 **6. Take into account rare occurrences that happen less frequently.** License tag renewals, driver's license renewals, Christmas, anniversary, travel, weddings, blog hosting fees, birthdays, etc. Anything that doesn't happen once a month but happens every few months or once a year, write down that item and the cost.
 
 ## The Turn
@@ -45,8 +45,8 @@ Prepare for the tricks of budgeting to be demystified as we pull back the curta
  **9. List every variable expense. **Just like you did for fixed expenses, list the name and amount.  
 **10. Divide each of the rare occurrences.** Divide by how many months remain before you'll have to pay for it. Once it comes around the next time, divide the total cost by 12 and you'll be able to save a bit each month to pay for it.
 
-For example, if I know I have to pay to renew my license and my license plate tags for $110 in November and there is about 7 months until the beginning of November, I divide $110 by 7 and know I need to save $16 each month to accrue $110 by November. For next year, I would just divide the total amount by 12 since I have a full year to save.  
-**11. Add in the monthly cost for each rare occurrence. **Slap these numbers we just calculated in Step 10 below your fixed and variable expenses in your giant running column.  
+For example, if I know I have to pay to renew my license and my license plate tags for $110 in November and there are about 7 months until the beginning of November, I divide $110 by 7 and know I need to save $16 each month to accrue $110 by November. For next year, I would just divide the total amount by 12 since I have a full year to save.  
+**11. Add in the monthly cost for each rare occurrence.** Slap these numbers we just calculated in Step 10 below your fixed and variable expenses in your giant running column.  
 **12. Add in a buffer.** Dave Ramsey calls this blow money. If people will think you're spending your extra money on drugs because of your category name you can call it something else. Whatever you call it, make sure you have it. I'd suggest a minimum of 1-2% of your total net, monthly income for this category, and add it as a line item to your budget.  
 **13. Crunch the numbers.** Subtract every monthly expense from your total monthly income and write the number (positive or negative) at the bottom of the page.
 
@@ -64,4 +64,4 @@ For example, if I know I have to pay to renew my license and my license plate ta
 
 ## Question: What are your best tips for creating the best budget?
 
-###### Photo provided by [sufinawaz](http://www.sxc.hu/profile/sufinawaz).
+###### Photo provided by sufinawaz.

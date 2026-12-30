@@ -15,7 +15,7 @@ Do you love everything you do each day? I hope you do, but it’s unlikely.
 Now, if you don’t love what you’re doing, why don’t you change it?
 
 <div style="width: 410px" class="wp-caption aligncenter">
-  ![Image](http://farm4.static.flickr.com/3624/3346378735_97bb6c9eb1.jpg)
+  ![Image](/images/3346378735_97bb6c9eb1.jpg)
   
   <p class="wp-caption-text">
     Photo provided by 00hCaffiene http://www.flickr.com/photos/unmundane/
@@ -28,7 +28,7 @@ Is it because there’s an end in mind? If you hate school, do you suck it up be
 
 If you’re doing something for a reason you’re unsure of—**figure out why you’re doing it or simply give up.**
 
-[Seth Godin](http://sethgodin.com/sg/) calls the point of deciding whether it’s worth pushing on our giving up the Dip.
+[Seth Godin](http://sethgodin.com/sg/) calls the point of deciding whether it’s worth pushing on or giving up the Dip.
 
 It’s the point at the bottom of the valley. The point where you either push harder or give up. **It’s the point where the majority walks away, but those who push through achieve greatness.**
 

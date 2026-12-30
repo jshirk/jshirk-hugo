@@ -51,9 +51,9 @@ I've been trying to identify the seed of patience, because I never seem to have 
 - non-reactivity
 - embracing the process by taking things one day at a time
 
-When I snap at my kids for not getting their shoes on fast enough or struggling to find their coat so we can get out the door, I'm planting a seed. And it isn't just in my own heart—it's in theirs as well. It's the seed that says, "Dad can't wait for me to do this myself" or "If I don't do this right or fast enough, dad is going to get angry." Those are *not* the things I want growing in my family.
+When I snap at my kids for not getting their shoes on fast enough or struggling to find their coat so we can get out the door, I'm planting a seed. And it isn't just in my own heart—it's in theirs as well. It's the seed that says, "Dad can't wait for me to do this myself" or "If I don't do this right or fast enough, Dad is going to get angry." Those are *not* the things I want growing in my family.
 
-Good fruit needs cultivation. Weeds? They grow wild from our worst impulses. That makes planting weeds easy. As for planting  seeds that lead to healthy fruit? That requires intentionality, effort, and grace.
+Good fruit needs cultivation. Weeds? They grow wild from our worst impulses. That makes planting weeds easy. As for planting seeds that lead to healthy fruit? That requires intentionality, effort, and grace.
 
 Here are a few examples of seeds, the habits that cultivate them, and the fruit or weeds that they bear:
 
@@ -70,15 +70,15 @@ Here are a few examples of seeds, the habits that cultivate them, and the fruit
 
 Some of these bad seeds seem harmless—but they grow into thorns and thistles that are hard to uproot and even harder to live with. Some of the good seeds seem insignificant—but they lead to a harvest of righteousness.
 
-**What's tricky is that the seed doesn't  look like the fruit.** An apple seed looks nothing like an apple, and the seed of annoyance doesn't  look like anger, but they are deeply connected. The DNA of the plant is right there in the seed, and if we let it grow, it *will* produce something that is much harder to uproot and much uglier than a tiny seed.
+**What's tricky is that the seed doesn't look like the fruit.** An apple seed looks nothing like an apple, and the seed of annoyance doesn't look like anger, but they are deeply connected. The DNA of the plant is right there in the seed, and if we let it grow, it *will* produce something that is much harder to uproot and much uglier than a tiny seed.
 
 In fact, Jesus talked about the fruit our lives bear and loved a good agrarian analogy.
 
-### What's Jesus Say About Seeds?
+### What Did Jesus Say About Seeds? {#whats-jesus-say-about-seeds}
 
-Jesus seemed to be constantly talking about vineyards and vines, sowers and seeds, wheat and weeds, mustard seeds, and laborers in fields. He was communicating to an agrarian society. If he was speaking directly to a 21st century audience, he'd likely tell us to be careful about the things we screenshot or share or perhaps, "The algorithm will know them by their likes." 
+Jesus seemed to be constantly talking about vineyards and vines, sowers and seeds, wheat and weeds, mustard seeds, and laborers in fields. He was communicating to an agrarian society. If he was speaking directly to a 21st-century audience, he'd likely tell us to be careful about the things we screenshot or share or perhaps, "The algorithm will know them by their likes." 
 
-Alas, even the most urban among us understand what he meant when he said, “You will know them by their fruit.” (Matthew 7:16). Our words, our actions, our *fruit* is how we are known. Our fruit tells a lot more about us than we'd like to admit. 
+Alas, even the most urban among us understand what he meant when he said, “You will know them by their fruit” (Matthew 7:16). Our words, our actions, our *fruit* are how we are known. Our fruit tells a lot more about us than we'd like to admit. 
 
 **If we’re known by our fruit, then we should care deeply about our seeds.** Let's sort that out together. 
 
@@ -88,7 +88,7 @@ Sometimes the hardest part is figuring out which seeds led to the fruit you’re
 
 Here’s a simple way to trace what’s growing in your life back to its seed:
 
-- **Notice the fruit.** What outcomes, attitudes, or emotions are showing up regularly—good or bad? What’s ripening in your life? Emotions—and the character traits behind them—are great indicators of the kind of fruit you're growing. Here is a  list of good traits to aspire toward: love, joy, peace, forbearance, kindness, goodness, faithfulness, gentleness and self-control (what the Bible calls the fruit of the Spirit from Galatians 5:22-23). And a brutal list of nasty ones from 2 Timothy 3:2–5: selfishness, greed, pride, arrogance, abuse, disobedience to parents, ungratefulness, unholiness, heartlessness, unforgiveness, slander, lack of self-control, brutality, hatred of good, treachery, recklessness, conceit, pleasure-seeking, and hypocrisy. 
+- **Notice the fruit.** What outcomes, attitudes, or emotions are showing up regularly—good or bad? What’s ripening in your life? Emotions—and the character traits behind them—are great indicators of the kind of fruit you're growing. Here is a list of good traits to aspire toward: love, joy, peace, forbearance, kindness, goodness, faithfulness, gentleness and self-control (what the Bible calls the fruit of the Spirit from Galatians 5:22-23). And a brutal list of nasty ones from 2 Timothy 3:2–5: selfishness, greed, pride, arrogance, abuse, disobedience to parents, ungratefulness, unholiness, heartlessness, unforgiveness, slander, lack of self-control, brutality, hatred of good, treachery, recklessness, conceit, pleasure-seeking, and hypocrisy. 
 - **Name the pattern.** What daily loop—thought or habit—is feeding that fruit or weed? What’s reinforcing it? What repeated action or mindset is feeding that outcome (fruit or weed)?
 - **Identify the seed.** What’s the small, seemingly insignificant choice or belief at the root? What did you water (intentionally or not) that might be producing this?
 
@@ -108,7 +108,7 @@ Beyond just identifying the individual seeds that lead to fruit or weeds, the ov
 
 1. Be aware: Notice what triggers your reactions, where your mind wanders, and what emotions rise up.
 
-2. Cultivate: review what you observed. Decide what to plant more of—and what weeds to pull before they take root. Intentionally replace  bad reactions and habits with seeds that germinate into good fruit. 
+2. Cultivate: review what you observed. Decide what to plant more of—and what weeds to pull before they take root. Intentionally replace bad reactions and habits with seeds that germinate into good fruit. 
 
 3. Stay patient: keep noticing, keep planting, and keep pruning, because things don't grow overnight and weeds aren't going to stop growing just because you picked as many as you could in a day.
 

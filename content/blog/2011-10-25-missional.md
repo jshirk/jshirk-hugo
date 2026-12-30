@@ -30,6 +30,6 @@ When we first come to know Jesus, we often have only a few Christian friends and
 
 It's time for me to start inviting people to my table who don't know Jesus. I want to live life with them, share my faith with them, and love them right where they are. **I want to be missional in my life, not just in my day job.** I want to go into the community, meet new people and tell them about how God has transformed my life.
 
-**Christians, no matter what your day job is, you're called to make disciples and be missional.** Jesus has given us the words of eternal life. We've got to give people and opportunity to respond to them.
+**Christians, no matter what your day job is, you're called to make disciples and be missional.** Jesus has given us the words of eternal life. We've got to give people an opportunity to respond to them.
 
 If you're a Christian, will you open up your table? Will you be missional wherever God has you?

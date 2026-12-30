@@ -20,7 +20,7 @@ The tax collector is a humble servant who doesn’t even feel he is fit to be an
 
 Who are you in that parable?  Me—**I’m the Pharisee**.  I’m sorry if you were expecting a different answer.  I let things go to my head faster than you can say “Pharisee.”  It’s disgusting.  It’s shameful.  **It’s something I pray about daily.**
 
-Some people might not notice my pride, others might see that at times I’ve got a bigger head than [Stewie from Family Guy](http://en.wikipedia.org/wiki/Stewie_Griffin).  This post is by no means meant to illicit “I know people _way_ more prideful than you” responses.  I’m not comparing myself to them—that’s not where my standard is set.
+Some people might not notice my pride, others might see that at times I’ve got a bigger head than [Stewie from Family Guy](http://en.wikipedia.org/wiki/Stewie_Griffin).  This post is by no means meant to elicit “I know people _way_ more prideful than you” responses.  I’m not comparing myself to them—that’s not where my standard is set.
 
 John Calvin makes an eloquent analogy in _[The Institutes of the Christian Religion](http://www.ccel.org/ccel/calvin/institutes.iii.ii.html)_. Calvin says that when we compare ourselves to things on this earth, when we are looking down at this terrestrial place, we’re pretty pleased with our “own righteousness, wisdom and virtue; we address ourselves in the most flattering terms.”  It’s true—**when we set our eyes on the earth, it’s easy to become prideful—we’re comparing to something below us, something that can be attained.**
 

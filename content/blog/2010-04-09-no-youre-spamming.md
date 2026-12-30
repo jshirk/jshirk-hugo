@@ -15,14 +15,14 @@ I was talking with a friend last week who was sending out &#8220;email blasts&#8
 He asked for insight about a certain way of following up with someone, so for background, I asked how he got the names of the clients.
 
 <p style="text-align: center;">
-  ![Image](http://farm1.static.flickr.com/117/264285948_c54c55ec31.jpg)
+  ![Image](/images/264285948_c54c55ec31.jpg)
 </p>
 
 _&#8220;Our company buys lists of email addresses and then we 'email blast' them and ask if they need help with social media&#8221;_
 
 &#8220;Oh yeah, how successful is that?&#8221;
 
- _&#8220;Not very. We get a few out of every hundred to reply, even less than that are interested.&#8221;_
+ _&#8220;Not very. We get a few out of every hundred to reply, even fewer than that are interested.&#8221;_
 
 &#8220;What type of research are you doing&#8211;are you googling them to see what social media they are already using?&#8221;
 
@@ -32,7 +32,7 @@ _&#8220;Our company buys lists of email addresses and then we 'email blast' them
 
 **Email blasting is a fancy word for spamming.** Not only are you spamming, but you don't even have anything to make your spam enticing like &#8220;I saw you just got started on Twitter&#8230;&#8221; or &#8220;I was looking at your Facebook Fan Page and&#8230;&#8221;
 
-**Don't think that you have to be buying email lists to be spamming people.** Any time you're interrupting someone who didn't ask for it, whether or not you're adding value, you're spamming. If you're wasting someones time because you're not delivering what you promised, you're spamming.
+**Don't think that you have to be buying email lists to be spamming people.** Any time you're interrupting someone who didn't ask for it, whether or not you're adding value, you're spamming. If you're wasting someone's time because you're not delivering what you promised, you're spamming.
 
 In fact, if you are&#8230;  
 interrupting someone who didn't ask for it  
@@ -41,8 +41,8 @@ distracting someone from their work
 giving a lecture that doesn't connect with your audience  
 not adding value  
 emailing without permission  
-sending a resume [without a phone call](http://careerbullconsulting.com/?p=122)  
-contacting someone without a required action follow up or providing useful information  
+sending a resume without a phone call  
+contacting someone without a required action follow-up or providing useful information  
 &#8230;**you're spamming.**
 
 Don't believe the lie that you're just doing your job. Refuse to spam. Insist on adding value.

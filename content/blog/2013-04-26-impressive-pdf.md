@@ -20,7 +20,7 @@ tags:
 ---
 If you've ever wrestled with Microsoft Word for an hour trying to line up a few blocks of text and a couple of pictures to just create a one-page document, I feel your pain.
 
-<!--?xml version="1.0" encoding="UTF-8" standalone="no"?--> At some point, everyone needs to make a PDF with pictures, lots of different text boxes and other vital information. We do this every month for our newsletter we send out to our ministry partners. It looks like this.
+At some point, everyone needs to make a PDF with pictures, lots of different text boxes and other vital information. We do this every month for our newsletter we send out to our ministry partners. It looks like this.
 
 ![Image](/images/newsletter-example.jpeg) 
 
@@ -34,13 +34,13 @@ A few years ago I realized I could use a presentation program, specifically Appl
 
 **It's easier to use a presentation program like Keynote (or PowerPoint, for PC users) because your text boxes, headlines and pictures aren't getting snapped to unnecessary grids.**
 
-You can easily align pictures, boxes and text to create a super clean, professional PDF without fancy software&#8211;[Keynote costs just $20 in the App Store](https://itunes.apple.com/ca/app/keynote/id409183694?mt=12). It's most definitely worth it for stunning presentations and great PDFs.
+You can easily align pictures, boxes and text to create a super clean, professional PDF without fancy software&#8211;[Keynote costs just $20 in the App Store](https://www.apple.com/keynote/). It's most definitely worth it for stunning presentations and great PDFs.
 
 **Follow along to set up the correct size of your document, create a design, align and distribute your objects and turn it into a PDF for a super polished one-pager.**
 
 ## Setting Up Your Document
 
-**To start, let's get our page sized for a standard portrait, 8.5&#8243; x 11&#8243; paper. (If you want a landscape document, just leave the default settings of 1024 width x 768 height). **
+To start, let's get our page sized for a standard portrait, 8.5&#8243; x 11&#8243; paper. (If you want a landscape document, just leave the default settings of 1024 width x 768 height.)
 
   1. Open Apple Keynote.
   2. Create a new document with a white background. Don't worry about the size yet.
@@ -65,7 +65,7 @@ Let's say we start with four boxes.
 
 Select all the objects you'd like to align (by holding shift and clicking each item, or in this case clicking Command + A to select all).
 
-Next, right click and choose Align Objects. Now you have a six options for aligning your objects perfectly.
+Next, right-click and choose Align Objects. Now you have six options for aligning your objects perfectly.
 
 ![Image](/images/Keynote-6.jpeg) 
 
@@ -87,7 +87,7 @@ Now that we have the basics covered, you can continue to practice using Keynote 
 
 ## Printing or Saving as a PDF
 
-Once you've locked down your design with perfect alignment, the final key is exporting the document into a PDF from a Keynote presentation. You'll do this by going to File > Print (yes, Print, not Save. If you just want a hard copy, follow steps 1-6 below, click print and _voila!)_
+Once you've locked down your design with perfect alignment, the final key is exporting the document into a PDF from a Keynote presentation. You'll do this by going to File > Print (yes, Print, not Save. If you just want a hard copy, follow steps 1-6 below, click print and _voilà!_)
 
   1. Go to File > Print.
   2. Make sure **Individual Slide** is checked on the left side of what to print.
@@ -104,6 +104,6 @@ It seems a bit complicated at first, but once you get the hang of what to check 
 
 ![Image](/images/keynote-print-options-PDF.jpeg) 
 
-I'm sure you can do similar things in Powerpoint, but if you have a Mac, Keynote is worth the money for presentations and PDF creations.
+I'm sure you can do similar things in PowerPoint, but if you have a Mac, Keynote is worth the money for presentations and PDF creations.
 
 ## Question: Have you ever used a presentation program to make PDFs? What will you use this process for?

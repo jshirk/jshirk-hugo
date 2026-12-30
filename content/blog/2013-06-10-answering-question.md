@@ -4,7 +4,7 @@ author: Jordan Shirkman
 type: post
 date: 2013-06-10T09:00:44+00:00
 slug: /answering-question/
-description: "A simple procedure for finding the answers to difficulty questions in faith."
+description: "A simple procedure for finding the answers to difficult questions in faith."
 categories:
   - Theology
 tags:
@@ -90,4 +90,4 @@ For some of us, we have to get the boat closer than others. Some people are just
 
 That's not a cop-out to say, &#8220;Just believe&#8221; and have no answers. **It's a statement that frees us from having to know exactly why God does everything the way He does and simply trusting that He knows best.**
 
-## Question: How do you approach answer tough questions about Christianity? What are some of your favorite resources?
+## Question: How do you approach answering tough questions about Christianity? What are some of your favorite resources? {#question-how-do-you-approach-answer-tough-questions-about-christianity-what-are-some-of-your-favorite-resources}

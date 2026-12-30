@@ -17,9 +17,9 @@ Or how to be impatient with people who frustrate us or how to sit on the couch a
 
 ![Image](/images/4SGERWWL1U.jpeg) 
 
-For the last year and a half, I’ve been thinking a lot about habits. I’ve written about [developing new ones](https://jshirk.com/blog/evening-routine/) and recorded a [podcast](http://unpacked.co/4) on habits, and I’ve encountered a [number](http://amzn.to/1HIh8wk) of [books](http://amzn.to/1JeqUNY) focusing on these tiny building blocks that dictate so much of what we do.
+For the last year and a half, I’ve been thinking a lot about habits. I’ve written about [developing new ones](https://jshirk.com/blog/evening-routine/) and recorded a [podcast](https://podcasts.apple.com/us/podcast/podcast-the-shirkmans/id887182955) on habits, and I’ve encountered a [number](http://amzn.to/1HIh8wk) of [books](http://amzn.to/1JeqUNY) focusing on these tiny building blocks that dictate so much of what we do.
 
-I’m convinced that habits are one of the most important things we can focus on if we want to live a life of purpose, because they are a powerful force that are constantly moving us further and further in a direction and becoming more deeply ingrained with each passing day.
+I’m convinced that habits are one of the most important things we can focus on if we want to live a life of purpose, because they are a powerful force that is constantly moving us further and further in a direction and becoming more deeply ingrained with each passing day.
 
 Just think about the things you do each day.
 
@@ -47,7 +47,7 @@ The leap is too great and our habits are dug too deeply.
 
 The easiest way I can think of to start making changes is to do the smallest thing possible that moves you toward your goal and do it **every single day**. That’s how I [taught myself](https://jshirk.com/blog/guitar-and-learning/) guitar. Start small, do it every day.
 
-Ideally it follows something you already to every day, so that the new mini-habit becomes automatic. Start the new habit right after you wakeup, or right after a shower, or right after dinner. Whenever you decide you’re most likely to have the time and motivation to do it, connect it to a trigger so the process becomes automatic.
+Ideally it follows something you already do every day, so that the new mini-habit becomes automatic. Start the new habit right after you wake up, or right after a shower, or right after dinner. Whenever you decide you’re most likely to have the time and motivation to do it, connect it to a trigger so the process becomes automatic.
 
 As Christine Carter says in _[The Sweet Spot](http://amzn.to/1HIh8wk)_
 
@@ -61,7 +61,7 @@ That was a huge paradigm shift for me. If I’m only doing something occasionall
 
 To start, answer these two questions:
 
-#### 1.What’s the greatest change you want to make in your life?
+#### 1. What’s the greatest change you want to make in your life? {#1whats-the-greatest-change-you-want-to-make-in-your-life}
 
 #### 2. What’s the tiniest thing that moves you closer to that change?
 
@@ -75,7 +75,7 @@ A deeper relationship with God? 2 minutes reading the Bible.
 
 After a week, increase everything a tiny bit. Two laps. Two sentences. Four minutes. Don’t try to make a big leap.
 
-You aren’t doing yourself any favors by overcommitting and under delivering on the promises you’ve made to yourself. Slow and steady, my friend.
+You aren’t doing yourself any favors by overcommitting and underdelivering on the promises you’ve made to yourself. Slow and steady, my friend.
 
 ## Phase 2: Swapping the Bad for the Good
 
@@ -99,7 +99,7 @@ These are the tiny dominoes that will lead to a massive chain reaction that won�
 
 When you’re building good habits, time is your friend.
 
-Don’t try to become a super hero overnight.
+Don’t try to become a superhero overnight.
 
 > Ambition is admirable but persistence pays off.
 

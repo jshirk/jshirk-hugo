@@ -43,14 +43,14 @@ Real peace has to come from something, or *Someone*, unchanging.
 
 Jesus Christ is the same yesterday, today, and forever. He doesn’t change. "He is before all things, and in him all things hold together" (Colossians 1:17), even when we don’t understand what he’s doing.
 
-He is the prince of peace who gives us his very own peace
+He is the Prince of Peace who gives us his very own peace:
 
 > Peace I leave with you; my peace I give to you. Not as the world gives do I give to you. Let not your hearts be troubled, neither let them be afraid.
 > —John 14:27
 
 He offers us "the peace of God, which surpasses all understanding" that "will guard your hearts and your minds in Christ Jesus" (Philippians 4:7).
 
-This is the peace our hearts desperately need in uncertain times. This is the peace the world longs for. This is the peace that was shattered in Eden when a couple people listened the Peace Stealer instead of the Peace Giver.
+This is the peace our hearts desperately need in uncertain times. This is the peace the world longs for. This is the peace that was shattered in Eden when a couple of people listened to the Peace Stealer instead of the Peace Giver.
 
 ## How Can We Get This Peace?
 

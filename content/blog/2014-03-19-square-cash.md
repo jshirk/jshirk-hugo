@@ -10,7 +10,7 @@ categories:
   - Technology
 
 ---
-We live in a world where cash is on it's way out the door. While I'm still a fan of using cash envelopes for budgeting, over half of the things we budget for are done electronically (like paying rent, giving to our church and other organizations, utility bills, etc.) While it's easy to pay companies with debit cards and online bill pay, writing your friend a check for a dinner you split or tickets to a game feels ridiculous and clumsy.
+We live in a world where cash is on its way out the door. While I'm still a fan of using cash envelopes for budgeting, over half of the things we budget for are done electronically (like paying rent, giving to our church and other organizations, utility bills, etc.). While it's easy to pay companies with debit cards and online bill pay, writing your friend a check for a dinner you split or tickets to a game feels ridiculous and clumsy.
 
 > ### In the second decade of the 21st century, peer-to-peer payments should be easy, quick, and free–like cash without the hassle of carrying around exact change.
 
@@ -24,7 +24,7 @@ All you need is a _debit_ card. A credit card won't work because your card must 
 
 Here's how it works. <!--more-->
 
-Say you're splitting a utility bill with your roommate and you owe him $36.41 (which would be a very complicated cash payment and, if you're under 30, you might not even have a checkbook.)
+Say you're splitting a utility bill with your roommate and you owe him $36.41 (which would be a very complicated cash payment and, if you're under 30, you might not even have a checkbook).
 
 All you need for Square Cash is a debit card, an email account, and potentially a Facebook account.
 
@@ -77,4 +77,4 @@ You can download the [Square Cash](https://itunes.apple.com/us/app/square-cash/i
 
 ## Question: Have you used Square Cash? What's your experience been?
 
- [3]: square.com
+ [3]: https://squareup.com/

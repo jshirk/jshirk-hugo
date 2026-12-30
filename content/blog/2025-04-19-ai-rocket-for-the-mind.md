@@ -26,15 +26,15 @@ With a computer, your mind can move faster, but AI takes everything to light-spe
 
 All of this got me thinking: bikes are easy to learn to ride, but most of us aren’t ready to take control of a rocket. Is this where my analogy breaks down? 
 
-Not quite. Sure, anyone can captain a "rocket" now. In fact, a core feature of AI is that it allows you to iterate and make improvements at break-neck speed. You barely have to know what rockets do, let alone how they work, to take advantage of them now.
+Not quite. Sure, anyone can captain a "rocket" now. In fact, a core feature of AI is that it allows you to iterate and make improvements at breakneck speed. You barely have to know what rockets do, let alone how they work, to take advantage of them now.
 
-But here's where things get messy. AI speeds up and improves what you toss into it. Thus, the old adage—“garbage in, garbage out"—is apt.
+But here's where things get messy. AI speeds up and improves what you toss into it. Thus, the old adage—"garbage in, garbage out"—is apt.
 
-If I’m putting trash into AI, it will spit out trash—maybe a slightly nicer version of that trash with a Studio-Ghibli-inspired veneer, but it's still trash. There’s plenty of examples of very [bad AI outputs](https://www.google.com/search?q=will+smith+ai+2023&sca_esv=4c501b42f1890102&sxsrf=AHTn8zqnVtA3K7jZCucM7X7lBkoRvbNujQ%3A1744913934793&ei=DkYBaNCMMMvB4-EPt8KXyA0&ved=0ahUKEwjQy_z51t-MAxXL4DgGHTfhBdkQ4dUDCBA&uact=5&oq=will+smith+ai+2023&gs_lp=Egxnd3Mtd2l6LXNlcnAiEndpbGwgc21pdGggYWkgMjAyMzIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjIGEAAYFhgeMgsQABiABBiGAxiKBTILEAAYgAQYhgMYigUyCxAAGIAEGIYDGIoFMgsQABiABBiGAxiKBTILEAAYgAQYhgMYigUyCBAAGIAEGKIESJgZUJoFWNMXcAN4AZABAJgBwAGgAYwRqgEEMC4xNrgBA8gBAPgBAZgCEqAC5hDCAgoQABiwAxjWBBhHwgIKECMYgAQYJxiKBcICBBAjGCfCAgoQABiABBhDGIoFwgIKEC4YgAQYQxiKBcICCxAuGIAEGNEDGMcBwgIFEAAYgATCAgUQLhiABMICCxAAGIAEGJECGIoFwgIQEC4YgAQY0QMYQxjHARiKBcICCBAAGIAEGMsBmAMAiAYBkAYIkgcEMy4xNaAHtPMBsgcEMC4xNbgH1hA&sclient=gws-wiz-serp#fpstate=ive&vld=cid:2cc0fd51,vid:lMz9_YNg1Wk,st:0), akin to taping [half-brown bananas](https://www.voanews.com/a/how-a-viral-duct-taped-banana-came-to-be-worth-6-2-million/7871610.html) to walls and calling it modern art. 
+If I’m putting trash into AI, it will spit out trash—maybe a slightly nicer version of that trash with a Studio-Ghibli-inspired veneer, but it's still trash. There are plenty of examples of very [bad AI outputs](https://www.google.com/search?q=will+smith+ai+2023&sca_esv=4c501b42f1890102&sxsrf=AHTn8zqnVtA3K7jZCucM7X7lBkoRvbNujQ%3A1744913934793&ei=DkYBaNCMMMvB4-EPt8KXyA0&ved=0ahUKEwjQy_z51t-MAxXL4DgGHTfhBdkQ4dUDCBA&uact=5&oq=will+smith+ai+2023&gs_lp=Egxnd3Mtd2l6LXNlcnAiEndpbGwgc21pdGggYWkgMjAyMzIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjIGEAAYFhgeMgsQABiABBiGAxiKBTILEAAYgAQYhgMYigUyCxAAGIAEGIYDGIoFMgsQABiABBiGAxiKBTILEAAYgAQYhgMYigUyCBAAGIAEGKIESJgZUJoFWNMXcAN4AZABAJgBwAGgAYwRqgEEMC4xNrgBA8gBAPgBAZgCEqAC5hDCAgoQABiwAxjWBBhHwgIKECMYgAQYJxiKBcICBBAjGCfCAgoQABiABBhDGIoFwgIKEC4YgAQYQxiKBcICCxAuGIAEGNEDGMcBwgIFEAAYgATCAgUQLhiABMICCxAAGIAEGJECGIoFwgIQEC4YgAQY0QMYQxjHARiKBcICCBAAGIAEGMsBmAMAiAYBkAYIkgcEMy4xNaAHtPMBsgcEMC4xNbgH1hA&sclient=gws-wiz-serp#fpstate=ive&vld=cid:2cc0fd51,vid:lMz9_YNg1Wk,st:0), akin to taping [half-brown bananas](https://www.voanews.com/a/how-a-viral-duct-taped-banana-came-to-be-worth-6-2-million/7871610.html) to walls and calling it modern art. 
 
 What you put in limits what you get out. If you want to succeed with AI, you need to mind the inputs (and tell it exactly what you expect for the outputs, but that’s a conversation about prompt engineering for another time).
 
-After decades of writing, communicating, brainstorming, and designing, I've developed my own voice and style. That's thanks in large part to Ms. White, my late English Composition teacher, who excoriated my writing and forced me to wield  words like a solo samurai.
+After decades of writing, communicating, brainstorming, and designing, I've developed my own voice and style. That's thanks in large part to Ms. White, my late English Composition teacher, who excoriated my writing and forced me to wield words like a solo samurai.
 
 Most things I’m doing with AI aren't novel—I'm just doing them faster. Writing. Iterating. Ideating. Designing. Optimizing. Tinkering. Prompting and pushing and requesting until things beyond my wildest dreams come shooting out the other side. Writing has been second nature for a while, but now I'm able to even more fluidly express my thoughts because I have a tireless editor who is always up for another round of tweaking and suggesting.
 
@@ -54,7 +54,7 @@ So if AI is a rocket you're boarding, here's your pre-flight checklist:
 
 **Adjust your course.** Fast doesn't mean right, and it definitely doesn't mean better. My dad loves to say, "Speed kills." Take the time to review where you're going and let AI give you directions—then be brave enough to take a look and make sure you change what you don't like.
 
-Ms. White didn't live to see the AI era. She certainly wouldn't have been an early adopter or power user. She would have rolled her eyes when I told her all of my favorite uses cases.
+Ms. White didn't live to see the AI era. She certainly wouldn't have been an early adopter or power user. She would have rolled her eyes when I told her all of my favorite use cases.
 
 I wish I could tell her that I couldn't have written this without her.
 

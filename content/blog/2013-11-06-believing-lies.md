@@ -21,7 +21,7 @@ Those lies normally stem from a single fact followed by a false assumption.
 
 **We are fantastic storytellers when it comes to writing an unhappy ending in the midst of foggy circumstances**. Here's what I've found most of the time: he's not mad, it's not your lack of faith, you're not in trouble, and you are making an impact. The human mind is a terrible thing to let frolic in the swamp of falsified bad news. We quickly dive into the worst-case-scenario end of the pool, which is rarely (if ever) what's actually happening.
 
-How do we stop believing these lies? How do we stop over-analyzing limited data and turning it into a murder-mystery instead of a chance for a good opportunity? There are five things you can do. <!--more-->
+How do we stop believing these lies? How do we stop overanalyzing limited data and turning it into a murder mystery instead of a chance for a good opportunity? There are five things you can do. <!--more-->
 
 ### 1. Be patient
 
@@ -41,8 +41,8 @@ My boss wants to meet with me tomorrow. Leave it at that. Don't try to fill in t
 
 ### 5. Look for opportunity
 
-One of my favorite bloggers, Michael Hyatt, [suggests](http://michaelhyatt.com/a-question-that-changes-everything.html) in the midst of bad news (or in this case, just _news_), asking the question, &#8220;What does this make possible?&#8221; Don't over think things, but don't sell yourself short. No one is commenting on my blog. Maybe I need to _ask_ them to contribute. My boss wants to meet. Maybe she just wants to hear how I'm doing. Don't jump to bad conclusions, look for the possibility in the midst of unclear situations.
+One of my favorite bloggers, Michael Hyatt, [suggests](http://michaelhyatt.com/a-question-that-changes-everything.html) in the midst of bad news (or in this case, just _news_), asking the question, &#8220;What does this make possible?&#8221; Don't overthink things, but don't sell yourself short. No one is commenting on my blog. Maybe I need to _ask_ them to contribute. My boss wants to meet. Maybe she just wants to hear how I'm doing. Don't jump to bad conclusions, look for the possibility in the midst of unclear situations.
 
 ## Question: Are you quick to jump to lies when you are in a new or unknown situation? How do you handle it?
 
-###### Photo provided by [fricus](http://www.sxc.hu/profile/fricus)
+###### Photo provided by fricus

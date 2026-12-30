@@ -8,7 +8,7 @@ categories:
   - Methodology
 
 ---
-As I [reflected](https://jshirk.com/blog/reflecting-on-the-year/) on the year in 2014 and 2015, the two things I said I wanted to improve the most was my focus. I still have a long way to go, but I’m convinced in an increasingly distracting world, focus is what separates those who make an impact and those who get lost in the shuffle.
+As I [reflected](https://jshirk.com/blog/reflecting-on-the-year/) on the year in 2014 and 2015, the two things I said I wanted to improve the most were my focus. I still have a long way to go, but I’m convinced in an increasingly distracting world, focus is what separates those who make an impact from those who get lost in the shuffle.
 
 I want to focus on not being distracted by [social media](https://jshirk.com/blog/not-social-media/) and giving my full attention to the people around me.
 
@@ -16,7 +16,7 @@ Jim Elliot’s quote continues to resonate with me.
 
 > Wherever you are, be all there.
 
-I haven’t come close to fully living that out yet. But I’m working on it, with a lot of help from _[The Focus Course](https://thefocuscourse.com/course/)_ by Shawn Blanc. [Shawn](http://shawnblanc.net) is a prolific writer about creativity, focus, intentionality and runs a few of my favorite websites: [Tools and Toys](http://toolsandtoys.net) and [The Sweet Setup](http://thesweetsetup.com).
+I haven’t come close to fully living that out yet. But I’m working on it, with a lot of help from _[The Focus Course](https://thefocuscourse.com/course/)_ by Shawn Blanc. [Shawn](http://shawnblanc.net) is a prolific writer about creativity, focus, and intentionality, and he runs a few of my favorite websites: [Tools and Toys](http://toolsandtoys.net) and [The Sweet Setup](http://thesweetsetup.com).
 
 ![Image](/images/the-focus-course.jpeg) 
 
@@ -37,7 +37,7 @@ The version of [_The Focus Course_](https://thefocuscourse.com/course/) I took w
   * get clarity about what you want to be doing
   * get real about what you’ve actually been doing
   * plan for what you want to do
-  * and helps you take action to be where you want to be and become who you want to become.
+  * take action to be where you want to be and become who you want to become.
 
 The course was split into five modules.
 
@@ -81,7 +81,7 @@ It’s beautifully designed and you can cruise through the course with any devic
 
 ## Favorite Aspects
 
-The most valuable portion of the course for me was thinking about the person I want to become. If a [morning manifesto](https://jshirk.com/blog/morning-manifesto) is what is true about yourself, then crafting your values on Day 10 of the course is what guides you in who you want to become.
+The most valuable portion of the course for me was thinking about the person I want to become. If a [morning manifesto](https://jshirk.com/blog/morning-manifesto/) is what is true about yourself, then crafting your values on Day 10 of the course is what guides you in who you want to become.
 
 The course drips with authenticity, attention to detail, and beautiful design. I didn't know an online course could look so good. Shawn pulled out all the stops in an effort to make the packaging look as good as the product.
 

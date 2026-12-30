@@ -26,7 +26,7 @@ Sure, I miss my home and my friends there (and my church there, my family there,
 
 Even if my surroundings are always changing, I’m grateful for them.  I might not always have my best friend, or be able to order my favorite pizza, or get the chance to spend time in a big city, but I know I have a God who will provide **no matter where I am**.  Paul says in Philippians 4,
 
-> “&#8230;<sup>11</sup>I have learned to be content whatever the circumstances. <sup>12</sup>I know what it is to be in need, and I know what it is to have plenty. I have learned the secret of being content in any and every situation, whether well fed or hungry, whether living in plenty or in want. <sup>13</sup>I can do everything through him who gives me strength.
+> “&#8230;<sup>11</sup>I have learned to be content whatever the circumstances. <sup>12</sup>I know what it is to be in need, and I know what it is to have plenty. I have learned the secret of being content in any and every situation, whether well fed or hungry, whether living in plenty or in want. <sup>13</sup>I can do everything through him who gives me strength.”
 
 Christians are quick to quote the latter part of that verse and forget why Paul says it.  It’s because he has learned to be content.  He knows that no matter what, God is going to work in and through him—whether he is hungry or full (or fill in the blank for your location or situation).
 

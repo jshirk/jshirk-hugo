@@ -22,7 +22,7 @@ To start, God must become our first priority. Before we meet God, our priorities
 
 ![Image](/images/me-first.jpeg) 
 
-If we live primarily for something or someone other than God our god can (and will) be stripped away from us. If our spouse is our god, our god can die, or leave us. If our career is our god, we could lose our job and thus lose our god.
+If we live primarily for something or someone other than God, our god can (and will) be stripped away from us. If our spouse is our god, our god can die, or leave us. If our career is our god, we could lose our job and thus lose our god.
 
 ## Any god that isn't _God_ is temporary and untrustworthy.
 

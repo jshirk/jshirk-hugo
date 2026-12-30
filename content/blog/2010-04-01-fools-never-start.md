@@ -10,13 +10,13 @@ categories:
   - Methodology
 
 ---
-[tweetmeme source=”jshirk.com” only_single=false http://jshirkman.wordpress.com/2010/04/01/fools-never-start/]  
+  
 We've all heard the cliche &#8220;Fools rush in (where angels fear to tread).&#8221;
 
-It seems like sound advice, but I feel all too often &#8220;Fools never start.&#8221; We calculate, analyze, triple check, and stir over. We hypothesize, procrastinate, dream and don't take action.
+It seems like sound advice, but I feel all too often &#8220;Fools never start.&#8221; We calculate, analyze, triple check, and stew over. We hypothesize, procrastinate, dream and don't take action.
 
 <div style="width: 510px" class="wp-caption aligncenter">
-  ![Image](http://farm5.static.flickr.com/4062/4450543831_c27f73d0bf.jpg)
+  ![Image](/images/4450543831_c27f73d0bf.jpg)
   
   <p class="wp-caption-text">
     Photo provided by http://www.flickr.com/photos/jayneandd/

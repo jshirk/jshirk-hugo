@@ -18,10 +18,8 @@ tags:
   - overseas
 
 ---
-<!--?xml version="1.0" encoding="UTF-8" standalone="no"?-->
-
   
-Unless you're a caveman, you probably put your money in some type of bank. You may stash your money with a mega-corporate bank (aka The Man). In that case you likely pay fees for your bank to hold onto and _use_your money or you jump through hoops to make sure you avoid stupid fees from said institution.
+Unless you're a caveman, you probably put your money in some type of bank. You may stash your money with a mega-corporate bank (aka The Man). In that case you likely pay fees for your bank to hold onto and _use_ your money or you jump through hoops to make sure you avoid stupid fees from said institution.
 
 I consider myself a bit of a bank connoisseur. Currently, we have five financial institutions at our disposal, and yes, that is too many. If it wasn't for my rational wife, we'd have even more because I'm a bank addict (further confirming I'm an absolute nerd).
 
@@ -62,7 +60,7 @@ Let me open your eyes to the beautiful world of my two favorite banks: [Charles 
 
 **Here's what rocks about Schwab:**
 
-  * No ATM fees for any ATM in the whole-wide world
+  * No ATM fees for any ATM in the whole wide world
   * If there is an ATM fee charged by the other bank, Schwab will reimburse your account at the end of the month
   * Mobile deposit for checks
   * 24/7 Customer Support all from the U.S. of A.
@@ -79,7 +77,7 @@ Let me open your eyes to the beautiful world of my two favorite banks: [Charles 
 
 Honestly, what Schwab offers is seriously mind-blowing. If you are going to live abroad, there isn't a better option than Schwab. Just last week I opened an IRA online with Schwab in a matter of 60 seconds. It's too easy to do everything. I'm sure there are a few other things I'm missing from the list, but good grief, Charlie Brown, this bank rocks our socks off.
 
-Here's a link to read more about an open a [High Yield Investor Checking](http://www.schwab.com/public/schwab/banking_lending/checking_account) account with Schwab.*
+Here's a link to read more about and open a [High Yield Investor Checking](http://www.schwab.com/public/schwab/banking_lending/checking_account) account with Schwab.*
 
 Here's what Ally has to offer:
 
@@ -104,5 +102,5 @@ So please, for the love of all that is good in banking, consider taking an hour 
 
 ##### *You will have to fund your investing (brokerage) account to start, but you can actually transfer all of your money from there to your checking account and never invest a dime with Schwab. There's no minimum balance for the investment side, and the minimum on the checking side is $0.
 
- [1]: schwab.com
- [2]: ally.com
+ [1]: https://www.schwab.com/checking
+ [2]: https://www.ally.com

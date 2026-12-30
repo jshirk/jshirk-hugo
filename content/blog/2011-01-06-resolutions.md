@@ -42,7 +42,7 @@ Great. A solution to a problem.
 
 Here's what I recommend to turn your resolutions into implementations:
 
-**1. Narrow your resolutions down to three or less**. More than that is simply impossible to focus on, and by trying to focus on too many you won't accomplish any of them.  
+**1. Narrow your resolutions down to three or fewer**. More than that is simply impossible to focus on, and by trying to focus on too many you won't accomplish any of them.  
  **2. Create a plan with hard deadlines and measurable outcomes.** If you want to cut your TV consumption in half over the next two months, start by watching an hour less each week until you reach your desired goal. Take baby steps to get where you want to go. While you're taking small steps, make sure to track your habits to see if you're making progress. Buy a notebook. Write it down. Set a goal for each week or month and refer to your notes to see if you're on target.  
  **3. Tell everyone you know about your new change.** Tweet and blog about it. Call your closest friends. Send out an email to your coworkers. Ask them to keep you accountable. When your reputation is on the line, there's no doubt you'll be more likely to implement.
 

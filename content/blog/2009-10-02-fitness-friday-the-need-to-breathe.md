@@ -25,4 +25,4 @@ Rest is important.  It’s critical to your progress in training and in life. 
 
 Take time to breathe.  Take a break.  Take a time out.  Put things on hold.  Your work will be there when you get back.  It’s not easy to stop (even if it's only for a second) when it feels like you’ve got too much to do, but I promise you, relaxing is one of the best things you can do when things are overwhelming.  Just breathe.
 
-**Even God took a day off when he created the universe.** I’d say if the Creator took a break, it’s probably a good idea if we do to.
+**Even God took a day off when he created the universe.** I’d say if the Creator took a break, it’s probably a good idea if we do too.

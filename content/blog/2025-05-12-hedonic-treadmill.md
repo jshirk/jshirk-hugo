@@ -69,7 +69,7 @@ The real problem with the hedonic treadmill, no matter what era we're living in?
 
 The reason I love the term "hedonic treadmill" is because you have to keep moving as things speed up. More of this, more of that. Amazon boxes piling up in a corner of your home. This vacation. That achievement. 
 
-**Next thing you know your stuff is suffocating you but you’re still pressing Add to Cart.**
+**Next thing you know, your stuff is suffocating you, but you’re still pressing Add to Cart.**
 
 The hedonic treadmill isn't powered by regular electricity. It runs on unrealistic expectations, inevitable disappointments, and the evaporation of contentment in the little things. 
 
@@ -80,7 +80,7 @@ I don't know exactly how to hop off this exhausting treadmill. But here are a fe
 - **Focusing on relationships.** Our deepest longings that we hope physical goods will satisfy can only be met by relationships with family, friends, and God. 
 - **Going on walks.** The treadmill is inferior to something the Germans call *Going für a Walk*, in every way. And something happens in our bodies when we're out in nature, enjoying God's green earth. 
 
-Awareness is step one. Step two is refusing to ramp up the speed of that God-forsaken treadmill. Step three is finding what can only satisfy your deepest longings.
+Awareness is step one. Step two is refusing to ramp up the speed of that God-forsaken treadmill. Step three is finding the only thing that can satisfy your deepest longings.
 
 I've found that the good life can't be reached by racing through another lap on the hedonic treadmill. 
 

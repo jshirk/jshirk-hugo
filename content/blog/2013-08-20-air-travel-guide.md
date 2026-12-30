@@ -16,7 +16,7 @@ tags:
   - TSA
 
 ---
-I'm not a weekend warrior, but I've traveled on some of the longest flights in the world, and I've experienced enough conveyer belt shuffles at the end of a TSA check to give anyone a heart attack.
+I'm not a weekend warrior, but I've traveled on some of the longest flights in the world, and I've experienced enough conveyor belt shuffles at the end of a TSA check to give anyone a heart attack.
 
 This is my definitive guide to air travel, from booking to packing to flying: my whole process and all my recommendations for rocking your next flight. Whether it's a one-hour puddle jump or a 16-hour international hullabaloo, you'll be ready to travel like a pro.
 
@@ -28,7 +28,7 @@ This is my definitive guide to air travel, from booking to packing to flying: my
 
 Get the best deal without constant checking.
 
-### Use Kayak for the cheapest Flights
+### Use Kayak for the cheapest flights
 
 [Kayak.com](http://kayak.com) is my favorite site for booking flights. Here are a few things I always do to get the best flight and price.
 
@@ -38,7 +38,7 @@ Get the best deal without constant checking.
 
 ### Set up automatic alerts
 
-You can set up auto alerts to send you an email digest each day (or week) of your flight options. Kayak also has a price trend on the left hand side of the search results that use an algorithm to tell you if prices are likely to go up or down with a confidence rating of how sure they are of their prediction.
+You can set up auto alerts to send you an email digest each day (or week) of your flight options. Kayak also has a price trend on the left-hand side of the search results that uses an algorithm to tell you if prices are likely to go up or down with a confidence rating of how sure they are of their prediction.
 
 ### Layovers are good if you have a connection
 
@@ -72,7 +72,7 @@ This is where the flying pros are separated from the people who are cramming cra
 
 ### Have a checklist
 
-Don't rely on your memory to remember your passport and your dress socks. Write down everything you think you'll need, cross off half of the stuff because you don't really need it, and then meticulously check and double check to make sure you have everything before you leave.
+Don't rely on your memory to remember your passport and your dress socks. Write down everything you think you'll need, cross off half of the stuff because you don't really need it, and then meticulously check and double-check to make sure you have everything before you leave.
 
 Here's a good checklist from [OneBag.com](http://www.onebag.com/checklist.html) to get you started.
 
@@ -84,13 +84,13 @@ If someone spills something on you, or you yak from the turbulence, you're going
 
 ### Don't overpack
 
-If you're going somewhere for a weekend, don't take more than a carry on. You just don't need it. Also, if you have a cloth roller bag carry on, don't stuff it to the brim, because it won't fit in the overhead compartment or under your seat.
+If you're going somewhere for a weekend, don't take more than a carry-on. You just don't need it. Also, if you have a cloth roller bag carry-on, don't stuff it to the brim, because it won't fit in the overhead compartment or under your seat.
 
-### Roll your clothes (or use space saving bags)
+### Roll your clothes (or use space-saving bags)
 
 Rolling your clothes is a technique to save space in your bag. It really works. Here's a (slightly nausea-inducing) video of [how to roll your clothes](http://www.youtube.com/watch?v=rEdKRo4qbvg).
 
-If you're moving overseas, I'm a huge fan of the space saver bags. The only problem is the bags allow you to fit _way_ more crap than your 50 pound baggage weight limit will allow, so make sure you test the weight.
+If you're moving overseas, I'm a huge fan of the space saver bags. The only problem is the bags allow you to fit _way_ more crap than your 50-pound baggage weight limit will allow, so make sure you test the weight.
 
 ### Bring snacks and a water bottle
 
@@ -100,7 +100,7 @@ Also, empty out a water bottle and toss it into your backpack or purse. You can 
 
 ### Test the weight of your bags
 
-Bags always weigh more than you think. Fifty pounds is normally the standard weight for checked bags, and in the US there normally isn't a weight limit for carry ons. Overseas, the weight limit for carry ons can be as low as 16 pounds, so be sure to check your airline's rules and regulations or you'll be forced to pay to check your light-but-overweight carry on, which is the absolute worst.
+Bags always weigh more than you think. Fifty pounds is normally the standard weight for checked bags, and in the US there normally isn't a weight limit for carry-ons. Overseas, the weight limit for carry-ons can be as low as 16 pounds, so be sure to check your airline's rules and regulations or you'll be forced to pay to check your light-but-overweight carry-on, which is the absolute worst.
 
 If you want a super nice travel-sized, hand luggage scale, I recommend [this one](http://www.amazon.com/gp/product/B00C86IIYO/ref=as_li_ss_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=B00C86IIYO&linkCode=as2&tag=thepoiofimp-20) that is incredibly accurate and worth the $15 if you travel (at capacity) often.
 
@@ -116,9 +116,9 @@ Don't get caught between a pat-down and a meltdown.
 
 We were checking a giant box with a stroller to take to a family member, and it was underweight but oversized. Normally you'd have to pay extra, but because my genius wife called ahead, the airline put a note on the bag and waived any extra fees.
 
-### Check-in a day before
+### Check in a day before
 
-You can check in online 24-hours in advance even if you'll need to check bags. Many times this lets you pick your seat too. On long flights, it's worth paying to ensure you have a good seat and you're not stuck in the middle on a 15-hour ride. **Remember: aisle seat if you're a frequent peer, window if you're a in-flight sleeper.**
+You can check in online 24 hours in advance even if you'll need to check bags. Many times this lets you pick your seat too. On long flights, it's worth paying to ensure you have a good seat and you're not stuck in the middle on a 15-hour ride. **Remember: aisle seat if you're a frequent peer, window if you're an in-flight sleeper.**
 
 ### Wear comfy running shoes
 
@@ -130,17 +130,17 @@ We've had lots of common grace in traveling lately when we have had bags be just
 
 ### Put all the stuff in your pockets into your bag before security
 
-Phone, money, wallet, _whatever_. Everything but your boarding pass. Then you don't look like a dufus going through security three times because you forgot about your pocket watch, belt and fat wad of cash.
+Phone, money, wallet, _whatever_. Everything but your boarding pass. Then you don't look like a doofus going through security three times because you forgot about your pocket watch, belt and fat wad of cash.
 
 ### Put your boarding pass in your passport
 
 Then you only hold one item in your hands, you can hand it to the TSA agent with your boarding pass on the page of your picture and information, and you get through quicker so they aren't flipping your passport trying to find your mug shot.
 
-### Memorize this order: Shoes, belt, jacket, laptop, backpack, carry on
+### Memorize this order: Shoes, belt, jacket, laptop, backpack, carry-on
 
-My least favorite part of flying is the absolute mad dash at the end of the 20-feet too short conveyor belt.
+My least favorite part of flying is the absolute mad dash at the end of the 20-feet-too-short conveyor belt.
 
-Here's how to zip through security nearly as effortlessly as Jesus passes through locked doors in [John 20:19](http://www.biblegateway.com/passage/?search=John%2020:19&version=ESV): shoes first, so you can get those back on quickly. Belt next to keep your pants up, then jacket or hoody next, so you can have all your clothes on before you get to reloading your backpack. Laptop next as you tuck it into your backpack or briefcase. Put your backpack on and then grab your carry on and roll away like an absolute magician to the wonder and amazement of the people stuffing packing peanuts back into their bags.
+Here's how to zip through security nearly as effortlessly as Jesus passes through locked doors in [John 20:19](http://www.biblegateway.com/passage/?search=John%2020:19&version=ESV): shoes first, so you can get those back on quickly. Belt next to keep your pants up, then jacket or hoodie next, so you can have all your clothes on before you get to reloading your backpack. Laptop next as you tuck it into your backpack or briefcase. Put your backpack on and then grab your carry-on and roll away like an absolute magician to the wonder and amazement of the people stuffing packing peanuts back into their bags.
 
 ## Waiting for Takeoff
 
@@ -164,13 +164,13 @@ Enjoy the ride by being prepared.
 
 ### Rock the gate check if you can
 
-On smaller flights, airlines will offer (er, force you) to gate check your carry on. That means they give you a special tag to put on it, you roll your carry on down the ramp, leave it at the airplane door and pick it up in the same place once you pop off the plane. Don't forget to pick it back up!
+On smaller flights, airlines will offer (er, force you) to gate check your carry-on. That means they give you a special tag to put on it, you roll your carry-on down the ramp, leave it at the airplane door and pick it up in the same place once you pop off the plane. Don't forget to pick it back up!
 
 Make sure you don't pack valuable or fragile items in your gate-checked bag, or you'll be bummed when your snow globe explodes in excitement all over your clothes.
 
-### Put your carry on overhead ASAP
+### Put your carry-on overhead ASAP
 
-If you have a bag you want to put in the overhead and you couldn't gate check, put in your carry on in the first available spot. The worst thing you can do is play the role of salmon swimming up stream because your bag is behind where you are sitting. It makes getting off the plane nearly impossible and you annoy the socks off of everyone around you. Chuck that carry on up swiftly, even if your seat is further back, because you can always walk up and access it if you need to.
+If you have a bag you want to put in the overhead and you couldn't gate check, put your carry-on in the first available spot. The worst thing you can do is play the role of salmon swimming upstream because your bag is behind where you are sitting. It makes getting off the plane nearly impossible and you annoy the socks off of everyone around you. Chuck that carry-on up swiftly, even if your seat is further back, because you can always walk up and access it if you need to.
 
 ### Bring a physical book
 
@@ -182,7 +182,7 @@ You must switch off electronics before even leaving the gate, and those flight a
 
 ### Half-plug your headphones
 
-Most airplanes have the stupid dual-prong headphone jacks, and if you plug in your normal headphones all the way, you only get sound in one ear. You can use the airline provided headphones, but they're pretty much worthless and uncomfortable.
+Most airplanes have the stupid dual-prong headphone jacks, and if you plug in your normal headphones all the way, you only get sound in one ear. You can use the airline-provided headphones, but they're pretty much worthless and uncomfortable.
 
 I found in my last flight that you can put your headphone plug in 80% of the way with the metal making contact but not fully clicked in and you get sound in both ears like magic.
 
@@ -202,10 +202,10 @@ The on-screen system for checking out entertainment on flights wonderfully featu
 
 ## Final Tips
 
-As a wise man once said to me, **your two best friends when traveling are flexibility and a sense of humor**. Things will go wrong, planes will get rerouted, you'll miss connections, and people will just be _weird_. Relax, laugh and enjoy the ride. You're experiencing air travel for goodness sake. I'll end with some wisdom from Louis CK.
+As a wise man once said to me, **your two best friends when traveling are flexibility and a sense of humor**. Things will go wrong, planes will get rerouted, you'll miss connections, and people will just be _weird_. Relax, laugh and enjoy the ride. You're experiencing air travel for goodness’ sake. I'll end with some wisdom from Louis CK.
 
 > ### &#8220;People say there are delays on flights. Yeah, delays. Really? New York to California in 5 hours. That used to take 30 years and a bunch of you would die on the way there and have a baby. You'd be with a whole different group of people by the time you got there. Now you watch a movie, you take a dump and you're home.&#8221;
 
 ## Question: What are your favorite air travel tips? What would you add?
 
-###### Photo provided by [mgalindo](http://www.sxc.hu/profile/mgalindo)
+###### Photo provided by mgalindo

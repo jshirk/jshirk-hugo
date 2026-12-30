@@ -22,7 +22,7 @@ I think it's a great practice to keep our priorities at the forefront of what we
 
 Once you make your manifesto, could you share it with us in the comments? I'd love to see what you came up with.
 
-[![Image](/images/pen-on-paper.jpeg)](https://jshirk.com/blog/create-your-manifesto)
+[![Image](/images/pen-on-paper.jpeg)](https://jshirk.com/blog/create-your-manifesto/)
 
 ## <!--more-->How to Create Your Own Morning Manifesto
 
@@ -35,7 +35,7 @@ A few questions to identify things that are important to you:
   * With whom do you spend most of your time?
   * With whom do you wish you spent more time?
   * Whose opinion do you highly value?
-  * Where do you spent a lot of your money?
+  * Where do you spend a lot of your money?
 
 ### 2. Record items you're prone to forget.
 
@@ -58,7 +58,7 @@ I think this step could take the longest, because it's easy (for me) to get word
 
 ### 4. Add scripture or an inspiring quote to back up each point.
 
-I can make short, pithy sayings all I want, but if there isn't truth behind them they mean nothing.
+I can make short, pithy sayings all I want, but if there isn't truth behind them, they mean nothing.
 
 It was important for me to have something I know is completely true&#8211;the Bible&#8211;backing up what I want to remind myself. On top of that, hopefully once I've read through my manifesto enough times, I'll have the Bible verses memorized. Bonus!
 
@@ -82,4 +82,4 @@ For me, once Niki and I have children I'll certainly want to add something about
 
 ## Question: Have you made your morning manifesto yet? Would you share it (or a link to it) in the comments?
 
-###### Photo provided by [Mattox](http://www.sxc.hu/profile/Mattox)
+###### Photo provided by Mattox

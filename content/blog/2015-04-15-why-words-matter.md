@@ -8,7 +8,7 @@ categories:
   - Methodology
 
 ---
-We live in a strange time where written word has surged again in importance. Communication has looped from spoken word to historical scriptures to public lectures to the printing press, newspapers and periodicals to radio, TV, the Internet, email, and text messaging. Some days, (perhaps most for some of us), we communicate more with typed text than we do with spoken word.
+We live in a strange time where the written word has surged again in importance. Communication has looped from spoken word to historical scriptures to public lectures to the printing press, newspapers and periodicals to radio, TV, the Internet, email, and text messaging. Some days (perhaps most for some of us), we communicate more with typed text than we do with spoken word.
 
 Words are just as important as ever.
 
@@ -26,9 +26,9 @@ Words carry meaning > meaning forms thoughts > thoughts determine belief > belie
 
 ## Words carry meaning (and euphemism)
 
-What we say or write always means something.[footnote]So don’t believe it when someone responds to the question, “What does that mean?” with the simple answer, “Nothing.”[/footnote] That’s the basis on which languages are formed. Language is a gift because it helps us explain thoughts, concepts, events, emotions, and ideas to others because of an agreed upon set of sounds. Words come with incredible responsibility.
+What we say or write always means something.[footnote]So don’t believe it when someone responds to the question, “What does that mean?” with the simple answer, “Nothing.”[/footnote] That’s the basis on which languages are formed. Language is a gift because it helps us explain thoughts, concepts, events, emotions, and ideas to others because of an agreed-upon set of sounds. Words come with incredible responsibility.
 
-Albert Mohler, broadcaster of [_The Briefing_](https://www.google.si/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CB8QFjAA&url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fpodcast%2Falbertmohler.com-briefing%2Fid390278738%3Fmt%3D2&ei=XAEuVdftG9fuaIPigegL&usg=AFQjCNHcSDL8xYz6-Y7Rtf8fUYGe8MU7dg&sig2=rdX-hSxw32V0tigvuazoGA&bvm=bv.90790515,d.d2s), [recently mentioned](http://www.albertmohler.com/2015/03/16/transcript-the-briefing-03-16-15/) how euphemisms change the way a culture thinks and feels about things that were once taboo. What we once called “adultery” and then an “affair” we now, most frequently, just call “cheating,” as in the same thing you do in a board game when you take some extra cash from the Monopoly bank.
+Albert Mohler, broadcaster of [_The Briefing_](https://www.google.si/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CB8QFjAA&url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fpodcast%2Falbertmohler.com-briefing%2Fid390278738%3Fmt%3D2&ei=XAEuVdftG9fuaIPigegL&usg=AFQjCNHcSDL8xYz6-Y7Rtf8fUYGe8MU7dg&sig2=rdX-hSxw32V0tigvuazoGA&bvm=bv.90790515,d.d2s), [recently mentioned](https://albertmohler.com/2015/03/16/the-briefing-03-16-15) how euphemisms change the way a culture thinks and feels about things that were once taboo. What we once called “adultery” and then an “affair” we now, most frequently, just call “cheating,” as in the same thing you do in a board game when you take some extra cash from the Monopoly bank.
 
 Cultures tend to simplify and euphemize the uncomfortable–dying is _passing away_, adultery is _cheating_, bowel movements are _going to the restroom_. Heck, even urinating in your sleeping quarters is the much more delicate, _wetting the bed_.
 
@@ -36,7 +36,7 @@ Every word you type or spit out has meaning, and it is well worth considering be
 
 ## Meaning forms thoughts
 
-From the agreed upon definition of words, we find meaning. Words, when grouped together, are always greater than the sum of its parts. Our favorite three-word-expression-of-emotion, “I love you,” seems to mean a whole lot more than 8 letters nicely arranged.
+From the agreed-upon definition of words, we find meaning. Words, when grouped together, are always greater than the sum of their parts. Our favorite three-word-expression-of-emotion, “I love you,” seems to mean a whole lot more than 8 letters nicely arranged.
 
 What we think about ourselves, about God, about others, it all takes words to express and understand. I agree with A. W. Tozer who said, “What comes into our minds when we think about God is the most important thing about us.” Without words, we can’t think, so our words matter because they determine our thoughts.
 
@@ -54,7 +54,7 @@ Thoughts are defined, stereotyped, and distilled for ease of consumption. Nevert
 
 Democrats act one way. Republicans another. This applies to any label or category of belief. How we think about ourselves, God, the world, others, and ideas will ultimately lead us to do something about those things, even if that something is nothing at all (especially in the case of apathy and pessimism).
 
-**Words compel us to action, even if it’s a windy road that gets us there. Words carry meaning, which create thoughts, form beliefs, and then lead to action. This all starts with the simple organization of letters.**
+**Words compel us to action, even if it’s a windy road that gets us there. Words carry meaning, which creates thoughts, forms beliefs, and then leads to action. This all starts with the simple organization of letters.**
 
 It’s important to find the right words because words describe what we believe. And what we believe is crucial to how we live our lives.
 

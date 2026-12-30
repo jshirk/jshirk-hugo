@@ -19,7 +19,7 @@ tags:
 ---
 Seventeen months after a shredded ACL. Thirteen months after reconstructive surgery. One and a half days away from a marathon.
 
-I'm anxious. I'm nervous. I'm worried ([against my own sound advice](https://jshirk.com/blog/2010/01/worry-wont-work/)). I'm afraid I won't finish. I'm scared my legs will give out, I'll fall on my face, someone will roll me out of the running lane, and I'll crawl home.
+I'm anxious. I'm nervous. I'm worried ([against my own sound advice](https://jshirk.com/blog/worry-wont-work/)). I'm afraid I won't finish. I'm scared my legs will give out, I'll fall on my face, someone will roll me out of the running lane, and I'll crawl home.
 
 <div>
   <p>
@@ -33,10 +33,10 @@ I'm anxious. I'm nervous. I'm worried ([against my own sound advice](https://jsh
 
 <div>
   <div style="width: 403px" class="wp-caption aligncenter">
-    ![Image](http://www.sxc.hu/pic/l/a/al/allenp/498474_88753320.jpg)
+    ![Image](/images/498474_88753320.jpg)
     
     <p class="wp-caption-text">
-      Photo Provided by allenp http://www.sxc.hu/profile/allenp
+      Photo Provided by allenp
     </p>
   </div>
   

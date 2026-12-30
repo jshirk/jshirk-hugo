@@ -1,10 +1,10 @@
 ---
-title: A Full-Proof Process to Figure Out What’s Ruining Your Day
+title: A Foolproof Process to Figure Out What’s Ruining Your Day
 author: Jordan Shirkman
 type: post
 date: 2013-05-23T09:00:39+00:00
 slug: /frustration-process/
-description: "A full-proof plan to quit being a fussy pants and start getting control of your emotions."
+description: "A foolproof plan to quit being a fussy pants and start getting control of your emotions."
 categories:
   - Methodology
 tags:
@@ -21,12 +21,12 @@ But if I spill some milk, break a glass and see a spam email slip through the fi
 
 ![Image](/images/frustrated-face.jpeg) 
 
-I'm not sure why that is. I'm still working on figuring out why I'm fine with major shifts and obstacles but I can't overcome certain mental blocks a four year old wouldn't struggle with.
+I'm not sure why that is. I'm still working on figuring out why I'm fine with major shifts and obstacles but I can't overcome certain mental blocks a four-year-old wouldn't struggle with.
 
-Recently, I came up with a process for identifying the tiny frustrations that lead mental meltdowns for me. It helps me work through _why_ I'm feeling the way I am and how to set things straight.  
+Recently, I came up with a process for identifying the tiny frustrations that lead to mental meltdowns for me. It helps me work through _why_ I'm feeling the way I am and how to set things straight.  
 <!--more-->
 
-## The Full-Proof Process for Identifying What's Got Your Panties in a Bunch
+## The Foolproof Process for Identifying What's Got Your Panties in a Bunch {#the-full-proof-process-for-identifying-whats-got-your-panties-in-a-bunch}
 
 ## 1. Get away from anything with a heartbeat.
 
@@ -48,7 +48,7 @@ Sometimes things frustrate us that don't even make sense. We get angry that we d
 
 Other times, we have completely valid reasons for why we're frustrated. Someone broke a promise or you dropped the ball on an important project.
 
-Next to what frustrated you, jot down a few quick notes about why it was frustrating&#8211;one or a two words or a short phrase is plenty. Ask yourself a few questions (not all apply in each situation):
+Next to what frustrated you, jot down a few quick notes about why it was frustrating&#8211;one or two words or a short phrase is plenty. Ask yourself a few questions (not all apply in each situation):
 
   * **If this was an isolated event, would I have been upset?**
   * **Is this really something to be upset over?**
@@ -98,6 +98,6 @@ This always helps. Getting out your frustrations verbally to another human, espe
 
 ## Question: What's your process for identifying and correcting frustrations in life that boil over?
 
-###### Photo provided by [catalin82](http://www.sxc.hu/profile/catalin82)
+###### Photo provided by catalin82
 
- [1]: jshirk.com/blog/believe-the-best/
+ [1]: /blog/believe-the-best/

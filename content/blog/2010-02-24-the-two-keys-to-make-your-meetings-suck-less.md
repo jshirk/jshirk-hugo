@@ -57,6 +57,6 @@ Good meetings provide opportunities to improve execution by accelerating decisio
 
 Bad meetings lead to suffering, anger, lethargy and cynicism.
 
-Take over your meetings. Bring the drama. Set the structure. Enjoy
+Take over your meetings. Bring the drama. Set the structure. Enjoy.
 
 _These concepts have been drawn from Patrick Lencioni's best seller, &#8220;[Death by Meeting](http://www.amazon.com/Death-Meeting-Leadership-Fable-About-Business/dp/0787968056).&#8221; I can't recommend it highly enough._

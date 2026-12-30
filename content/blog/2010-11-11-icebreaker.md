@@ -25,7 +25,7 @@ tags:
   - water
 
 ---
-_[This post is a transcript of a Toastmaster's Icebreaker speech I gave Wednesday, November 10, 2010. If you're a reader, scroll down. If you're a listener, press play. **If you like sing alongs, press play and then scroll down**. If you're about curious what I look like when I give speeches, well, that's taken care of too. I've found togas command respect.]_
+_[This post is a transcript of a Toastmaster's Icebreaker speech I gave Wednesday, November 10, 2010. If you're a reader, scroll down. If you're a listener, press play. **If you like sing-alongs, press play and then scroll down**. If you're curious about what I look like when I give speeches, well, that's taken care of too. I've found togas command respect.]_
 
 [My Life According to Water](http://soundcloud.com/jshirk/my-life-according-to-water) by [jshirk](http://soundcloud.com/jshirk)
 
@@ -46,9 +46,9 @@ Water is a thread that &#8220;runs&#8221; through my day. I wake up and drink a 
 
 [Speaking of that bottle, I take it with me everywhere, and it's a miracle I haven't lost it. In fact, it's been left in a restaurant in Slovenia, in more classrooms than I can count, and in darn near every single Athens coffee shop. I've tried my best to lose the thing, but it's like a boomerang&#8211;I throw it around and it comes right back.]
 
-But alas, I digress. _Back to water._ As I go through my day, I'm always drinking water. It keeps me refreshed, keeps me focused, and keeps me going. And what's convenient about water in the United States is that it's free. We'll, someone somewhere along the way is paying for the water that magically comes out of the shiny silver pipes we toss our bottles under, but unless we're in our own homes, it's not our bill to pay.
+But alas, I digress. _Back to water._ As I go through my day, I'm always drinking water. It keeps me refreshed, keeps me focused, and keeps me going. And what's convenient about water in the United States is that it's free. Well, someone somewhere along the way is paying for the water that magically comes out of the shiny silver pipes we toss our bottles under, but unless we're in our own homes, it's not our bill to pay.
 
-Earlier I mentioned I left my water bottle in a restaurant in [Slovenia](http://thesloveniaproject.com). I went to that little gem of a country in Eastern Europe this past summer on a missions trip with Campus Crusade for Christ. Which brings me to the second part of water in my life: Living Water.
+Earlier I mentioned I left my water bottle in a restaurant in Slovenia. I went to that little gem of a country in Eastern Europe this past summer on a missions trip with Campus Crusade for Christ. Which brings me to the second part of water in my life: Living Water.
 
 #### I consider myself a follower of Jesus Christ, who claimed to be the Son of God who died for the sins of humans and rose again to conquer death. He is also known as the &#8220;Living Water.&#8221;
 
@@ -66,14 +66,14 @@ You already know how important water is to me. I couldn't go a single day withou
 
 #### In fact, 45,000 people will die this week because they're drinking dirty water. Every twenty seconds a child dies from a lack of clean water, which means nine have died since the beginning of this speech and another three will die before it's over.
 
-Dirty water kills more people than cancer and aids combined **every single year**. People don't have clean water. People don't have something we turn a knob for. Something we take for granted. Something we waste.
+Dirty water kills more people than cancer and AIDS combined **every single year**. People don't have clean water. People don't have something we turn a knob for. Something we take for granted. Something we waste.
 
 That doesn't sit right with me. As a result of that unsettledness, I've asked friends, family and strangers to [donate $22 for my 22nd birthday](http://mycharitywater.org/jshirk) to my campaign in an effort to raise $5,000&#8211;enough to build a well in a developing nation.
 
-If I raise $5,000 by the end of the year I told the world I'd run another marathon, which is by no means something I would do on my own will. For a lot of people running a marathon isn't a big deal. For someone who hasn't run more than a mile in months, I'd call it a pretty big deal.
+If I raise $5,000 by the end of the year I told the world I'd run another marathon, which is by no means something I would do of my own will. For a lot of people running a marathon isn't a big deal. For someone who hasn't run more than a mile in months, I'd call it a pretty big deal.
 
-#### Oh, and if by some stroke of pure generosity I raise $10,000, I'll run the marathon barefoot, which is latin for &#8220;**with no shoes on**&#8220;.
+#### Oh, and if by some stroke of pure generosity I raise $10,000, I'll run the marathon barefoot, which is Latin for &#8220;**with no shoes on**.&#8221; {#oh-and-if-by-some-stroke-of-pure-generosity-i-raise-10000-ill-run-the-marathon-barefoot-which-is-latin-for-8220with-no-shoes-on8220}
 
-Is that crazy? Maybe a little. But what's truly crazy is that people are dying. every. day because they don't have access to the most basic need on the planet.
+Is that crazy? Maybe a little. But what's truly crazy is that people are dying. every. day. because they don't have access to the most basic need on the planet.
 
-My friends, that's me. That's my life. That's how water affects me every single day. Now that the ice is broken, **let's talk about water**, because as our boy Arnold says, there is no life without it.
+My friends, that's me. That's my life. That's how water affects me every single day. Now that the ice is broken, **let's talk about water**, because as our boy Albert says, there is no life without it.

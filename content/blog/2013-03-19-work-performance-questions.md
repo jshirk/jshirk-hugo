@@ -24,8 +24,6 @@ Feedback is one of our greatest assets in life. Unfortunately, we don't always g
 <!--more-->
 
   
-<!--?xml version="1.0" encoding="UTF-8" standalone="no"?-->
-
   1. If I was my boss, would I be more likely to fire or promote me? Why?
   2. If I had 10 fewer hours per week, what would I stop doing?
   3. If I had 10 more hours per week, what would I start doing or do more of?
@@ -37,7 +35,7 @@ Feedback is one of our greatest assets in life. Unfortunately, we don't always g
   9. Which of my peers seems to be performing better than me? What can I learn from her and how she works?
  10. When am I most productive? What can I do to maximize that time?
  11. What is my greatest accomplishment from the last 6 months? Why was it so significant?
- 12. If I had an assistant what would I have him do to take things off of my plate?
+ 12. If I had an assistant, what would I have him do to take things off of my plate?
  13. What are the three things I do better than anything else in my job?
  14. What areas of work could be improved if I spent more time doing them?
  15. What areas of work would be just as good if I spent less time doing them?
@@ -59,4 +57,4 @@ Feedback is one of our greatest assets in life. Unfortunately, we don't always g
 
 ## Question: What questions would you add to see how you're performing in your work?
 
-###### Photo by&nbsp;[Nicole_N](http://www.sxc.hu/profile/Nicole_N)
+###### Photo by&nbsp;Nicole_N

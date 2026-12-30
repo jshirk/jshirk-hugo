@@ -51,4 +51,4 @@ Repent of what I don’t do, what I’m failing to believe, where I fall short, 
 
 Praise God and his character, pray for the grace to follow the instruction, and pray that I would truly repent of the areas in which I’m not being obedient.
 
-There’s a two-fold benefit here for me. I start by spending time with the Lord and I know how I’ll do that, but I’m also starting off with prayer which propels me through the morning. I’m not just reading and taking the role of an academic or casual pursuer of the Bible. I’m taking an active role as a participant, listener of, and respondent to the Word of God.
+There’s a twofold benefit here for me. I start by spending time with the Lord and I know how I’ll do that, but I’m also starting off with prayer, which propels me through the morning. I’m not just reading and taking the role of an academic or casual pursuer of the Bible. I’m taking an active role as a participant, listener of, and respondent to the Word of God.

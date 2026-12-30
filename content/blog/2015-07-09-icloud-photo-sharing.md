@@ -9,11 +9,11 @@ categories:
 
 ---
 
-With a newborn, our picture count is skyrocketing. A little person that looks like you is an exciting subject to photography.
+With a newborn, our picture count is skyrocketing. A little person that looks like you is an exciting subject to photograph.
 
-We want to share those picture with our friends and family, but we don’t want to go overboard on social networks and we want to have a sense of privacy as well.
+We want to share those pictures with our friends and family, but we don’t want to go overboard on social networks and we want to have a sense of privacy as well.
 
-We’ve been using iCloud Photo Sharing, which is built into the iPhone and iPad operating system, and it feels like the perfect solution for us.
+We’ve been using iCloud Photo Sharing, which is built into the iPhone and iPad operating systems, and it feels like the perfect solution for us.
 
   1. We don’t have to text the pictures to grandparents individually each day.
   2. We can add (or remove) people at will.
@@ -33,7 +33,7 @@ Here’s how to set up a photo stream to share with your family and best buds.
 
 &nbsp;
 
-If there are (sadly) some windows or Android users in your life whom you still love in spite of their device choices, you can send them a public link to view the photos.
+If there are (sadly) some Windows or Android users in your life whom you still love in spite of their device choices, you can send them a public link to view the photos.
 
   1. In the shared album, click **People** in the top right corner.
   2. Scroll down to the **Public Website** option and click the button so it is green or enabled.

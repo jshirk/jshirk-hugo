@@ -17,7 +17,7 @@ My jaw hurts from all of the leadership information I've been chewing on.
 
 As I was midway through the two-day conference, I thought to myself,
 
-> &#8220;Why is that people go crazy for conferences? Why do people pay hundreds (or thousands) of dollars, travel long distances and take off work to hear a few speakers who all likely have TED talks you could watch online?&#8221;
+> &#8220;Why is it that people go crazy for conferences? Why do people pay hundreds (or thousands) of dollars, travel long distances and take off work to hear a few speakers who all likely have TED talks you could watch online?&#8221;
 
 Here's what I came up with.<!--more-->
 
@@ -41,7 +41,7 @@ Conferences give attendees a chance to hear from intellectual rockstars who prob
 
 ## 4. Development is a worthy investment
 
-Few things provide better returns than investing in your own development. If you want to lead or grow, you've got to invest time, effort and occasionally cold-hard cash to get better at your chosen trade or to acquire more information in a specific field.
+Few things provide better returns than investing in your own development. If you want to lead or grow, you've got to invest time, effort and occasionally cold, hard cash to get better at your chosen trade or to acquire more information in a specific field.
 
 Personal development in whatever area you want to grow in is worth saving for, spending money on and setting aside time to grow in. The more you grow, the more potential you have, and the more potential you have, the greater your impact.
 
@@ -55,4 +55,4 @@ If you've been on a daily grind and similar routine for a while, a conference ca
 
 ## Question: Are you a conference junkie? What do you love about conferences?
 
-###### Photo provided by [Rubenjob](http://www.sxc.hu/profile/Rubenjob)
+###### Photo provided by Rubenjob

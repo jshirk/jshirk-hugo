@@ -34,19 +34,17 @@ Here are a few exciting facts about the projects:
       * $2,063.24 with an additional $852.21 coming from the Causing Life by Catherine Holloway campaign went to the [Kamputeni Village](http://mycharitywater.org/p/myprojectsview?project_id=MW.PAI.Q1.11.084.043&campaign_id=9821) in western Malawi serving 39 people as a hand-dug well.
       * $112.59 went to the [Kamtambo Village](http://mycharitywater.org/p/myprojectsview?project_id=MW.PAI.Q1.11.084.113&campaign_id=9821), also a hand-dug well in western Malawi, with $470.50 from Dirk Maas' campaign and $2,332.36 from Tim & Maureen's 30th birthday party campaign.<!--more-->
 
-<!--?xml version="1.0" encoding="UTF-8" standalone="no"?-->
-
   * **Giving:** 
       * 115 different individuals/families gave.
       * 13 donations of $100 or more.
       * 6 donations over $200
       * 9 anonymous donations
-      * Median donation amount: $40.68
-      * Mean: $22
+      * Median donation amount: $22
+      * Mean: $40.68
       * Mode: $22
       * 83 donations for $22
 
-Originally we hoped to help 250 people with $5,000. Actually, we helped 546 people (in combination with others) through $8,546.48
+Originally we hoped to help 250 people with $5,000. Actually, we helped 546 people (in combination with others) through $8,546.48.
 
 Honestly, I hadn't thought much about the project until I received an email with project updates.
 

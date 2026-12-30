@@ -30,7 +30,7 @@ I've printed this list out to read through each morning, before I do anything el
 
 Feel free to remind me when you see me forgetting these things. Also, I'd love to hear if you do anything to remind yourself of truth you need to hear each morning.
 
-[![Image](/images/morning-manifesto1.jpeg)](https://jshirk.com/blog/morning-manifesto)
+[![Image](/images/morning-manifesto1.jpeg)](https://jshirk.com/blog/morning-manifesto/)
 
 <!--more-->
 
@@ -127,4 +127,4 @@ _Go therefore and make disciples of all nations, baptizing them in the name of t
 
 ## Question: Is there any morning ritual you have to remind yourself of what you need to remember each morning?
 
-###### Photo credit: [nh313066](http://www.sxc.hu/profile/nh313066)
+###### Photo credit: nh313066

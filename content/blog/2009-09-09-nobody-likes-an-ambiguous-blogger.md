@@ -12,15 +12,15 @@ categories:
   - Methodology
 
 ---
-_This post is a follow up from Monday’s post—“[Nobody Likes a Chameleon](http://jshirkman.wordpress.com/2009/09/07/nobody-likes-a-chameleon/)”_
+_This post is a follow-up from Monday’s post—“[Nobody Likes a Chameleon](https://jshirk.com/blog/nobody-likes-a-chameleon/)”_
 
 Thanks to all of you who gave me feedback that led to this impromptu follow-up post.  Monday was one of the busiest days my blog has seen yet, and I appreciate all of you who said to your friends, “Check it out!  This is good stuff!” or  “Look at this!  What an idiot!”  Either way, much appreciated.
 
-I apologize for not being clearer in my post on Monday.  I’m going to take this time to sort out exactly what I was getting at (because I did a poor job of that in round one).  After looking back, instead of trying to be trendy and clever, **I should have simply called Monday’s post “Don’t Be a Hypocrite.”** I think the extra bit of frankness would have alleviated a whole lot of issues.  For my ambiguity, I apologize.  Nevertheless, here’s my follow up.
+I apologize for not being clearer in my post on Monday.  I’m going to take this time to sort out exactly what I was getting at (because I did a poor job of that in round one).  After looking back, instead of trying to be trendy and clever, **I should have simply called Monday’s post “Don’t Be a Hypocrite.”** I think the extra bit of frankness would have alleviated a whole lot of issues.  For my ambiguity, I apologize.  Nevertheless, here’s my follow-up.
 
-On Monday, I was trying to emphasize that you should always be true to your values and what you say you are about (as I mentioned in [this post](http://jshirkman.wordpress.com/2009/08/31/be-remarkable-and-people-will-notice/)).  Don’t claim to be one thing in front of certain people and be just the opposite in front of others.  Have the integrity to walk the talk no matter what situation you are in.
+On Monday, I was trying to emphasize that you should always be true to your values and what you say you are about (as I mentioned in [this post](https://jshirk.com/blog/be-remarkable-and-people-will-notice/)).  Don’t claim to be one thing in front of certain people and be just the opposite in front of others.  Have the integrity to walk the talk no matter what situation you are in.
 
-An easy example—don’t claim to be a Buckeyes fan when you are in Columbus and a Michigan fan when you are in Ann Arbor (Ok, you could argue and say “But I like them both!”  To that I would say, “If you were a true fan of either, you most certainly would not like them both).
+An easy example—don’t claim to be a Buckeyes fan when you are in Columbus and a Michigan fan when you are in Ann Arbor (Ok, you could argue and say “But I like them both!”  To that I would say, “If you were a true fan of either, you most certainly would not like them both.”)
 
 Greg (and Mike) brought up a great point in the comments by citing [1 Corinthians 9:19-23](http://www.biblegateway.com/passage/?search=1%20Cor.%209:19-23&version=NIV) as Paul tells those in Corinth to adapt to their environment and blend in with those around them.  That’s something I totally overlooked.  Paul most certainly is not saying change what is at your core when you are around different people—he’s saying learn how to get along with those around you, but stay true to what you believe.  I completely agree, and I apologize for skimming over this point.
 

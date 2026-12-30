@@ -21,7 +21,7 @@ tags:
   - to do
 
 ---
-Imagine a junk drawer that had a search bar. You throw everything you'll ever need into it, but when it comes time to dig out the scissors, rubberbands, or a half used q-tip, you'll find what you're looking for in no time.
+Imagine a junk drawer that had a search bar. You throw everything you'll ever need into it, but when it comes time to dig out the scissors, rubber bands, or a half-used Q-tip, you'll find what you're looking for in no time.
 
 Meet your digital junk drawer: [Evernote][1].
 
@@ -33,17 +33,17 @@ To get started with Evernote, head to [Evernote.com](http://evernote.com) and cl
 
 Here are a couple quick pointers:<!--more-->
 
-1.  **Set up a few notebooks to start.** Think of notebooks as different folders you store things in. Less is more here, so you could start with four folders: Inbox (for things that you need to do or work on), Personal, Work and Important Documents (like tax stuff, insurance information, etc.) folder. As you use Evernote more frequently you can add create new, specific folders.
+1.  **Set up a few notebooks to start.** Think of notebooks as different folders you store things in. Less is more here, so you could start with four folders: Inbox (for things that you need to do or work on), Personal, Work and Important Documents (like tax stuff, insurance information, etc.) folder. As you use Evernote more frequently you can create new, specific folders.
 
 2. ** Don't worry about tags.** You can add a tag or two to every note if you want, but Evernote automatically syncs every word in every note you type, so tags aren't necessary for searching.
 
 3.  **You have to be connected to the internet to sync**. Evernote syncs between all of your devices, but you obviously have to be connected to the internet to sync everything up.
 
-Now that you have a quick idea on how to use it, here area a few ideas for what to store in Evernote.
+Now that you have a quick idea on how to use it, here are a few ideas for what to store in Evernote.
 
-1. **To do lists.** I make a to-do list every day. Evernote even has a beautiful a shortcut for making the most satisfying little checkbox that you can click on and mark done.
+1. **To-do lists.** I make a to-do list every day. Evernote even has a beautiful shortcut for making the most satisfying little checkbox that you can click on and mark done.
 
-2. **Random thoughts and ideas.** If I have a thought that I don't want to write down (and likely lose), I'll just start a new note in Evernote and save it there for safe keeping.
+2. **Random thoughts and ideas.** If I have a thought that I don't want to write down (and likely lose), I'll just start a new note in Evernote and save it there for safekeeping.
 
 3. **Important documents.** Insurance card numbers, clues and hints for online logins and passwords, budgets, etc. I love knowing that I can open up the app and search for whatever I need to jog my memory or find important documents I need.
 
@@ -59,7 +59,7 @@ Now that you have a quick idea on how to use it, here area a few ideas for what 
 
 9. **Books and albums to buy.**  I have a running list of music I want to buy and books I want to read in Evernote that I can reference and see if the prices have gone down and buy when the time is right.
 
-10. **Planning.** I have a monsterous note saved on questions to answer about the [movement we're building in Slovenia](https://www.theshirkmans.com/). I also have our top priorities for the year saved for my reference. I plan blog posts and things like my days and weeks too.
+10. **Planning.** I have a monstrous note saved on questions to answer about the [movement we're building in Slovenia](https://www.theshirkmans.com/). I also have our top priorities for the year saved for my reference. I plan blog posts and things like my days and weeks too.
 
 11. **Language learning.** As I wade through the marsh of learning Slovene, I save helpful tips, conversations I've had and good websites and resources to use later.
 
@@ -67,10 +67,10 @@ Now that you have a quick idea on how to use it, here area a few ideas for what 
 
 13. **Recipes.** I can't say I'm an avid cook, but my wife has saved recipes in Evernote to reference back to and be able to quickly search and find recipes based on an ingredient or type of meal.
 
-14. **Resources**. Articles I've enjoyed, notes from books I've read and others helpful documents and resources all get chucked into Evernote.
+14. **Resources**. Articles I've enjoyed, notes from books I've read and other helpful documents and resources all get chucked into Evernote.
 
 15. **Book reviews**. I save a quick review of each book I read in Evernote and use a standard formula for making sure I write sufficient information for each book. I can then refer back to my notes and see if it would be a good book to reread or recommend to someone else.
 
 ## Question: What are some of your favorite things to use Evernote for?
 
- [1]: evernote.com
+ [1]: https://evernote.com

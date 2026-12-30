@@ -60,7 +60,7 @@ Here’s a question I wanted to answer with **Smart Search**.
 
 > How often does Jesus teach in the temple or a synagogue in comparison to out among people, in villages and towns, and to the masses?
 
-This used to require finicky syntax in Logos, but the new Smart Search is simple and natural. Logos tags pronouns and connects them to the person, so I can search for Jesus and passages that say “he” in reference to Jesus still appear.
+This used to require finicky syntax in Logos, but the new Smart Search is simple and natural. Logos tags pronouns and connects them to the person, so I can search for Jesus, and passages that say “he” in reference to Jesus still appear.
 
 [![Logos Smart Search lists passages about where Jesus taught, with the ESV and CSB side by side](/images/3-logos-jesus-teaching.jpeg)](/images/3-logos-jesus-teaching.jpeg "Open full-size screenshot")
 
@@ -93,7 +93,7 @@ I don’t personally use tools like Bible Study Builder and Sermon Assistant. Th
 
 - **Premium** includes Study Assistant and more use of Smart Search.
 - **Pro** adds the ability to search your print library, along with sermon preparation tools.
-- **Max** adds more advanced original language tools, including manuscript comparison and sentence analysis.
+- **Max** adds more advanced original-language tools, including manuscript comparison and sentence analysis.
 
 ### Is Pro worth another $55 a year?
 
@@ -150,7 +150,7 @@ From there you'll have an idea of the main ways to use Logos. Then you can tweak
 
 For my daily reading, I like a clean, minimalistic setup for the Bible text. Here are the settings I like.
 
-1. Turn off cross references, headings and text links under **Formatting → Reformat**.
+1. Turn off cross-references, headings and text links under **Formatting → Reformat**.
 2. In the same toolbar, display the text one verse per line for better spacing and readability.
 3. I recommend the font **Literata**. You can set any font installed on your computer as the default in the desktop version of Logos under **Preferences → Text Display**.
 

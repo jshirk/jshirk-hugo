@@ -10,7 +10,7 @@ categories:
 ---
 Sometimes I get stuck in trying to think through a problem. I feel like I've hit a wall and I'm not sure how to work around it.
 
-I'm not the most experienced person to answer most of the questions I'm struggling to answer. But that person isn't always reachable (or worth bothering!)
+I'm not the most experienced person to answer most of the questions I'm struggling to answer. But that person isn't always reachable (or worth bothering!).
 
 > ### So I take off my Jordan hat and put on my expert hat. And then I just try to think about it the way they would.
 

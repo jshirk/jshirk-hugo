@@ -12,7 +12,7 @@ categories:
 ---
 …when it comes to social media.
 
-Twitter is **not** __about _your_ lunch.  
+Twitter is **not** about _your_ lunch.  
 YouTube wasn’t designed to make _you_ famous.  
 LinkedIn isn’t for _you_ to get a job.
 

@@ -15,7 +15,7 @@ tags:
 ---
 There's a new most-used app on my iPhone.
 
-Upon first inspection it seems to be a simple note-taking app. But underneath the hood it's the equivalent of a hybrid electric car getting over 200 miles per gallon. I came across [Drafts for iOS](https://itunes.apple.com/us/app/drafts/id502385074?mt=8&at=11l4uN) thanks to David Sparks of [MacSparky](http://macsparky.com). I've [mentioned](https://jshirk.com/blog/iphone-home-screen/) the app before, but I thought I'd share more in-depth about how I've come to use and love it and how it's made it's way into the illustrious iPhone dock.![Image](/images/drafts-header.jpeg) First, here's a sampling of what I use it for. I'll get into the specifics a bit further down:
+Upon first inspection it seems to be a simple note-taking app. But underneath the hood it's the equivalent of a hybrid electric car getting over 200 miles per gallon. I came across [Drafts for iOS](https://getdrafts.com/) thanks to David Sparks of [MacSparky](http://macsparky.com). I've [mentioned](https://jshirk.com/blog/iphone-home-screen/) the app before, but I thought I'd share more in depth about how I've come to use and love it and how it's made its way into the illustrious iPhone dock.![Image](/images/drafts-header.jpeg) First, here's a sampling of what I use it for. I'll get into the specifics a bit further down:
 
   * Writing reminders for myself
   * Taking down notes and quotes from (library) books I'm reading
@@ -37,7 +37,7 @@ Upon first inspection it seems to be a simple note-taking app. But underneath th
 
 In just the list above, it takes the place of using at least 11 different apps. And that's just scratching the surface. Here's why Drafts is awesome.<!--more-->
 
-_(Note: This post is going to get a bit technically rather quickly, but I promise it's worth the technical stuff because Drafts rocks. I've done my best to make it clear how everything works in the simplest way, but it takes some getting used to to feel comfortable with the app.)_
+_(Note: This post is going to get a bit technical rather quickly, but I promise it's worth the technical stuff because Drafts rocks. I've done my best to make it clear how everything works in the simplest way, but it takes some getting used to to feel comfortable with the app.)_
 
 ### 1. It opens ridiculously quickly.
 
@@ -45,7 +45,7 @@ Apps with lots of stored information, like Evernote, can get a little bogged dow
 
 ### 2. It connects with everything.
 
-I can save notes to Evernote, search the web, send a tweet, make a call, write an email to a person or saved group, and a whole lot more. That's the beauty of the customizable action interface. I write whatever I need to, and then I click on my actions and send it wherever it needs to go. That's why I call it the point guard of my iPhone. I put the ball into Drafts appy hands and it dishes the information wherever it needs to go. It even connects with third-party apps like Tweetbot, Buffer, Evernote, Clear and a whole lot more. This is great because if you originally plan on writing a text to someone, but it begins to get pretty lengthy, you can send it as an email instead, or just copy it to the clipboard with an action and open whatever other app you need to pass it along in whatever medium you choose.
+I can save notes to Evernote, search the web, send a tweet, make a call, write an email to a person or saved group, and a whole lot more. That's the beauty of the customizable action interface. I write whatever I need to, and then I click on my actions and send it wherever it needs to go. That's why I call it the point guard of my iPhone. I put the ball into Drafts' appy hands and it dishes the information wherever it needs to go. It even connects with third-party apps like Tweetbot, Buffer, Evernote, Clear and a whole lot more. This is great because if you originally plan on writing a text to someone, but it begins to get pretty lengthy, you can send it as an email instead, or just copy it to the clipboard with an action and open whatever other app you need to pass it along in whatever medium you choose.
 
 ### 3. It can append or prepend to Evernote.
 
@@ -53,11 +53,11 @@ This is probably my favorite feature. I have a long reading list that I'm consta
 
 ### 4. It's perfect for actions you use frequently.
 
-I'm constantly looking for things on Amazon. Now instead of waiting for the Amazon app to load, I can just type whatever I'm looking for in Drafts and click the search on Amazon option and boom! It's search for before the Amazon app would have even been opened. If you always text or email the same group of friends, you can set up a group message in Drafts much more easily than constantly adding each member of the group to each message. It makes sending group messages or emails much easier from a mobile device.
+I'm constantly looking for things on Amazon. Now instead of waiting for the Amazon app to load, I can just type whatever I'm looking for in Drafts and click the search on Amazon option and boom! It's searched for before the Amazon app would have even been opened. If you always text or email the same group of friends, you can set up a group message in Drafts much more easily than constantly adding each member of the group to each message. It makes sending group messages or emails much easier from a mobile device.
 
 ### 5. You can customize your socks off.
 
-You can hide the actions you don't need or use often (like posting to Facebook). You can add your most used actions to the top of each list. You have the ability to add an unlimited number of custom actions and you can decide how you want Drafts to function. You can make the font absolutely massive (and change the font as well) if you've got less than stellar vision or make the text size really tiny if you can read eye charts from the next city over.
+You can hide the actions you don't need or use often (like posting to Facebook). You can add your most used actions to the top of each list. You have the ability to add an unlimited number of custom actions and you can decide how you want Drafts to function. You can make the font absolutely massive (and change the font as well) if you've got less-than-stellar vision or make the text size really tiny if you can read eye charts from the next city over.
 
 ## How I set up Drafts
 
@@ -66,7 +66,7 @@ There are so many settings you can change it can be overwhelming at first. Here'
   * Play sounds (they are delightful)
   * Actions snap to full screen off so I can see the text I wrote and where I want to send it, because my memory is _that_ short
   * By default, after action success archive (because I archive everything, which is totally unnecessary but it's my thing)
-  * Under Drafts, create draft when returning to app after…never. The default setting is for drafts to create a new draft after every 30 seconds. I often continue adding to the same note (in the case of taking notes from a book) so I prefer to have whatever my last opened draft was stay open. If I complete an action, it will then give me a new blank slate because it archives the note, per my setting to do so mentioned above
+  * Under Drafts, create draft when returning to app after…never. The default setting is for Drafts to create a new draft after every 30 seconds. I often continue adding to the same note (in the case of taking notes from a book) so I prefer to have whatever my last opened draft was stay open. If I complete an action, it will then give me a new blank slate because it archives the note, per my setting to do so mentioned above
   * Allow URLs to trigger actions (on), so that you can add the crazy amount of custom URL actions for other apps
 
 Here are a few of my favorite recipes that I've cooked up under custom actions.
@@ -74,7 +74,7 @@ Here are a few of my favorite recipes that I've cooked up under custom actions.
 ### Email Actions
 
   * **Email to self.** I do this often, so I just plopped in my own email address in the to line, have it set so the first line of the draft is the subject and send in background is on. I just click the action and the email shows up in my inbox _instantly_.
-  * **Email to Niki.** If Niki is heading to the grocery store and she asks what I want, I just type up a list in Drafts and shoot it over to here. Anyone you email _very_ frequently is a good person to add to their own draft action.
+  * **Email to Niki.** If Niki is heading to the grocery store and she asks what I want, I just type up a list in Drafts and shoot it over to her. Anyone you email _very_ frequently is a good person to add to their own draft action.
 
 ### Evernote Actions
 
@@ -82,10 +82,10 @@ Here are a few of my favorite recipes that I've cooked up under custom actions.
 
 ![Image](/images/drafts-to-evernote.jpeg) 
 
-  * Make sure under title you have typed the name of the note you have in Evernote _exactly_ the same way into Drafts. If you ever change the name of the note in Evernote, you'll need to update it in drafts or instead of adding to your note it will create a new note.
+  * Make sure under title you have typed the name of the note you have in Evernote _exactly_ the same way into Drafts. If you ever change the name of the note in Evernote, you'll need to update it in Drafts or instead of adding to your note it will create a new note.
   * Type the notebook name exactly as you have it
   * Add any and all of the tags you have for the note in Evernote, in the same order you have them in Evernote
-  * Choose prepend if you want the information you send from Draft to show up at the top of the note, or append if you want it to go the bottom of the note
+  * Choose prepend if you want the information you send from Drafts to show up at the top of the note, or append if you want it to go to the bottom of the note
 
 Obviously, precision is key in making sure everything is typed in identically.
 
@@ -95,6 +95,6 @@ Obviously, precision is key in making sure everything is typed in identically.
 
 ## Wrapping Up
 
-Drafts can do a whole lot more than what I've mentioned, and it's great because you can integrate it however you use your mobile device. I haven't snagged Drafts for the iPad yet, because I do more note-type tasks on my iPhone, but I'm sure it's worth the investment, and you can sync your actions library between devices. For a longer list of actions you can add to Drafts, check out the [actions library](http://actions.getdrafts.com/draft_actions).
+Drafts can do a whole lot more than what I've mentioned, and it's great because you can integrate it however you use your mobile device. I haven't snagged Drafts for the iPad yet, because I do more note-type tasks on my iPhone, but I'm sure it's worth the investment, and you can sync your actions library between devices. For a longer list of actions you can add to Drafts, check out the [actions library](https://directory.getdrafts.com/).
 
 ## Question: What are your favorite ways to use Drafts?

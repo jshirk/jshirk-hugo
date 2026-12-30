@@ -12,7 +12,7 @@ categories:
   - Methodology
 
 ---
-(As [foreshadowed last week](http://wp.me/pBdJA-4i), this is the first post of &#8220;Leadership Week.&#8221;  If you aren't a leader, read along and let's see if I can change your mind.)
+(As foreshadowed last week, this is the first post of &#8220;Leadership Week.&#8221;  If you aren't a leader, read along and let's see if I can change your mind.)
 
 Whether you know it or not, you have a leadership style.  If you don’t know your style or you aren’t loyal to any particular methods yet, I’d like to show you the way I do things, and explain why I think that’s the most effective way to rally people around you.
 
@@ -22,7 +22,7 @@ Every leader has a particular style.  Some rule with an iron fist, others micro
 
 After years of working with many different people, in many different situations, I’ve enacted a style that I feel works in any situation.  It’s modeled after the most humble leader in history—Jesus.  The style has been dubbed servant leadership, and its effectiveness is incredible.
 
-Jesus served those he led.  He wasn’t asking for his feet to be washed, but instead he washed other’s feet.  He didn’t ask them to fight evil alone; he fought right alongside them.  He didn’t ask his followers to do anything he wouldn’t do (he even stepped out of heaven to walk this earth and die for his followers—I’d say that’s about as humble as you get).  He lowered himself and served, leading by example and dedicating himself to building into his followers and changing their lives forever.
+Jesus served those he led.  He wasn’t asking for his feet to be washed, but instead he washed others’ feet.  He didn’t ask them to fight evil alone; he fought right alongside them.  He didn’t ask his followers to do anything he wouldn’t do (he even stepped out of heaven to walk this earth and die for his followers—I’d say that’s about as humble as you get).  He lowered himself and served, leading by example and dedicating himself to building into his followers and changing their lives forever.
 
 Philippians 2:3 says, “Do nothing out of selfish ambition or vain conceit, but **in humility consider others better than yourselves.**”
 
@@ -38,7 +38,7 @@ Are they learning? Serving? Growing?
 Are you building leaders or followers?  
 Who could replace you tomorrow?
 
-Max DuPree says in _Leadership is an Art_, “Being a leader means…having the opportunity to make a meaningful difference in the lives of those who permit leaders to lead.”
+Max De Pree says in _Leadership is an Art_, “Being a leader means…having the opportunity to make a meaningful difference in the lives of those who permit leaders to lead.”
 
 **You can serve people without loving them, but you cannot love people without serving them.**
 

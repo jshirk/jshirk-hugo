@@ -27,9 +27,9 @@ I like making my ears happy. You may enjoy making your ears happy too. Here's my
 
 ## Zion &#8211; Hillsong United
 
-I've always preferred Hillsong United's studio albums (like _Aftermath) _to their live albums. My current go-to worship album. A more electronic sound than usual (even for them), but enjoyable nonetheless.
+I've always preferred Hillsong United's studio albums (like _Aftermath_) to their live albums. My current go-to worship album. A more electronic sound than usual (even for them), but enjoyable nonetheless.
 
-**Four word review:** Christocenteric electronic extended worship.
+**Four word review:** Christocentric electronic extended worship.
 
 **Favorite tracks:** _Stay and Wait_ and _Oceans (Where Feet May Fail)_
 
@@ -41,11 +41,11 @@ I've always preferred Hillsong United's studio albums (like _Aftermath) _to th
 
 ## **Weight & Glory &#8211; KB**
 
-A partner in the 116 Clique with Lecrae, KB rapped on a handful of other singles (_Used to Do It Too _from Lecrae's _Rehab_ and _One Sixteen from_ Trip Lee's _The Good Life_, to name a few favorite), but his album goes far beyond that. The more I listen to it, the more I love each song.
+A partner in the 116 Clique with Lecrae, KB rapped on a handful of other singles (_Used to Do It Too_ from Lecrae's _Rehab_ and _One Sixteen_ from Trip Lee's _The Good Life_, to name a few favorites), but his album goes far beyond that. The more I listen to it, the more I love each song.
 
 **Four-word review: **Ridiculous beats praising Jesus.
 
-**Favorite tracks:** _Anomaly_** **and _Church Clap_
+**Favorite tracks:** _Anomaly_ and _Church Clap_
 
 &nbsp;
 
@@ -57,11 +57,11 @@ A partner in the 116 Clique with Lecrae, KB rapped on a handful of other singles
 
 ## An Awesome Wave &#8211; alt-J
 
-One of my favorite Alternative albums from last year. This is alt-J's debut album, and I hope this quartet has many  to come. Great music to work to, but be ready for the lyrics to be lodged in your skull. Sounds a bit like Jack Johnson and an unknown indie band had a baby with harder to distinguish lyrics and more instruments.
+One of my favorite Alternative albums from last year. This is alt-J's debut album, and I hope this quartet has many  to come. Great music to work to, but be ready for the lyrics to be lodged in your skull. Sounds a bit like Jack Johnson and an unknown indie band had a baby with harder-to-distinguish lyrics and more instruments.
 
 **Four-word(ish) review**: Indie-philosophy lyrics, alteran-awesome hooks.
 
-******Favorite tracks**: _Taro_ and _Breezeblocks_
+**Favorite tracks**: _Taro_ and _Breezeblocks_
 
 &nbsp;
 
@@ -71,11 +71,11 @@ One of my favorite Alternative albums from last year. This is alt-J's debut albu
 
 ## Every Kingdom &#8211; Ben Howard
 
-****Beware of this album: it will make you wish it was summertime in a heartbeat. Great voice accompanied with smooth tempo changes and lyrical craftsmanship leads to a fabulous debut studio album by this British singer-songwriter.
+Beware of this album: it will make you wish it was summertime in a heartbeat. Great voice accompanied by smooth tempo changes and lyrical craftsmanship leads to a fabulous debut studio album by this British singer-songwriter.
 
-**Four-word review: **Mello sound, catchy flow
+**Four-word review: **Mellow sound, catchy flow
 
-**Favorite tracks**: _Old Pine _and _Only Love_
+**Favorite tracks**: _Old Pine_ and _Only Love_
 
 &nbsp;
 

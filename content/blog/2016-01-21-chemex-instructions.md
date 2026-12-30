@@ -18,9 +18,9 @@ Meet the Chemex.
 
 If we were judging brewers by their covers, there’s no doubt the Chemex could win a beauty contest.
 
-But beyond that pretty hour-glass figure is a simple way to brew the cleanest, most delicious coffee you’ve (likely) every had at home.
+But beyond that pretty hourglass figure is a simple way to brew the cleanest, most delicious coffee you’ve (likely) ever had at home.
 
-The Chemex is just a fancy pour over (meaning you physically pour water onto the grounds which are in a filter). What makes the Chemex special is its filters. These unique, thicker filters remove any bitterness from the coffee.
+The Chemex is just a fancy pour-over (meaning you physically pour water onto the grounds which are in a filter). What makes the Chemex special is its filters. These unique, thicker filters remove any bitterness from the coffee.
 
 If you're ready to dive into amazing coffee, you might get held up wondering how to use this thing. Here are my Chemex instructions for how to brew and what equipment you need.
 
@@ -38,7 +38,7 @@ Depending on the surface you put your kettle on, the temperature will start drop
 
 I’m glad you asked.
 
-**You should wet the filter (I just _swish_ it under running water) and center the side of the filter with 3-folds directly over the lip where the coffee pours out.**
+**You should wet the filter (I just _swish_ it under running water) and center the side of the filter with 3 folds directly over the lip where the coffee pours out.**
 
 Lots of people complain that the Chemex hiccups (and I did too!) until some genius on the Internet mentioned that if you put the 3-sided part of the filter over the pour spout it leaves a gap for air to release. Surely this was done by design, so that pour spout is also an air escape.
 
@@ -101,7 +101,7 @@ If we’re getting particular, I like the [square unbleached filters](http://amz
 ![Image](/images/71w8HaoTzL._SL1500_.jpeg)  
 To start, hands down, you 100% should buy a cheap kitchen scale. It will take your coffee game to the next level overnight.
 
-Any scale with a decently wide base will do–just make sure the Chemex can rest safely on it. I also prefer a scale that measures in grams, but hey, whatever mass-measuring system that floats your boat will do. The 8-cup Chemex fits perfectly on the EatSmart Precision Pro Digital Kitchen Scale.
+Any scale with a decently wide base will do–just make sure the Chemex can rest safely on it. I also prefer a scale that measures in grams, but hey, whatever mass-measuring system floats your boat will do. The 8-cup Chemex fits perfectly on the EatSmart Precision Pro Digital Kitchen Scale.
 
 Alternative: [Etekcity EK6015 Digital Kitchen Scale at Amazon](https://www.amazon.com/dp/B0113UZJE2)
 
@@ -121,7 +121,7 @@ Alternative: [ThermoPro TP03 Instant-Read Thermometer at Amazon](https://www.ama
 ![Image](/images/71LwzvR0HL._SL1500_.jpeg)  
 Fancy burr grinders can set you back hundreds. If you want to start with a more reasonably priced grinder and you’re not afraid to use a little elbow grease, this [$22 Hario hand grinder](http://amzn.to/1OmEK1C) will get you going.
 
-We’ve been using this low-end[footnote]as far as burr grinders go[/footnote][Cuisinart Burr Grinder](http://amzn.to/1YU3bVH) for _years_. It’s not good enough for a coffee shop or espresso, but for the Chemex you’ll be just fine.
+We’ve been using this low-end[footnote]as far as burr grinders go[/footnote] [Cuisinart Burr Grinder](http://amzn.to/1YU3bVH) for _years_. It’s not good enough for a coffee shop or espresso, but for the Chemex you’ll be just fine.
 
 [Hario Coffee Mill (Hand Crank) $22 at Amazon](http://amzn.to/1OmEK1C)
 
@@ -130,9 +130,9 @@ We’ve been using this low-end[footnote]as far as burr grinders go[/footnote][C
 ## Gooseneck Kettle
 
 ![Image](/images/51ZPeFEe2GL._SL1100_.jpeg)  
-For just over $40 you can add the most unnecessary yet somehow life altering tool to your coffee crafting collection: a [gooseneck kettle](http://amzn.to/1OmCJCk).
+For just over $40 you can add the most unnecessary yet somehow life-altering tool to your coffee-crafting collection: a [gooseneck kettle](http://amzn.to/1OmCJCk).
 
-Most kettles have a normal spot and pour from the top, meaning you end up with about half of the water you brewed on the floor, counter, and your toes (if you brew barefoot).
+Most kettles have a normal spout and pour from the top, meaning you end up with about half of the water you brewed on the floor, counter, and your toes (if you brew barefoot).
 
 The Gooseneck, like a gentleman and a scholar, has an appropriately named gooseneck spout that pushes the water from the bottom of the kettle so you can pour like a decent human being, not wasting a drop of your perfectly brewed water and being able to properly wet all of the grounds in your Chemex evenly and fairly, without discrimination.
 

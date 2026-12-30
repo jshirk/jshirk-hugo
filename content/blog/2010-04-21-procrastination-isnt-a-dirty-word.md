@@ -12,10 +12,10 @@ categories:
   - Methodology
 
 ---
-In the world of work, everyone chastises procrastinators.[tweetmeme source=”jshirk.com” only_single=false http://jshirkman.wordpress.com/2010/04/21/http://jshirkman.wordpress.com/2010/04/21/procrastination-isnt-a-dirty-word/]They're lazy. They wait until the last minute. They put things off. They're the ones stapling the paper, adding the last image to the PowerPoint, or making that phone call seconds before the deadline.
+In the world of work, everyone chastises procrastinators. They're lazy. They wait until the last minute. They put things off. They're the ones stapling the paper, adding the last image to the PowerPoint, or making that phone call seconds before the deadline.
 
 <div style="width: 510px" class="wp-caption aligncenter">
-  ![Image](http://farm4.static.flickr.com/3586/3679797125_129820a4f8.jpg)
+  ![Image](/images/3679797125_129820a4f8.jpg)
   
   <p class="wp-caption-text">
     Photo provided by http://www.flickr.com/photos/ktiqui/

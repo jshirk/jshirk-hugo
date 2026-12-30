@@ -16,7 +16,7 @@ It's not the Internet alone that makes people say terrible things, but it sure h
 
 And why is that?
 
-**Because it's anonymous.** [footnote]Ok, not really 100% anonymous, but anonymous enough to be the righthand man of foolishness.[/footnote]
+**Because it's anonymous.** [footnote]Ok, not really 100% anonymous, but anonymous enough to be the right-hand man of foolishness.[/footnote]
 
 ![Image](/images/traffic.jpeg) 
 
@@ -38,7 +38,7 @@ So if anonymity brings rage and fear and truckloads of frustration, what is the 
 
 **Accountability**.
 
-When we know that we will have to face repercussions for things we've said or done, we have a much stronger filter. We think about what we're saying. We keep in mind the emotions of others. We feel empathy instead of unleashing our anger. We may become angry, but often times we're at least _slower_ to sin. Feeling angry isn't the problem, it's our [response](https://www.biblegateway.com/passage/?search=Ephesians+4%3A26&version=ESV) that gets us into trouble.
+When we know that we will have to face repercussions for things we've said or done, we have a much stronger filter. We think about what we're saying. We keep in mind the emotions of others. We feel empathy instead of unleashing our anger. We may become angry, but oftentimes we're at least _slower_ to sin. Feeling angry isn't the problem, it's our [response](https://www.biblegateway.com/passage/?search=Ephesians+4%3A26&version=ESV) that gets us into trouble.
 
 Accountability changes things because we care how people view us. And this extends far beyond comment sections and road rage. Anonymity is one of the greatest partners of sin. If we think we can get away with something and no one else will find out, we're more likely to do that thing when tempted. The reality is, people almost always find out, and even if they don't, God already knows.
 

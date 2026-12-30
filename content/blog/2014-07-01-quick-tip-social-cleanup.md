@@ -10,7 +10,7 @@ tags:
   - quick tip
 
 ---
-It’s easy to be overwhelmed the constant information churn on social networks. “Friends” and people we follow are continuously posting.
+It’s easy to be overwhelmed by the constant information churn on social networks. “Friends” and people we follow are continuously posting.
 
 ![Image](/images/quick-tip-logo.jpeg) 
 
@@ -20,7 +20,7 @@ Here are 3 quick ways to clean up the clutter in your Twitter and Facebook timel
 
 ### 1. Turn off an individual user's retweets on Twitter.
 
-  * Go to the users profile on Twitter.com, like <twitter.com/nshirkman>
+  * Go to the user's profile on Twitter.com, like [twitter.com/nshirkman](https://twitter.com/nshirkman)
   * Click on the cog on the right side of their profile
   * Click &#8220;Turn off Retweets&#8221;
 
@@ -40,7 +40,7 @@ It’s ok, you can still be friends, but now you don’t have to listen to them.
 
 ### 3. Use Tweetbot to mute keywords, apps or users.
 
-My favorite Twitter app, [Tweetbot](https://itunes.apple.com/us/app/tweetbot-3-for-twitter-iphone/id722294701?mt=8&at=11l4uN), has mute features.
+My favorite Twitter app, [Tweetbot](https://tapbots.com/), has mute features.
 
 You can add filters under the chat bubble with an X in it. It will automagically hide any tweets that mention any words you specify (e.g. you can mute tweets that mention “The Walking Dead” to eliminate show spoilers).
 

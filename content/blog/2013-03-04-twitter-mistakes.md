@@ -17,7 +17,7 @@ tags:
   - twitter
 
 ---
-Everyone has their own idea of the [the best way to use Twitter](https://jshirk.com/blog/getting-the-most-out-of-twitter/). I've been using it for over three years, and I've applied what I've learned to aggregate the 14 tips below.
+Everyone has their own idea of [the best way to use Twitter](https://jshirk.com/blog/getting-the-most-out-of-twitter/). I've been using it for over three years, and I've applied what I've learned to aggregate the 14 tips below.
 
 You don't need to follow all of these tips, but if you want to gain followers, be helpful, and use this tool for maximum impact, I highly suggest taking this advice to heart. There's no condemnation if you decide to eschew the rules of Twitter engagement below, but consider yourself warned: it will be really hard for me (or anyone else) to follow you if you're tweeting all crazy.
 
@@ -43,7 +43,7 @@ I detest clicking on a Twitter link that takes me to a Facebook status. Pinteres
 
 One thought, one tweet. That's it. Nothing more.
 
-## **5. Don't over tweet.**
+## **5. Don't over-tweet.**
 
 If you tweet 30 times a day, you need to step away from Twitter and into the real world.
 
@@ -55,7 +55,7 @@ I quickly unfollow people who slander others on Twitter. Don't do it in person, 
 
 The automatic Twitter way (by clicking the retweet button) or using this format:
 
-> ## RT @SmartGuy: _smart stuff smart stuff wisdom wisdom wisdom // _Wow. This guy is smart.
+> ## RT @SmartGuy: _smart stuff smart stuff wisdom wisdom wisdom_ // Wow. This guy is smart. {#rt-smartguy-_smart-stuff-smart-stuff-wisdom-wisdom-wisdom-_wow-this-guy-is-smart}
 > 
 > _or_
 > 

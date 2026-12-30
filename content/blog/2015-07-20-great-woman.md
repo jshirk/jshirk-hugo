@@ -38,7 +38,7 @@ She tells it like it is, but in a way that is fully loving. It’s an amazing ba
 
 I laugh the most with Niki. We love to laugh and we do so together frequently. She also loves celebrating people, bringing even more joy and fun to everyone around.
 
-She’s an easy person to have fun with because of how she lives out the 1 Thessalonians 5:16 mantra to “Rejoice always”. Our life is filled with joy in so many ways because of her orientation toward joy. What a difference in makes to lean in that direction and let it overflow into the lives of others.
+She’s an easy person to have fun with because of how she lives out the 1 Thessalonians 5:16 mantra to “Rejoice always.” Our life is filled with joy in so many ways because of her orientation toward joy. What a difference it makes to lean in that direction and let it overflow into the lives of others.
 
 ## How to Be an Encourager
 
@@ -46,7 +46,7 @@ No one encourages me more than Niki. She affirms me in a myriad of ways every si
 
 I feel like I can take on anything when she reminds me of the gifts God has given me. She’s a tangible example of God’s love for me in how she helps me see the best in me.
 
-Her belief in me is so obvious, and she invests in me and my development by asking thoughtful questions, investing her personal money in helping me grow through books and resources, and goes out of her way to help me thrive.
+Her belief in me is so obvious, and she invests in me and my development by asking thoughtful questions, investing her personal money in helping me grow through books and resources, and going out of her way to help me thrive.
 
 I can encourage people better because of how she encourages me.
 
@@ -54,7 +54,7 @@ I can encourage people better because of how she encourages me.
 
 Compassion surely wasn’t the trait that won my wife over when we were dating. If compassion was a class, I would have been reading the _Cliff’s Notes_ and barely skating by.
 
-Because I care for Niki, I can’t help but be compassionate toward her, and seeing that being compassionate isn’t so bad, it made it a whole lot easier to extend that toward others.
+Because I care for Niki, I can’t help but be compassionate toward her, and seeing that being compassionate isn’t so bad made it a whole lot easier to extend that toward others.
 
 But her compassion for others overflows, and I’m easily swept away by the love and care she feels for others.
 
@@ -62,9 +62,9 @@ I think, with her help, I could at least pass a class on compassion today.
 
 ## Resting Well
 
-I’m not a workaholic, but I could easily do something work related every day of the week. Niki helps me take a sabbath by pursuing godly rest herself.
+I’m not a workaholic, but I could easily do something work-related every day of the week. Niki helps me take a sabbath by pursuing godly rest herself.
 
-She does an amazing job of doing things that give her life–like [baking](http://nikishirkman.com/home?category=Recipes), [hand lettering](http://nikishirkman.com/home?category=Typography), going on walks, reading a book) and that reminds me that I need to do things that give me life so I can be fully charged for the week ahead.
+She does an amazing job of doing things that give her life–(like [baking](http://nikishirkman.com/home?category=Recipes), [hand lettering](http://nikishirkman.com/home?category=Typography), going on walks, reading a book) and that reminds me that I need to do things that give me life so I can be fully charged for the week ahead.
 
 She is so intentional about us resting well as a family to honor the Lord and to take care of ourselves, and I rest better because of her and whenever she’s around.
 
@@ -72,7 +72,7 @@ She is so intentional about us resting well as a family to honor the Lord and to
 
 When I see things my way, I can rarely see how another human could _possibly_ see things differently. Turns out, my way isn’t the only way (and certainly isn’t always the _right_ way).
 
-Niki helps me see what others could be thinking or feeling, because her and I approach things differently. She has helped me see things more clearly countless times. I appreciate her grace and wisdom in showing me the other side. (As an added bonus, she never rubs it in when she’s right).
+Niki helps me see what others could be thinking or feeling, because she and I approach things differently. She has helped me see things more clearly countless times. I appreciate her grace and wisdom in showing me the other side. (As an added bonus, she never rubs it in when she’s right.)
 
 ## Walking Closely with the Lord
 
@@ -80,11 +80,11 @@ I greatly admire Niki’s walk with the Lord. She faithfully reads the Word, jou
 
 She’s almost always the first to suggest we start [family worship](https://jshirk.com/blog/family-worship/) after dinner, and the first to propose praying about something when we need more grace or wisdom or courage than we currently have on hand.
 
-She boldly shares her faith with others, and she prayers fervently for the people in her life. I personally benefit in significant ways because of her pursuit of Christlikeness.
+She boldly shares her faith with others, and she prays fervently for the people in her life. I personally benefit in significant ways because of her pursuit of Christlikeness.
 
 ## Wrapping Up
 
-As you can see, I’ve got it really good, and I’m different man because of the years we spent together. This is just the tip of the iceberg, and she’s done all these things in a mere 27 years. Impressive.
+As you can see, I’ve got it really good, and I’m a different man because of the years we’ve spent together. This is just the tip of the iceberg, and she’s done all these things in a mere 27 years. Impressive.
 
 She’s the definition of a great woman, and I thank God he’s given her to me for the journey we’re on together.
 

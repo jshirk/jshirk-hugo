@@ -11,7 +11,7 @@ categories:
 ---
 My wife Niki loves Jesus. Really loves him. Loves him more than me, officially, and lives her life boldly for him. I couldn't be more grateful.
 
-But there are people in my life–friends, family members, acquaintances–who are Christians but who don't have a significant other that has a true relationship with Jesus.
+But there are people in my life–friends, family members, acquaintances–who are Christians but who don't have a significant other who has a true relationship with Jesus.
 
 Sometimes people are already married when they meet Jesus. This post is not for them.
 
@@ -29,7 +29,7 @@ The more I think about my relationship with the Lord, and with Niki, the more gr
 
 If you think all you'll be doing is disobeying God by marrying a non-Christian (and surely, as Paul reminds us in 2 Corinthians 6:14 [footnote]Do not be unequally yoked with unbelievers. For what partnership has righteousness with lawlessness? Or what fellowship has light with darkness?[/footnote] that should be reason enough to not sin), let me share with you what you won't experience by marrying a non-Christian.<!--more-->
 
-  1. Your spouse won't pray for you when you're overwhelmed and anxious.</p> 
+  1. Your spouse won't pray for you when you're overwhelmed and anxious. 
   2. Your spouse can't model a faithful walk with Jesus to encourage you in your own faith.
 
   3. Your spouse won't remind you of scripture that draws you to the Lord in difficult seasons.

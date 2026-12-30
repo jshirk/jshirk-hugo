@@ -12,7 +12,7 @@ categories:
   - Theology
 
 ---
-Have you ever known someone who was so out there, so different, so distinctly contradictory to the norm that you wanted to know what was at their core—what they believed and why the acted the way they did?
+Have you ever known someone who was so out there, so different, so distinctly contradictory to the norm that you wanted to know what was at their core—what they believed and why they acted the way they did?
 
 Have you ever been that person?  Have you ever acted in a way so unselfishly, with such a servant’s heart that people said, “Why are you doing this?”
 

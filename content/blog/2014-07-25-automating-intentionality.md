@@ -18,7 +18,7 @@ We live in a complex world, and our minds simply don’t have the capacity to ef
 
 So we make lists. Do this. Do that. Do this first. Do that last.
 
-**I’ve been thinking about _automating intentionality_. That is, reminding myself to remember things that matter, and then doing that thing that at the right time.**
+**I’ve been thinking about _automating intentionality_. That is, reminding myself to remember things that matter, and then doing that thing at the right time.**
 
 When I do those things, people feel loved. I feel loved when people intentionally remember important things about me or recall a passing remark or comment I made. Remembering makes us look like good spouses, friends, and children. Remembering is nice.
 

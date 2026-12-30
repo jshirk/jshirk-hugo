@@ -14,7 +14,7 @@ For the last few years, I’ve tried to read a book per week. That didn’t quit
 
 ### 1. You have to actually read.
 
-Most of us like the _idea_ of reading more than reading itself (myself include, at times) and planning to read versus actually reading are about as similar as being an armchair quarterback and an actual quarterback.
+Most of us like the _idea_ of reading more than reading itself (myself included, at times) and planning to read versus actually reading are about as similar as being an armchair quarterback and an actual quarterback.
 
 If you can:
 

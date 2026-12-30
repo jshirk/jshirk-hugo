@@ -15,7 +15,7 @@ I’m a busy person (which is totally relative, and may be much more busy than y
 **I don’t like to waste my time on non-value added activities.** I don’t clean my room all that often—would it be nice if it were pristine?  Sure.  Does “clean enough” get me by?  Absolutely.  I could dust every day and make sure everything is right where it belongs, but there are books to be read, people to learn from, and a world to change.
 
 <p style="text-align:center;">
-  ![Image](http://smartusessimplethings.com/images/filters_4mjg.jpg)
+  ![Image](/images/filters_4mjg.jpg)
 </p>
 
  ****

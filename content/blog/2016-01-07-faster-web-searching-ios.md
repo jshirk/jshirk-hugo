@@ -8,9 +8,9 @@ categories:
   - Technology
 
 ---
-Maybe online privacy isn’t something you think outside of keeping your credit cards and banking information out of the hands of hackers.
+Maybe online privacy isn’t something you think about outside of keeping your credit cards and banking information out of the hands of hackers.
 
-iOS offers an option to change your search engine under Settings ? Safari ? Search Engine. There you can choose from:
+iOS offers an option to change your search engine under Settings > Safari > Search Engine. There you can choose from:
 
   * Google
   * Yahoo
@@ -34,13 +34,13 @@ What makes this feature extra cool is using it from Spotlight on iOS.
   1. Pull down from any screen to bring up the search bar
   2. Type your bang search (e.g. !w Akron, Ohio)
   3. Click Search Web
-  4. Boom. Your on the website (in this case Wikipedia) that you used the bang search for.
+  4. Boom. You’re on the website (in this case Wikipedia) that you used the bang search for.
 
 Here’s a video of the bang search in action on iOS.
 
 
 
-Sometimes DuckDuckGo doesn’t work as well as Google for search (especially when looking up Flight status). Never fear! You can use the Google bang search _!g Delta flight 122_ and voilà, you’re taken to Google.
+Sometimes DuckDuckGo doesn’t work as well as Google for search (especially when looking up flight status). Never fear! You can use the Google bang search _!g Delta flight 122_ and voilà, you’re taken to Google.
 
 The extra good news about this is that DuckDuckGo uses an encrypted Google search, so that your results aren’t traced. The power of Google with the privacy of DuckDuckGo.
 

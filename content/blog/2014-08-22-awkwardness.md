@@ -18,9 +18,9 @@ Awkward is the strange love child of American culture.
 
 ![Image](/images/awkward.jpeg) 
 
-We've made it all encompassing.
+We've made it all-encompassing.
 
-When something is weird. When it’s uncomfortable. When it’s embarrasing. When there is more than one second of silence in a conversation. When someone mispeaks. Or misteps. Or misses a cue. When you do something clumsy. When you run into that old, former friend in an unexpected, ordinary place.
+When something is weird. When it’s uncomfortable. When it’s embarrassing. When there is more than one second of silence in a conversation. When someone misspeaks. Or missteps. Or misses a cue. When you do something clumsy. When you run into that old, former friend in an unexpected, ordinary place.
 
 Everything is awkward.
 

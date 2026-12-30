@@ -1,23 +1,2 @@
-# Internal link targets that were already broken when CI was added (Nov 2026).
-# Remove a line once it is fixed; CI reminds you.
-/blog/1-password
-/blog/2009/08/fitness-friday-ultramarathon-man/
-/blog/2009/08/show-me-your-friends-and-ill-show-you-your-future/
-/blog/2009/08/this-is-why-i-blog
-/blog/2009/08/this-is-why-i-blog/
-/blog/2009/09/attitude-reflects-leadership-captain/
-/blog/2009/09/radical-love/
-/blog/2009/11/11-reasons-to-share-your-ideas/
-/blog/2010/01/indescribable/
-/blog/2010/01/worry-wont-work/
-/blog/2010/02/its-time-to-start-smoking/
-/blog/2010/06/like-ruins/
-/blog/2010/10/cat-10/
-/blog/2010/11/22-ways/
-/blog/2010/11/faq/
-/blog/2010/11/story/
-/blog/2010/11/water/
-/blog/about
-/blog/book-musings
-/blog/reflecting-on-2014/
-/blog/tag/charity-water
+# Internal link targets that are known to be broken and shouldn't fail the check.
+# None right now. Add one path per line; remove a line once it is fixed.

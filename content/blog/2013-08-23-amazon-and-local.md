@@ -27,7 +27,7 @@ Here are the circumstances when I _have to_ read reviews. If&#8230;
 
   * I haven't used a product before
   * the item hasn't come highly recommended from a friend or respectable acquaintance (i.e. Twitter)
-  * it is fairly expensive purchase ($50+)
+  * it is a fairly expensive purchase ($50+)
   * there is a cornucopia of options (e.g. iPad Bluetooth keyboards)
   * I haven't heard of it from another source before (in the case of books or movies)
   * I'm in a new city looking for local food
@@ -55,7 +55,7 @@ We're heading toward a world devoid of actual face-to-face human interaction to 
 
 It's great because it provides all kinds of opportunities for people to build boutique businesses that can connect with people around the world instead of just people in their backyard. Ask sellers on Etsy what they think of this revolution.
 
-It's also scary. Go ask independent book store owners (if you can find any) what they think about Amazon. You'll probably get an R-rated response.
+It's also scary. Go ask independent bookstore owners (if you can find any) what they think about Amazon. You'll probably get an R-rated response.
 
 Here's why I'm rooting for the Internet and small business, simultaneously (and how I hope to overcome my fear of buying things offline again).
 
@@ -69,7 +69,7 @@ I love being able to say, &#8220;Oh yeah, I have a car guy. He'll hook you up,&#
 
 ### 2. Small businesses will shut down because they can't compete on price or convenience.
 
-This is especially true if Amazon really does pull off [same-day shipping](http://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&ved=0CDgQFjAA&url=http%3A%2F%2Fwww.slate.com%2Farticles%2Fbusiness%2Fsmall_business%2F2012%2F07%2Famazon_same_day_delivery_how_the_e_commerce_giant_will_destroy_local_retail_.html&ei=8aQVUu-fH6iBiwKgmICoBg&usg=AFQjCNEaCw715A-jOOjOWanjlasiQFIMCA&bvm=bv.51156542,d.cGE). Small businesses are the backbone of the world. Businesses with fewer than 500 employees make up [99.7%](http://www.sba.gov/sites/default/files/FAQ_Sept_2012.pdf) of employers in the United States. That's mind-boggling.
+This is especially true if Amazon really does pull off [same-day shipping](http://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&ved=0CDgQFjAA&url=http%3A%2F%2Fwww.slate.com%2Farticles%2Fbusiness%2Fsmall_business%2F2012%2F07%2Famazon_same_day_delivery_how_the_e_commerce_giant_will_destroy_local_retail_.html&ei=8aQVUu-fH6iBiwKgmICoBg&usg=AFQjCNEaCw715A-jOOjOWanjlasiQFIMCA&bvm=bv.51156542,d.cGE). Small businesses are the backbone of the world. Businesses with fewer than 500 employees make up [99.7%](https://advocacy.sba.gov/2024/07/23/frequently-asked-questions-about-small-business-2024/) of employers in the United States. That's mind-boggling.
 
 Our economy and our communities need small business.
 
@@ -100,7 +100,7 @@ For example, in my work, I have to be honest about areas of the Christian faith 
 
 We're living in a world where information is accessible to everyone, and I want to be the one giving the information out if I have it, even if it may undermine my position. It builds trust, and it gives me an opportunity to answer objections that I have willingly handed over.
 
-If I can trust the guy down the at the bike shop to give me the absolute best advice he can, even if it means telling me to go somewhere else, I'm going to recommend everyone I know to go talk with him when they are in the market for a two wheeler.
+If I can trust the guy down at the bike shop to give me the absolute best advice he can, even if it means telling me to go somewhere else, I'm going to recommend everyone I know to go talk with him when they are in the market for a two-wheeler.
 
 With increased transparency, we'll have local people with the ability to sell all over the world because of glowing community recommendations, making businesses global and local. People dedicated to their craft and their passions get to spread their knowledge and insight, humans become more connected and transparency permeates all we do.
 

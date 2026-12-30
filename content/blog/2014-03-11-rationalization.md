@@ -5,7 +5,7 @@ type: post
 date: 2014-03-11T09:00:35+00:00
 slug: /rationalization/
 featured_image: ../images/turned-back.jpg
-description: "Making excuses is one of the human race's greatest superpower. Now let's stop it."
+description: "Making excuses is one of the human race's greatest superpowers. Now let's stop it."
 categories:
   - Methodology
 
@@ -20,11 +20,11 @@ _&#8220;It's ok to buy the latest, greatest whatever–my current one is going t
 
 [![Image](/images/turned-back.jpeg)](https://jshirk.com/blog/rationalization/)
 
-Some of these lies are worse than others. But we rarely admit to ourselves that we're lying. We turn our backs on truth and logic. Instead of facing truth or guilt head on, we rationalize.
+Some of these lies are worse than others. But we rarely admit to ourselves that we're lying. We turn our backs on truth and logic. Instead of facing truth or guilt head-on, we rationalize.
 
 ## What is Rationalization?
 
-Here's a definition snagged from everyone's favorite encyclopedia, Wikipedia. In parenthesis on the page next to rationalization it actually says &#8220;making excuses.&#8221; That's awfully clear. But here's a fuller [definition](http://en.wikipedia.org/wiki/Rationalization_(making_excuses):
+Here's a definition snagged from everyone's favorite encyclopedia, Wikipedia. In parentheses on the page next to rationalization it actually says &#8220;making excuses.&#8221; That's awfully clear. But here's a fuller [definition](https://en.wikipedia.org/wiki/Rationalization_\(psychology\)):
 
 > Rationalization is&#8230;a defense mechanism in which perceived **controversial behaviors or feelings are logically justified and explained in a rational or logical manner in order to avoid any true explanation, and are made consciously tolerable** – or even admirable and superior – by plausible means.
 
@@ -32,7 +32,7 @@ Essentially, it's forcing illogical things into a logical box. We twist and turn
 
 ## How Rationalization Occurs
 
-Here's a totally hypothetically example of how rationalization occurs, from realization to rationalization.
+Here's a totally hypothetical example of how rationalization occurs, from realization to rationalization.
 
 **1. REALIZATION:** My cell phone is old.
 
@@ -44,11 +44,11 @@ Here's a totally hypothetically example of how rationalization occurs, from real
 
 **5. GOOD REALIZATION:** I need money to buy an iPhone. I can get money from working.
 
-**6. SELF TALK:** I work hard and I have money. My hard earned money can buy an iPhone.
+**6. SELF-TALK:** I work hard and I have money. My hard-earned money can buy an iPhone.
 
-**7. RATIONALIZATION PROCESS COMMENCES:** If I have an iPhone I could call my parents more frequently (and send them clearer pictures of my dog / kids / work / adventures)
+**7. RATIONALIZATION PROCESS COMMENCES:** If I had an iPhone, I could call my parents more frequently (and send them clearer pictures of my dog / kids / work / adventures)
 
-**8. HALF TRUTH:** My parents would love to hear from me more often (truth), and my old phone keeps me from staying in touch (lie).
+**8. HALF-TRUTH:** My parents would love to hear from me more often (truth), and my old phone keeps me from staying in touch (lie).
 
 **9. GOOD INTENTION:** I love my parents and want to do a better job of communicating with them.
 
@@ -56,11 +56,11 @@ Here's a totally hypothetically example of how rationalization occurs, from real
 
 The 10-step process above happens largely at a subconscious level, and it's a nasty cocktail of truth, half-truths, lies, good intentions, and ultimately giving ourselves exactly what we want, no matter the cost.
 
-What started as a realization of something we have that makes us unhappy is transfigured into a justification for getting something we want that we think would make us happier, with a giant _Noble Rational_ bow on top.
+What started as a realization of something we have that makes us unhappy is transfigured into a justification for getting something we want that we think would make us happier, with a giant _Noble Rationale_ bow on top.
 
 ## Projecting Your Rationalization Onto Others
 
-The sad reality isn't just that we rationalize to appease our selves, but to prove to others our logic is sound.
+The sad reality isn't just that we rationalize to appease ourselves, but to prove to others our logic is sound.
 
 I've had _many_ conversations with others, normally in the realm of justifying technology. They usually play out like this.
 
@@ -124,7 +124,7 @@ If you're rationalizing an affair _you should feel guilty._ There is no getting 
 
 #### 3. Seek wise counsel.
 
-Talk to wise people in your life that would be able to see your self-rationalized smokescreen of deception. Tell them what you're considering doing, and let them ask questions. Don't feed them the lies you've already fed yourself. Simply say, &#8220;I'm considering doing / buying / going to / X. What do you think?&#8221;
+Talk to wise people in your life who would be able to see your self-rationalized smokescreen of deception. Tell them what you're considering doing, and let them ask questions. Don't feed them the lies you've already fed yourself. Simply say, &#8220;I'm considering doing / buying / going to / X. What do you think?&#8221;
 
 If they are truly wise, they will start by asking you questions. That will give you an opportunity to answer and get to the core of why you're doing what you're doing.
 
@@ -134,7 +134,7 @@ It's ok to want things. But realizing many things are _wants_ and not _needs_ is
 
 Be honest. Make a good, wise decision. Use whatever you buy or do for the good of others as well, and don't over-rationalize or over-spiritualize what you're doing.
 
-In combatting rationalization, true honesty is the best policy.
+In combating rationalization, true honesty is the best policy.
 
 ## Question: How do you rationalize decisions you make? How do you combat it?
 

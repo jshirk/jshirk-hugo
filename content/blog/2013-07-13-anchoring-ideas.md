@@ -39,9 +39,9 @@ Anchoring is latching your idea to something that already exists and using that 
 
 The Heath brothers say anchoring is necessary for breakthrough technologies. I agree.
 
-But I think anchoring is helpful for anyone in sales, marketing, or ministry. Saying &#8220;We're building movements every where so that everyone knows someone who truly follows Jesus&#8221; is helpful. It tells what we're about. But saying something like, &#8220;We want to be like Walgreens in Chicago&#8211;a movement within reach for everyone in the world.&#8221; **An anchor gives context for what we're hoping to achieve.**
+But I think anchoring is helpful for anyone in sales, marketing, or ministry. Saying &#8220;We're building movements everywhere so that everyone knows someone who truly follows Jesus&#8221; is helpful. It tells what we're about. But saying something like, &#8220;We want to be like Walgreens in Chicago&#8211;a movement within reach for everyone in the world.&#8221; **An anchor gives context for what we're hoping to achieve.**
 
-The beauty of anchoring is that it's simple and instantly understandable if done well. Take a well-known event or product or company, name drop and add what makes you unique. I think it's also helpful to have a follow-up line to give even more clarity if someone is interested. The anchor helps people understand what you're after, and the twist helps people see the potential. You'll leave them saying, &#8220;_Oh, yeah! I totally wish there was an automatic car wash for dogs_.&#8221; This is where the free marketing comes into play.
+The beauty of anchoring is that it's simple and instantly understandable if done well. Take a well-known event or product or company, name-drop and add what makes you unique. I think it's also helpful to have a follow-up line to give even more clarity if someone is interested. The anchor helps people understand what you're after, and the twist helps people see the potential. You'll leave them saying, &#8220;_Oh, yeah! I totally wish there was an automatic car wash for dogs_.&#8221; This is where the free marketing comes into play.
 
 A key thing to keep in mind: don't use trite examples or leave things to ambiguity.
 
@@ -51,7 +51,7 @@ You want to sell phones? Or tablets? Or digital music?
 
 **Let your anchor give clarity, a baseline, and then make sure you twist.**
 
-_We're the Bonaroo for Christian music._
+_We're the Bonnaroo for Christian music._
 
 _It's a library for movies._
 
@@ -61,4 +61,4 @@ I'm still trying to figure out my anchor and twist for this blog, but when I do,
 
 ## Question: How would you anchor your business or yourself? What comparisons would you draw?
 
-###### Photo provided by [tiano69](http://www.sxc.hu/profile/tiano69)
+###### Photo provided by tiano69

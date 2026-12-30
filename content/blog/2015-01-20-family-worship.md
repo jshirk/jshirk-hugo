@@ -11,7 +11,7 @@ categories:
 ---
 My parents are Christians. They love the Lord and, as essentially first-generation followers of Jesus, they did a good job of pointing me to Him.
 
-However, an official time of family worship was never a “thing” in our family–I honestly don’t think the thought crossed anyones mind. We did our own things for spiritual growth–Bible reading and private prayer–and we went to church together on Sundays. But we never cracked open the Word together or as a family worshipped outside of church.
+However, an official time of family worship was never a “thing” in our family–I honestly don’t think the thought crossed anyone’s mind. We did our own things for spiritual growth–Bible reading and private prayer–and we went to church together on Sundays. But we never cracked open the Word together or as a family worshipped outside of church.
 
 ![Image](/images/guitar-worship.jpeg) 
 

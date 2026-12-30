@@ -23,10 +23,10 @@ There are always alternatives. You could read this halfway through, reread it, p
 **Leaders refuse to answer to an ultimatum**; they have the ability to create more possibilities.
 
 <div style="width: 220px" class="wp-caption aligncenter">
-  ![Image](http://www.sxc.hu/pic/l/a/ar/arroclint/492545_88044264.jpg)
+  ![Image](/images/492545_88044264.jpg)
   
   <p class="wp-caption-text">
-    Photo provided by arroclint (http://www.sxc.hu/profile/arroclint)
+    Photo provided by arroclint
   </p>
 </div>
 
@@ -36,8 +36,8 @@ That's great, you say, but how do I eliminate ultimatums in my life? I'm so glad
 
   1. **Assess the situation.** When doors are closed, check the windows. Look for unconventional ways to answer the ultimatum.
   2. **Ask your friends**. Talk with them about the predicament you're in, but don't tell them that you've been presented with two varieties of answers. See what ideas they come up with when they don't feel confined to the either/or you've been pigeonholed into.
-  3. **[Amalgamate](http://dictionary.reference.com/browse/amalgamate)**. Combine the either/or to create a compromise. It doesn't have to be A or F&#8211;that's why educators dreamed up the high school and college seniors favorite letter: C.
+  3. **[Amalgamate](https://www.merriam-webster.com/dictionary/amalgamate)**. Combine the either/or to create a compromise. It doesn't have to be A or F&#8211;that's why educators dreamed up the high school and college seniors’ favorite letter: C.
 
 Eliminate the ultimatums in your life&#8230;or fall prey to them and limit your possibilities.
 
-_Your take: What do you do when your are provided with an ultimatum? How do you create opportunities?_
+_Your take: What do you do when you are provided with an ultimatum? How do you create opportunities?_

@@ -23,19 +23,19 @@ It's hilarious. Ridiculous. Completely over the top and worth talking about. As 
 
 I was tired of paying over $3 per cartridge (and many times closer to $4) for a 5-blade Gillette Fusion razor. It's expensive because they market the Fusion as if it is the only solution to caveman-like beards. **Guys, it's not! It's not the only way!**
 
-Enter our friends from [Dollar Shave Club](http://shaved.by/feXw). Their marketing alone sold me on the worthiness of trying it, at least for a month. This is a comprehensive Dollar Shave Club review in every sense of the word, so grab tightly to your can of shaving solution and get ready to nix your neck hair.
+Enter our friends from [Dollar Shave Club](https://us.dollarshaveclub.com/). Their marketing alone sold me on the worthiness of trying it, at least for a month. This is a comprehensive Dollar Shave Club review in every sense of the word, so grab tightly to your can of shaving solution and get ready to nix your neck hair.
 
-_(Here's a quick synopsis of my Dollar Shave Club review: it rocks. Their blades rock, their service rocks, and I'm a believer. If you want to buy your next razor from them right now, here's an [affiliate link](http://shaved.by/feXw) that gets me a month of free razors and will help keep my blog afloat as a nice little razor subsidy for me. If you want the full analysis, read on. Also, there's a hefty amount of comparisons between the DSC razor and the Gillette Fusion because everybody and their mother has the Fusion. It was also my last brand-named, overpriced razor.)_
+_(Here's a quick synopsis of my Dollar Shave Club review: it rocks. Their blades rock, their service rocks, and I'm a believer. If you want to buy your next razor from them right now, here's an [affiliate link](https://us.dollarshaveclub.com/) that gets me a month of free razors and will help keep my blog afloat as a nice little razor subsidy for me. If you want the full analysis, read on. Also, there's a hefty amount of comparisons between the DSC razor and the Gillette Fusion because everybody and their mother has the Fusion. It was also my last brand-named, overpriced razor.)_
 
 ## The Dollar Shave Club Blade Options
 
 ![Image](/images/Dollar-Shave-Club-Options.jpeg) <!--more-->
 
-Upon your decision to test the DSC waters, you have three disposable razor options. I went with the 4x that costs $6 per month. I nixed The Humble Twin because shaving with two blades is pre-historic, but $9 a month for the Executive seemed too steep. I decided I didn't need the extra backside trimming blade, because I pretty much always cut myself with it on the Fusion. So, the 4x aka &#8220;The Lover's Blade&#8221; was the Goldilocks. And, _spoiler alert_, it's pretty much perfect.
+Upon your decision to test the DSC waters, you have three disposable razor options. I went with the 4x that costs $6 per month. I nixed The Humble Twin because shaving with two blades is prehistoric, but $9 a month for the Executive seemed too steep. I decided I didn't need the extra backside trimming blade, because I pretty much always cut myself with it on the Fusion. So, the 4x aka &#8220;The Lover's Blade&#8221; was the Goldilocks. And, _spoiler alert_, it's pretty much perfect.
 
 ## The Packaging
 
-Each month DSC sends a confirmation email letting you know when your blades will ship (which is nice if you realize you want to switch to the every other month plan if you need fewer than 4-blades per month). The package arrives via USPS and took about three days to get to me in Northeast Ohio. It comes in a package that looks like this.
+Each month DSC sends a confirmation email letting you know when your blades will ship (which is nice if you realize you want to switch to the every-other-month plan if you need fewer than 4 blades per month). The package arrives via USPS and took about three days to get to me in Northeast Ohio. It comes in a package that looks like this.
 
 ![Image](/images/dollar-shave-club.jpeg) 
 
@@ -55,9 +55,9 @@ They last much longer than I anticipated. I shave every 2 &#8211; 3 days and I c
 
 Obviously, using shaving cream makes the blades last even longer. They sent a free trial of Shave Butter. _It sucks._ **I repeat: don't buy the Shave Butter.** I like to rock the old-school $1 can of Barbasol (which has a great new logo design. _Way to go, Team Barbasol. Welcome to the late 90s!_)
 
-**A quick razor blade PSA.** I used to have this bad habit of slamming the razor against the sink to get the hair out, until I realized the blades were bending, because, you know _they weren't meant to be slammed_. Now I just shake it out ([Florence + the Machine](http://www.youtube.com/watch?v=WbN0nX61rIs) style) under running water and the lifeless hair particles leap out with great joy.
+**A quick razor blade PSA.** I used to have this bad habit of slamming the razor against the sink to get the hair out, until I realized the blades were bending, because, you know, _they weren't meant to be slammed_. Now I just shake it out ([Florence + the Machine](http://www.youtube.com/watch?v=WbN0nX61rIs) style) under running water and the lifeless hair particles leap out with great joy.
 
-I've noticed hair doesn't stick in the blade like it does with the Fusion (man, this post is becoming a real Fusion smack down. _Take that, P&G!_ That's for that one summer when you didn't accept me to be an intern!) which is an extra bonus.
+I've noticed hair doesn't stick in the blade like it does with the Fusion (man, this post is becoming a real Fusion smackdown. _Take that, P&G!_ That's for that one summer when you didn't accept me to be an intern!) which is an extra bonus.
 
 ## The Final Dollar Shave Club Review Question–Is It Worth It?
 
@@ -71,10 +71,10 @@ Lifehacker noted that you can buy the razor and the blades [here](http://www.dor
 
 **I honestly think DSC is still worth it.** No upfront costs of stocking up, the convenience of not having to buy more blades because you're refilled once a month, and _I just want these guys to make it_. Also, you can't buy an extra handle from Dorco on its own, so another reason DSC is worth it in our situation. I also love mail. Another DSC win!
 
-**If you change your mind about DSC, it's super easy to cancel once you login to your account.** I read somewhere online (this place _can't_ be trusted!) that it was difficult to cancel. Not true.
+**If you change your mind about DSC, it's super easy to cancel once you log in to your account.** I read somewhere online (this place _can't_ be trusted!) that it was difficult to cancel. Not true.
 
 Also, they send you another free handle if you upgrade or downgrade to the $3 or $9 a month plan.
 
-You won't find any Dollar Shave Club coupon codes (it's $6 a month, people!), but for every friend you refer, you get a month of free razors. Talk about a deal. So, hook up your friend by [signing up for DSC right here.](http://shaved.by/feXw)
+You won't find any Dollar Shave Club coupon codes (it's $6 a month, people!), but for every friend you refer, you get a month of free razors. Talk about a deal. So, hook up your friend by [signing up for DSC right here.](https://us.dollarshaveclub.com/)
 
 ## Question: Do you use Dollar Shave Club? What's your experience been?

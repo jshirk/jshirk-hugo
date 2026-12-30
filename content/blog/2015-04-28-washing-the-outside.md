@@ -12,7 +12,7 @@ I just took our car in for preventative maintenance–an oil change, a few filte
 
 Our car isn’t new, but when I wash it and clean it, it looks really nice. But no matter how much attention I pay to the body of the car, it won’t change the way the engine runs. It can look great on the outside and be a complete mess under the hood. No number of car washes can make the car run correctly. So diagnostics and maintenance are required.
 
-The same goes for our health. People can look fit and trim, have impressively-low body fat and still have cancer or any number of destructive internal diseases that can’t be diagnosed by a mere outward glance. So medical checkups are necessary.
+The same goes for our health. People can look fit and trim, have impressively low body fat and still have cancer or any number of destructive internal diseases that can’t be diagnosed by a mere outward glance. So medical checkups are necessary.
 
 ![Image](/images/washing.jpeg) 
 

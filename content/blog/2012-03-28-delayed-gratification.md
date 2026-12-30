@@ -31,7 +31,7 @@ It’s not as convenient to call your friend to see what they’re doing when yo
 
 It’s not easy to fight sin even though we know it won’t ultimately satisfy us, because we think it will bring instant satisfaction.
 
-Honestly, gratification that isn’t instantaneous seems pretty weak. **Why wait for something better when I could have something else right now?** That’s the problem with [storing up treasures in heaven where Jesus reminds us](http://bib.ly/Mt6.20.ESV) they won’t rust or be stolen (or be outdated months later by the next version or model).
+Honestly, gratification that isn’t instantaneous seems pretty weak. **Why wait for something better when I could have something else right now?** That’s the problem with [storing up treasures in heaven where Jesus reminds us](https://www.biblegateway.com/passage/?search=Matthew+6%3A20&version=ESV) they won’t rust or be stolen (or be outdated months later by the next version or model).
 
 Jesus doesn’t tell us we shouldn’t seek treasures. **He just tells us to seek the better treasure.**
 
@@ -41,6 +41,6 @@ The better treasures are the ones we’ll have forever, but they aren’t tangib
 
 **The joy of giving up current, fleeting pleasures and rust-prone treasures for ultimate, God-glorifying, crowns to lay at the foot of the throne of Christ in heaven is unimaginable.**
 
-But just close your eyes and try to to imagine how beautiful that will be. Let that moment when you exalt the King of kings, the Lord of lords, the God of the universe with the treasures you saved up just for Him drive you to say no to the immediate and yes to the ultimate.
+But just close your eyes and try to imagine how beautiful that will be. Let that moment when you exalt the King of kings, the Lord of lords, the God of the universe with the treasures you saved up just for Him drive you to say no to the immediate and yes to the ultimate.
 
-<p class="wp-caption-text">Image provided by <a href="http://www.sxc.hu/photo/1364065">stock.xchng</a></p>
+<p class="wp-caption-text">Image provided by stock.xchng</p>

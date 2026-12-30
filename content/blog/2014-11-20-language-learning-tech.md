@@ -12,7 +12,7 @@ I’m learning a second language for the second time. Normally you’d consider 
 
 ![Image](/images/macbook-air-iphone-moleskin.jpeg) 
 
-After that clarification here are a couple tools I’ve been using to make language learning a bit more automatic on my Mac.
+After that clarification, here are a couple tools I’ve been using to make language learning a bit more automatic on my Mac.
 
 ### 1. Using PopClip to make translation easier.
 
@@ -24,21 +24,21 @@ For the latter, if I wanted to know what “Ne razumem” [footnote]Don’t worr
 
 What’s special about the second extension with the popover is that the translation is displayed _and_ copied to your clipboard. I’ve found it better to translate from Slovene to English, thus setting English as the default option since I can guess what it means if the translation is a bit off. If I go the other direction, I’m likely to get a literal (i.e. bad) translation into Slovene.
 
-Finally, I created an extension that searches the [PONS online dictionary](http://pons.com) in English and Slovene. You can customize for any languages PONS has, and it’s saved me a ton of copying and pasting and switching windows. I just highlight the word or phrase and click the extension and it brings up the website for me. You can download [PopMaker](http://brettterpstra.com/2014/05/12/popmaker-popclip-extension-generator/) to make your own extensions.
+Finally, I created an extension that searches the [PONS online dictionary](http://pons.com) in English and Slovene. You can customize it for any language PONS has, and it’s saved me a ton of copying and pasting and switching windows. I just highlight the word or phrase and click the extension and it brings up the website for me. You can download [PopMaker](http://brettterpstra.com/2014/05/12/popmaker-popclip-extension-generator/) to make your own extensions.
 
 ![Image](/images/PopMaker-example.jpeg) 
 
 ### 2. Using Drafts to keep track of new words
 
-Another oft-praised app is [Drafts](https://jshirk.com/blog/drafts-ios/), and I use it to save new words I’m learning. I’ve found that when you’re learning a new language, you constantly have new vocabulary you hear but don’t understand. I type those words in a draft [footnote]with context, preferably[/footnote]and have an Evernote action set up to append those words to a running note. That means all the new words I’ve heard but haven’t figured out the meaning to are in the same list I can reference and research.
+Another oft-praised app is [Drafts](https://jshirk.com/blog/drafts-ios/), and I use it to save new words I’m learning. I’ve found that when you’re learning a new language, you constantly have new vocabulary you hear but don’t understand. I type those words in a draft [footnote]with context, preferably[/footnote]and have an Evernote action set up to append those words to a running note. That means all the new words I’ve heard but haven’t figured out the meaning of are in the same list I can reference and research.
 
-Here’s a screenshot of the action. I just use the default Evernote Drafts’ setting with the title of the note changed to my vocabulary list and change it from create to prepend, so my newest words are at the top.
+Here’s a screenshot of the action. I just use the default Evernote Drafts setting with the title of the note changed to my vocabulary list and change it from create to prepend, so my newest words are at the top.
 
 ![Image](/images/IMG_4704.jpeg) 
 
 ### 3. Using TextExpander for non-English characters
 
-Slovene uses ?, š, and ž. I call them c, z, or s with a hat. [footnote]very technical language jargon[/footnote]Anyway, if you press and hold on a letter key when you’re on an iOS device or Mac, you have an option to choose a different variety of that letter.
+Slovene uses č, š, and ž. I call them c, z, or s with a hat. [footnote]very technical language jargon[/footnote]Anyway, if you press and hold on a letter key when you’re on an iOS device or Mac, you have an option to choose a different variety of that letter.
 
 That’s handy, but I never need the other versions of the letters when I’m typing, so it takes a few extra steps.
 
@@ -50,7 +50,7 @@ On the Mac the system also creates different letters if you hold down the option
 
 ![Image](/images/Letter-S-Pop-Up.jpeg) 
 
-I never use the French c with a goatee (ç), the German little l 3 (ß) or Omega (?). So, I set TextExpander to automatically replace the Option + C or S or Z letters to replace with ?, š, and ž, or in the capital variety when I hold Shift + Option + C or S or Z.
+I never use the French c with a goatee (ç), the German little l 3 (ß) or Omega (Ω). So, I set TextExpander to automatically replace the Option + C or S or Z letters to replace with č, š, and ž, or in the capital variety when I hold Shift + Option + C or S or Z.
 
 To do that, just create a new snippet in TextExpander, place the character you want to type in your target language in the Content box and the default Option + Letter character in the Abbreviation box.
 
@@ -62,9 +62,9 @@ I mentioned the PopClip option to search for words on the PONS dictionary. Unfor
 
 I use an older website called [Amebis](http://besana.amebis.si/pregibanje/) to look up conjugations of words in Slovene. I’m not sure how it works behind the scenes, but the website doesn’t return a new URL or search query, it just appears on the page.
 
-So, I concocted a little KeyBoard Maestro expansion that copies a word, opens Safari, clears the text in the box, and pastes the copied word, and searches for the word. It saves me a ton of steps and hassle. It’s my favorite action I’ve created in Keyboard Maestro so far.
+So, I concocted a little Keyboard Maestro expansion that copies a word, opens Safari, clears the text in the box, and pastes the copied word, and searches for the word. It saves me a ton of steps and hassle. It’s my favorite action I’ve created in Keyboard Maestro so far.
 
-Here’s a 8-second video of how it works.
+Here’s an 8-second video of how it works.
 
 
 

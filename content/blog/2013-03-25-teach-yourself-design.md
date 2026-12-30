@@ -23,7 +23,7 @@ Crafting beautiful designs and compositions will get you far in life. It will ge
 
 **I never took a true design course in college.** I took one Art History class where I learned worthless crap (artist names from the 15th century) and important CRAP (Contrast, Repetition, Alignment and Proximity, which is more helpful than memorizing 15th century artists) and that's about it. Everything I've learned has been from the Internet, conversations with friends and examining quality design.
 
-I love designing invitations, advertisements, t-shirts, thank-you cards and documents.It's a skill that anyone can develop and it's one that will pay serious dividends in the way of cost savings from doing your own work instead of hiring it out and could bring in some cash if you're good enough to do some freelance work on your own.
+I love designing invitations, advertisements, t-shirts, thank-you cards and documents. It's a skill that anyone can develop and it's one that will pay serious dividends in the way of cost savings from doing your own work instead of hiring it out and could bring in some cash if you're good enough to do some freelance work on your own.
 
 &nbsp;
 
@@ -33,9 +33,9 @@ I love designing invitations, advertisements, t-shirts, thank-you cards and docu
 
 &nbsp;
 
-There are unemployed designers people who have doctorates in Art Hisotry who may disagree with what I say below. They're totally entitled to their opinions that they paid someone else too much to develop for them. **This stuff works, trust me.**
+There are unemployed designers and people who have doctorates in Art History who may disagree with what I say below. They're totally entitled to their opinions that they paid someone else too much to develop for them. **This stuff works, trust me.**
 
-**Without further ado, practically everything I know about design that will carry you down the road of being a self-made designer.<!--more-->**
+**Without further ado, practically everything I know about design that will carry you down the road of being a self-made designer.**
 
 ## 1. Less is more.
 
@@ -63,7 +63,7 @@ A few websites and designers that have inspired me lately:
   * [Brian Gardner](http://www.briangardner.com)
   * [dustn.tv](http://dustn.tv)
   * [Happy Cog](http://cognition.happycog.com)
-  * [Josh Byers](http://joshbyers.com/design/)
+  * [Josh Byers](https://joshbyers.com/)
   * [37 Signals](http://37signals.com/svn)
 
 ## 6. Google for inspiration.
@@ -88,15 +88,15 @@ I use free logos in my design work from sites like [iconmonstr.com](http://iconm
 
 ## 9. Get friendly with Photoshop.
 
-This isn't necessary in the short-run, but long-term it's practically impossible to keep Photoshop out of your toolbox. **Avoiding Photoshop is like being a carpenter and trying pound nails using a 2&#215;4 instead of a hammer.** It might work, but it's going to wear you out.
+This isn't necessary in the short run, but long-term it's practically impossible to keep Photoshop out of your toolbox. **Avoiding Photoshop is like being a carpenter and trying to pound nails using a 2&#215;4 instead of a hammer.** It might work, but it's going to wear you out.
 
-Right now, [Photoshop Elements is around $60 on Amazon and you can download it instantly](http://goo.gl/3RVWv) (affiliate link, there). It's easier to use than the normal, more expensive CS6 version of Photoshop, but you can do a ton with Elements. Yes, there are other free programs you can use, but I promise it's worth the marginal investment if you're even moderately serious about design. Buy it today.
+Right now, [Photoshop Elements is around $60 on Amazon and you can download it instantly](https://www.adobe.com/products/photoshop-elements.html) (affiliate link, there). It's easier to use than the normal, more expensive CS6 version of Photoshop, but you can do a ton with Elements. Yes, there are other free programs you can use, but I promise it's worth the marginal investment if you're even moderately serious about design. Buy it today.
 
 It's going to take time to feel comfortable using Photoshop. Throw a picture in there and start clicking on tools and dragging around until things happen. Learn the keyboard shortcuts&#8211;they will save you _tons_ of time. Once you get familiar with the basics, search for [free Photoshop tutorials](https://www.google.com/search?client=safari&rls=en&q=free+photoshop+tutorials&ie=UTF-8&oe=UTF-8).
 
 ## 10. Follow a color scheme.
 
-You don't even have to be good at color coordination yourself. Just use [Design Seeds](http://design-seeds.com) or [COLOURlovers](http://www.colourlovers.com/palettes) and find a good set of complimentary colors. Screen shot those colors (shift-cmd-4, on a Mac) and drag them from your desktop into Photoshop. Leave them in your document and just rock the eyedropper tool to snag the color while you dabble with your newly acquired paint palette.
+You don't even have to be good at color coordination yourself. Just use [Design Seeds](http://design-seeds.com) or [COLOURlovers](http://www.colourlovers.com/palettes) and find a good set of complementary colors. Screenshot those colors (shift-cmd-4, on a Mac) and drag them from your desktop into Photoshop. Leave them in your document and just rock the eyedropper tool to snag the color while you dabble with your newly acquired paint palette.
 
 ## 11. Remake something you see online.
 
@@ -112,15 +112,15 @@ You don't even have to be good at color coordination yourself. Just use [Design 
 
 **Typography is the rich man's word for _how letters look_.** You can spend your whole life learning typography, but here are a few basics. The fonts you choose matter, and different fonts convey different emotions. Don't neglect the importance of text style.
 
-Here are a couple terms you'll see regularly: serif, sans serif, monotype. Sans serif fonts don't have fancy styling and hooks on the letters&#8211;they are more simple and crisp. Serif fonts have more styling added to them with hooks and curly q's. Monotype means each character gets the same amount of space, wither it's an i or a w. Think of it as the communist font spacing.
+Here are a couple terms you'll see regularly: serif, sans serif, monotype. Sans serif fonts don't have fancy styling and hooks on the letters&#8211;they are more simple and crisp. Serif fonts have more styling added to them with hooks and curlicues. Monotype means each character gets the same amount of space, whether it's an i or a w. Think of it as the communist font spacing.
 
 Everyone used to say serif should be used in print work and sans serif should be used on the web, but [that's pretty much all made up](http://alexpoole.info/blog/which-are-more-legible-serif-or-sans-serif-typefaces/). In general, you can't go wrong designing practically anything with sans serif (like this entire blog and all of my examples).
 
 ## 14. Download good free fonts.
 
-Now that you know about typography, set [dafont.com](http://dafont.com) and <fontsquirrel.com> as your homepage. Look at the most popular to see what's hot.
+Now that you know about typography, set [dafont.com](http://dafont.com) and [fontsquirrel.com](https://www.fontsquirrel.com/) as your homepage. Look at the most popular to see what's hot.
 
-I've listed a few of my favorite fonts below. A few of the paid ones should come standard on your computer. Don't pay for Fonts when you're starting out (or even when you're good). The free fonts offered are solid.
+I've listed a few of my favorite fonts below. A few of the paid ones should come standard on your computer. Don't pay for fonts when you're starting out (or even when you're good). The free fonts offered are solid.
 
 **Free**
 
@@ -141,7 +141,7 @@ Having good fonts is important. **Using all of your good fonts in one document i
 
 ## 16. Web and print are not created equal.
 
-The font size on my blog is larger than most websites, and it's larger than the font in a book or a magazine article. Why is that? Because it's easier to read and it doesn't cost anything to make it larger. The thing about print is that more pages costs more money. On the web, there's no page length limit. Keep this in mind when you're designing. What should only be one page in print can be as many as you want on the web.
+The font size on my blog is larger than most websites, and it's larger than the font in a book or a magazine article. Why is that? Because it's easier to read and it doesn't cost anything to make it larger. The thing about print is that more pages cost more money. On the web, there's no page length limit. Keep this in mind when you're designing. What should only be one page in print can be as many as you want on the web.
 
 ## 17. Throw text on a sick picture.
 
@@ -159,7 +159,7 @@ If you have a good picture, throwing text on it and lining things up is super si
 
 ## 18. Make mistakes.
 
-**You're first designs will be sucky.** That's ok. Mine were too. _Exhibit A_: a blog header from the past.
+**Your first designs will be sucky.** That's ok. Mine were too. _Exhibit A_: a blog header from the past.
 
 &nbsp;
 
@@ -167,7 +167,7 @@ If you have a good picture, throwing text on it and lining things up is super si
   ![Image](/images/Old-Awful-Header.jpeg)
 </p>
 
-_Yikes_. This hurts my spleen. It's _awful_. Some day, I'll think my current blog design is the worst ever, but it's a progression. You don't ever arrive in design, it's a continuum of improvement that you grow in.
+_Yikes_. This hurts my spleen. It's _awful_. Someday, I'll think my current blog design is the worst ever, but it's a progression. You don't ever arrive in design; it's a continuum of improvement that you grow in.
 
 ## 19. Resolution is important.
 
@@ -223,7 +223,7 @@ Here's a basketball advertisement I made. The top font I used reminds me of writ
 
 ## 27. Ask for feedback.
 
-Tweet your work, post it on Facebook, as a design-minded friend for suggestions. My wife has a great eye for design so I often ask for her input when I'm working on something. **You have to put your work out there.** Good design doesn't matter if no one ever sees it.
+Tweet your work, post it on Facebook, ask a design-minded friend for suggestions. My wife has a great eye for design so I often ask for her input when I'm working on something. **You have to put your work out there.** Good design doesn't matter if no one ever sees it.
 
 ## 28. Embrace your limitations.
 
@@ -252,7 +252,7 @@ Finally, to up my street cred a bit, here's a gallery of some of my other creati
     </dt>
     
     <dd class='wp-caption-text gallery-caption' id='gallery-1-2392'>
-      A mock up of a t-shirt I created for our Summer Project coming to Slovenia this summer.
+      A mock-up of a t-shirt I created for our Summer Project coming to Slovenia this summer.
     </dd>
   </dl>
   

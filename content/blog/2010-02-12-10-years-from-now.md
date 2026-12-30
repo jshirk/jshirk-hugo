@@ -17,7 +17,7 @@ _I want to go get a job in a profession I'm not really crazy about, suffer for e
 I ask a lot of people what they want to do with their lives. Most of the people I know who are planning on pursuing a career in the business field give me a response like the one above (at least that's what I hear).
 
 <div style="width: 387px" class="wp-caption aligncenter">
-  ![Image](http://farm2.static.flickr.com/1198/759309122_0bb2671c95.jpg)
+  ![Image](/images/759309122_0bb2671c95.jpg)
   
   <p class="wp-caption-text">
     Photo provided by aussiegall http://www.flickr.com/photos/aussiegall/
@@ -26,15 +26,15 @@ I ask a lot of people what they want to do with their lives. Most of the people 
 
 Why suffer? What makes you think you aren't prepared to start a company right now (especially if you have an idea for one)?
 
-**We've been brainwashed into thinking corporate america is the only way, failing is the worst thing that can happen, and that if we wait to pursue our passions we'll be better off.** It's just not right.
+**We've been brainwashed into thinking corporate America is the only way, failing is the worst thing that can happen, and that if we wait to pursue our passions we'll be better off.** It's just not right.
 
-If you have passion to help people, start a non profit. Scope out the [Pepsi Refresh project](http://refresheverything.com) to get a grant and make it happen.
+If you have passion to help people, start a nonprofit. Scope out the Pepsi Refresh project to get a grant and make it happen.
 
 If you want to start a coffee shop, talk to local owners, ask them how they did it, do your research, and work so hard you can barely stand to find someone who believes in you and has the money to make it happen.
 
 Before you settle for a job that you won't be satisfied or challenged in, ask yourself one question: **what's keeping me from doing what I love today?**
 
-If you love consulting, start doing it for free. Help out a local business. Add as much value as you can, and then let the word spread. Give a gift, and don't worry about the money right now. Don't quit your day job today, but take steps so that you in the future, your passion is your day job.
+If you love consulting, start doing it for free. Help out a local business. Add as much value as you can, and then let the word spread. Give a gift, and don't worry about the money right now. Don't quit your day job today, but take steps so that in the future, your passion is your day job.
 
 In 10 years, it will be too late. You'll be tired. Burnt out. Worn down from the system. You'll have a husband or a wife to take care of. A minivan full of kids to drive to soccer practice.
 

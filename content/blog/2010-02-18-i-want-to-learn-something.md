@@ -10,13 +10,13 @@ categories:
   - Methodology
 
 ---
-My friend and local Athens celebrity [Caleb Troop](http://www.calebtroop.com/) facetiously told me he'd only follow me on Twitter if I'd provide value to him. He told me, &#8220;I want to learn something.&#8221;
+My friend and local Athens celebrity Caleb Troop facetiously told me he'd only follow me on Twitter if I'd provide value to him. He told me, &#8220;I want to learn something.&#8221;
 
 He's totally right, but it doesn't stop with tweets.
 
 <p style="text-align:center;">
   <div style="width: 410px" class="wp-caption aligncenter">
-    ![Image](http://farm1.static.flickr.com/50/154640125_900b749340.jpg)
+    ![Image](/images/154640125_900b749340.jpg)
     
     <p class="wp-caption-text">
       Photo provided by *clairity* http://www.flickr.com/photos/clairity/

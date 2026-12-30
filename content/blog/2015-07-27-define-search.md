@@ -14,7 +14,7 @@ One of those things is searching the web for a person or term I come across but 
 
 ![Image](/images/iphone-search.jpeg) 
 
-If you want to look something up without using Siri[footnote]That is, not telling Siri, “Search the web for …”[/footnote] , which, is handy but in general quite shameful in public place, you have a couple of options.
+If you want to look something up without using Siri[footnote]That is, not telling Siri, “Search the web for …”[/footnote], which is handy but in general quite shameful in a public place, you have a couple of options.
 
 Let’s say you’re reading an article in an app that _isn’t_ Safari–Reeder, Pocket, Instapaper, any news app–and you want to look up a person the article mentions. There are three options. And one that you’re probably not using takes the cake for fastest, but it’s a bit hidden. <!--more-->
 
@@ -43,7 +43,7 @@ That’s not hard, likely because you’ve done it hundreds of times. It’s jus
   6. Tap Paste
   7. Tap Search Web
 
-30% fewer taps, but there’s one more option that beats the socks off of both of these options, but it’s tucked away in the far corners of iOS.
+30% fewer taps. And there’s one more option that beats the socks off both of these options, but it’s tucked away in the far corners of iOS.
 
 ## Option 3 – The Hacker
 
@@ -51,6 +51,6 @@ That’s not hard, likely because you’ve done it hundreds of times. It’s jus
   2. Tap Define
   3. In the bottom right corner tap Search the Web
 
-That's it! Crazy, right? It’s not even close in terms of how much better this is than the other two, more commonly used, options.
+That's it! Crazy, right? It’s not even close in terms of how much better this is than the other two, more commonly used options.
 
 I just came across this tip fairly recently, so I’m still getting used to using it, but it’s so much faster than the other two options it’s hard to believe they all accomplish the same task.

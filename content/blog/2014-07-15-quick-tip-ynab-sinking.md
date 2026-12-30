@@ -19,9 +19,9 @@ The main idea behind YNAB is moving beyond paycheck-to-paycheck living, so they 
 
 This is enabled by subtracting any amount you went over by in any budgeted categories from your total salary for the next month.
 
-So, if you spend $50 more than you budgeted last month, this month you have $50 less dollars overall to budget. Pretty simple.
+So, if you spend $50 more than you budgeted last month, this month you have $50 less overall to budget. Pretty simple.
 
-However, our budget is fairly stable, and we like to let certain categories go _slightly_ into the negative, especially categories like gifts. Some months we have don’t have any birthday or wedding gifts to buy and other months we make it rain.
+However, our budget is fairly stable, and we like to let certain categories go _slightly_ into the negative, especially categories like gifts. Some months we don’t have any birthday or wedding gifts to buy and other months we make it rain.
 
 There’s an option to have each category carry over to function as a [sinking fund](http://en.wikipedia.org/wiki/Sinking_fund) instead of improperly budgeted categories affecting  your whole budget. We prefer each category to carry its own balance.
 

@@ -49,7 +49,7 @@ As the End It Movement says, awareness leads to action. And this is the first st
 
 With human trafficking, there are a number of organizations that work to make sure companies are using fair, non-slave labor. We must do the research to support organizations that are fighting against injustice through their decisions.
 
-Here's a list from [Free2Work](http://www.free2work.org/), a subsidiary of Not for Sale, of organizations that are taking steps toward eradicating human trafficking through their supply chain.
+Here's a list from Free2Work, a subsidiary of Not for Sale, of organizations that are taking steps toward eradicating human trafficking through their supply chain.
 
 ### 3. Partnering
 
@@ -77,7 +77,7 @@ This is the most intense piece–physically rescuing slaves and arresting owners
   * Police
   * Investigators
   * National Social Workers
-  * Local lawyers specializing in victims rights
+  * Local lawyers specializing in victims' rights
   * Translators
   * Medical doctors
   * Counselors
@@ -89,7 +89,7 @@ It's possible for rescued victims and perpetrators to slip through the cracks–
 
 For the criminals, if there aren't laws in place to properly convict them, fine them and lock them up, there isn't enough of a deterrent to keep them from returning to their old, human-enslaving ways. Governments have to create laws that can be enforced to take away the economic gain of human trafficking to make the act less lucrative.
 
-Rescuing a slave takes time (sometimes _years_ for one trip through this process), resources (people, dollars, laws, organizations) strategy and determination.
+Rescuing a slave takes time (sometimes _years_ for one trip through this process), resources (people, dollars, laws, organizations), strategy and determination.
 
 > &#8220;It might take a village to raise a child, but it takes an entire army to free one.&#8221;  
 > – Matt and Laura Parker
@@ -98,7 +98,7 @@ Rescuing a slave takes time (sometimes _years_ for one trip through this process
 
 From the Christian perspective, this is the most powerful piece–and the piece that will undoubtedly bring everything else together. Jesus came to free all humans from the slavery and bondage of sin. We as the Church should proclaim freedom through the gospel, and should fight for, and especially pray for, the freedom of actual slaves and their salvation.
 
-Human trafficking is a result of a sin-stricken world. The only hope for overcoming sin is the sin-overcomer, the God-man Jesus Christ. Pray that God would comfort slaves, that he would help organizations to free slaves, that slave owners would come to Christ, admit to their wrong and free their slaves, and that Jesus' would hasten that day of his coming when all wrongs will be finally righted.
+Human trafficking is a result of a sin-stricken world. The only hope for overcoming sin is the sin-overcomer, the God-man Jesus Christ. Pray that God would comfort slaves, that he would help organizations to free slaves, that slave owners would come to Christ, admit to their wrong and free their slaves, and that Jesus would hasten that day of his coming when all wrongs will be finally righted.
 
 ## Wrapping Up
 
@@ -110,4 +110,4 @@ Then start making decisions with your dollars to support organizations that don'
 
 And most of all–pray.
 
- [2]: jshirk.com/blog/crazy-busy/?
+ [2]: /blog/crazy-busy/

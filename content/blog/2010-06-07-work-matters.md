@@ -24,7 +24,7 @@ Things we loved doing become tiring, dull and cumbersome.
 
 <p style="text-align: center;">
   <p style="text-align: center;">
-    <strong>![Image](http://farm4.static.flickr.com/3063/2941504858_92423577d0_b.jpg)<br /> </strong>
+    <strong>![Image](/images/2941504858_92423577d0_b.jpg)<br /> </strong>
   </p>
   
   <h1>
@@ -32,7 +32,7 @@ Things we loved doing become tiring, dull and cumbersome.
   </h1>
   
   <p>
-    Whether you're a janitor or the CEO of a company. If you're moving boxes or flying planes or teaching kids or blogging or just being a student, what you do matters.
+    Whether you're a janitor or the CEO of a company, if you're moving boxes or flying planes or teaching kids or blogging or just being a student, what you do matters.
   </p>
   
   <p>
@@ -59,7 +59,7 @@ Things we loved doing become tiring, dull and cumbersome.
       <strong> Experiential. </strong>Your work gives someone an experience. Think of the engineer who designs a roller coaster or the director who makes a movie. They might not be there when it's happening, but they can know that their work will impact people down the line. <strong>Think what the finished product of your labor means to the end consumer.</strong>
     </li>
     <li>
-      <strong> Indirect.</strong> This is a more difficult scenario to envision. These are the effects we often overlook. Envision a maid. Her job is to clean. There's rarely direct interaction with anyone, so it's easy to think that dusting and sweeping isn't making a difference. Now envision a traveler that's had a long week. They arrive in a spotless, organized, inviting room that was just what they needed for a pick me up. When you take pride in the work you do, even if it doesn't involve direct human interaction, you're making an impact.
+      <strong> Indirect.</strong> This is a more difficult scenario to envision. These are the effects we often overlook. Envision a maid. Her job is to clean. There's rarely direct interaction with anyone, so it's easy to think that dusting and sweeping isn't making a difference. Now envision a traveler that's had a long week. They arrive in a spotless, organized, inviting room that was just what they needed for a pick-me-up. When you take pride in the work you do, even if it doesn't involve direct human interaction, you're making an impact.
     </li>
     <li>
       <strong> Solutions.</strong> If you're an inventor, think of creating a product that makes life easier. Think beyond the profits, beyond the shipping and selling. Think of the end consumer, and how much easier their life is if they can find their lost dog with GPS or read a book while being covered with a blanket with sleeves. If you're a programmer, think of how much fixing a tiny, annoying glitch will impact users. When you're fixing things, no matter how small they may seem, you're solving people's problems.

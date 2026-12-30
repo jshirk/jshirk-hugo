@@ -27,9 +27,9 @@ Since all of the letter keys on the iPhone keyboard are displayed as capital le
 
 > ## “Does the shift key look like the rest of the keyboard?”
 
-**If yes, (as in a white background with a black outline inside the key, as the letters have) shift is ENABLED / ON.**
+**If yes (as in a white background with a black outline inside the key, as the letters have), shift is ENABLED / ON.**
 
-**If no, (as in a grey background with a white outline inside the key, different than how the keyboard appears) shift is DISABLED /OFF.**
+**If no (as in a grey background with a white outline inside the key, different than how the keyboard appears), shift is DISABLED / OFF.**
 
 ![Image](/images/Shift-keys-with-text1.jpeg) 
 

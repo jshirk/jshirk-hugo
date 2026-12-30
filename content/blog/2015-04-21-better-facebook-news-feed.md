@@ -11,9 +11,9 @@ categories:
 ---
 Facebook is only as useful as the information it provides.
 
-Unfortunately, the default settings for the world’s largest social network intends to show posts from every person and page you follow (and a bunch that you don’t thanks to ads). That’s a nightmare.
+Unfortunately, the default settings for the world’s largest social network intend to show posts from every person and page you follow (and a bunch that you don’t, thanks to ads). That’s a nightmare.
 
-Thankfully, you’ve got options for tailoring your timeline so you don’t have to give up on it all together.[footnote]Unless you want to, and in that case, you’ve got my utmost respect.[/footnote]
+Thankfully, you’ve got options for tailoring your timeline so you don’t have to give up on it altogether.[footnote]Unless you want to, and in that case, you’ve got my utmost respect.[/footnote]
 
 ![Image](/images/computer.jpeg) 
 
@@ -25,12 +25,12 @@ So, without further ado, here are the three main ways to edit what and who shows
 
 ## 1. When You See It, Stop It (Mobile and Desktop)
 
-This is how I first discovered hiding, or in Facebook’s terms–“Unfollowing”, someone or something. It’s easy, but it’ll take some time to comb through, and this method involves curating whom you follow as things show up in your news feed.
+This is how I first discovered hiding, or in Facebook’s terms–“Unfollowing,” someone or something. It’s easy, but it’ll take some time to comb through, and this method involves curating whom you follow as things show up in your news feed.
 
 Inside of this method are two options. If you still want to see posts from this page or person, but just less frequently, follow these steps.
 
   1. Click the tiny down arrow in the top right corner of a post.
-  2. Next, click “I don’t want to see this”.
+  2. Next, click “I don’t want to see this.”
   3. Finally, click “See less” and fill in the blank of the page or friend who posts a little too much for your liking.
 
 ![Image](/images/01-I-dont-want-to-see-this.jpeg) 
@@ -48,8 +48,8 @@ If you want to completely stop seeing posts from this person or page, you’ll u
 
 When I told you that you no longer had to see posts from people, did a certain person whom you don’t have the courage / ability to unfriend come to mind? This method is for you.
 
-  1. Search for that ex-girlfriend / ex-boyfriend / ex-bestfriend / or Keyboard Politician [footnote]The politically pontificating equivalent of an armchair quarterback[/footnote] in the Facebook search bar.
-  2. In banner-photo area of that person on the desktop version of Facebook, click on the button that says “Following” with a check mark. That will unfollow the page.
+  1. Search for that ex-girlfriend / ex-boyfriend / ex-best-friend / or Keyboard Politician [footnote]The politically pontificating equivalent of an armchair quarterback[/footnote] in the Facebook search bar.
+  2. In the banner-photo area of that person on the desktop version of Facebook, click on the button that says “Following” with a check mark. That will unfollow the page.
 
 ![Image](/images/03-Unfollow-via-page.jpeg) 
 
@@ -61,7 +61,7 @@ This works on mobile as well, but it's slightly different. Once you're on the p
 
 ## 3. Deep-Setting Diving (Desktop only)
 
-Facebook settings are more confusing than the US Tax Code. Fortunately, my-ever-smart-and-resourceful wife dug around a bit and found a way to see some interesting stats re: whose posts you see.
+Facebook settings are more confusing than the US Tax Code. Fortunately, my ever-smart-and-resourceful wife dug around a bit and found a way to see some interesting stats re: whose posts you see.
 
   1. From a desktop computer view of Facebook, click the down arrow next to the lock in the upper right corner.
   2. Click News Feed Preferences
@@ -72,18 +72,18 @@ Facebook settings are more confusing than the US Tax Code. Fortunately, my-ever-
 
 ![Image](/images/06-Following-settings.jpeg) 
 
-Obviously you'll see the names and pictures of your friends here, but I removed them for privacy sake.
+Obviously you'll see the names and pictures of your friends here, but I removed them for privacy’s sake.
 
 This method is probably the fastest way to nix your friends without nixing your friendship. If you’ve got a quick trigger finger, I’d imagine you can hide upwards of 1 friend per second, making the equation for you being the only person in your news feed:
 
 <h3 style="text-align: center;">
-  1 Click Per Second x (Number of “Friends”) = Time to News feed Isolation
+  1 Click Per Second x (Number of “Friends”) = Time to News Feed Isolation
 </h3>
 
 ## Wrapping Up
 
 Perhaps you’re thinking, “I’m not even friends with 90% of these people and I normally only unfriend people on their birthdays because that is when I’m reminded that they exist.” Well, that’s a little rude, but at least you’re being honest now.
 
-The thought following that is likely, “Why do I even use Facebook other than to help stimulate the American economy because FB is a publicly-traded company, you know, and I’m just trying to help create jobs over here?”
+The thought following that is likely, “Why do I even use Facebook other than to help stimulate the American economy because FB is a publicly traded company, you know, and I’m just trying to help create jobs over here?”
 
 I can neither answer your harshness nor claim to economic stimulation, but I can tell you: a Facebook with your real friends is a lot more enjoyable.

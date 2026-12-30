@@ -19,7 +19,7 @@ Every time you walk behind one, enter a building where one is lighting up outsid
 You smell them. They stand out. You can't miss them. You can't ignore them. They are unmistakable. It's impossible for them to pass by without you noticing them.
 
 <div style="width: 410px" class="wp-caption aligncenter">
-  ![Image](http://farm4.static.flickr.com/3372/3595175373_ef206c8130.jpg)
+  ![Image](/images/3595175373_ef206c8130.jpg)
   
   <p class="wp-caption-text">
     Photo provided by saneboy http://flickr.com/photos/saneboy
@@ -40,8 +40,8 @@ I'm sorry if I've confused you. Maybe this metaphor isn't working for you. Let's
 
 Here's how figurative smoking is exactly like literal smoking: **it's addicting.** Once you start standing out, making a difference, rejecting the norm for something better, you won't be able to stop. You'll see the impact on people's lives, the change in your own life, and the joy that each of the aforementioned will bring you.
 
-Second, **it creates a common bond**. The figurative smoking room is full of other great people. When you find this group of likeminded, difference-making individuals, you'll wonder how you ever made it without them.
+Second, **it creates a common bond**. The figurative smoking room is full of other great people. When you find this group of like-minded, difference-making individuals, you'll wonder how you ever made it without them.
 
-**People will notice.** When you start telling people at your job (or college) that a spot at the top of corporate america isn't your dream, or that you want to work for a non-profit, or that you're quitting cubicles to follow your passion, you're going to get everything from high-fives to critics harsher than Simon Cowell. **People who don't smoke don't like the way it smells.** Don't expect them to understand. Be cordial, and pray that someday they come visit you in the smoker's lounge.
+**People will notice.** When you start telling people at your job (or college) that a spot at the top of corporate America isn't your dream, or that you want to work for a non-profit, or that you're quitting cubicles to follow your passion, you're going to get everything from high-fives to critics harsher than Simon Cowell. **People who don't smoke don't like the way it smells.** Don't expect them to understand. Be cordial, and pray that someday they come visit you in the smoker's lounge.
 
 **So, when are you going to stop blending in and start smoking?**

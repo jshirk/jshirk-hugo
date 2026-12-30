@@ -21,11 +21,11 @@ But I've realized significant benefits from digging into fiction books over the
 
 ### 1. Relaxing
 
-Reading fiction is engaging in passive learning. Instead of highlighting, dog earing and taking notes in fiction books, I feel the freedom to just read and let the words wash over me. After reading a string of non-fiction books, no matter how good they are, it's nice to read a book without a pen in hand.
+Reading fiction is engaging in passive learning. Instead of highlighting, dog-earing and taking notes in fiction books, I feel the freedom to just read and let the words wash over me. After reading a string of non-fiction books, no matter how good they are, it's nice to read a book without a pen in hand.
 
 ### 2. Expanding vocabulary
 
-I can't remember the last time I read a book and didn't have to turn to a dictionary to find the meaning of a word. I love it when an author uses such a precise word for a particular situation. We're truly blessed in the English langauge to have so many specific words for certain scenarios. I use [Terminology](https://itunes.apple.com/us/app/terminology-3-extensible-dictionary/id687798859?mt=8) by Agile Tortoise (also the makers of [Drafts for iOS](https://jshirk.com/blog/drafts-ios/)) for looking up words and synonyms.
+I can't remember the last time I read a book and didn't have to turn to a dictionary to find the meaning of a word. I love it when an author uses such a precise word for a particular situation. We're truly blessed in the English language to have so many specific words for certain scenarios. I use [Terminology](https://itunes.apple.com/us/app/terminology-3-extensible-dictionary/id687798859?mt=8) by Agile Tortoise (also the makers of [Drafts for iOS](https://jshirk.com/blog/drafts-ios/)) for looking up words and synonyms.
 
 ### 3. Looking for deeper meaning
 
@@ -35,9 +35,9 @@ What I love about Christian fiction is finding pieces of the gospel wrapped in t
 
 When I see people sacrificing themselves for those they love, I'm inspired. When I see people standing against injustice and living out their faith in tough situations, I'm challenged. I'm forced to consider the story I'm creating in my own life–how I live and love–when I'm engrossed in a powerful story.
 
-### 5. Identifying world views
+### 5. Identifying worldviews {#5-identifying-world-views}
 
-Every (good) fiction author has some sort of agenda–reader beware! But it's interesting to see the worldviews authors integrate into their stories through commentary on characters actions, reactions to intense situations, and the major and minor themes throughout books. My favorite game to play is guessing if a popular author is a Christian (I see you, [Veronica Roth](http://books.usatoday.com/happyeverafter/post/2012-06-18/veronica-roth-interview-insurgent/718819/1).)
+Every (good) fiction author has some sort of agenda–reader beware! But it's interesting to see the worldviews authors integrate into their stories through commentary on characters' actions, reactions to intense situations, and the major and minor themes throughout books. My favorite game to play is guessing if a popular author is a Christian (I see you, [Veronica Roth](http://books.usatoday.com/happyeverafter/post/2012-06-18/veronica-roth-interview-insurgent/718819/1).)
 
 ### 6. Better than TV
 
@@ -57,9 +57,9 @@ Talk about historical accuracy. Wowzers. Francine has won awards for the realism
 
 ### The Ashtown Burials – N.D. Wilson
 
-N.D. Wilson is one of my new favorite authors. This current trilogy (my bet is it'll be expanded well beyond that) is entertaining and captivating. The way he weaves his faith throughout the books is akin to Lewis. Dive into the story of Cyrus and Antigone Smith as their exposed to a whole new world of exploration and battling a host of transmortals and evil scientists.
+N.D. Wilson is one of my new favorite authors. This current trilogy (my bet is it'll be expanded well beyond that) is entertaining and captivating. The way he weaves his faith throughout the books is akin to Lewis. Dive into the story of Cyrus and Antigone Smith as they're exposed to a whole new world of exploration and battling a host of transmortals and evil scientists.
 
-### The Hunger Games – Susan Collins
+### The Hunger Games – Suzanne Collins {#the-hunger-games--susan-collins}
 
 I'm a sucker for dystopian meltdowns. Humanity's fallen condition rings loudly throughout the series where kids are forced to battle other kids to the death.
 

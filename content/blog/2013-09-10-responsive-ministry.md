@@ -14,15 +14,15 @@ Responsive design, web design that enables websites to automatically resize and 
 >   A full-sized, desktop-oriented web page displayed on my much smaller phone screen makes standard web font turn into an eye exam.
 > </p>
 
-[![Image](/images/responsive-screens.jpeg)](https://jshirk.com/blog/responsive-ministry)
+[![Image](/images/responsive-screens.jpeg)](https://jshirk.com/blog/responsive-ministry/)
 
-Practically any major website you can think of has responsive design enabled, and even mom and pop sites (like this one) can figure out responsive design with a template or a few simple coding tweaks. Nearly a third of all traffic to my blog comes from mobile devices, and serving up content on a mobile device the same way I would to someone using a laptop or desktop computer is frustrating for the user. It communicates, &#8220;I know this looks like crap, but it's better than nothing.&#8221;
+Practically any major website you can think of has responsive design enabled, and even mom-and-pop sites (like this one) can figure out responsive design with a template or a few simple coding tweaks. Nearly a third of all traffic to my blog comes from mobile devices, and serving up content on a mobile device the same way I would to someone using a laptop or desktop computer is frustrating for the user. It communicates, &#8220;I know this looks like crap, but it's better than nothing.&#8221;
 
 **Responsive design follows the same logic of restaurants offering kid portions, small portions and large portions&#8211;the right size for the right person, even though the content (the meal) may be the same.**<!--more-->
 
 ## The Evangelism Model
 
-Our head of research and development for Cru, Keith Davy, developed a concept called [_The Evangelism Model_](http://crupressgreen.com../images/Evangelism-Design.pdf). Keith walks through five components in the model, including The Master, the Message, the Messengers, the Masses (the world as an audience) and effective Methods. The Master, the Message and the Messengers always remain the same. The _Master_, God the Father, is ultimately sovereign and in control. His _Message_ of salvation, the gospel, to all who believe in Jesus will always be the same: repent and believe (no matter what the emphasis du jour—gospel-centered, missional, social justice, etc. is). The Messengers, although they change _individually_, will _corporately_ remain the same as God's people, the Church around the world.
+Our head of research and development for Cru, Keith Davy, developed a concept called _The Evangelism Model_. Keith walks through five components in the model, including The Master, the Message, the Messengers, the Masses (the world as an audience) and effective Methods. The Master, the Message and the Messengers always remain the same. The _Master_, God the Father, is ultimately sovereign and in control. His _Message_ of salvation, the gospel, to all who believe in Jesus will always be the same: repent and believe (no matter what the emphasis du jour—gospel-centered, missional, social justice, etc. is). The Messengers, although they change _individually_, will _corporately_ remain the same as God's people, the Church around the world.
 
 But a few things do change: the communication Methods and the Masses<sup>1</sup> who will hear.
 
@@ -50,11 +50,11 @@ Here are a few ways we can think about adapting our ministry to respond to the n
 
 **We never change the Message.** But we have the tools, and the opportunity to adapt the ministry to respond to the needs.
 
-This isn't a new idea<sup>2</sup>, just a new category for thinking about delivering the ever-important, two-thousand year old message: Jesus is Lord.
+This isn't a new idea<sup>2</sup>, just a new category for thinking about delivering the ever-important, two-thousand-year-old message: Jesus is Lord.
 
 ## Question: How have you seen responsive ministry make a difference in the lives of people? What changes do you need to make personally or in your ministry?
 
-###### Photo provided by [freebiesbug](http://freebiesbug.com/psd-freebies/flat-idevices-mockup/)
+###### Photo provided by [freebiesbug](https://freebiesbug.com/)
 
 <p style="text-align: center;">
   &#8212;&#8212;&#8212;&#8212;

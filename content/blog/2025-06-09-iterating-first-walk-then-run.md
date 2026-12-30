@@ -31,7 +31,7 @@ It's hard to start something. It's not such a big deal to tweak something you're
 
 It's hard to start working out. It's easy to change what lifts you do.
 
-It's hard to develop a new habit. It's not hard to add something small (what James Clear calls "habit stacking" in his fantastic book [Atomic Habits](https://www.amazon.com/dp/0735211299?tag=thepoiofimp-20]) to something you already do, like saying, "After I start the coffee maker, I will do 10 push-ups."
+It's hard to develop a new habit. It's not hard to add something small (what James Clear calls "habit stacking" in his fantastic book [Atomic Habits](https://www.amazon.com/dp/0735211299?tag=thepoiofimp-20])) to something you already do, like saying, "After I start the coffee maker, I will do 10 push-ups."
 
 It's hard to learn piano. But once you start and gain a bit of skill, learning new chords is cake.
 
@@ -46,6 +46,6 @@ Want to get in shape? Start with a walk.
 
 You can't optimize a blank slate.
 
-Start with the smallest version step toward it—a rough, ugly first draft. A *Monopoly* if you will.
+Start with the smallest step toward it—a rough, ugly first draft. A *Monopoly*, if you will.
 
 Iteration only happens once you’ve started. So start.

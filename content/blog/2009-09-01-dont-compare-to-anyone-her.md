@@ -15,7 +15,7 @@ Growing up as an only child, I didn't have anyone comparing me. I never heard, &
 I was constantly comparing myself to others. They had better grades than me or a nicer car. They had more Pokemon Cards or a bigger Power Ranger collection. I was never content when I was looking at what others had or what they were accomplishing.
 
 <p style="text-align:center;">
-  ![Image](http://thevoiceforschoolchoice.files.wordpress.com/2008/08/comparing-apples-and-oranges.jpg)
+  ![Image](/images/comparing-apples-and-oranges.jpg)
 </p>
 
 What's the solution to unhealthy competition, discontentment, and all-around disappointment? Don't compare yourself to others. If we don't have a standard of other people to compare ourselves to, how can we know when we fail?  Why would we be disappointed with what we own if we weren't comparing to what others have?
@@ -34,4 +34,4 @@ We shouldn't compare ourselves to each other because it makes us foolish, but we
 
 You (yes, you!) are one of a kind.  You've been given your own gifts, talents, and blessings because that was God's plan all along.  If the Creator of this universe isn't comparing you to over 6 billion other people, don't you think you should refrain from the compare game?
 
-Don't compare yourselves to others.  Compare yourself to Christ.  Compare yourself to the plan God has for your life.  Live out the perfect purpose for your own life, not the blueprint of someone else's.
+Don't compare yourself to others.  Compare yourself to Christ.  Compare yourself to the plan God has for your life.  Live out the perfect purpose for your own life, not the blueprint of someone else's.

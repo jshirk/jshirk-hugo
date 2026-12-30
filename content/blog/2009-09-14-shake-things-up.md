@@ -13,12 +13,12 @@ categories:
 Going with the flow is easy.  It’s easy to sit back and watch things play out when we don’t want to get involved.  It’s easy to keep things in equilibrium and refuse to stir the waters.  It’s easy to let bad things happen if a precedent has been set.
 
 <p style="text-align:center;">
-  ![Image](/images/water-flowing.jpeg)
+  ![Image](/images/water-flowing.jpg)
 </p>
 
-This past week I had a chance to hear a talk from [Colonel John Venable](http://www.cancer.org/docroot/NWS/content/NWS_2_1x_Air_Force_Pilot_Beats_Cancer.asp), a former officer in the United States Air Force.  John shared stories of his experience in the military, and he specifically highlighted a few stories about his challenges when stepping in to new positions.
+This past week I had a chance to hear a talk from Colonel John Venable, a former officer in the United States Air Force.  John shared stories of his experience in the military, and he specifically highlighted a few stories about his challenges when stepping into new positions.
 
-John was the leader of the [Thunderbirds](http://thunderbirdsalumni.org/news/documents/VIP_2000.pdf)—a prestigious wing of the military that, for a long time, thought they were above the rules.  He wasn’t ok with that—and he was dedicated to changing things.
+John was the leader of the Thunderbirds—a prestigious wing of the military that, for a long time, thought they were above the rules.  He wasn’t ok with that—and he was dedicated to changing things.
 
 John forced his guys to start “coloring inside the lines”—playing by the rules that were disobeyed for so long.  His changes were unpopular.  He changed the culture of a team that had been cultivated for many years.  He put his career in jeopardy for doing the right thing.  Today, he has no regrets about any of his tough decisions.
 
@@ -34,4 +34,4 @@ When you know something is wrong, something that has happened for a long time or
 
 Or you can stand up and call it out.  Yell at the top of your lungs that it’s wrong and you’re not going to take it.  Challenge the norm, swim upstream, shake things up.  Do it because it’s right, not because it’s painless.  Will it be hard?  Absolutely.  Will you regret it? Not a chance.
 
-When you know something is wrong don’t just stand around and witness it.  **Do something.** If you’re not part of the solution, you’re part of
+When you know something is wrong, don’t just stand around and witness it.  **Do something.** If you’re not part of the solution, you’re part of the problem.

@@ -12,7 +12,7 @@ categories:
 ---
 When you wake up each morning, why do you do what you do?
 
-From the coffee you drink to the friends you talk to. Decisions you stir over to the books you read. Why?
+From the coffee you drink to the friends you talk to. Decisions you stew over to the books you read. Why?
 
 Will you get more energy? More satisfaction? More money? More friends? More knowledge?
 

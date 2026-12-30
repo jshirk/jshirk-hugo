@@ -17,7 +17,7 @@ America wants us to work towards a skewed definition of success.  Step on as ma
 It’s wrong.  It’s sad.  It’s got to change.
 
 <p style="text-align:center;">
-  ![Image](http://www.article12.org/images/putpeoplefirst.jpg)
+  ![Image](/images/putpeoplefirst.jpg)
 </p>
 
 We’re told we should always be striving for success instead of striving for greatness.  In a [terrific interview](http://www.youtube.com/watch?v=nAfxFEGF-wY) (which you _need_ to watch), Cornel West says there is a very distinct difference between success and greatness.  He said success is “worldly…financial gain….living in the vanilla suburb.  It can become not only idolatrous, but poisonous to one’s soul.”

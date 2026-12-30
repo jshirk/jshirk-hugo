@@ -12,7 +12,7 @@ categories:
   - Methodology
 
 ---
-In one of Disney’s greatest productions, _[Remember the Titans](http://www.imdb.com/title/tt0210945/)_ , the writers crackan egg of leadership knowledge all over our faces in the midst of a heated confrontation. The captain of the team, Gary, confronts another player, Julius, about his attitude and lack of effort.
+In one of Disney’s greatest productions, _[Remember the Titans](http://www.imdb.com/title/tt0210945/)_ , the writers crack an egg of leadership knowledge all over our faces in the midst of a heated confrontation. The captain of the team, Gary, confronts another player, Julius, about his attitude and lack of effort.
 
 
 
@@ -30,4 +30,4 @@ The problem, from my analysis, isn’t the other people in the group—it was mo
 
 Is this the case all of the time? Maybe not. Maybe there are some people who have a bad attitude no matter what the leadership does—but I’d say that’s very unlikely. **A strong leader is able to motivate just about anyone by adapting to each personality, and, most importantly, by setting an example.**
 
-Next time you’re leading a group and your followers have a lackluster attitude, remember what the impact of leadership on attitude.
+Next time you’re leading a group and your followers have a lackluster attitude, remember the impact of leadership on attitude.

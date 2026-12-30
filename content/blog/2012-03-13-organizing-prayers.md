@@ -28,7 +28,7 @@ We pray to acknowledge our weakness. To ask for God’s strength and power to wo
 
 My prayer list was growing longer and longer, and I felt like [Ethel and Lucy in the chocolate factory](http://www.youtube.com/watch?v=HnbNcQlzV-4) trying to keep up.
 
-I needed a system. It’s overwhelming to pray for everyone every day, so I created an organized document to keep track of all of the people and things for which I'm praying.  [To download a blank PowerPoint template of the prayer guide I use, [click here](http://dl.dropbox.com/u/16521456/Weekly%20Prayer%20Guide.ppt). For a Keynote version, [click here](http://dl.dropbox.com/u/16521456/Weekly%20Prayer%20Guide.key).]
+I needed a system. It’s overwhelming to pray for everyone every day, so I created an organized document to keep track of all of the people and things for which I'm praying.
 
 At the top, I have my Top 10 lists&#8211;people I’m praying will come to faith in Jesus. I have an Athens Top 10 and a Life Top 10 for family and friends who live in other cities.
 

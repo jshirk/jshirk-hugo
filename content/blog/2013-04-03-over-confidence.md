@@ -29,7 +29,7 @@ Personally, I'm more than a little OCD. I hate being late, missing a deadline or
 
 Are you ready for the reason some of us (maybe you) can't help but drop the ball?<!--more-->
 
-# Over confidence in your future self.
+# Overconfidence in your future self. {#over-confidence-in-your-future-self}
 
 What does that mean? It means you think you'll be better equipped and more capable in a day, week, month or year to accomplish a task than you are at this very moment.
 
@@ -79,10 +79,10 @@ Stop putting things off. Sit down. Saddle up. Don't take no for an answer and ma
 
 ## 5. Over-prepare.
 
-The more prepared you are, the more likely you are to over deliver. Set yourself up well do accomplish what you need to by doing all you can before the deadline.
+The more prepared you are, the more likely you are to over-deliver. Set yourself up well to accomplish what you need to by doing all you can before the deadline.
 
 ## Question: How do you keep from becoming over-confident in your future self? What other suggestions would you offer?
 
-If you're looking for some nerdy psychology on this check out this paper by [Erik Helzer here](http://erikhelzer.squarespace.com/storage/Helzer%20%20Gilovich%20pspb%202.2012.pdf).
+If you're looking for some nerdy psychology on this, check out this paper by [Erik Helzer here](https://journals.sagepub.com/doi/abs/10.1177/0146167212448403).
 
 &nbsp;
