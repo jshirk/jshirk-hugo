@@ -17,3 +17,10 @@
 
 {{- $nav := resources.Get "js/navigation.js" | resources.Minify | fingerprint }}
 <script defer src="{{ $nav.RelPermalink }}" integrity="{{ $nav.Data.Integrity }}"></script>
+
+{{- if eq .Layout "books" }}
+  {{- $css := resources.Get "books.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+  {{- $js := slice (resources.Get "js/book-art.js") (resources.Get "js/books.js") | resources.Concat "js/bookshelf.js" | js.Build (dict "minify" true) | fingerprint }}
+  <script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
+{{- end }}

@@ -6,7 +6,7 @@
 # `spine` is a shorter title for the shelf. `pick: true` marks the review shown first on a shelf.
 # `source: goodreads` marks a review from Goodreads instead of an article.
 #
-# Books read since then come from data/goodreads.yaml, written by scripts/build_books.py.
+# For shelf order and Goodreads matches by edition, see data/bookshelves.json.
 - id: stories
   title: Stories
   books:

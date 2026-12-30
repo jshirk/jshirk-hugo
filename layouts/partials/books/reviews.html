@@ -1,0 +1,63 @@
+{{- $bySlug := partialCached "blog-by-slug.html" site -}}
+{{- $originals := dict -}}
+{{- range site.Data.books }}
+  {{- range .books }}
+    {{- $originals = merge $originals (dict .amazon .) }}
+  {{- end }}
+{{- end }}
+{{- $ids := dict -}}
+{{- range $id, $title := site.Data.bookshelves.titles }}
+  {{- $key := $title.edition | default (printf "gr-%s" $id) }}
+  {{- $ids = merge $ids (dict $key $id) }}
+{{- end }}
+{{- $used := dict -}}
+<div id="every-review">
+{{- range site.Data.bookshelves.shelves }}
+  <section>
+    <h2>{{ .name }}</h2>
+    {{- range $key := .books }}
+      {{- if index $used $key }}{{ errorf "Duplicate bookshelf entry %s" $key }}{{ end }}
+      {{- $used = merge $used (dict $key true) }}
+      {{- $book := index $originals $key | default dict }}
+      {{- $gr := index $ids $key | default "" }}
+      {{- $meta := index site.Data.bookshelves.titles $gr | default dict }}
+      {{- $review := index site.Data.goodreads $gr | default dict }}
+      {{- if or (not (or $book $meta)) (and $gr (not $review.review)) }}
+        {{- errorf "Missing title or review for %s" $key }}
+      {{- end }}
+      {{- $id := $key }}
+      {{- with $book.title }}{{ $id = . | anchorize }}{{ end }}
+      {{- $post := false }}
+      {{- with $book.post }}
+        {{- $post = partial "curated-article.html" (dict "articles" $bySlug "slug" . "source" "data/books.yaml") }}
+        {{- if not (in (partial "books/normal.html" $post.Plain) (partial "books/normal.html" $book.line)) }}
+          {{- errorf "data/books.yaml: %q isn't in the article %s" $book.title . }}
+        {{- end }}
+      {{- end }}
+      <article id="{{ $id }}" {{ with $book.amazon }}data-edition="{{ . }}"{{ end }}
+        {{ with $review.rating }}data-rating="{{ . }}"{{ end }}
+        {{ with $meta.search }}data-search="{{ . }}"{{ end }} {{ with $meta.short }}data-short="{{ . }}"{{ end }}>
+        <h3>{{ $meta.title | default $book.title }}</h3>
+        <span class="book-author">{{ $meta.author | default $book.author }}</span>
+        {{ with $review.rating }}<span aria-label="{{ . }} out of 5 stars">{{ strings.Repeat (int .) "★" }}</span>{{ end }}
+        <blockquote>
+          {{- range $review.review | default (split ($book.line | default "") "\n") }}
+          {{- with strings.TrimSpace . }}<p>{{ . }}</p>{{ end }}
+          {{- end }}
+        </blockquote>
+        {{- if and $post $review }}
+        <div class="blog-note"><p>{{ $book.line }}</p></div>
+        {{- end }}
+        <p class="book-links">
+          {{ if and $post (not $post.Params.retired) }}<a href="{{ $post.RelPermalink }}">{{ $post.Title }}</a>{{ end }}
+          {{ with $book.amazon }}<a href="https://www.amazon.com/dp/{{ . }}?tag={{ site.Data.amazon.tag }}" rel="sponsored">Find it on Amazon</a>{{ end }}
+          {{ with $gr }}<a href="https://www.goodreads.com/book/show/{{ . }}">View on Goodreads</a>{{ end }}
+        </p>
+      </article>
+    {{- end }}
+  </section>
+{{- end }}
+</div>
+{{- range $key, $_ := merge $originals $ids }}
+  {{- if not (index $used $key) }}{{ errorf "Unassigned book %s" $key }}{{ end }}
+{{- end }}
