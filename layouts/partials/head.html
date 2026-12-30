@@ -71,7 +71,7 @@
 {{- $extensions := resources.Match "css/extended/*.css" }}
 {{- if .IsHome }}
   {{- $bundle = "assets/css/home-" }}
-  {{- $extensions = resources.Match "css/extended/{components,custom,home,home-motion,print,tokens,typography}.css" }}
+  {{- $extensions = resources.Match "css/extended/{components,custom,home,home-motion,print,search-bar,tokens,typography}.css" }}
 {{- else }}
   {{- $coreFiles = $coreFiles | append (resources.Get "css/includes/chroma-styles.css") (resources.Get "css/includes/chroma-mod.css") }}
 {{- end }}
@@ -88,16 +88,8 @@
 
 {{- /* Search */}}
 {{- if (eq .Layout `search`) -}}
-{{- $fastsearch := resources.Get "js/fastsearch.js" | js.Build (dict "params" (dict "fuseOpts" site.Params.fuseOpts)) | resources.Minify }}
-{{- $fusejs := resources.Get "js/fuse.basic.min.js" }}
-{{- $license_js := resources.Get "js/license.js" }}
-{{- if not site.Params.assets.disableFingerprinting }}
-{{- $search := (slice $fusejs $license_js $fastsearch ) | resources.Concat "assets/js/search.js" | fingerprint }}
+{{- $search := partialCached "search-script.html" . }}
 <script defer crossorigin="anonymous" src="{{ $search.RelPermalink }}" integrity="{{ $search.Data.Integrity }}"></script>
-{{- else }}
-{{- $search := (slice $fusejs $fastsearch ) | resources.Concat "assets/js/search.js" }}
-<script defer crossorigin="anonymous" src="{{ $search.RelPermalink }}"></script>
-{{- end }}
 {{- end -}}
 
 {{- /* Favicons */}}

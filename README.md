@@ -63,6 +63,12 @@ draft: false
 - **Referral links:** list the link under the post's slug in `data/article_actions.yaml`. It then gets
   the ✳ mark and the disclosure line.
 
+### Search
+
+The search icon, or Cmd+K (Ctrl+K on Windows), opens search inside the top bar. `assets/js/navigation.js`
+opens it and loads the search script the first time; `assets/js/fastsearch.js` finds and shows the
+results. `/search/` still works for links, the 404 page, and readers without JavaScript.
+
 ### The bookshelf
 
 `/books/` shows the books in `data/books.yaml`. To add your Goodreads books, ratings and reviews,
