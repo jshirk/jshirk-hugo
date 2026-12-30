@@ -22,7 +22,7 @@ html {
   grid-template-columns: 1fr auto auto auto;
   grid-template-areas: "brand links actions subscribe";
   align-items: center;
-  gap: 2px 8px;
+  gap: 2px 12px;
   max-inline-size: calc(var(--nav-width) + var(--gap) * 2);
   margin-inline: auto;
   padding: 7px var(--gap);
@@ -58,12 +58,12 @@ html {
 .header-actions {
   grid-area: actions;
   justify-self: end;
-  gap: 2px;
+  gap: 4px;
 }
 
 .header-jumps {
   grid-area: links;
-  gap: 4px clamp(12px, 5vw, 28px);
+  gap: 4px clamp(12px, 4vw, 24px);
   font-size: 0.9375rem;
 }
 
