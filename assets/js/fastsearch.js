@@ -28,6 +28,21 @@ function loadSearch(url) {
     return searchIndex;
 }
 
+const words = text => text.toLowerCase().replace(/[’']/g, '').split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+
+// Posts that have every typed word in the title come first, then posts that have them in the
+// description, then close spellings. Each group keeps the search engine's order.
+function exactFirst(items, query) {
+    const typed = words(query);
+    const has = text => {
+        const found = words(text);
+        return typed.every(word => found.some(other => other.startsWith(word)));
+    };
+    const rank = ({ title, description, summary, category }) =>
+        has(title) ? 0 : has([title, description, summary, ...category].join(' ')) ? 1 : 2;
+    return items.map(item => [rank(item), item]).sort((a, b) => a[0] - b[0]).map(([, item]) => item);
+}
+
 // Returns the function that searches for what's typed now and hands the matches to `show`.
 function searcher({ url, input, status, show }) {
     let revision = 0;
@@ -47,7 +62,7 @@ function searcher({ url, input, status, show }) {
             const fuse = await loadSearch(url);
             if (request !== revision) return;
 
-            const matches = fuse.search(query).map(({ item }) => item);
+            const matches = exactFirst(fuse.search(query).map(({ item }) => item), query);
             show(matches);
             status.textContent = (query === '42' ? 'The answer to life, the universe and everything. ' : '') +
                 (matches.length === 1 ? '1 result' :
