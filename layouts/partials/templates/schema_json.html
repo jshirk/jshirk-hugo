@@ -9,7 +9,9 @@
 {{- $siteName := site.Params.tagline | default site.Title }}
 {{- $sameAs := slice }}
 {{- range site.Params.socialIcons }}{{ if not (hasPrefix .url "mailto:") }}{{ $sameAs = $sameAs | append .url }}{{ end }}{{ end }}
-{{- $person := dict "@type" "Person" "@id" $personID "name" site.Params.author "url" ("about/" | absURL) "sameAs" $sameAs }}
+{{- $topics := slice }}
+{{- range site.Data.collections }}{{ $topics = $topics | append (.title | default .id) }}{{ end }}
+{{- $person := dict "@type" "Person" "@id" $personID "name" site.Params.author "url" ("about/" | absURL) "image" ("images/jordan-shirkman.webp" | absURL) "description" site.Params.description "knowsAbout" $topics "sameAs" $sameAs }}
 {{- $personRef := dict "@type" "Person" "@id" $personID "name" site.Params.author "url" ("about/" | absURL) }}
 {{- $description := partial "description.html" . }}
 

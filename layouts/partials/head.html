@@ -4,7 +4,8 @@
 {{- if and (or hugo.IsProduction (eq site.Params.env "production")) (not .Params.robotsNoIndex) (or .Params.retired (partial "thin-tag.html" .)) }}
 <meta name="robots" content="noindex, follow">
 {{- else if hugo.IsProduction | or (eq site.Params.env "production") | and (ne .Params.robotsNoIndex true) }}
-<meta name="robots" content="index, follow">
+{{- /* Let search results show a large image and as much of the text as they like */}}
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 {{- else }}
 <meta name="robots" content="noindex, nofollow">
 {{- end }}
@@ -14,8 +15,11 @@
 {{- end }}
 
 {{- /* Title */}}
-{{- /* Home keeps the full site title; every other page is "Page title | The Useful Life" */}}
-<title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ with .Title }}{{ . }} | {{ end }}{{ site.Params.tagline | default site.Title }}{{ end }}</title>
+{{- /* Home keeps the full site title; every other page is "Page title | The Useful Life". Search
+       results cut titles off at about 60 characters, so a title over 45 goes without the site
+       name, which results show on its own line anyway. */}}
+{{- $siteName := site.Params.tagline | default site.Title }}
+<title>{{ if .IsHome }}{{ site.Title }}{{ else if not .Title }}{{ $siteName }}{{ else }}{{ .Title }}{{ if le (strings.RuneCount .Title) 45 }} | {{ $siteName }}{{ end }}{{ end }}</title>
 
 {{- /* Meta */}}
 {{- if .IsHome }}
