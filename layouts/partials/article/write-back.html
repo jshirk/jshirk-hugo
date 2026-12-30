@@ -1,0 +1,6 @@
+{{- /* For an article that ends with a question: a button that opens an email with the title filled in.
+       The address is the one on the Contact page (data/author.yaml). */ -}}
+{{- $query := querify "subject" (printf "Re: %s" (.Title | plainify | htmlUnescape)) | replaceRE `\+` "%20" }}
+<p class="write-back">
+  <a class="site-button" href="{{ printf "mailto:%s?%s" site.Data.author.email $query | safeURL }}" data-goatcounter-click="write-back {{ .RelPermalink }}">{{ partial "article/icon.html" "mail" }}Send me your answer</a>
+</p>

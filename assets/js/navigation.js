@@ -40,6 +40,12 @@
         dialog.showModal();
     }
 
+    // The invitation at the end of a long article
+    for (const button of document.querySelectorAll('[data-coffee-break]')) {
+        button.parentElement.hidden = false;
+        button.addEventListener('click', coffeeBreak);
+    }
+
     // Only touch taps wait for a repeat. Mouse, keyboard and modified clicks stay native.
     const logo = document.querySelector('.site-logo');
     if (logo) {

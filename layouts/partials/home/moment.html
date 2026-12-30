@@ -1,0 +1,22 @@
+{{- /* The right post at the right time: data/home.yaml `moments`. The script sits right after the line,
+       so the choice is made before anything is drawn. */ -}}
+{{- $bySlug := partialCached "blog-by-slug.html" site }}
+{{- $moments := site.Data.home.moments }}
+<p class="home-moment">
+  {{- range $i, $m := $moments }}
+  {{- $post := partial "curated-article.html" (dict "articles" $bySlug "slug" .slug "source" "data/home.yaml moments") }}
+  <span data-days="{{ delimit (.days | default (seq 0 6)) "" }}" data-hours="{{ .from | default 0 }}-{{ .to | default 24 }}"{{ if ne (add $i 1) (len $moments) }} hidden{{ end }}><b>{{ .label }}{{ if not (hasSuffix .label "?") }}:{{ end }}</b> <a href="{{ $post.RelPermalink }}">{{ $post.Title }}</a></span>
+  {{- end }}
+</p>
+<script>
+(() => {
+  const now = new Date(), hour = now.getHours();
+  const lines = [...document.querySelectorAll('.home-moment > span')];
+  const fits = line => {
+    const [from, to] = line.dataset.hours.split('-').map(Number);
+    return line.dataset.days.includes(now.getDay()) && (from < to ? hour >= from && hour < to : hour >= from || hour < to);
+  };
+  const pick = lines.find(fits);
+  if (pick) lines.forEach(line => { line.hidden = line !== pick; });
+})();
+</script>

@@ -57,24 +57,39 @@
 
   const inputs = Array.from(panel.querySelectorAll('input'));
   const reset = panel.querySelector('.article-reset');
-  // Save just the checked positions for this tab. Changing the list invalidates them.
+  const status = panel.querySelector('.sheet-status');
+  const extras = panel.querySelectorAll('.sheet-why, .sheet-takeoff');
+  // Keep just the checked positions, on the reader's own device, so a list can be finished
+  // another day. Changing the list invalidates them. A finished list starts over the next time
+  // it's needed, at least half a day later: people brew coffee and plan their week again.
   const key = 'practice:' + location.pathname;
   const version = panel.dataset.version;
-  const update = () => {
+  const update = event => {
     const checked = inputs.map(el => el.checked);
     const count = checked.filter(Boolean).length;
     panel.querySelector('output').value = count;
     panel.style.setProperty('--progress', (count / inputs.length) * 100 + '%');
-    panel.classList.toggle('is-complete', count === inputs.length);
+    const complete = count === inputs.length;
+    panel.classList.toggle('is-complete', complete);
+    // Only the last check, not a list that was already finished, gets the little celebration
+    panel.classList.toggle('just-finished', complete && event?.type === 'change');
     reset.disabled = !count;
+    let saved = false;
     try {
-      if (count) sessionStorage.setItem(key, JSON.stringify({ version, checked }));
-      else sessionStorage.removeItem(key);
+      if (count) {
+        localStorage.setItem(key, JSON.stringify({ version, checked, at: Date.now() }));
+        saved = true;
+      } else localStorage.removeItem(key);
     } catch { /* Storage is optional. */ }
+    const message = complete ? status.dataset.done : saved ? status.dataset.saved : '';
+    if (status.textContent !== message) status.textContent = message;
+    status.hidden = !message;
+    extras.forEach(el => { el.hidden = !complete; });
   };
   try {
-    const saved = JSON.parse(sessionStorage.getItem(key));
-    if (saved && saved.version === version) {
+    const saved = JSON.parse(localStorage.getItem(key));
+    const stale = saved && saved.checked.every(Boolean) && Date.now() - saved.at > 432e5;
+    if (saved && saved.version === version && !stale) {
       inputs.forEach((input, i) => { input.checked = !!saved.checked[i]; });
     }
   } catch { /* Private browsing can disable storage. */ }

@@ -23,7 +23,7 @@
       {{- partial "post_meta.html" . -}}
       {{- /* Long reads get a nudge toward the kettle, and my Chemex guide */}}
       {{- if and (eq .Section "blog") (ge .ReadingTime 12) }}
-      {{- with site.GetPage "/blog/2016-01-21-chemex-instructions" }}&nbsp;·&nbsp;<a href="{{ .RelPermalink }}" class="coffee-link"><svg viewBox="0 0 24 28" width="19" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16l-5 8 4 7q1 3-2 3H7q-3 0-2-3l4-7zM8 14h8m-8 3h8M6 22h12"/><path class="steam" d="M10 6q-2-1 0-4m4 4q-2-2 0-5"/></svg>brew a coffee first</a>{{ end }}
+      {{- with site.GetPage "/blog/2016-01-21-chemex-instructions" }}&nbsp;·&nbsp;<a href="{{ .RelPermalink }}" class="coffee-link">{{ partial "coffee-icon.html" . }}brew a coffee first</a>{{ end }}
       {{- end }}
       {{- partial "last_updated.html" . -}}
       {{- partial "translation_list.html" . -}}
@@ -44,6 +44,8 @@
   {{- if .Params.retired }}
   <p class="post-description retired-note">I’ve retired this article. It stays up for the record, but it may no longer reflect my thinking or the tools I use.</p>
   {{- end }}
+
+  {{- if and (eq .Section "blog") (not .Params.retired) }}{{ partial "article/now-note.html" . }}{{ end }}
 
   {{- if .Content }}
   {{- $slug := path.Base .RelPermalink }}
@@ -74,8 +76,19 @@
     {{- else }}{{ $content }}{{ end }}
   </div>
 
+  {{- if and (eq .Section "blog") (not .Params.retired) (partial "article/asks-readers.html" $content) }}
+    {{- partial "article/write-back.html" . }}
+  {{- end }}
+
   {{- if eq .Section "blog" }}
     {{- partial "practice.html" . }}
+    {{- /* Finished a long read? The coffee break (footer.html, navigation.js) offers a short one. */}}
+    {{- if and (ge .ReadingTime 7) (not .Params.retired) }}
+    <p class="break-invite" hidden>
+      <span>That was a long one.</span>
+      <button type="button" class="action-link" data-coffee-break>{{ partial "coffee-icon.html" . }}Take a coffee break</button>
+    </p>
+    {{- end }}
     {{- partial "author-note.html" . }}
   {{- end }}
 

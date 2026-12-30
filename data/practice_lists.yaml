@@ -1,6 +1,8 @@
 # A reading list is not necessarily a checklist. Only extract these reviewed
 # steps, prompts and choices. Offsets and list indexes are zero-based.
 # Source changes that remove a step fail the build. No parallel copy of the prose.
+# Optional: `only` picks headings by id, `label` names the list, `done` is what it says when
+# everything is checked (default "Click.", after the washer).
 christian-buying-guide: {topic: money, source: h3, count: 11, heading: questions-to-ask-before-purchases}
 three-step-budget: {topic: money, source: numbered, count: 20}
 sticky-budget: {topic: money, source: h2, count: 5}
@@ -19,6 +21,28 @@ create-your-manifesto: {topic: habits, source: h2, count: 7}
 12-easy-things: {topic: habits, source: h2, count: 12, pick: true}
 chemex-instructions: {topic: habits, source: list, count: 8}
 aeropress: {topic: habits, source: list, list: 1, count: 6}
+
+air-travel-guide:
+  topic: habits
+  source: h3
+  count: 13
+  label: Packing list
+  theme: plane
+  done: Enjoy the ride.
+  only:
+    - roll-your-clothes-or-use-space-saving-bags
+    - bring-a-change-of-clothes-on-the-plane-for-long-flights
+    - bring-snacks-and-a-water-bottle
+    - bring-a-physical-book
+    - rock-the-neck-pillow
+    - bring-a-toothbrush
+    - test-the-weight-of-your-bags
+    - check-out-the-movie-selection-beforehand
+    - check-in-a-day-before
+    - wear-comfy-running-shoes
+    - put-your-boarding-pass-in-your-passport
+    - put-all-the-stuff-in-your-pockets-into-your-bag-before-security
+    - juice-up
 
 7-steps-weekly-schedule: {topic: focus, source: bold, count: 7}
 weekly-review: {topic: focus, source: h2, count: 3}

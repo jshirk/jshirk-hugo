@@ -27,6 +27,15 @@
   font-size: clamp(1.0625rem, 1.65vw, 1.25rem);
 }
 
+/* One post for this time of day */
+.home-hero .home-moment {
+  margin-block-start: 1.1rem;
+  padding-block-start: 1rem;
+  border-block-start: 1px solid var(--rule);
+  font-size: 1.0625rem;
+}
+.home-moment b { color: var(--ink); font-weight: 600; }
+
 .home-section-head {
   display: flex;
   flex-wrap: wrap;

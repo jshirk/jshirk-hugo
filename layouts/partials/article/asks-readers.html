@@ -1,0 +1,18 @@
+{{- /* True when an article closes by asking the reader something: its last paragraph or heading ends
+       in a question mark, or one of the last three opens with "Question:", "Your thoughts:" or
+       similar. Photo credits and footnotes don't count. Input: the article's HTML. */ -}}
+{{- $html := string . | replaceRE `(?s)<div class="footnotes".*` "" | replaceRE `(?s)<p class="fine-print".*?</p>` "" -}}
+{{- $html = $html | replaceRE `<br ?/?>|</(?:p|h[1-6]|li|blockquote|table|pre|div)>` "@@" -}}
+{{- $lines := slice -}}
+{{- range split (plainify $html | htmlUnescape) "@@" -}}
+  {{- $line := . | replaceRE `[\s\p{Z}]+` " " | strings.TrimSpace -}}
+  {{- if and $line (not (findRE `(?i)^photos? (?:provided|credit|courtesy)` $line)) }}{{ $lines = $lines | append $line }}{{ end -}}
+{{- end -}}
+{{- $asks := false -}}
+{{- with $lines -}}
+  {{- if findRE `\?[)\s]*$` (index (last 1 .) 0) }}{{ $asks = true }}{{ end -}}
+  {{- range last 3 . -}}
+    {{- if findRE `^(?:Questions?|Your (?:thoughts|take|two cents))\s*:` . }}{{ $asks = true }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $asks -}}

@@ -44,6 +44,8 @@ Or maybe you're contemplating buying a $120 jacket, and you assume it will last 
 
 **That means the swanky spray and trendy&nbsp;overcoat&nbsp;you wear, based on the length of time they will last, cost essentially the same in subscription terms.**
 
+{{< calculator "subscription" >}}
+
 Subscription limitation brings everything into equal terms of value. Whether you have $100 or $1,000 or $10,000 a month of disposable income, you'll have to make decisions on how to spend what you have wisely. Crunching everything into equal per-day (or per-month or per-year) subscriptions helps you make the best decisions.
 
 This process works well for making purchasing decisions, but I really love applying it to _time_ subscriptions.

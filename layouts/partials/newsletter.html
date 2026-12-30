@@ -34,7 +34,7 @@
       {{- end }}
     </p>
     <h2 class="weekly-title" id="{{ $id }}-title">{{ .title | default $kit.title }}</h2>
-    <p>{{ $kit.description }}</p>
+    <p>{{ $kit.description }}{{ with $kit.archive_url }} <a class="weekly-archive" href="{{ . }}">{{ $kit.archive_text }}</a>{{ end }}</p>
   </div>
   {{- end }}
   <form class="weekly-form" action="https://app.kit.com/forms/{{ $kit.form }}/subscriptions" method="post"

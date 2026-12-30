@@ -2,7 +2,7 @@
        and "Print this list" in /blog/not-social-media/. */ -}}
 {{- $page := .page }}
 {{- $pick := .spec.pick }}
-{{- $label := "Checklist" }}
+{{- $label := .spec.label | default "Checklist" }}
 {{- with .spec.heading }}
   {{- $label = (index $page.Fragments.HeadingsMap .).Title | plainify | htmlUnescape }}
 {{- end }}
@@ -15,11 +15,14 @@
   <div class="picked-idea" aria-live="polite"></div>
   <template>{{ partial "article/icon.html" "down" }}</template>
 {{- else }}
-<details class="article-questions" id="practice-list" data-version="{{ .items | jsonify | hash.FNV32a }}">
+<details class="article-questions{{ with .spec.theme }} is-{{ . }}{{ end }}" id="practice-list" data-version="{{ .items | jsonify | hash.FNV32a }}">
   <summary>
     {{ partial "article/icon.html" "list" }}
     <span class="sheet-label">{{ $label }}</span>
     <span class="question-count" hidden><output>0</output> / {{ len .items }}</span>
+    {{- if eq .spec.theme "plane" }}
+    <span class="sheet-plane">{{ partial "article/icon.html" "plane" }}</span>
+    {{- end }}
   </summary>
   <div class="sheet-actions" hidden>
     <button type="button" class="action-link article-print">{{ partial "article/icon.html" "print" }}<span>Print<span class="print-detail"> this list</span></span></button>
@@ -40,4 +43,10 @@
     </li>
     {{- end }}
   </ol>
-{{- if $pick }}</div>{{ else }}</details>{{ end }}
+{{- if $pick }}</div>{{ else }}
+  <p class="sheet-status" role="status" hidden data-saved="Your checks stay on this device, so you can pick up where you left off." data-done="{{ .spec.done | default "Click." }}"></p>
+  {{- if eq .spec.theme "plane" }}<span class="sheet-takeoff" hidden>{{ partial "article/icon.html" "plane" }}</span>{{ end }}
+  {{- if not .spec.done }}
+  <a class="sheet-why" href="{{ (site.GetPage "/blog/2025-04-12-washer-click").RelPermalink }}" hidden>Why click?</a>
+  {{- end }}
+</details>{{ end }}

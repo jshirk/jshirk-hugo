@@ -34,6 +34,8 @@ Here's the reality: our daily seeds (micro-decisions) compound into a harvest (l
 
 There's a chain reaction that occurs in the seed-planting process (even if the destiny part is debatable). **The little, gut-reaction thoughts we think lead to big actions we take.** 
 
+{{< calculator "seed" >}}
+
 The worst actions you can think of can be traced to seeds of anger, lust, and greed.
 
 The most noble people you know have planted seeds of good character that have bloomed into love, honesty, sacrifice, and loyalty.

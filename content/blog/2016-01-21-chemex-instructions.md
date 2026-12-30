@@ -14,6 +14,8 @@ But there’s a new brew method in my life, and we’ve been going steady for ne
 
 Meet the Chemex.
 
+**The magic formula for us is using 15 grams of water for every 1 gram of coffee beans / grounds.** That’ll give you nice-tasting, not-too-bold, not-too-watery coffee.
+
 ![A Chemex glass coffee maker with a wooden collar.](/images/CHEMEX_Classic_8_cup_Right.jpeg) 
 
 If we were judging brewers by their covers, there’s no doubt the Chemex could win a beauty contest.
@@ -26,7 +28,9 @@ If you're ready to dive into amazing coffee, you might get held up wondering how
 
 ## How much coffee do I use?
 
-**The magic formula for us is using 15 grams of water for every 1 gram of coffee beans / grounds.** That’ll give you nice-tasting, not-too-bold, not-too-watery coffee. We have an [8-cup Chemex](http://amzn.to/1OmD2NC) (with the wood collar, naturally) and we normally brew 50 grams of coffee (750 grams of water) which produces 3 mugs full of coffee (2 for me and 1 for my more caffeine-sensitive wife).
+We have an [8-cup Chemex](http://amzn.to/1OmD2NC) (with the wood collar, naturally) and we normally brew 50 grams of coffee (750 grams of water) which produces 3 mugs full of coffee (2 for me and 1 for my more caffeine-sensitive wife).
+
+{{< calculator "coffee" >}}
 
 ## What temperature of water?
 
