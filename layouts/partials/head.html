@@ -71,6 +71,9 @@
 {{- $extensions := resources.Match "css/extended/*.css" }}
 {{- if .IsHome }}
   {{- $bundle = "assets/css/home-" }}
+  {{- /* Leave out the theme's styles for articles and other pages the homepage doesn't have */}}
+  {{- $common = resources.Match "css/common/{footer,header,main,post-entry}.css" | resources.Concat "assets/css/home-common.css" }}
+  {{- $coreFiles = slice $theme_vars $reset $common }}
   {{- $extensions = resources.Match "css/extended/{components,custom,home,home-motion,print,search-bar,tokens,typography}.css" }}
 {{- else }}
   {{- $coreFiles = $coreFiles | append (resources.Get "css/includes/chroma-styles.css") (resources.Get "css/includes/chroma-mod.css") }}
