@@ -1,4 +1,5 @@
 ---
+retired: true
 title: 'Linchpin Seminar – Initial Reactions & Breaking News'
 author: Jordan Shirkman
 type: post

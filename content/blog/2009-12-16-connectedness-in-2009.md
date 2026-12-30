@@ -1,4 +1,5 @@
 ---
+retired: true
 title: Connectedness in 2009
 author: Jordan Shirkman
 type: post

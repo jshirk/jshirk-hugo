@@ -1,4 +1,5 @@
 ---
+retired: true
 title: The Challies 2016 Reading Challenge
 author: Jordan Shirkman
 type: post

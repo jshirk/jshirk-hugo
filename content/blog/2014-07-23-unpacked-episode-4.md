@@ -1,4 +1,5 @@
 ---
+retired: true
 title: The Unpacked Podcast Episode 4 – Developing Habits
 author: Jordan Shirkman
 type: post

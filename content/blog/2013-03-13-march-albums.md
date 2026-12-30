@@ -1,4 +1,5 @@
 ---
+retired: true
 title: Albums in Heavy Rotation – March 2013
 author: Jordan Shirkman
 type: post

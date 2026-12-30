@@ -1,4 +1,5 @@
 ---
+retired: true
 title: Announcing The Unpacked Podcast
 author: Jordan Shirkman
 type: post

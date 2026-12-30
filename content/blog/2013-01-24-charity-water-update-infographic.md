@@ -1,4 +1,5 @@
 ---
+retired: true
 title: 'charity: water Project Update + Infographic'
 author: Jordan Shirkman
 type: post

@@ -1,4 +1,5 @@
 ---
+retired: true
 title: 'Best Links of the Week: January 11'
 author: Jordan Shirkman
 type: post
