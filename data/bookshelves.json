@@ -1,0 +1,1578 @@
+{
+  "shelves": [
+    {
+      "name": "Fiction",
+      "books": [
+        "1668236516",
+        "gr-49392854",
+        "0061992887",
+        "gr-17332218",
+        "0842339523",
+        "gr-7235533",
+        "0375864393",
+        "gr-50973636",
+        "1476746583",
+        "gr-219910970",
+        "0439023521",
+        "gr-60531406",
+        "0062024035",
+        "gr-8130077",
+        "1414319711",
+        "gr-25845273",
+        "1414336284",
+        "gr-15329",
+        "gr-18687705",
+        "gr-68210",
+        "gr-59449853",
+        "gr-20492604",
+        "gr-35297106",
+        "gr-186074",
+        "gr-34066798",
+        "gr-65213859",
+        "gr-68427",
+        "gr-7144",
+        "gr-100933",
+        "gr-18130444",
+        "gr-100924",
+        "gr-60318890",
+        "gr-27869730",
+        "gr-51901147",
+        "gr-52691364",
+        "gr-42046112",
+        "gr-59838811",
+        "gr-13061475",
+        "gr-27833670",
+        "gr-77203",
+        "gr-35914561"
+      ]
+    },
+    {
+      "name": "Christian living",
+      "books": [
+        "1631466836",
+        "gr-151744225",
+        "B007S02NVY",
+        "gr-225366084",
+        "1433533383",
+        "gr-28195563",
+        "1434705943",
+        "gr-579014",
+        "B00INIXGIO",
+        "gr-325036",
+        "0525952454",
+        "gr-58429141",
+        "1601424299",
+        "gr-54287594",
+        "1433561301",
+        "gr-992078",
+        "1433547074",
+        "gr-40407984",
+        "0849946395",
+        "gr-39722506",
+        "gr-56888670",
+        "gr-117967",
+        "gr-41252565",
+        "gr-29332912",
+        "gr-25822579",
+        "gr-9712725",
+        "gr-22801012",
+        "gr-13485226",
+        "gr-16211583",
+        "gr-222160284",
+        "gr-60439098",
+        "gr-194794",
+        "gr-175113",
+        "gr-63354357",
+        "gr-40584226",
+        "gr-216052776",
+        "gr-199448065",
+        "gr-97799",
+        "gr-1666817",
+        "gr-8242008",
+        "gr-11954832",
+        "gr-30144735",
+        "gr-51937147",
+        "gr-22946017",
+        "gr-57179475",
+        "gr-45019241",
+        "gr-38141073",
+        "gr-32510933",
+        "gr-13234214",
+        "gr-21032924",
+        "gr-32994504",
+        "gr-16180465",
+        "gr-25956884",
+        "gr-829743",
+        "gr-29164062"
+      ]
+    },
+    {
+      "name": "Theology",
+      "books": [
+        "083081650X",
+        "gr-61755478",
+        "0060652926",
+        "gr-58570971",
+        "1594483493",
+        "gr-49092754",
+        "0062089978",
+        "gr-54101431",
+        "0060684127",
+        "gr-52891104",
+        "1433542110",
+        "gr-52891090",
+        "gr-26071093",
+        "gr-24826326",
+        "gr-28561820",
+        "gr-15871537",
+        "gr-83822726",
+        "gr-51267821",
+        "gr-60198015",
+        "gr-59389249",
+        "gr-1206163",
+        "gr-25597051",
+        "gr-57345082",
+        "gr-30310411",
+        "gr-29430050",
+        "gr-18951500",
+        "gr-28195527",
+        "gr-612264",
+        "gr-20874266",
+        "gr-17408344",
+        "gr-6752715"
+      ]
+    },
+    {
+      "name": "Bible study",
+      "books": [
+        "0802495389",
+        "gr-35701940",
+        "gr-83822699",
+        "gr-46164397",
+        "gr-590736",
+        "gr-21106681",
+        "gr-32761654",
+        "gr-51289233",
+        "gr-136285628",
+        "gr-123222897",
+        "gr-13799973",
+        "gr-8608822",
+        "gr-33795553",
+        "gr-267811",
+        "gr-2700012",
+        "gr-11270658",
+        "gr-19353107",
+        "gr-592455",
+        "gr-8007656"
+      ]
+    },
+    {
+      "name": "Ministry",
+      "books": [
+        "1433526905",
+        "gr-56423275",
+        "0830836993",
+        "gr-61139239",
+        "gr-14389",
+        "gr-55354121",
+        "gr-36129622",
+        "gr-73190",
+        "gr-7466619",
+        "gr-669292",
+        "gr-25988088",
+        "gr-26267465",
+        "gr-240506395",
+        "gr-30181859",
+        "gr-59976472",
+        "gr-57302425",
+        "gr-40735714",
+        "gr-18228218",
+        "gr-26486465",
+        "gr-55822031",
+        "gr-9338893",
+        "gr-7350837",
+        "gr-709465",
+        "gr-14459909",
+        "gr-7551969",
+        "gr-25253673",
+        "gr-28195570"
+      ]
+    },
+    {
+      "name": "Family",
+      "books": [
+        "1781912033",
+        "gr-547287",
+        "gr-201335331",
+        "gr-25188839",
+        "gr-57468025",
+        "gr-39866387",
+        "gr-56791624",
+        "gr-978487",
+        "gr-40617055",
+        "gr-211203974",
+        "gr-259101",
+        "gr-32919144",
+        "gr-44787688",
+        "gr-29487307",
+        "gr-11797884",
+        "gr-1401432",
+        "gr-929500",
+        "gr-34783013",
+        "gr-5327823"
+      ]
+    },
+    {
+      "name": "Work & habits",
+      "books": [
+        "0310494222",
+        "gr-994560",
+        "0142000280",
+        "gr-215636941",
+        "0735211299",
+        "gr-18077875",
+        "081298160X",
+        "gr-20571467",
+        "0553392042",
+        "gr-22529127",
+        "1591841666",
+        "gr-63338662",
+        "1591845556",
+        "gr-57468142",
+        "1591847613",
+        "gr-389921",
+        "0804141231",
+        "gr-39071691",
+        "0787968056",
+        "gr-13425570",
+        "1591843170",
+        "gr-54860444",
+        "0671027034",
+        "gr-201335321",
+        "0385346654",
+        "gr-40745",
+        "gr-206471101",
+        "gr-10534",
+        "gr-78702145",
+        "gr-60447477",
+        "gr-58261060",
+        "gr-54898389",
+        "gr-40392296",
+        "gr-18114120",
+        "gr-30649309",
+        "gr-34787335"
+      ]
+    },
+    {
+      "name": "Money",
+      "books": [
+        "0842353607",
+        "gr-51181015",
+        "0735290326",
+        "gr-21413860",
+        "0142000477",
+        "gr-231148075",
+        "0670032085",
+        "gr-212806718",
+        "gr-209455833",
+        "gr-30646587"
+      ]
+    },
+    {
+      "name": "History & memoir",
+      "books": [
+        "1585422789",
+        "gr-56343711",
+        "1451648537",
+        "gr-50722115",
+        "1476769923",
+        "gr-37542581",
+        "gr-30508222",
+        "gr-59383617",
+        "gr-59796964",
+        "gr-219838010",
+        "gr-40557902",
+        "gr-40163119",
+        "gr-61310629",
+        "gr-45916267",
+        "gr-108926",
+        "gr-283195",
+        "gr-35276688",
+        "gr-17371027",
+        "gr-8103680",
+        "gr-29467267"
+      ]
+    },
+    {
+      "name": "Culture",
+      "books": [
+        "0385539002",
+        "gr-52592768",
+        "gr-1122912",
+        "gr-662925",
+        "gr-61151486",
+        "gr-25825420",
+        "gr-123266429",
+        "gr-58152486",
+        "gr-50173134",
+        "gr-56645981",
+        "gr-50611052",
+        "gr-36556202",
+        "gr-6594462",
+        "gr-31804439",
+        "gr-40645445",
+        "gr-31138556",
+        "gr-125125430",
+        "gr-200229817",
+        "gr-204982725",
+        "gr-52419341",
+        "gr-197344422",
+        "gr-58844848",
+        "gr-9778945",
+        "gr-35138438",
+        "gr-28114110",
+        "gr-33127125"
+      ]
+    },
+    {
+      "name": "Health & science",
+      "books": [
+        "0544483944",
+        "gr-236488540",
+        "B01C6D0LCK",
+        "gr-61153739",
+        "B0818B89T8",
+        "gr-53240367",
+        "gr-171681821",
+        "gr-210083661",
+        "gr-61167911",
+        "gr-199391104",
+        "gr-11468377",
+        "gr-49207255",
+        "gr-25049103",
+        "gr-198332459",
+        "gr-43611499",
+        "gr-6565837",
+        "gr-30753888"
+      ]
+    }
+  ],
+  "titles": {
+    "242376245": {
+      "title": "Theo of Golden",
+      "author": "Allen Levi",
+      "edition": "1668236516"
+    },
+    "49392854": {
+      "title": "The Fellowship of the Ring",
+      "author": "J.R.R. Tolkien",
+      "search": "The Fellowship of the Ring (The Lord of the Rings, #1)"
+    },
+    "17332218": {
+      "title": "Words of Radiance",
+      "author": "Brandon Sanderson",
+      "search": "Words of Radiance (The Stormlight Archive, #2)"
+    },
+    "7235533": {
+      "title": "The Way of Kings",
+      "author": "Brandon Sanderson",
+      "search": "The Way of Kings (The Stormlight Archive, #1)"
+    },
+    "50973636": {
+      "title": "The Warden and the Wolf King",
+      "author": "Andrew Peterson",
+      "search": "The Warden and the Wolf King (The Wingfeather Saga #4)"
+    },
+    "219910970": {
+      "title": "My Dear Hemlock",
+      "author": "Tilly Dillehay"
+    },
+    "60531406": {
+      "title": "Tress of the Emerald Sea",
+      "author": "Brandon Sanderson",
+      "search": "Tress of the Emerald Sea (Hoid's Travails, #1)"
+    },
+    "8130077": {
+      "title": "The Screwtape Letters",
+      "author": "C.S. Lewis"
+    },
+    "25845273": {
+      "title": "The Great Divorce",
+      "author": "C.S. Lewis"
+    },
+    "15329": {
+      "title": "The Hobbit",
+      "author": "J.R.R. Tolkien",
+      "search": "The Hobbit (The Lord of the Rings, #0)"
+    },
+    "18687705": {
+      "title": "The Return of the King",
+      "author": "J.R.R. Tolkien",
+      "search": "The Return of the King (The Lord of the Rings, #3)"
+    },
+    "68210": {
+      "title": "Gilead",
+      "author": "Marilynne Robinson",
+      "search": "Gilead (Gilead, #1)"
+    },
+    "59449853": {
+      "title": "The Sinking City",
+      "author": "Christine Cohen"
+    },
+    "20492604": {
+      "title": "A Man Called Ove",
+      "author": "Fredrik Backman"
+    },
+    "35297106": {
+      "title": "The Terminal List",
+      "author": "Jack Carr",
+      "search": "The Terminal List (Terminal List, #1)"
+    },
+    "186074": {
+      "title": "The Name of the Wind",
+      "author": "Patrick Rothfuss",
+      "search": "The Name of the Wind (The Kingkiller Chronicle, #1)"
+    },
+    "34066798": {
+      "title": "A Gentleman in Moscow",
+      "author": "Amor Towles"
+    },
+    "65213859": {
+      "title": "The Lost Metal",
+      "author": "Brandon Sanderson",
+      "search": "The Lost Metal (The Mistborn Saga #7)"
+    },
+    "68427": {
+      "title": "Elantris",
+      "author": "Brandon Sanderson",
+      "search": "Elantris (Elantris, #1)"
+    },
+    "7144": {
+      "title": "Crime and Punishment",
+      "author": "Fyodor Dostoevsky"
+    },
+    "100933": {
+      "title": "That Hideous Strength",
+      "author": "C.S. Lewis",
+      "search": "That Hideous Strength (The Space Trilogy, #3)"
+    },
+    "18130444": {
+      "title": "The Inimitable Jeeves",
+      "author": "P.G. Wodehouse",
+      "search": "The Inimitable Jeeves (Jeeves, #2)"
+    },
+    "100924": {
+      "title": "Perelandra",
+      "author": "C.S. Lewis",
+      "search": "Perelandra (The Space Trilogy, #2)"
+    },
+    "60318890": {
+      "title": "The Winners",
+      "author": "Fredrik Backman",
+      "search": "The Winners (Beartown, #3)"
+    },
+    "27869730": {
+      "title": "The Hound of the Baskervilles",
+      "author": "Arthur Conan Doyle"
+    },
+    "51901147": {
+      "title": "The Ballad of Songbirds and Snakes",
+      "author": "Suzanne Collins",
+      "search": "The Ballad of Songbirds and Snakes (The Hunger Games, #0)"
+    },
+    "52691364": {
+      "title": "The Winter King",
+      "author": "Christine Cohen"
+    },
+    "42046112": {
+      "title": "Recursion",
+      "author": "Blake Crouch"
+    },
+    "59838811": {
+      "title": "Upgrade",
+      "author": "Blake Crouch"
+    },
+    "13061475": {
+      "title": "The Prairie Thief",
+      "author": "Melissa Wiley"
+    },
+    "27833670": {
+      "title": "Dark Matter",
+      "author": "Blake Crouch"
+    },
+    "77203": {
+      "title": "The Kite Runner",
+      "author": "Khaled Hosseini"
+    },
+    "35914561": {
+      "title": "O Negative",
+      "author": "Paul Curtin"
+    },
+    "151744225": {
+      "title": "I Give You Authority",
+      "author": "Charles H. Kraft",
+      "search": "I Give You Authority: Practicing the Authority Jesus Gave Us"
+    },
+    "225366084": {
+      "title": "Contentment, Prosperity, and God's Glory",
+      "author": "Jeremiah Burroughs",
+      "search": "Contentment, Prosperity, and God's Glory: Puritan Treasures for Today"
+    },
+    "28195563": {
+      "title": "What Grieving People Wish You Knew about What Really Helps (and What Really Hurts)",
+      "author": "Nancy Guthrie",
+      "short": "What Grieving People Wish You Knew",
+      "search": "What Grieving People Wish You Knew about What Really Helps (and What Really Hurts): about what really helps (and what really hurts)"
+    },
+    "579014": {
+      "title": "A Long Obedience in the Same Direction",
+      "author": "Eugene H. Peterson",
+      "search": "A Long Obedience in the Same Direction: Discipleship in an Instant Society"
+    },
+    "325036": {
+      "title": "Connecting",
+      "author": "Larry Crabb",
+      "search": "Connecting: Healing Ourselves and Our Relationships"
+    },
+    "58429141": {
+      "title": "How to Hear God",
+      "author": "Pete Greig",
+      "search": "How to Hear God: A Simple Guide for Normal People"
+    },
+    "54287594": {
+      "title": "God of All Things",
+      "author": "Andrew Wilson",
+      "search": "God of All Things: Rediscovering the Sacred in an Everyday World"
+    },
+    "992078": {
+      "title": "Interior Freedom",
+      "author": "Jacques Philippe"
+    },
+    "40407984": {
+      "title": "Following Jesus",
+      "author": "Henri J.M. Nouwen",
+      "search": "Following Jesus: Finding Our Way Home in an Age of Anxiety"
+    },
+    "39722506": {
+      "title": "A Little Book on the Christian Life",
+      "author": "John Calvin"
+    },
+    "56888670": {
+      "title": "The God of the Garden",
+      "author": "Andrew Peterson",
+      "search": "The God of the Garden: Thoughts on Creation, Culture, and the Kingdom"
+    },
+    "117967": {
+      "title": "Overcoming Sin and Temptation",
+      "author": "John Owen"
+    },
+    "41252565": {
+      "title": "The Common Rule",
+      "author": "Justin Whitmel Earley",
+      "search": "The Common Rule: Habits of Purpose for an Age of Distraction"
+    },
+    "29332912": {
+      "title": "Good and Angry",
+      "author": "David A. Powlison",
+      "search": "Good and Angry: Redeeming Anger, Irritation, Complaining, and Bitterness"
+    },
+    "25822579": {
+      "title": "Resolving Everyday Conflict",
+      "author": "Ken Sande",
+      "search": "Resolving Everyday Conflict: A Biblical Guide to Peacemaking in Everyday Life"
+    },
+    "9712725": {
+      "title": "Generous Justice",
+      "author": "Timothy J. Keller"
+    },
+    "22801012": {
+      "title": "Jesus Outside the Lines",
+      "author": "Scott Sauls",
+      "search": "Jesus Outside the Lines: A Way Forward for Those Who Are Tired of Taking Sides"
+    },
+    "13485226": {
+      "title": "The Cure",
+      "author": "John S. Lynch"
+    },
+    "16211583": {
+      "title": "Formed for the Glory of God",
+      "author": "Kyle Strobel",
+      "search": "Formed for the Glory of God: Learning from the Spiritual Practices of Jonathan Edwards"
+    },
+    "222160284": {
+      "title": "The Vanity of Thoughts",
+      "author": "Thomas Goodwin",
+      "search": "The Vanity of Thoughts (Puritan Treasures for Today)"
+    },
+    "60439098": {
+      "title": "Following God Fully",
+      "author": "Joel R. Beeke",
+      "search": "Following God Fully: An Introduction to the Puritans"
+    },
+    "194794": {
+      "title": "Making All Things New",
+      "author": "Henri J.M. Nouwen",
+      "search": "Making All Things New: An Invitation to the Spiritual Life"
+    },
+    "175113": {
+      "title": "The Return of the Prodigal Son",
+      "author": "Henri J.M. Nouwen",
+      "search": "The Return of the Prodigal Son: A Story of Homecoming"
+    },
+    "63354357": {
+      "title": "Made for People",
+      "author": "Justin Whitmel Earley",
+      "search": "Made for People: Why We Drift into Loneliness and How to Fight for a Life of Friendship"
+    },
+    "40584226": {
+      "title": "Untangling Emotions",
+      "author": "J. Alasdair Groves",
+      "search": "Untangling Emotions: God's Gift of Emotions"
+    },
+    "216052776": {
+      "title": "Room for Good Things to Run Wild",
+      "author": "Josh Nadeau",
+      "search": "Room for Good Things to Run Wild: How Ordinary People Become Every Day Saints"
+    },
+    "199448065": {
+      "title": "Muscular Christianity",
+      "author": "Paul Uponi",
+      "search": "Muscular Christianity: A Case for Spiritual and Physical Fitness"
+    },
+    "97799": {
+      "title": "Renovation of the Heart",
+      "author": "Dallas Willard",
+      "search": "Renovation of the Heart: Putting On the Character of Christ"
+    },
+    "1666817": {
+      "title": "Praying the Lord's Prayer",
+      "author": "J.I. Packer"
+    },
+    "8242008": {
+      "title": "Absolute Surrender",
+      "author": "Andrew Murray",
+      "search": "Absolute Surrender (Optimized for Kindle)"
+    },
+    "11954832": {
+      "title": "A Guide for Listening and Inner-Healing Prayer",
+      "author": "Rusty Rustenbach",
+      "search": "A Guide for Listening and Inner-Healing Prayer: Meeting God in the Broken Places"
+    },
+    "30144735": {
+      "title": "Reset",
+      "author": "David P. Murray",
+      "search": "Reset: Living a Grace-Paced Life in a Burnout Culture"
+    },
+    "51937147": {
+      "title": "The Lost Art of Dying",
+      "author": "Lydia S. Dugdale",
+      "search": "The Lost Art of Dying: Reviving Forgotten Wisdom"
+    },
+    "22946017": {
+      "title": "Every Good Endeavour",
+      "author": "Timothy J. Keller"
+    },
+    "57179475": {
+      "title": "You Are Not Your Own",
+      "author": "Alan Noble",
+      "search": "You Are Not Your Own: Belonging to God in an Inhuman World"
+    },
+    "45019241": {
+      "title": "The Ruthless Elimination of Hurry",
+      "author": "John Mark Comer",
+      "search": "The Ruthless Elimination of Hurry: How to Stay Emotionally Healthy and Spiritually Alive in the Chaos of the Modern World"
+    },
+    "38141073": {
+      "title": "Your Future Self Will Thank You",
+      "author": "Drew Dyck",
+      "search": "Your Future Self Will Thank You: Secrets to Self-Control from the Bible and Brain Science (A Guide for Sinners, Quitters, and Procrastinators)"
+    },
+    "32510933": {
+      "title": "The Imperfect Disciple",
+      "author": "Jared C. Wilson",
+      "search": "The Imperfect Disciple: Grace for People Who Can't Get Their Act Together"
+    },
+    "13234214": {
+      "title": "The Last Enemy",
+      "author": "Michael E. Wittmer",
+      "search": "The Last Enemy: Preparing to Win the Fight of Your Life"
+    },
+    "21032924": {
+      "title": "Love Walked among Us",
+      "author": "Paul E. Miller",
+      "search": "Love Walked among Us: Learning to Love Like Jesus"
+    },
+    "32994504": {
+      "title": "Nothing to Prove",
+      "author": "Jennie Allen",
+      "search": "Nothing to Prove: Why We Can Stop Trying So Hard"
+    },
+    "16180465": {
+      "title": "The Freedom of Self Forgetfulness",
+      "author": "Timothy J. Keller"
+    },
+    "25956884": {
+      "title": "This Is Awkward",
+      "author": "Sammy Rhodes",
+      "search": "This Is Awkward: How Life's Uncomfortable Moments Open the Door to Intimacy and Connection"
+    },
+    "829743": {
+      "title": "Why Do I Suffer?",
+      "author": "John D. Currid",
+      "search": "Why Do I Suffer?: Suffering & the Sovereignty of God"
+    },
+    "29164062": {
+      "title": "Habits of Grace",
+      "author": "David Mathis",
+      "search": "Habits of Grace: Enjoying Jesus through the Spiritual Disciplines"
+    },
+    "61755478": {
+      "title": "The Genesis of Gender",
+      "author": "Abigail Favale",
+      "search": "The Genesis of Gender: A Christian Theory"
+    },
+    "58570971": {
+      "title": "Knowing Sin",
+      "author": "Mark Jones",
+      "search": "Knowing Sin: Seeing a Neglected Doctrine Through the Eyes of the Puritans"
+    },
+    "49092754": {
+      "title": "The Wonderful Works of God",
+      "author": "Herman Bavinck"
+    },
+    "54101431": {
+      "title": "Rejoice and Tremble",
+      "author": "Michael Reeves",
+      "search": "Rejoice and Tremble: The Surprising Good News of the Fear of the Lord"
+    },
+    "52891104": {
+      "title": "Finding the Right Hills to Die on",
+      "author": "Gavin Ortlund",
+      "search": "Finding the Right Hills to Die on: The Case for Theological Triage"
+    },
+    "52891090": {
+      "title": "Gentle and Lowly",
+      "author": "Dane C. Ortlund",
+      "search": "Gentle and Lowly: The Heart of Christ for Sinners and Sufferers"
+    },
+    "26071093": {
+      "title": "A History of Western Philosophy and Theology",
+      "author": "John M. Frame"
+    },
+    "24826326": {
+      "title": "Redemption Accomplished and Applied",
+      "author": "John Murray"
+    },
+    "28561820": {
+      "title": "What Is Reformed Theology?",
+      "author": "R.C. Sproul",
+      "search": "What Is Reformed Theology?: Understanding the Basics"
+    },
+    "15871537": {
+      "title": "Schaeffer on the Christian Life",
+      "author": "William Edgar",
+      "search": "Schaeffer on the Christian Life: Countercultural Spirituality (Theologians on the Christian Life)"
+    },
+    "83822726": {
+      "title": "The Gospel and the Modern World",
+      "author": "D.A. Carson",
+      "search": "The Gospel and the Modern World: A Theological Vision for the Church (The Gospel Coalition)"
+    },
+    "51267821": {
+      "title": "Reframation",
+      "author": "Alan Hirsch",
+      "search": "Reframation: Seeing God, People, and Mission Through Reenchanted Frames"
+    },
+    "60198015": {
+      "title": "Gospel People",
+      "author": "Michael Reeves",
+      "search": "Gospel People: A Call for Evangelical Integrity"
+    },
+    "59389249": {
+      "title": "12 Things God Can't Do",
+      "author": "Nick Tucker",
+      "search": "12 Things God Can't Do: ...and How They Can Help You Sleep at Night (A Christian book on God’s greatness that helps you to trust him, grow in faith and live confidently.)"
+    },
+    "1206163": {
+      "title": "By What Standard? An Analysis of the Philosophy of Cornelius Van Til",
+      "author": "Rousas John Rushdoony",
+      "short": "By What Standard?"
+    },
+    "25597051": {
+      "title": "Supernatural",
+      "author": "Michael S. Heiser",
+      "search": "Supernatural: What the Bible Teaches about the Unseen World - And Why It Matters"
+    },
+    "57345082": {
+      "title": "Covenantal Baptism",
+      "author": "Jason Helopoulos"
+    },
+    "30310411": {
+      "title": "Union with Christ",
+      "author": "Rankin Wilbourne",
+      "search": "Union with Christ: The Way to Know and Enjoy God"
+    },
+    "29430050": {
+      "title": "Hidden Christmas",
+      "author": "Timothy J. Keller",
+      "search": "Hidden Christmas: The Surprising Truth Behind the Birth of Christ"
+    },
+    "18951500": {
+      "title": "Cur Deus Homo",
+      "author": "Anselm of Canterbury"
+    },
+    "28195527": {
+      "title": "Why the Reformation Still Matters",
+      "author": "Michael Reeves"
+    },
+    "612264": {
+      "title": "The Cross He Bore",
+      "author": "Frederick S. Leahy",
+      "search": "The Cross He Bore: Meditations on the Sufferings of the Redeemer"
+    },
+    "20874266": {
+      "title": "Cross and Crescent",
+      "author": "Colin Chapman",
+      "search": "Cross and Crescent: Responding to the Challenges of Islam"
+    },
+    "17408344": {
+      "title": "What Every Christian Needs to Know about the Qur'an",
+      "author": "James R. White",
+      "short": "What Every Christian Needs to Know about the Qur’an"
+    },
+    "6752715": {
+      "title": "Lectures on Calvinism",
+      "author": "Abraham Kuyper"
+    },
+    "35701940": {
+      "title": "Living Life Backward",
+      "author": "David Gibson",
+      "search": "Living Life Backward: How Ecclesiastes Teaches Us to Live in Light of the End"
+    },
+    "83822699": {
+      "title": "The Lord of Psalm 23",
+      "author": "David Gibson",
+      "search": "The Lord of Psalm 23: Jesus Our Shepherd, Companion, and Host"
+    },
+    "46164397": {
+      "title": "Hebrew for Life",
+      "author": "Adam J. Howell",
+      "search": "Hebrew for Life: Strategies for Learning, Retaining, and Reviving Biblical Hebrew"
+    },
+    "590736": {
+      "title": "Exegetical Fallacies",
+      "author": "D.A. Carson"
+    },
+    "21106681": {
+      "title": "Jesus Through Middle Eastern Eyes",
+      "author": "Kenneth E. Bailey",
+      "search": "Jesus Through Middle Eastern Eyes: Cultural Studies in the Gospels"
+    },
+    "32761654": {
+      "title": "How to Understand and Apply the New Testament",
+      "author": "Andrew David Naselli",
+      "search": "How to Understand and Apply the New Testament: Twelve Steps from Exegesis to Theology"
+    },
+    "51289233": {
+      "title": "When the Man Comes Around",
+      "author": "Douglas Wilson",
+      "search": "When the Man Comes Around: A Commentary on the Book of Revelation"
+    },
+    "136285628": {
+      "title": "The Advent of Glory",
+      "author": "R.C. Sproul",
+      "search": "The Advent of Glory: 24 Devotions for Christmas"
+    },
+    "123222897": {
+      "title": "Hard Sayings",
+      "author": "R.C. Sproul",
+      "search": "Hard Sayings: Understanding Difficult Passages of Scripture"
+    },
+    "13799973": {
+      "title": "Misreading Scripture with Western Eyes",
+      "author": "E. Randolph Richards",
+      "search": "Misreading Scripture with Western Eyes: Removing Cultural Blinders to Better Understand the Bible"
+    },
+    "8608822": {
+      "title": "English Grammar to Ace Biblical Hebrew",
+      "author": "Miles V. Van Pelt"
+    },
+    "33795553": {
+      "title": "War Psalms of the Prince of Peace",
+      "author": "James E. Adams",
+      "search": "War Psalms of the Prince of Peace: Lessons from the Imprecatory Psalms"
+    },
+    "267811": {
+      "title": "The Message of Acts in the History of Redemption",
+      "author": "Dennis E. Johnson"
+    },
+    "2700012": {
+      "title": "Hermeneutics",
+      "author": "Henry A. Virkler",
+      "search": "Hermeneutics: Principles and Processes of Biblical Interpretation"
+    },
+    "11270658": {
+      "title": "Introduction to New Testament Textual Criticism",
+      "author": "Jacob Harold Greenlee"
+    },
+    "19353107": {
+      "title": "Women of the Word",
+      "author": "Jen Wilkin",
+      "search": "Women of the Word: How to Study the Bible with Both Our Hearts and Our Minds"
+    },
+    "592455": {
+      "title": "Transformed",
+      "author": "Robert Shirock",
+      "search": "Transformed: by the Renewing of Your Mind"
+    },
+    "8007656": {
+      "title": "Biblical Theology in the Life of the Church",
+      "author": "Michael Lawrence",
+      "search": "Biblical Theology in the Life of the Church: A Guide for Ministry (9Marks)"
+    },
+    "56423275": {
+      "title": "Family in Mission",
+      "author": "Johannes Reimer",
+      "search": "Family in Mission: Theology and Praxis"
+    },
+    "61139239": {
+      "title": "The Lord's Work in the Lord's Way and No Little People",
+      "author": "Francis A. Schaeffer",
+      "short": "The Lord’s Work in the Lord’s Way"
+    },
+    "14389": {
+      "title": "Organic Church",
+      "author": "Neil Cole",
+      "search": "Organic Church: Growing Faith Where Life Happens"
+    },
+    "55354121": {
+      "title": "Pastors and Their Critics",
+      "author": "Joel R. Beeke",
+      "search": "Pastors and Their Critics: A Guide to Coping with Criticism in the Ministry"
+    },
+    "36129622": {
+      "title": "Disruptive Witness",
+      "author": "Alan Noble",
+      "search": "Disruptive Witness: Speaking Truth in a Distracted Age"
+    },
+    "73190": {
+      "title": "Christ-Centered Preaching",
+      "author": "Bryan Chapell",
+      "search": "Christ-Centered Preaching: Redeeming the Expository Sermon"
+    },
+    "7466619": {
+      "title": "Concerning the True Care of Souls",
+      "author": "Martin Bucer"
+    },
+    "669292": {
+      "title": "The Cross and Christian Ministry",
+      "author": "D.A. Carson",
+      "search": "The Cross and Christian Ministry: Leadership Lessons from 1 Corinthians"
+    },
+    "25988088": {
+      "title": "Show Them Jesus",
+      "author": "Jack Klumpenhower",
+      "search": "Show Them Jesus: Teaching the Gospel to Kids"
+    },
+    "26267465": {
+      "title": "Canoeing the Mountains",
+      "author": "Tod Bolsinger",
+      "search": "Canoeing the Mountains: Christian Leadership in Uncharted Territory"
+    },
+    "240506395": {
+      "title": "God on the Move",
+      "author": "Dave Coles",
+      "search": "God on the Move: Making Disciples Among the Nations"
+    },
+    "30181859": {
+      "title": "Taking Men Alive",
+      "author": "Jim Wilson",
+      "search": "Taking Men Alive: Evangelism on the Front Lines"
+    },
+    "59976472": {
+      "title": "Authentic Ministry",
+      "author": "Michael Reeves",
+      "search": "Authentic Ministry: Serving from the Heart"
+    },
+    "57302425": {
+      "title": "The Starfish and the Spirit",
+      "author": "Lance Ford",
+      "search": "The Starfish and the Spirit: Unleashing the Leadership Potential of Churches and Organizations"
+    },
+    "40735714": {
+      "title": "4 Chair Discipling",
+      "author": "Dann L. Spader",
+      "search": "4 Chair Discipling: What Jesus Calls Us to Do (Like Jesus Series)"
+    },
+    "18228218": {
+      "title": "Primal Fire",
+      "author": "Neil Cole",
+      "search": "Primal Fire: Reigniting the Church with the Five Gifts of Jesus"
+    },
+    "26486465": {
+      "title": "Surprise the World",
+      "author": "Michael Frost",
+      "search": "Surprise the World: The Five Habits of Highly Missional People"
+    },
+    "55822031": {
+      "title": "Saints, Sufferers, and Sinners",
+      "author": "Michael R. Emlet",
+      "search": "Saints, Sufferers, and Sinners: Loving Others As God Loves Us"
+    },
+    "9338893": {
+      "title": "Shepherd Leader",
+      "author": "Timothy Z. Witmer"
+    },
+    "7350837": {
+      "title": "Grounded in the Gospel",
+      "author": "J.I. Packer",
+      "search": "Grounded in the Gospel: Building Believers the Old-Fashioned Way"
+    },
+    "709465": {
+      "title": "Leading in Prayer",
+      "author": "Hughes Oliphant Old",
+      "search": "Leading in Prayer: A Workbook for Worship"
+    },
+    "14459909": {
+      "title": "Instruction in Christian Love [1523]",
+      "author": "Martin Bucer"
+    },
+    "7551969": {
+      "title": "The Master Plan of Evangelism",
+      "author": "Robert E. Coleman"
+    },
+    "25253673": {
+      "title": "Honest Evangelism",
+      "author": "Rico Tice",
+      "search": "Honest Evangelism: How to talk about Jesus even when it's tough (Live Different)"
+    },
+    "28195570": {
+      "title": "The Family Life of a Christian Leader",
+      "author": "Ajith Fernando"
+    },
+    "547287": {
+      "title": "Standing on the Promises",
+      "author": "Douglas Wilson",
+      "search": "Standing on the Promises: A Handbook of Biblical Childrearing"
+    },
+    "201335331": {
+      "title": "The Opt-Out Family",
+      "author": "Erin Loechner",
+      "search": "The Opt-Out Family: How to Give Your Kids What Technology Can't"
+    },
+    "25188839": {
+      "title": "The Duties of Parents",
+      "author": "J.C. Ryle",
+      "search": "The Duties of Parents: 17 Practical Ways to Successful Parenting"
+    },
+    "57468025": {
+      "title": "Habits of the Household",
+      "author": "Justin Whitmel Earley",
+      "search": "Habits of the Household: Practicing the Story of God in Everyday Family Rhythms"
+    },
+    "39866387": {
+      "title": "Why Children Matter",
+      "author": "Douglas Wilson"
+    },
+    "56791624": {
+      "title": "The Grief Tower",
+      "author": "Lauren Wells",
+      "search": "The Grief Tower: A Practical Guide to Processing Grief with Third Culture Kids"
+    },
+    "978487": {
+      "title": "Federal Husband",
+      "author": "Douglas Wilson"
+    },
+    "40617055": {
+      "title": "Hold on to Your Kids",
+      "author": "Gordon Neufeld",
+      "search": "Hold on to Your Kids: Why Parents Need to Matter More Than Peers"
+    },
+    "211203974": {
+      "title": "8 Errors Parents Make and How to Avoid Them",
+      "author": "Michael Brock",
+      "search": "8 Errors Parents Make and How to Avoid Them: Parenting Book, Practical Guide for Christian Parenting, Positive Parenting Book for Parents"
+    },
+    "259101": {
+      "title": "Future Men",
+      "author": "Douglas Wilson",
+      "search": "Future Men: Raising Boys to Fight Giants"
+    },
+    "32919144": {
+      "title": "A Practical Guide to Culture",
+      "author": "John Stonestreet",
+      "search": "A Practical Guide to Culture: Helping the Next Generation Navigate Today’s World"
+    },
+    "44787688": {
+      "title": "The Household and the War for the Cosmos",
+      "author": "C.R. Wiley",
+      "search": "The Household and the War for the Cosmos: Recovering a Christian Vision for the Family"
+    },
+    "29487307": {
+      "title": "The Well-Trained Mind",
+      "author": "Susan Wise Bauer",
+      "search": "The Well-Trained Mind: A Guide to Classical Education at Home"
+    },
+    "11797884": {
+      "title": "Family Shepherds",
+      "author": "Voddie T. Baucham Jr.",
+      "search": "Family Shepherds: Calling and Equipping Men to Lead Their Homes"
+    },
+    "1401432": {
+      "title": "A Family Well-Ordered",
+      "author": "Cotton Mather"
+    },
+    "929500": {
+      "title": "Upgrade",
+      "author": "Kevin Swanson",
+      "search": "Upgrade: 10 Secrets to the Best Education for Your Child"
+    },
+    "34783013": {
+      "title": "The Tech-Wise Family",
+      "author": "Andy Crouch",
+      "search": "The Tech-Wise Family: Everyday Steps for Putting Technology in Its Proper Place"
+    },
+    "5327823": {
+      "title": "This Momentary Marriage",
+      "author": "John Piper",
+      "search": "This Momentary Marriage: A Parable of Permanence"
+    },
+    "994560": {
+      "title": "The Path of Least Resistance",
+      "author": "Robert Fritz",
+      "search": "The Path of Least Resistance: Learning to Become the Creative Force in Your Own Life"
+    },
+    "215636941": {
+      "title": "The Next Conversation",
+      "author": "Jefferson Fisher",
+      "search": "The Next Conversation: Argue Less, Talk More"
+    },
+    "40121378": {
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "search": "Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones",
+      "edition": "0735211299"
+    },
+    "18077875": {
+      "title": "Essentialism",
+      "author": "Greg McKeown",
+      "search": "Essentialism: The Disciplined Pursuit of Less"
+    },
+    "20571467": {
+      "title": "Tyranny of the Urgent",
+      "author": "Charles E. Hummel",
+      "search": "Tyranny of the Urgent (IVP Booklets)"
+    },
+    "22529127": {
+      "title": "Team of Teams",
+      "author": "Stanley McChrystal",
+      "search": "Team of Teams: New Rules of Engagement for a Complex World"
+    },
+    "63338662": {
+      "title": "10x Is Easier Than 2x",
+      "author": "Dan Sullivan",
+      "search": "10x Is Easier Than 2x: How World-Class Entrepreneurs Achieve More by Doing Less"
+    },
+    "57468142": {
+      "title": "The Self-Aware Leader",
+      "author": "John C. Maxwell",
+      "search": "The Self-Aware Leader: Play to Your Strengths, Unleash Your Team"
+    },
+    "389921": {
+      "title": "Today Matters",
+      "author": "John C. Maxwell",
+      "search": "Today Matters: 12 Daily Practices to Guarantee Tomorrow's Success"
+    },
+    "39071691": {
+      "title": "The Bullet Journal Method",
+      "author": "Ryder Carroll",
+      "search": "The Bullet Journal Method: Track Your Past, Order Your Present, Plan Your Future"
+    },
+    "13425570": {
+      "title": "How Will You Measure Your Life?",
+      "author": "Clayton M. Christensen"
+    },
+    "54860444": {
+      "title": "Wanting",
+      "author": "Luke Burgis",
+      "search": "Wanting: The Power of Mimetic Desire in Everyday Life"
+    },
+    "201335321": {
+      "title": "The Unplugged Hours",
+      "author": "Hannah Brencher",
+      "search": "The Unplugged Hours: Cultivating a Life of Presence in a Digitally Connected World"
+    },
+    "40745": {
+      "title": "Mindset",
+      "author": "Carol S. Dweck",
+      "search": "Mindset: The New Psychology of Success"
+    },
+    "206471101": {
+      "title": "Leadership and Emotional Sabotage",
+      "author": "Joe Rigney",
+      "search": "Leadership and Emotional Sabotage: Resisting the Anxiety That Will Wreck Your Family, Destroy Your Church, and Ruin the World"
+    },
+    "10534": {
+      "title": "The Art of War",
+      "author": "Sun Tzu"
+    },
+    "78702145": {
+      "title": "How to Read a Book",
+      "author": "Andrew David Naselli",
+      "search": "How to Read a Book: Advice for Christian Readers"
+    },
+    "60447477": {
+      "title": "The Six Conversations",
+      "author": "Heather Holleman",
+      "search": "The Six Conversations: Pathways to Connecting in an Age of Isolation and Incivility"
+    },
+    "58261060": {
+      "title": "Four Thousand Weeks",
+      "author": "Oliver Burkeman",
+      "search": "Four Thousand Weeks: Time Management for Mortals"
+    },
+    "54898389": {
+      "title": "The Almanack of Naval Ravikant",
+      "author": "Eric Jorgenson",
+      "search": "The Almanack of Naval Ravikant: A Guide to Wealth and Happiness"
+    },
+    "40392296": {
+      "title": "Free to Focus",
+      "author": "Michael Hyatt",
+      "search": "Free to Focus: A Total Productivity System to Achieve More by Doing Less"
+    },
+    "18114120": {
+      "title": "Thanks for the Feedback",
+      "author": "Douglas Stone",
+      "search": "Thanks for the Feedback: The Science and Art of Receiving Feedback Well"
+    },
+    "30649309": {
+      "title": "How to Get Unstuck",
+      "author": "Matt Perman",
+      "search": "How to Get Unstuck: Breaking Free from Barriers to Your Productivity"
+    },
+    "34787335": {
+      "title": "How to Think",
+      "author": "Alan Jacobs",
+      "search": "How to Think: A Survival Guide for a World at Odds"
+    },
+    "51181015": {
+      "title": "The Psychology of Money",
+      "author": "Morgan Housel"
+    },
+    "34600": {
+      "title": "The Treasure Principle",
+      "author": "Randy Alcorn",
+      "search": "The Treasure Principle: Unlocking the Secret of Joyful Giving (LifeChange Books)",
+      "edition": "0735290326"
+    },
+    "21413860": {
+      "title": "Basic Economics",
+      "author": "Thomas Sowell",
+      "search": "Basic Economics: A Common Sense Guide to the Economy"
+    },
+    "231148075": {
+      "title": "The Art of Spending Money",
+      "author": "Morgan Housel",
+      "search": "The Art of Spending Money: Simple Choices for a Richer Life"
+    },
+    "212806718": {
+      "title": "The 5 Types of Wealth",
+      "author": "Sahil Bloom",
+      "search": "The 5 Types of Wealth: A Transformative Guide to Design Your Dream Life"
+    },
+    "209455833": {
+      "title": "Main Street Millionaire",
+      "author": "Codie Sanchez",
+      "search": "Main Street Millionaire: How to Make Extraordinary Wealth Buying Ordinary Businesses"
+    },
+    "30646587": {
+      "title": "The Simple Path to Wealth",
+      "author": "J.L. Collins",
+      "search": "The Simple Path to Wealth: Your Road Map to Financial Independence and a Rich, Free Life"
+    },
+    "56343711": {
+      "title": "Empire of Pain",
+      "author": "Patrick Radden Keefe",
+      "search": "Empire of Pain: The Secret History of the Sackler Dynasty"
+    },
+    "50722115": {
+      "title": "Is This Anything?",
+      "author": "Jerry Seinfeld"
+    },
+    "37542581": {
+      "title": "The Spy and the Traitor",
+      "author": "Ben Macintyre",
+      "search": "The Spy and the Traitor: The Greatest Espionage Story of the Cold War"
+    },
+    "30508222": {
+      "title": "Shoe Dog",
+      "author": "Phil Knight",
+      "search": "Shoe Dog: A Memoir by the Creator of NIKE"
+    },
+    "59383617": {
+      "title": "Never Alone",
+      "author": "Bekele Shanko",
+      "search": "Never Alone: From Ethiopian Villager to Global Leader"
+    },
+    "59796964": {
+      "title": "Defenders of the West",
+      "author": "Raymond Ibrahim",
+      "search": "Defenders of the West: The Christian Heroes Who Stood Against Islam"
+    },
+    "219838010": {
+      "title": "Big Dumb Eyes",
+      "author": "Nate Bargatze",
+      "search": "Big Dumb Eyes: Stories from a Simpler Mind"
+    },
+    "40557902": {
+      "title": "In the Year of Our Lord",
+      "author": "Sinclair B. Ferguson",
+      "search": "In the Year of Our Lord: Reflections on Twenty Centuries of Church History"
+    },
+    "40163119": {
+      "title": "Say Nothing",
+      "author": "Patrick Radden Keefe",
+      "search": "Say Nothing: A True Story of Murder and Memory in Northern Ireland"
+    },
+    "61310629": {
+      "title": "Timothy Keller",
+      "author": "Collin Hansen",
+      "search": "Timothy Keller: His Spiritual and Intellectual Formation"
+    },
+    "45916267": {
+      "title": "Everything Sad Is Untrue",
+      "author": "Daniel Nayeri"
+    },
+    "108926": {
+      "title": "From Jerusalem to Irian Jaya",
+      "author": "Ruth A. Tucker",
+      "search": "From Jerusalem to Irian Jaya: A Biographical History of Christian Missions"
+    },
+    "283195": {
+      "title": "The Rise of Evangelicalism",
+      "author": "Mark A. Noll",
+      "search": "The Rise of Evangelicalism: The Age of Edwards, Whitefield and the Wesleys"
+    },
+    "35276688": {
+      "title": "Devil's Bargain",
+      "author": "Joshua Green",
+      "search": "Devil's Bargain: Steve Bannon, Donald Trump, and the Storming of the Presidency"
+    },
+    "17371027": {
+      "title": "Dad Is Fat",
+      "author": "Jim Gaffigan"
+    },
+    "8103680": {
+      "title": "The Unquenchable Flame",
+      "author": "Michael Reeves",
+      "search": "The Unquenchable Flame: Discovering the Heart of the Reformation"
+    },
+    "29467267": {
+      "title": "They Can't Kill Us All",
+      "author": "Wesley Lowery",
+      "search": "They Can't Kill Us All: Ferguson, Baltimore, and a New Era in America’s Racial Justice Movement"
+    },
+    "52592768": {
+      "title": "The Uncontrollability of the World",
+      "author": "Hartmut Rosa"
+    },
+    "1122912": {
+      "title": "Angels in the Architecture",
+      "author": "Douglas M. Jones III",
+      "search": "Angels in the Architecture: A Protestant Vision for Middle Earth"
+    },
+    "662925": {
+      "title": "Meditations",
+      "author": "Marcus Aurelius"
+    },
+    "61151486": {
+      "title": "The Toxic War on Masculinity",
+      "author": "Nancy R. Pearcey",
+      "search": "The Toxic War on Masculinity: How Christianity Reconciles the Sexes"
+    },
+    "25825420": {
+      "title": "The Abolition of Man",
+      "author": "C.S. Lewis"
+    },
+    "123266429": {
+      "title": "Life in the Negative World",
+      "author": "Aaron M. Renn",
+      "search": "Life in the Negative World: Confronting Challenges in an Anti-Christian Culture"
+    },
+    "58152486": {
+      "title": "God, Technology, and the Christian Life",
+      "author": "Tony Reinke"
+    },
+    "50173134": {
+      "title": "Apocalypse Never",
+      "author": "Michael Shellenberger",
+      "search": "Apocalypse Never: Why Environmental Alarmism Hurts Us All"
+    },
+    "56645981": {
+      "title": "San Fransicko",
+      "author": "Michael Shellenberger",
+      "search": "San Fransicko: Why Progressives Ruin Cities"
+    },
+    "50611052": {
+      "title": "The Rise and Triumph of the Modern Self",
+      "author": "Carl R. Trueman",
+      "search": "The Rise and Triumph of the Modern Self: Cultural Amnesia, Expressive Individualism, and the Road to Sexual Revolution"
+    },
+    "36556202": {
+      "title": "The Coddling of the American Mind",
+      "author": "Jonathan Haidt",
+      "search": "The Coddling of the American Mind: How Good Intentions and Bad Ideas Are Setting up a Generation for Failure"
+    },
+    "6594462": {
+      "title": "Amusing Ourselves to Death",
+      "author": "Neil Postman",
+      "search": "Amusing Ourselves to Death: Public Discourse in the Age of Show Business"
+    },
+    "31804439": {
+      "title": "12 Ways Your Phone Is Changing You",
+      "author": "Tony Reinke"
+    },
+    "40645445": {
+      "title": "Hollywood Worldviews",
+      "author": "Brian Godawa",
+      "search": "Hollywood Worldviews: Watching Films with Wisdom & Discernment"
+    },
+    "31138556": {
+      "title": "Homo Deus",
+      "author": "Yuval Noah Harari",
+      "search": "Homo Deus: A History of Tomorrow"
+    },
+    "125125430": {
+      "title": "How Should We Then Live?",
+      "author": "Francis A. Schaeffer",
+      "search": "How Should We Then Live? (text only) 50th(fiftieth) edition by F. A. Schaeffer,L. T. Dennis"
+    },
+    "200229817": {
+      "title": "Over Ruled",
+      "author": "Neil Gorsuch",
+      "search": "Over Ruled: The Human Toll of Too Much Law"
+    },
+    "204982725": {
+      "title": "Shepherds for Sale",
+      "author": "Megan Basham",
+      "search": "Shepherds for Sale: How Evangelical Leaders Traded the Truth for a Leftist Agenda"
+    },
+    "52419341": {
+      "title": "The Age of Entitlement",
+      "author": "Christopher Caldwell",
+      "search": "The Age of Entitlement: America Since the Sixties"
+    },
+    "197344422": {
+      "title": "The Boniface Option",
+      "author": "Andrew Isker",
+      "search": "The Boniface Option: A Strategy For Christian Counteroffensive in a Post-Christian Nation"
+    },
+    "58844848": {
+      "title": "The Life We're Looking For",
+      "author": "Andy Crouch",
+      "search": "The Life We're Looking For: Reclaiming Relationship in a Technological World"
+    },
+    "9778945": {
+      "title": "The Shallows",
+      "author": "Nicholas Carr",
+      "search": "The Shallows: What the Internet Is Doing to Our Brains"
+    },
+    "35138438": {
+      "title": "Love Thy Body",
+      "author": "Nancy R. Pearcey",
+      "search": "Love Thy Body: Answering Hard Questions about Life and Sexuality"
+    },
+    "28114110": {
+      "title": "The Inevitable",
+      "author": "Kevin Kelly",
+      "search": "The Inevitable: Understanding the 12 Technological Forces That Will Shape Our Future"
+    },
+    "33127125": {
+      "title": "The Vanishing American Adult",
+      "author": "Ben Sasse",
+      "search": "The Vanishing American Adult: Our Coming-of-Age Crisis—and How to Rebuild a Culture of Self-Reliance"
+    },
+    "236488540": {
+      "title": "The Life-Changing Art of Self-Brain Surgery",
+      "author": "W. Lee Warren",
+      "search": "The Life-Changing Art of Self-Brain Surgery: Connecting Neuroscience and Faith to Radically Transform Your Life"
+    },
+    "24945404": {
+      "title": "The Obesity Code",
+      "author": "Jason Fung",
+      "search": "The Obesity Code: Unlocking the Secrets of Weight Loss",
+      "edition": "B01C6D0LCK"
+    },
+    "61153739": {
+      "title": "Outlive",
+      "author": "Peter Attia",
+      "search": "Outlive: The Science & Art of Longevity"
+    },
+    "51168294": {
+      "title": "Fast, Feast, Repeat",
+      "author": "Gin Stephens",
+      "search": "Fast, Feast, Repeat: The Comprehensive Guide to Delay, Don't Deny® Intermittent Fasting",
+      "edition": "B0818B89T8"
+    },
+    "53240367": {
+      "title": "Metabolical",
+      "author": "Robert H. Lustig",
+      "search": "Metabolical: The Lure and the Lies of Processed Food, Nutrition, and Modern Medicine"
+    },
+    "171681821": {
+      "title": "The Anxious Generation",
+      "author": "Jonathan Haidt",
+      "search": "The Anxious Generation: How the Great Rewiring of Childhood Caused an Epidemic of Mental Illness"
+    },
+    "210083661": {
+      "title": "Blind Spots",
+      "author": "Marty Makary",
+      "search": "Blind Spots: When Medicine Gets It Wrong, and What It Means for Our Health"
+    },
+    "61167911": {
+      "title": "Beyond Bigger Leaner Stronger",
+      "author": "Michael Matthews",
+      "search": "Beyond Bigger Leaner Stronger: The Advanced Guide to Shattering Plateaus, Hitting PRs, and Getting Shredded"
+    },
+    "199391104": {
+      "title": "Dark Calories",
+      "author": "Cate Shanahan",
+      "search": "Dark Calories: How Vegetable Oils Destroy Our Health and How We Can Get It Back"
+    },
+    "11468377": {
+      "title": "Thinking, Fast and Slow",
+      "author": "Daniel Kahneman"
+    },
+    "49207255": {
+      "title": "Why We Get Sick",
+      "author": "Benjamin Bikman",
+      "search": "Why We Get Sick: The Hidden Epidemic at the Root of Most Chronic Disease―and How to Fight It"
+    },
+    "25049103": {
+      "title": "Bigger Leaner Stronger",
+      "author": "Michael Matthews",
+      "search": "Bigger Leaner Stronger: The Simple Science of Building the Ultimate Male Body"
+    },
+    "198332459": {
+      "title": "Bad Therapy",
+      "author": "Abigail Shrier",
+      "search": "Bad Therapy: Why the Kids Aren't Growing Up"
+    },
+    "43611499": {
+      "title": "The Body",
+      "author": "Bill Bryson",
+      "search": "The Body: A Guide for Occupants"
+    },
+    "6565837": {
+      "title": "Predictably Irrational",
+      "author": "Dan Ariely",
+      "search": "Predictably Irrational: The Hidden Forces That Shape Our Decisions"
+    },
+    "30753888": {
+      "title": "The Road Back to You",
+      "author": "Ian Morgan Cron",
+      "search": "The Road Back to You: An Enneagram Journey to Self-Discovery"
+    }
+  }
+}

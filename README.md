@@ -75,8 +75,17 @@ results. `/search/` still works for links, the 404 page, and readers without Jav
 export your library (My Books → Import and export → Export Library) and run:
 
 ```bash
-python3 scripts/build_books.py goodreads_library_export.csv   # writes data/goodreads.yaml
+python3 scripts/build_books.py goodreads_library_export.csv   # writes data/goodreads.json
 ```
+
+Keep the CSV outside the repository. The importer takes finished, four- or five-star
+books with a written review and no spoiler flag. It only writes the rating and review
+under the Goodreads book ID. For new titles, add title and author under that ID in
+`data/bookshelves.json` and add `gr-ID` to a shelf. For an existing book, set its
+`edition` to the original Amazon ID and keep that ID in the shelf. This preserves the
+blog excerpt and permalink. The importer reports unassigned titles and stops if a
+previously included review no longer qualifies. Cover motifs in `assets/js/book-art.js`
+use the same shelf keys. Unillustrated books use the author’s initials.
 
 ## Deploying
 
