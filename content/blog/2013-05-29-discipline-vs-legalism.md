@@ -38,7 +38,7 @@ The difference lies in our motivation.
 
 ## Legalism vs. Discipline
 
-Dr. Kent Hughes opened my eyes to the difference between discipline and legalism. He says in his book _Disciplines of a Godly Man_,
+Dr. Kent Hughes opened my eyes to the difference between discipline and legalism. He says in his book _[Disciplines of a Godly Man](https://www.amazon.com/dp/1433561301)_,
 
 > There is a universe of difference between the motivations behind legalism and discipline. Legalism says, &#8220;I will do this thing to gain merit with God,&#8221; while discipline says, “I will do this because I love God and want to please him.&#8221; Legalism is man-centered; discipline is God-centered.
 

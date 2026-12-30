@@ -38,7 +38,7 @@ Are they learning? Serving? Growing?
 Are you building leaders or followers?  
 Who could replace you tomorrow?
 
-Max De Pree says in _Leadership is an Art_, “Being a leader means…having the opportunity to make a meaningful difference in the lives of those who permit leaders to lead.”
+Max De Pree says in _[Leadership is an Art](https://www.amazon.com/dp/0385512465)_, “Being a leader means…having the opportunity to make a meaningful difference in the lives of those who permit leaders to lead.”
 
 **You can serve people without loving them, but you cannot love people without serving them.**
 

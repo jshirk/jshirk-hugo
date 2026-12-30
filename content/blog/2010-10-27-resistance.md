@@ -58,6 +58,6 @@ I knew I had to tell you (yes **you,** on Facebook, checking your email) that to
 
 Don't go to another website. Don't tweet another link. Don't walk to the water cooler to see if the Dixie cups need to be replaced.
 
-> Fear is good. Like self-doubt, fear is an indicator. Fear tells us what we have to do. &#8211; Steven Pressfield, _The War of Art_
+> Fear is good. Like self-doubt, fear is an indicator. Fear tells us what we have to do. &#8211; Steven Pressfield, _[The War of Art](https://www.amazon.com/dp/1936891026)_
 
 **Today, do something you're scared to do. It won't be easy, but few things that are worth doing ever are.**

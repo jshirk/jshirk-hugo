@@ -19,7 +19,7 @@ Busyness is cool. It's a sign of importance. It says, &#8220;I have a demanding 
 
 [![Kevin DeYoung’s Crazy Busy cover, with a running figure on a green background.](/images/crazy-busy.jpeg)](https://jshirk.com/blog/crazy-busy/)
 
-[Kevin DeYoung](http://thegospelcoalition.org/blogs/kevindeyoung/), one of my favorite authors, has written a &#8220;mercifully short book&#8221; about busyness–_[Crazy Busy](http://goo.gl/CIrZzh)._
+[Kevin DeYoung](http://thegospelcoalition.org/blogs/kevindeyoung/), one of my favorite authors, has written a &#8220;mercifully short book&#8221; about busyness–_[Crazy Busy](https://www.amazon.com/dp/1433533383)._
 
 I appreciate DeYoung because although he's significantly smarter than me, he writes in a clear way, with well-thought-through concepts that get to the heart of the matter. He's not afraid to share his own journey and struggles, which line the pages of _Crazy Busy_ in an honest and helpful way.
 

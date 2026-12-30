@@ -20,7 +20,7 @@ The thing about each day you wake up is that it's more important than yesterday 
 
 ## The 11 Things
 
-**1. Prioritize.** Before you go to bed or immediately after you wake up, decide what's most important for you to do that day. Pick three things, your most important tasks (MITs, borrowed from Leo Babauta's &#8220;[The Power of Less&#8221;](http://thepowerofless.com/)), and make sure you take care of them. I've noted this principle before, and here I am saying it again&#8211;it's incredibly effective.
+**1. Prioritize.** Before you go to bed or immediately after you wake up, decide what's most important for you to do that day. Pick three things, your most important tasks (MITs, borrowed from Leo Babauta's &#8220;[The Power of Less&#8221;](https://www.amazon.com/dp/1401309704)), and make sure you take care of them. I've noted this principle before, and here I am saying it again&#8211;it's incredibly effective.
 
 **2. Encourage.** A day that matters more isn't all about you. Give someone a call, send them a text or email, write on their wall, tweet them, or write them a handwritten thank-you note (yes, people still do that) and tell them you're thinking about or praying for them. It's unbelievable how much people appreciate things like that. Simply tell them you're thankful for their friendship.
 

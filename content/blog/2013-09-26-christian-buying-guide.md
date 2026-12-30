@@ -68,7 +68,7 @@ Praying for peace in making a decision is easy. Being obedient when God says &#8
 
 ### What are the residual and hidden costs of this purchase?
 
-I love how Randy Alcorn talks about purchases in _The Treasure Principle_. Here's a brief paraphrase. He says buying a new TV doesn't just cost a few hundred dollars. It also means he'll probably want some type of cable subscription (or today, _Netflix_ or _Amazon Prime_ for streaming videos). It will likely lead to him spending more time in front of a tube instead of with his family or with the Lord. There's the cost of time in researching the best TV for the price, getting it home, and getting it mounted on the wall. It's not just a $300 (or $500 or $1,000) purchase.
+I love how Randy Alcorn talks about purchases in _[The Treasure Principle](https://www.amazon.com/dp/0735290326)_. Here's a brief paraphrase. He says buying a new TV doesn't just cost a few hundred dollars. It also means he'll probably want some type of cable subscription (or today, _Netflix_ or _Amazon Prime_ for streaming videos). It will likely lead to him spending more time in front of a tube instead of with his family or with the Lord. There's the cost of time in researching the best TV for the price, getting it home, and getting it mounted on the wall. It's not just a $300 (or $500 or $1,000) purchase.
 
 There are many hidden and residual costs that we rarely consider. Think about the cost of your time and other expenses that must be considered with this purchase.
 

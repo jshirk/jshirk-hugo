@@ -12,7 +12,7 @@ categories:
 ---
 Are you overwhelmed with fear?  Fear of natural catastrophes?  Fear of the unknown?  Fear of life after death?
 
-Max Lucado’s latest piece of outright artwork, _Fearless_, gives you reason to cast away your fears.  In the book, fear is exposed for what it really is: an opportunity to strengthen your faith and overcome the unwarranted sensation that makes us check under the bed for the boogie monster.
+Max Lucado’s latest piece of outright artwork, _[Fearless](https://www.amazon.com/dp/0849946395)_, gives you reason to cast away your fears.  In the book, fear is exposed for what it really is: an opportunity to strengthen your faith and overcome the unwarranted sensation that makes us check under the bed for the boogie monster.
 
 ![Max Lucado’s Fearless cover showing a figure on a pier.](/images/fearless-max-lucado.jpeg) 
 

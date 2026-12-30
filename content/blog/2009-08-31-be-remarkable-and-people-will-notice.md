@@ -14,7 +14,7 @@ categories:
 ---
 We are bombarded with advertising from all angles every day.  Television.  Radio.  Billboards.  Magazines. Web.  Our lives are saturated with messages telling us what detergent to buy or why we need a Snuggie ([for our dog](https://www.snuggiefordogs.com/)).
 
-In his book _[Purple Cow](http://www.sethgodin.com/purple/)_ (which is absolutely _filled with truth_ and will certainly be mentioned in many posts to come), [Seth Godin](http://www.sethgodin.com) points out that advertising today isn’t as effective as it was 30 years ago.  Marketing an ordinary product with tons of great ads doesn’t cut it anymore.
+In his book _[Purple Cow](https://www.amazon.com/dp/1591843170)_ (which is absolutely _filled with truth_ and will certainly be mentioned in many posts to come), [Seth Godin](http://www.sethgodin.com) points out that advertising today isn’t as effective as it was 30 years ago.  Marketing an ordinary product with tons of great ads doesn’t cut it anymore.
 
 <p style="text-align:center;">
   ![A purple and black cow standing in a green field.](/images/277887.jpg)

@@ -61,7 +61,7 @@ I posted [my 2013 reading list][13] and I'm wading through everything from theol
 
 ## **Connect with friends and family**
 
-Drop by and spend time with your parents. Or Skype them if they live in another country. Email a friend from college and set up a time to talk. The best way to stay on top of this is creating a ping list (which I learned about from _Never Eat Alone_ by Keith Ferrazzi). It's simply a list of people in all of your different social circles&#8211;family, friends, schoolmates, old roommates, business contacts, etc. that you want to stay connected to. You can do that by sending a text, tweet or email here and there to stay connected. Which reminds me, I need to update my own ping list and do a better job of initiating with old friends.
+Drop by and spend time with your parents. Or Skype them if they live in another country. Email a friend from college and set up a time to talk. The best way to stay on top of this is creating a ping list (which I learned about from _[Never Eat Alone](https://www.amazon.com/dp/0385346654)_ by Keith Ferrazzi). It's simply a list of people in all of your different social circles&#8211;family, friends, schoolmates, old roommates, business contacts, etc. that you want to stay connected to. You can do that by sending a text, tweet or email here and there to stay connected. Which reminds me, I need to update my own ping list and do a better job of initiating with old friends.
 
 ## **Start a blog**
 

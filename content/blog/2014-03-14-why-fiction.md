@@ -49,22 +49,22 @@ What would a post about the sweetness of fiction be without a few recommendation
 
 ### The Chronicles of Narnia – C.S. Lewis
 
-Clive tells stories in 150 pages that it takes less pithy authors twice the word count to write. His imagery is _rich_. You'll be checking all your wardrobes for entries into Narnia after this series.
+Clive tells stories in 150 pages that it takes less pithy authors twice the word count to write. His imagery is _rich_. You'll be checking all your wardrobes for entries into [Narnia](https://www.amazon.com/dp/0061992887) after this series.
 
 ### The Mark of the Lion – Francine Rivers
 
-Talk about historical accuracy. Wowzers. Francine has won awards for the realism in her books, and this series is captivating, and will make you want to read the Bible. Hadassah's story of faith in the midst of persecution in Rome is inspiring in every sense.
+Talk about historical accuracy. Wowzers. Francine has won awards for the realism in her books, and [this series](https://www.amazon.com/dp/0842339523) is captivating, and will make you want to read the Bible. Hadassah's story of faith in the midst of persecution in Rome is inspiring in every sense.
 
 ### The Ashtown Burials – N.D. Wilson
 
-N.D. Wilson is one of my new favorite authors. This current trilogy (my bet is it'll be expanded well beyond that) is entertaining and captivating. The way he weaves his faith throughout the books is akin to Lewis. Dive into the story of Cyrus and Antigone Smith as they're exposed to a whole new world of exploration and battling a host of transmortals and evil scientists.
+N.D. Wilson is one of my new favorite authors. This [current trilogy](https://www.amazon.com/dp/0375864393) (my bet is it'll be expanded well beyond that) is entertaining and captivating. The way he weaves his faith throughout the books is akin to Lewis. Dive into the story of Cyrus and Antigone Smith as they're exposed to a whole new world of exploration and battling a host of transmortals and evil scientists.
 
 ### The Hunger Games – Suzanne Collins {#the-hunger-games--susan-collins}
 
-I'm a sucker for dystopian meltdowns. Humanity's fallen condition rings loudly throughout the series where kids are forced to battle other kids to the death.
+I'm a sucker for dystopian meltdowns. Humanity's fallen condition rings loudly throughout [the series](https://www.amazon.com/dp/0439023521) where kids are forced to battle other kids to the death.
 
 ### Divergent – Veronica Roth
 
-Lots of Christian undertones throughout this series that is just as good as the Hunger Games. Tris's struggle with identity, family vs. faction and her bravery in the midst of fear in a world that says you are most defined by a single trait is fascinating. Sacrifice, purpose of life, reconciliation, battling ethnocentrism–a whole lot of messages cloaked in teen fiction.
+Lots of Christian undertones throughout [this series](https://www.amazon.com/dp/0062024035) that is just as good as the Hunger Games. Tris's struggle with identity, family vs. faction and her bravery in the midst of fear in a world that says you are most defined by a single trait is fascinating. Sacrifice, purpose of life, reconciliation, battling ethnocentrism–a whole lot of messages cloaked in teen fiction.
 
 ## Question: Do you read fiction? Why? What are your favorite fiction books?

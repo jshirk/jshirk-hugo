@@ -14,7 +14,7 @@ tags:
   - prayer
 
 ---
-I've mentioned to a number of friends what a significant impact the book _A Praying Life_ by Paul Miller has had on me in the last three months. It's now the book I recommend and give away the most often. God used it in significant ways to change me and draw me to Jesus.
+I've mentioned to a number of friends what a significant impact the book _[A Praying Life](https://www.amazon.com/dp/1631466836)_ by Paul Miller has had on me in the last three months. It's now the book I recommend and give away the most often. God used it in significant ways to change me and draw me to Jesus.
 
 [![A Praying Life cover showing waves crashing around rocks.](/images/a-praying-life.jpeg)](https://jshirk.com/blog/a-praying-life/)
 

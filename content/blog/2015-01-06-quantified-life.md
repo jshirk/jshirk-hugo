@@ -20,7 +20,7 @@ Here are a few things I’m tracking this year and how I’m doing it. <!--more-
 
 ### Budgeting
 
-YNAB
+[YNAB](https://www.ynab.com/)
 
 **If someone on a playground said, “If you love YNAB so much, why don’t you marry it?” I’d be able to say “I’m happily married, thank you very little,” and potentially make a case for human-software marriages not being healthy or legal, but beyond those rebuttals, that bully would have a case.**
 

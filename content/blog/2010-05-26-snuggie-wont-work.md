@@ -20,7 +20,7 @@ It's deflating.
 
 ### Overhyped Advertising + Underdelivered Product Quality = Vows Against TV Products and Nightmares About Billy Mays.
 
-In [ReWork](http://37signals.com/rework/) by the founders of [37 Signals](http://37signals.com) Jason Fried and David Hansson there is a blurb on being &#8220;At Home Good&#8221;. Essentially, it's the idea that a product may not be as flashy as others when you first come across it, but after spending time with that product, you can't help but realize how remarkable it is.
+In [ReWork](https://www.amazon.com/dp/0307463745) by the founders of [37 Signals](http://37signals.com) Jason Fried and David Hansson there is a blurb on being &#8220;At Home Good&#8221;. Essentially, it's the idea that a product may not be as flashy as others when you first come across it, but after spending time with that product, you can't help but realize how remarkable it is.
 
 When a product doesn't deliver and is just bought on the basis of sketchy marketing, it's simply in-media good. It seems good when the media presents it the first time around, but when it comes down to it, it's more smoke and mirrors than quality.
 

@@ -14,7 +14,7 @@ Oprah gets to tell everyone what her favorite things are, so I thought I'd do th
 
 At some point in a man's life, he realizes that holes in socks are inevitable and so continuing to pay for socks that are going to get holes in them is a bit of an endless cycle of disappointment. That is, until that man discovers [Darn Tough Socks](https://darntough.com). These merino wool socks aren't cheap (around $20 a pair), but they have a _lifetime_ warranty. I've gotten holes in a few pairs, I ship them back to Darn Tough and they give me a credit to get new replacement socks. You'd think you'd save money with this system, but I've found it's hard to stop buying these socks because they're just that good. They feel and look great and the merino wool keeps your feet drier and significantly less _funky_ smelling.
 
-My favorite low cuts are the [No Show Lightweight Hiking Sock](https://darntough.com/products/mens-merino-wool-light-hiker-no-show-lightweight-hiking-socks?variant=37874213224634) and my favorite calf height are the [Hiker Boot Midweight Hiking](https://darntough.com/products/mens-merino-wool-hiker-boot-midweight-hiking-socks).
+My favorite low cuts are the [No Show Lightweight Hiking Sock](https://www.amazon.com/dp/B0B69MRKY1) and my favorite calf height are the [Hiker Boot Midweight Hiking](https://darntough.com/products/mens-merino-wool-hiker-boot-midweight-hiking-socks).
 
 {{< figure src="/images/darn-tough-socks.jpeg" alt="Darn Tough Socks" >}}
 

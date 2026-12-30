@@ -68,7 +68,7 @@ A few of my favorite resources are:
 
 ### 5. Read Solid Apologetic Books
 
-Mere Christianity by C.S. Lewis and The Reason for God by Tim Keller are a couple of my favorite books because they do such a good job of explaining the rationale behind our faith and provide tons of analogies.
+[Mere Christianity](https://www.amazon.com/dp/0060652926) by C.S. Lewis and [The Reason for God](https://www.amazon.com/dp/1594483493) by Tim Keller are a couple of my favorite books because they do such a good job of explaining the rationale behind our faith and provide tons of analogies.
 
 Really smart Christians think about really hard questions and then write books about the answers. That's great news for us.
 

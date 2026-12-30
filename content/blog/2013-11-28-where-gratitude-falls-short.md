@@ -10,7 +10,7 @@ categories:
 ---
 It's practically a requirement to write major posts for major holidays. I'm not sure who collects the unwritten rules of the blogosphere, but I know for certain that one of those rules is that bloggers _must_ write posts about their overwhelming gratitude and thankful hearts on Thanksgiving.
 
-I've expressed my gratitude [here](https://jshirk.com/blog/blessed/) before. Instead of a traditional gratitude post, I thought I'd share a revolutionary thought I've been learning from John Piper in his book _Future Grace_.
+I've expressed my gratitude [here](https://jshirk.com/blog/blessed/) before. Instead of a traditional gratitude post, I thought I'd share a revolutionary thought I've been learning from John Piper in his book _[Future Grace](https://www.amazon.com/dp/1601424299)_.
 
 Gratitude doesn't function properly when it is forced to look forward.
 
