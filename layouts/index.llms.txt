@@ -5,7 +5,7 @@
 {{ site.Data.home.headline }}
 
 ## Start here
-{{ range slice "/start-here" "/about" "/archive" "/tools" -}}
+{{ range slice "/start-here" "/about" "/archive" "/tools" "/books" -}}
   {{- with site.GetPage . -}}
     {{- template "llms-link" (dict "page" . "description" (partial "description.html" .)) -}}
   {{- end -}}

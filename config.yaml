@@ -88,6 +88,9 @@ menu:
     - name: "Tools"
       pageRef: /tools
       weight: 5
+    - name: "Books"
+      pageRef: /books
+      weight: 5
     - name: "About"
       pageRef: /about
       weight: 6

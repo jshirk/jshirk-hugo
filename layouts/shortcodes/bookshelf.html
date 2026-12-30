@@ -1,0 +1,53 @@
+{{- /* Books from data/books.yaml, then the ones from a Goodreads export (data/goodreads.yaml).
+       A spine links to its review, and CSS shows the review that was picked (assets/css/extended/books.css). */ -}}
+{{- $bySlug := partialCached "blog-by-slug.html" site }}
+{{- $page := .Page.RelPermalink }}
+{{- $shelves := site.Data.books }}
+{{- with site.Data.goodreads }}{{ $shelves = . | append $shelves }}{{ end }}
+{{- $count := 0 }}
+<div class="bookcase" id="every-review">
+{{- range $shelf := $shelves }}
+  <section class="shelf" aria-labelledby="shelf-{{ .id }}">
+    <h2 id="shelf-{{ .id }}">{{ .title }}</h2>
+    <ul class="spines">
+      {{- range $i, $book := .books }}
+      {{- $count = add $count 1 }}
+      {{- $key := md5 .title }}
+      <li><a href="{{ $page }}#{{ .title | anchorize }}" class="spine tone-{{ mod (add $i (len $shelf.id)) 6 }}" style="--h:{{ add 74 (mod (int (printf "0x%s" (substr $key 0 4))) 27) }}%">{{ .spine | default .title }}</a></li>
+      {{- end }}
+    </ul>
+    {{- range .books }}
+    {{- $id := .title | anchorize }}
+    {{- $post := false }}
+    {{- with .post }}
+      {{- $post = partial "curated-article.html" (dict "articles" $bySlug "slug" . "source" "data/books.yaml") }}
+    {{- end }}
+    {{- if and $post (not (in (partial "books/normal.html" $post.Plain) (partial "books/normal.html" .line))) }}
+      {{- errorf "data/books.yaml: %q isn't in the article %s: %s" .title .post .line }}
+    {{- end }}
+    <article class="book{{ if .pick }} is-pick{{ end }}" id="{{ $id }}">
+      <h3>{{ .title }}</h3>
+      <p class="book-author">by {{ .author }}{{ with .rating }} · <span role="img" aria-label="{{ . }} out of 5 stars">{{ strings.Repeat . "★" }}</span>{{ end }}</p>
+      {{- with .line }}
+      <blockquote>
+        {{- range split . "\n" }}{{ with strings.TrimSpace . }}
+        <p>{{ . }}</p>
+        {{- end }}{{ end }}
+      </blockquote>
+      {{- end }}
+      <p class="book-links">
+        {{- if and $post (not $post.Params.retired) }}
+        <a href="{{ $post.RelPermalink }}">{{ $post.Title }}</a>
+        {{- else if eq .source "goodreads" }}
+        <a href="https://www.goodreads.com/user/show/17519772-jordan-shirkman">My review on Goodreads</a>
+        {{- end }}
+        {{- with .amazon }}
+        <a href="https://www.amazon.com/dp/{{ . }}?tag={{ site.Data.amazon.tag }}" rel="sponsored">Find it on Amazon</a>
+        {{- end }}
+      </p>
+    </article>
+    {{- end }}
+  </section>
+{{- end }}
+</div>
+<p class="shelf-more"><a href="{{ $page }}#every-review">Show all {{ $count }} reviews</a> <a href="https://www.goodreads.com/user/show/17519772-jordan-shirkman">See what I’m reading on Goodreads</a></p>

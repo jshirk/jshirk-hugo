@@ -1,0 +1,307 @@
+# The bookshelf (content/books.md, layouts/shortcodes/bookshelf.html).
+#
+# Each book: title, author, amazon (the ISBN-10 or ASIN of an edition whose Amazon page was
+# checked), post (the slug of the article it comes from) and line: Jordan's own words,
+# copied from that article. The build fails if the article doesn't contain the line.
+# `spine` is a shorter title for the shelf. `pick: true` marks the review shown first on a shelf.
+# `source: goodreads` marks a review from Goodreads instead of an article.
+#
+# Books read since then come from data/goodreads.yaml, written by scripts/build_books.py.
+- id: stories
+  title: Stories
+  books:
+    - title: Theo of Golden
+      author: Allen Levi
+      amazon: "1668236516"
+      source: goodreads
+      pick: true
+      line: |-
+        What's one more line added to the chorus of praise this book has already deservedly received?
+        I don't know that I'd ever had a feeling I'd love a book so much within the first 30 or so pages, but I did with Theo of Golden.
+        I don't think I've ever wept at the beauty of a book when it ended, but I did with Theo of Golden.
+        I don't think I've ever wanted to so emulate a person from a piece of fiction, but I did with Theo of Golden.
+        A gift to all who read it and an inspiration for us all to live more like Theo of Golden.
+    - title: The Chronicles of Narnia
+      author: C. S. Lewis
+      amazon: "0061992887"
+      post: why-fiction
+      line: Clive tells stories in 150 pages that it takes less pithy authors twice the word count to write. His imagery is rich. You'll be checking all your wardrobes for entries into Narnia after this series.
+    - title: The Mark of the Lion
+      author: Francine Rivers
+      amazon: "0842339523"
+      post: why-fiction
+      line: Francine has won awards for the realism in her books, and this series is captivating, and will make you want to read the Bible.
+    - title: The Ashtown Burials
+      author: N. D. Wilson
+      amazon: "0375864393"
+      post: why-fiction
+      line: This current trilogy (my bet is it'll be expanded well beyond that) is entertaining and captivating. The way he weaves his faith throughout the books is akin to Lewis.
+    - title: All the Light We Cannot See
+      author: Anthony Doerr
+      amazon: "1476746583"
+      post: 2016-reading-challenge
+      line: Doerr crafted some of the most incredibly descriptive prose I’ve ever read, and the story is a simultaneously heart-wrenching and beautiful picture of humanity.
+    - title: The Hunger Games
+      author: Suzanne Collins
+      amazon: "0439023521"
+      post: why-fiction
+      line: I'm a sucker for dystopian meltdowns.
+    - title: Divergent
+      author: Veronica Roth
+      amazon: "0062024035"
+      post: why-fiction
+      line: Tris's struggle with identity, family vs. faction and her bravery in the midst of fear in a world that says you are most defined by a single trait is fascinating.
+    - title: The Damascus Countdown
+      author: Joel C. Rosenberg
+      amazon: "1414319711"
+      post: 2016-reading-challenge
+      line: I’m not sure his interpretations of some biblical prophecies are completely accurate, but he writes captivating Christian thrillers.
+    - title: The Third Target
+      author: Joel C. Rosenberg
+      amazon: "1414336284"
+      post: 2016-reading-challenge
+      line: One of my favorite Rosenberg books.
+
+- id: faith
+  title: Theology
+  books:
+    - title: Knowing God
+      author: J. I. Packer
+      amazon: 083081650X
+      post: best-books-of-2012
+      pick: true
+      line: Mind-blowing. Packer so clearly and concisely makes a case for every chapter, and it's hard to walk away disagreeing with him because he's biblically backed up every word. The chapter on adoption into God's family is worth the price on its own. I'm fairly certain I drained an entire pen underlining this classic work.
+    - title: A Praying Life
+      author: Paul E. Miller
+      amazon: "1631466836"
+      post: a-praying-life
+      line: It's now the book I recommend and give away the most often. God used it in significant ways to change me and draw me to Jesus.
+    - title: Mere Christianity
+      author: C. S. Lewis
+      amazon: "0060652926"
+      post: answering-question
+      line: Mere Christianity by C.S. Lewis and The Reason for God by Tim Keller are a couple of my favorite books because they do such a good job of explaining the rationale behind our faith and provide tons of analogies.
+    - title: The Reason for God
+      author: Timothy Keller
+      amazon: "1594483493"
+      post: answering-question
+      line: Mere Christianity by C.S. Lewis and The Reason for God by Tim Keller are a couple of my favorite books because they do such a good job of explaining the rationale behind our faith and provide tons of analogies.
+    - title: Living by the Book
+      author: Howard Hendricks
+      amazon: "0802495389"
+      post: best-books-of-2012
+      line: Flat out the best book I've come across on studying the Bible.
+    - title: Surprised by Hope
+      author: N. T. Wright
+      amazon: "0062089978"
+      post: best-books-of-2012
+      line: Wright is captivating. I couldn't wait to open up another book by him. Surprised by Hope is all about the resurrection and what that means for our lives.
+    - title: Knowledge of the Holy
+      author: A. W. Tozer
+      amazon: "0060684127"
+      post: best-books-of-2012
+      line: The shortest piece on the list, and the most bang for your buck. It amazed me how succinctly and precisely Tozer laid out God's attributes and clearly painted a picture of the invisible God. It stirred my love for the Lord big time.
+    - title: The Explicit Gospel
+      author: Matt Chandler
+      amazon: "1433542110"
+      post: best-books-of-2012
+      line: "The main message is something all Christians need to remember: don't take clearly spelling out the gospel for granted."
+    - title: What Is the Mission of the Church?
+      author: Kevin DeYoung and Greg Gilbert
+      amazon: "1433526905"
+      post: best-books-of-2012
+      line: A well-researched and well-argued case for what God expects of His people.
+    - title: The Finishers
+      author: Roger Hershey
+      amazon: B007S02NVY
+      post: best-books-of-2012
+      line: With every page, I felt like Roger was telling me story after story of how to walk with Jesus.
+    - title: Crazy Busy
+      author: Kevin DeYoung
+      amazon: "1433533383"
+      post: crazy-busy
+      line: The book greatly ministered to me and for the couple hours it takes to blaze through it, it's worth the time (if you can make it in the midst of your busy schedule).
+    - title: Crazy Love
+      author: Francis Chan
+      amazon: "1434705943"
+      post: invest-in-people
+      line: In his book Crazy Love (which I can’t recommend highly enough), Francis Chan started the second chapter, “You might die before you finish this chapter.”
+    - title: "Prayer: Experiencing Awe and Intimacy with God"
+      spine: Prayer
+      author: Timothy Keller
+      amazon: B00INIXGIO
+      post: luther-meditation
+      line: I’m currently making my way through Timothy Keller’s excellent book Prayer. One idea that I’ve already put into practice comes from our Reforming friend Martin Luther.
+    - title: Walking with God Through Pain and Suffering
+      spine: Walking with God Through Pain
+      author: Timothy Keller
+      amazon: "0525952454"
+      post: reflecting-on-the-year
+      line: I raced to finish book number 40 (Walking with God Through Pain and Suffering by Timothy Keller) just before the year-end.
+    - title: Future Grace
+      author: John Piper
+      amazon: "1601424299"
+      post: where-gratitude-falls-short
+      line: I thought I'd share a revolutionary thought I've been learning from John Piper in his book Future Grace.
+    - title: Disciplines of a Godly Man
+      author: R. Kent Hughes
+      amazon: "1433561301"
+      post: discipline-vs-legalism
+      line: Dr. Kent Hughes opened my eyes to the difference between discipline and legalism.
+    - title: Awe
+      author: Paul David Tripp
+      amazon: "1433547074"
+      post: 2016-reading-challenge
+      line: Tripp says our problem with worship is that we aren’t in awe of God and his love for us, so we look to other things (money, sex, relationships, work) for temporary satisfaction. I agree with the premise and recommend the book because I see the battle happening for my awe daily in my own life.
+    - title: Fool’s Talk
+      author: Os Guinness
+      amazon: "0830836993"
+      post: 2016-reading-challenge
+      line: Fairly intellectual, but a helpful guide on evangelism in a pluralistic, postmodern world.
+    - title: Fearless
+      author: Max Lucado
+      amazon: "0849946395"
+      post: book-it-fearless
+      line: It challenged me to view fear in a whole new light—to approach it with confidence and courage.
+
+- id: work
+  title: Work and habits
+  books:
+    - title: What’s Best Next
+      author: Matt Perman
+      amazon: "0310494222"
+      post: whats-best-next
+      pick: true
+      line: His book is a treat through and through, and I'll be referencing, re-reading, and recommending it for years to come.
+    - title: Getting Things Done
+      author: David Allen
+      amazon: "0142000280"
+      post: gtd
+      line: The system is remarkable, and while the book content is a bit dry, I think it’s worth the read if you’re looking for a complete system for improving productivity, lowering your stress and becoming a superhero at accomplishing tasks and goals.
+    - title: Atomic Habits
+      author: James Clear
+      amazon: "0735211299"
+      post: iterating
+      line: It's not hard to add something small (what James Clear calls "habit stacking" in his fantastic book Atomic Habits) to something you already do, like saying, "After I start the coffee maker, I will do 10 push-ups."
+    - title: The Power of Habit
+      author: Charles Duhigg
+      amazon: 081298160X
+      post: guitar-and-learning
+      line: If you're interested in habits, I recommend The Power of Habit. The audiobook version is fantastic.
+    - title: The Sweet Spot
+      author: Christine Carter
+      amazon: "0553392042"
+      post: build-habits
+      line: That was a huge paradigm shift for me. If I’m only doing something occasionally, with no clear trigger, it’s a to-do item, not a habit.
+    - title: The Dip
+      author: Seth Godin
+      amazon: "1591841666"
+      post: guitar-and-learning
+      line: Seth Godin wrote a tiny, powerful book called The Dip. The idea is simple. There comes a point in doing everything where it gets really hard–and you have to decide if you want to work really hard to push through or if you should just give up because it's not worth it.
+    - title: The First 20 Hours
+      author: Josh Kaufman
+      amazon: "1591845556"
+      post: guitar-and-learning
+      line: A helpful book on the beginning stages of learning anything and how to maximize your first steps in acquiring skills is The First 20 Hours by Josh Kaufman.
+    - title: Do Over
+      author: Jon Acuff
+      amazon: "1591847613"
+      post: 2016-reading-challenge
+      line: Acuff melds helpfulness and humor in an amazing way. I was highlighting like a madman and note-taking nonstop in this book about taking charge of your career, and laughing the whole way through. I’ve already given this one away as a gift.
+    - title: Triggers
+      author: Marshall Goldsmith
+      amazon: "0804141231"
+      post: 2016-reading-challenge
+      line: Chock-full of “of course!” wisdom on changing habits and behavior, but helpful because of the sheer simplicity.
+    - title: Death by Meeting
+      author: Patrick Lencioni
+      amazon: "0787968056"
+      post: the-two-keys-to-make-your-meetings-suck-less
+      line: I can't recommend it highly enough.
+    - title: Purple Cow
+      author: Seth Godin
+      amazon: "1591843170"
+      post: be-remarkable-and-people-will-notice
+      line: absolutely filled with truth
+
+- id: money
+  title: Money
+  books:
+    - title: Money, Possessions, and Eternity
+      author: Randy Alcorn
+      amazon: "0842353607"
+      post: best-books-of-2012
+      pick: true
+      line: Nearly exhaustive on the topic of Christian stewardship–one of my favorite topics. Alcorn walks through everything from income to budgets to leaving inheritances. He will undoubtedly challenge some of your current thinking and convictions.
+    - title: The Treasure Principle
+      author: Randy Alcorn
+      amazon: "0735290326"
+      post: christian-buying-guide
+      line: I love how Randy Alcorn talks about purchases in The Treasure Principle.
+    - title: More Than Enough
+      author: Dave Ramsey
+      amazon: "0142000477"
+      post: best-books-of-2012
+      line: This is one of his shorter books, but it's still chock-full of lots of solid principles on money management.
+    - title: Financial Peace Revisited
+      spine: Financial Peace
+      author: Dave Ramsey
+      amazon: "0670032085"
+      post: budgeting-for-twentys
+      line: If you want to start using the Dave Ramsey system but can’t take the Financial Peace class, I suggest buying and reading Financial Peace Revisited as soon as possible.
+
+- id: people
+  title: People and everyday life
+  books:
+    - title: How to Win Friends and Influence People
+      spine: How to Win Friends
+      author: Dale Carnegie
+      amazon: "0671027034"
+      post: book-it-how-to-win-friends-and-influence-people
+      pick: true
+      line: If I had a list of books that should be required reading for all human beings, How to Win Friends and Influence People would be at the top.
+    - title: A Neglected Grace
+      author: Jason Helopoulos
+      amazon: "1781912033"
+      post: family-worship
+      line: It was a major encouragement to me and my wife, and Helopoulos clearly spells out the sweet grace of worshipping together, as a family, regularly, and how to do it, practically.
+    - title: Never Eat Alone
+      author: Keith Ferrazzi
+      amazon: "0385346654"
+      post: destroy-boredom
+      line: The best way to stay on top of this is creating a ping list (which I learned about from Never Eat Alone by Keith Ferrazzi).
+    - title: Ultramarathon Man
+      author: Dean Karnazes
+      amazon: "1585422789"
+      post: fitness-friday-ultramarathon-man
+      line: It’s an inspiring tale about overcoming rational limits in an effort to physically and mentally push yourself beyond what you could ever imagine.
+    - title: Steve Jobs
+      author: Walter Isaacson
+      amazon: "1451648537"
+      post: best-books-of-2012
+      line: His quotes on faith broke my heart, but it's a great picture inside the mind of a man who changed the world.
+    - title: The Speechwriter
+      author: Barton Swaim
+      amazon: "1476769923"
+      post: 2016-reading-challenge
+      line: You’ll laugh a lot but probably walk away from the inside view of a political office with a more jaded perspective.
+    - title: Stuff Matters
+      author: Mark Miodownik
+      amazon: "0544483944"
+      post: 2016-reading-challenge
+      line: Miodownik’s passion for the seemingly mundane (like paper and concrete) helps you appreciate the simple stuff we take for granted.
+    - title: Future Crimes
+      author: Marc Goodman
+      amazon: "0385539002"
+      post: 2016-reading-challenge
+      line: Eye-opening and fear-inducing, and if you don’t have eternal hope for the future, well, I don’t know how you make it through this one without being entirely freaked out and saddened at the state of our world.
+    - title: The Obesity Code
+      author: Jason Fung
+      amazon: B01C6D0LCK
+      post: intermittent-fasting
+      line: If you’re more into the science angle and what’s happening biologically, check out Dr. Jason Fung’s The Obesity Code.
+    - title: Feast. Fast. Repeat.
+      author: Gin Stephens
+      amazon: B0818B89T8
+      post: intermittent-fasting
+      line: If you want to get into the nuts and bolts of how to fast, I recommend Gin Stephens' book Feast. Fast. Repeat.
