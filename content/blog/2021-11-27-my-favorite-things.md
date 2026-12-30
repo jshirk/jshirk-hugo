@@ -42,7 +42,7 @@ My most used is the [flagship size blank journal](https://baronfig.com/tools/con
 
 ### [YNAB](https://www.ynab.com/referral?ref=hjtGScdNtYEwmP9n)
 
-We've been zero-based budgeters for over a decade now, and we have used YNAB (short for You Need A Budget) for almost that entire time. It's still my absolute favorite app for budgeting. The design is incredible, you can update your budget on any device, it syncs with your bank accounts, and they are constantly adding new features. If you're serious about getting your finances in order, this is worth the subscription fee many times over.
+We've been [zero-based budgeters](https://jshirk.com/blog/sticky-budget/) for over a decade now, and we have used YNAB (short for You Need A Budget) for almost that entire time. It's still my absolute favorite app for budgeting. The design is incredible, you can update your budget on any device, it syncs with your bank accounts, and they are constantly adding new features. If you're serious about getting your finances in order, this is worth the subscription fee many times over.
 
 {{< figure src="/images/ynab.jpeg" alt="YNAB App" >}}
 

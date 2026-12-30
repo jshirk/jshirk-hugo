@@ -9,7 +9,7 @@ categories:
   - Theology
 
 ---
-Uniting theology and productivity is no easy task. Fortunately, Matt Perman marries the gospel and getting things done in a beautiful ceremony in _[What's Best Next: How the Gospel Transforms the Way You Get Things Done](https://www.amazon.com/Whats-Best-Next-Gospel-Transforms/dp/0310494222/ref=sr_1_1?ie=UTF8&qid=1394130505&sr=8-1&keywords=what%27s+best+next)_.
+Uniting theology and productivity is no easy task. Fortunately, Matt Perman marries the gospel and [getting things done](https://jshirk.com/blog/gtd/) in a beautiful ceremony in _[What's Best Next: How the Gospel Transforms the Way You Get Things Done](https://www.amazon.com/Whats-Best-Next-Gospel-Transforms/dp/0310494222/ref=sr_1_1?ie=UTF8&qid=1394130505&sr=8-1&keywords=what%27s+best+next)_.
 
 Usually, productivity is left to gurus and hackers, while theology is reserved for the super-spiritual and seminarians. _What's Best Next_ thoroughly dismantles the separation of the spiritual and the practical, and puts the gospel at the center of our work–no matter what we do.
 

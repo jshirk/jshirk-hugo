@@ -10,7 +10,7 @@ categories:
   - Methodology
 
 ---
-I'm currently enjoying a week of sun and fun in Fort Myers, Florida for Spring Break. It's been fantastic, but I just can't seem to get anything done. I know, I should be enjoying my vacation (and don't worry party patrol, I am!), but I still have a number of things I'd like to accomplish this week. Unfortunately, a lack of motivation is stifling all productivity.
+I'm currently enjoying a week of sun and fun in Fort Myers, Florida for Spring Break. It's been fantastic, but I just can't seem to get anything done. I know, I should be enjoying my vacation (and don't worry party patrol, I am!), but I still have a number of things I'd like to accomplish this week. Unfortunately, a lack of [motivation](https://jshirk.com/blog/fitness-friday-the-art-of-motivation/) is stifling all productivity.
 
 <div style="width: 410px" class="wp-caption aligncenter">
   ![A rusty padlock and chain on an old wooden door.](/images/103895441_d9a80dd607.jpg)
@@ -22,7 +22,7 @@ I'm currently enjoying a week of sun and fun in Fort Myers, Florida for Spring B
 
 Whether you're on the beach or at the office, you probably have some things you'd like to do today. Emails to send, books to read, people to follow up with, and projects to work on.
 
-We all undoubtedly have full plates, but we often rationalize a few things right off the edge, especially when we're lying in bed in the morning or playing our eighth game of shuffleboard with retired people.
+We all undoubtedly have full plates, but we often [rationalize](https://jshirk.com/blog/rationalization/) a few things right off the edge, especially when we're lying in bed in the morning or playing our eighth game of shuffleboard with retired people.
 
 &#8220;I'll work out later.&#8221;  
 &#8220;I'll start that project tomorrow.&#8221;  
@@ -46,7 +46,7 @@ These are the top seven chains that hide away your motivation in a dank, dark ce
 
 5. **Eating habits**. It's crazy to think that the food you eat makes you less motivated, but think back to every single Thanksgiving in the history of America. No one does anything post feast but lie around and watch football. Now I love doing that just as much as the next guy, but hold back on the carbo-loading unless you're running a marathon and eat some brain food like fish and peanuts if you want to get motivated. Bad food leads to bad results on your to-do list.
 
-6. **Too little to do**. This is the one that gets me every time. If I have one thing to do for the whole day, it will take me the whole day (at least) to get it done. On the other hand, if I have twenty things to do, I'll crank them all out with no problem because I know I've got so much to do. If you really don't have more you have to get done, put learning a new language, reading a book or playing an instrument on your list to motivate you to accomplish more.
+6. **Too little to do**. This is the one that gets me every time. If I have one thing to do for the whole day, it will take me the whole day (at least) to get it done. On the other hand, if I have twenty things to do, I'll crank them all out with no problem because I know I've got so much to do. If you really don't have more you have to get done, put [learning a new language](https://jshirk.com/blog/language-learning-tech/), reading a book or playing an instrument on your list to motivate you to accomplish more.
 
 7. **Lack of structure**. I like being a free bird just as much as anyone, but when you have no structure in your day at all, you're inevitably going to float through the day without any direction. Set time constraints, schedule a meeting or two, and decide on personal deadlines to finish things throughout the day to feel like you're accomplishing things and increase your motivation.
 

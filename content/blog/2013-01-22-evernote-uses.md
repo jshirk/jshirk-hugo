@@ -61,7 +61,7 @@ Now that you have a quick idea on how to use it, here are a few ideas for what t
 
 10. **Planning.** I have a monstrous note saved on questions to answer about the [movement we're building in Slovenia](https://www.theshirkmans.com/). I also have our top priorities for the year saved for my reference. I plan blog posts and things like my days and weeks too.
 
-11. **Language learning.** As I wade through the marsh of learning Slovene, I save helpful tips, conversations I've had and good websites and resources to use later.
+11. **Language learning.** As I wade through the marsh of [learning Slovene](https://jshirk.com/blog/language-learning-tech/), I save helpful tips, conversations I've had and good websites and resources to use later.
 
 12. **Contact tracking.**   For students I meet with regularly, I save their name, contact info, and things we've talked about so I know what would be good to cover in our future meetings together. Evernote has a special app called [Evernote Hello](http://evernote.com/hello/) where you're supposed to take a picture of the person and save it so you can more easily remember their face. That creeps me out so I just stick to regular notes.
 

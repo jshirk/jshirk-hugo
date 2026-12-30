@@ -31,6 +31,6 @@ The Father is in control. He knows what he is doing. We may cry and scream and s
 
 We who are evil still know how to love and care for our children. We want to give them good things, and at the very least we want to ease their pain and comfort them. How much more does the Father in heaven desire to do that for us!
 
-Cry, sure. Make your need known. He asks us to do that. But losing control because our need hasn’t been met yet and flailing about thinking that will make it better won’t fix it.
+Cry, sure. Make your need known. He [asks us to do that](https://jshirk.com/blog/a-praying-life/). But losing control because our need hasn’t been met yet and flailing about thinking that will make it better won’t fix it.
 
 Present the need. Call to the Father. Ask for His help. And then let Him do what only He can do.

@@ -27,7 +27,7 @@ Its shape instantly befuddled me. I had no idea where it came from. It didn’t 
 
 So, I did what any modern DIY repairman does:
 - scoured the internet
-- debated with ChatGPT
+- debated with [ChatGPT](https://jshirk.com/blog/ai-rocket/)
 - dissected unclear instruction manual diagrams
 - contacted Bosch customer support from *four different countries*
 
@@ -83,7 +83,7 @@ Finding where things go, and how things in our life are supposed to fit together
 
 • **Don’t settle for “good enough.”** I almost wedged that piece behind a pipe and called it good. But I wouldn’t have had peace. And I would’ve missed the joy of that click. (And certainly my washer wouldn't have continued to function the way it was designed to.)
 
-If you’re in a season of questioning your place—vocationally, relationally, spiritually—write down what you *do* know.
+If you’re in a season of questioning your place—[vocationally](https://jshirk.com/blog/work-matters/), relationally, spiritually—write down what you *do* know.
 
 - What’s true of your design? 
 - What brings you life? 

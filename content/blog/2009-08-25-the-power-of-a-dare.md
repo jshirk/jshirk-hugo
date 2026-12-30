@@ -18,11 +18,11 @@ At any rate, during our discussion last night, Aaron **dared** me to do somethin
 
 To say I was merely encouraged by Aaron's dare would be a gross understatement.  You see, when you begin building close, personal relationships, your friends will see your potential.  They will see your growth.  They will challenge you to do things you may not have considered before.  **Your finest friends are the ones who push you to be a better you.** 
 
-We live in a society that wants nothing to do with accountability.  We want to do our own thing and have everyone mind their own business. Put up walls.  Fake relationships.  Live a compartmentalized life where some people consider you a saint and others trust you as far as they can throw you. We think it’s easier to live a life with no transparency where no one knows you, and you hardly recognize yourself when you look in the mirror.
+We live in a society that wants nothing to do with [accountability](https://jshirk.com/blog/cant-change-alone/).  We want to do our own thing and have everyone mind their own business. Put up walls.  Fake relationships.  Live a compartmentalized life where some people consider you a saint and others trust you as far as they can throw you. We think it’s easier to live a life with no transparency where no one knows you, and you hardly recognize yourself when you look in the mirror.
 
 I’ve been there.  _I have lived that life_.  I’ve built walls and refused to let people in.  And do you know what I’ve found?  That’s not true friendship.  That is _garbage_.  That’s camaraderie phonier than a handbag in Chinatown.  **You will not have meaningful relationships if you don't get vulnerable**.
 
-Be willing to share your mistakes and regrets.  Learn from your slip-ups and mishaps. We’re human—we’re supposed to screw up.  Grow together.  Lift each other up.  As [Dwyane Wade](http://www.youtube.com/watch?v=80dQekTAmIE) (and the ancient Japanese proverb) says, “Fall down seven. Stand up eight.”
+Be willing to share your mistakes and [regrets](https://jshirk.com/blog/no-need-for-regrets/).  Learn from your slip-ups and mishaps. We’re human—we’re supposed to screw up.  Grow together.  Lift each other up.  As [Dwyane Wade](http://www.youtube.com/watch?v=80dQekTAmIE) (and the ancient Japanese proverb) says, “Fall down seven. Stand up eight.”
 
 I challenge you to let people know the _real_ you.  There is nothing better than a genuine friend.  Give me a friend who has screwed up and seemingly disappointed those around him countless times but is honest about his mistakes and is willing to open up any day.  As for the person who fakes their way through life, trying to come out smelling like roses without learning from the past, press the reset button and then come talk to me.
 

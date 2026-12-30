@@ -22,6 +22,6 @@ The same is true in friendships as it is in fitness.  You can’t expect to hav
 
 It takes being intentional in what you do to get results.  If you work out on a schedule and have [a plan for staying motivated](https://jshirk.com/blog/fitness-friday-the-art-of-motivation/) and you follow through, you will get stronger, leaner, faster, etc.  If you call your friends, encourage them, send them notes, buy them lunch, give them books, tell them you are thinking about them, go out of your way to help them, the relationship will grow.
 
-On the flip side, if you neglect regimented training, or you don’t put work into relationships, don’t expect results of pure buffness or strong friendships.
+On the flip side, if you neglect regimented [training](https://jshirk.com/blog/training-is-everything/), or you don’t put work into relationships, don’t expect results of pure buffness or strong friendships.
 
 Start something new or build on what you’ve got.  Don’t expect to be the Tiger Woods of friendship without hard work.  He’s great at what he does because he works harder than anybody else.  And you know what? There was most certainly a day when he couldn’t even hold a golf club.  The difference between then and now?  _He started somewhere._

@@ -20,7 +20,7 @@ In turn, Julius says to Gary, “**Attitude reflects leadership, captain**.”
 
 If a group isn’t performing up to standards set by the leader, others, or those inside the group, the reaction is normally to ask, “What’s wrong with those people?”
 
-**The question we should be asking, however, is, “What’s wrong with their leader?”** It is the job of the leader to motivate, challenge, correct, inspire, and set an example for the group. If a group has a poor attitude, it’s a direct result of poor leadership.
+**The question we should be asking, however, is, “What’s wrong with their leader?”** It is the job of the [leader](https://jshirk.com/blog/leading-with-vision/) to motivate, challenge, correct, inspire, and set an example for the group. If a group has a poor attitude, it’s a direct result of poor leadership.
 
 I attended a leadership symposium a few weeks ago, and the question was asked, “Why does the millennial generation (those born from 1982—until now) enjoy working in groups?” Before the discussion could even get started, two girls in the back chimed in and said, “We don’t like working in groups. That’s just a chance for people to slack off and capitalize on our hard work.”
 

@@ -35,7 +35,7 @@ Every person you know fits into one of those categories.
 
 The problem is, almost all of those identities can be taken from you.
 
-Your spouse can pass away or leave you. Your child, parents, and siblings can and most certainly will one day die. You can lose your job and your wealth overnight. Your status is always in flux, and likely if you lose your spouse, job, or wealth, you’ll lose your status too.
+Your spouse can [pass away](https://jshirk.com/blog/helping-grievers/) or leave you. Your child, parents, and siblings can and most certainly will one day die. You can lose your job and your wealth overnight. Your status is always in flux, and likely if you lose your spouse, job, or wealth, you’ll lose your status too.
 
 Your power or influence over others will eventually wane and no matter how much you have, you’ll always want more, as with wealth and status. Your body won’t always look the way it does–gravity is undefeated in that battle–no matter what pop-up ads and spam emails say.
 

@@ -40,7 +40,7 @@ If you’re asking why God hasn’t visibly appeared or audibly spoken to you, y
 
 **You haven't experienced God because you haven't put yourself (and your heart) in a place to experience Him.**
 
-You may not like to hear it, but God promises to show up where two or more are gathered in His name ([Matthew 18:20](https://www.biblegateway.com/passage/?search=Matthew+18%3A20&version=ESV))—making a church that has a pastor and at least one person in attendance a good start. God also promises to draw near to those who draw near to Him ([James 4:8](https://www.biblegateway.com/passage/?search=James+4%3A8&version=ESV)). Have you gathered in His name? Have you tried to draw near to Him through reading the Bible or praying to Him?
+You may not like to hear it, but God promises to show up where two or more are gathered in His name ([Matthew 18:20](https://www.biblegateway.com/passage/?search=Matthew+18%3A20&version=ESV))—making a church that has a pastor and at least one person in attendance a good start. God also promises to draw near to those who draw near to Him ([James 4:8](https://www.biblegateway.com/passage/?search=James+4%3A8&version=ESV)). Have you gathered in His name? Have you tried to draw near to Him through [reading the Bible](https://jshirk.com/blog/two-simple-resources-for-tracking-bible-reading/) or praying to Him?
 
 **God can show up at a bar, but chances are it is going to be hard to hear Him there.**
 

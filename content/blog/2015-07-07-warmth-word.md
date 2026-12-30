@@ -23,7 +23,7 @@ But even on those days, if you can stand the coolness long enough, you begin to 
 
 You can’t rush the process. You can’t make the sun warm you up any faster. But if you give it time, it happens. There is no substitute for time–it’s the only way to truly feel the warmth.
 
-Spending time reading the Bible is exactly the same. It is the Word of God. It warms us as it reveals who God is and who we are in light of him.
+Spending time [reading the Bible](https://jshirk.com/blog/two-simple-resources-for-tracking-bible-reading/) is exactly the same. It is the [Word of God](https://jshirk.com/blog/logos-bible-software-review/). It warms us as it reveals who God is and who we are in light of him.
 
 I often want to feel the warmth instantly. To see God revealed quickly. I want a microwave-type heat instead of the slow warmth that the Word offers.
 

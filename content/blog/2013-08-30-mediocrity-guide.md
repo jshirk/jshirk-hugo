@@ -37,7 +37,7 @@ See above. Nobody cares about your well-being. Don't let anyone in and nobody ge
 
 ## Don't take responsibility
 
-Blame shift. Find scapegoats. Refuse to admit fault and _certainly_ don't apologize. If you take the fall at work, you're going to get fired. And when it comes to arguments with your spouse, you're going to lose all control if you admit you were wrong. Don't back down, especially when you know you were at fault.
+Blame shift. Find scapegoats. Refuse to admit fault and _certainly_ don't apologize. If you take the fall at work, you're going to get fired. And when it comes to [arguments with your spouse](https://jshirk.com/blog/on-marriage-and-commitment/), you're going to lose all control if you admit you were wrong. Don't back down, especially when you know you were at fault.
 
 ## Complain
 
@@ -45,7 +45,7 @@ Can't catch a break at work? Wife always nagging? Fantasy football team not perf
 
 ## Don't take risks&#8230;
 
-Play it safe. Have a great idea that could help a lot of people and really make a difference? File that away for when you're retired in the Bahamas and have nothing to lose. Besides, it will only get easier to take risks as life goes on. Once you have a mortgage, family and increased responsibility, making the leap to your _genius_ idea will be far easier.
+[Play it safe](https://jshirk.com/blog/fools-never-start/). Have a great idea that could help a lot of people and really make a difference? File that away for when you're retired in the Bahamas and have nothing to lose. Besides, it will only get easier to take risks as life goes on. Once you have a mortgage, family and increased responsibility, making the leap to your _genius_ idea will be far easier.
 
 ## &#8230;Unless you're playing the lottery
 

@@ -15,7 +15,7 @@ One of the most fascinating things in the world is how impressively good people 
 Humans are masters of rationalization (myself most _certainly_ included).
 
 _&#8220;It's ok to eat that whole cake–I walked on the treadmill for 15 minutes this morning.&#8221;_  
-_&#8220;It's ok to spend money I don't have–I should be getting a bonus soon.&#8221;_  
+_&#8220;It's ok to [spend money I don't have](https://jshirk.com/blog/three-step-budget/)–I should be getting a bonus soon.&#8221;_  
 _&#8220;It's ok to buy the latest, greatest whatever–my current one is going to die soon anyway.&#8221;_
 
 [![A person in a red jacket looking away from the camera on a city street.](/images/turned-back.jpeg)](https://jshirk.com/blog/rationalization/)
@@ -52,9 +52,9 @@ Here's a totally hypothetical example of how rationalization occurs, from realiz
 
 **9. GOOD INTENTION:** I love my parents and want to do a better job of communicating with them.
 
-**10. RATIONALIZATION SEQUENCE COMPLETE:** I'll get a new iPhone because I love my parents.
+**10. RATIONALIZATION SEQUENCE COMPLETE:** I'll get a [new iPhone](https://jshirk.com/blog/high-cost/) because I love my parents.
 
-The 10-step process above happens largely at a subconscious level, and it's a nasty cocktail of truth, half-truths, lies, good intentions, and ultimately giving ourselves exactly what we want, no matter the cost.
+The 10-step process above happens largely at a subconscious level, and it's a nasty cocktail of truth, half-truths, lies, [good intentions](https://jshirk.com/blog/the-best-intentions/), and ultimately giving ourselves exactly what we want, no matter the cost.
 
 What started as a realization of something we have that makes us unhappy is transfigured into a justification for getting something we want that we think would make us happier, with a giant _Noble Rationale_ bow on top.
 

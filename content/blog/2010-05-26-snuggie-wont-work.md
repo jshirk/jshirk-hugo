@@ -34,7 +34,7 @@ Now when they get home and think back to your encounter, are they still impresse
 Are you engaging, being truly interested in others, or do you just seem like a good deal before someone walks away?  
 Are you talking more than you should? Are you listening to what they have to say or just planning your next canned response?
 
-Don't advertise. Don't project a false persona. Let your true personality shine through&#8211;imperfections and all. **Get vulnerable.** Be honest about your weaknesses. Be real with people.
+Don't advertise. Don't project a false persona. Let your true [personality](https://jshirk.com/blog/whats-your-type/) shine through&#8211;imperfections and all. **Get vulnerable.** Be honest about your weaknesses. Be real with people.
 
 **No one is looking for perfect packaging on the outside only to find an empty box upon further inspection.**
 

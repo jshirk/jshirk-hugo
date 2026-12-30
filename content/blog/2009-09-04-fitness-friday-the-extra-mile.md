@@ -10,14 +10,14 @@ categories:
   - Methodology
 
 ---
-I’ve learned that in distance running, you can always go a little bit further.  When I’m running on the street I say, “I can make it to that next mailbox…to the light pole…to the stop sign.  Just a little bit further.”
+I’ve learned that in [distance running](https://jshirk.com/blog/fitness-friday-ultramarathon-man/), you can always go a little bit further.  When I’m running on the street I say, “I can make it to that next mailbox…to the light pole…to the stop sign.  Just a little bit further.”
 
 Before you know it, you’ve strung together a couple dozen “just-a-little-bit” furthers, and you’ve got an extra mile under your belt.
 
 <p style="text-align:center;">
 </p>
 
-It’s undoubtedly easier to quit.  You can say, “Well, look how far I’ve gone already.”  You might have pushed yourself hard—gone further than you ever had before,  but you didn’t go as far as you could.  You had more in the tank.  You were complacent with very good instead of **great**.  You copped out because you were looking back.  **You were looking at what you had done instead of seeing the potential in what you could do. <span style="font-weight:normal;"></span>**
+It’s undoubtedly easier to quit.  You can say, “Well, look how far I’ve gone already.”  You might have [pushed yourself hard](https://jshirk.com/blog/youre-gonna-be-sore/)—gone further than you ever had before,  but you didn’t go as far as you could.  You had more in the tank.  You were complacent with very good instead of **great**.  You copped out because you were looking back.  **You were looking at what you had done instead of seeing the potential in what you could do. <span style="font-weight:normal;"></span>**
 
 Doing an extra repetition or two with weights in the gym or taking a few extra steps in a run is a mental thing.  You can fight whatever weakness you’re feeling, whatever fleeting moment of excruciating pain—you can make it through.  You’ll be sore the next day, but if you ask me, that’s the best feeling in the world.
 

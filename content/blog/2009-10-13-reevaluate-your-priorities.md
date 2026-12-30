@@ -20,8 +20,8 @@ I’ve been scrambling for the last six weeks to keep my feet underneath me, and
 
 I need to spend more time in The Word and that has to be my biggest priority.  There aren’t enough hours in the day to accomplish everything I want, so I have to be selective in my activities.  Some things go to the chopping block and some have to wait it out on the bench for now.
 
-**My number one priority is to bring glory to the Lord and live a life that brings others closer to Him.** I’d be a hypocrite if I said that my entire existence hinges on Christ’s death on the cross, but then just barely sprinkled in a little Jesus time in between training for a marathon and writing blog posts.  He must be my number one priority, even if it means sacrificing other worthy causes in the midst.
+**My number one priority is to bring glory to the Lord and live a life that brings others closer to Him.** I’d be a [hypocrite](https://jshirk.com/blog/washing-the-outside/) if I said that my entire existence hinges on Christ’s death on the cross, but then just barely sprinkled in a little Jesus time in between training for a marathon and writing blog posts.  He must be my number one priority, even if it means sacrificing other worthy causes in the midst.
 
-I challenge you to reevaluate your priorities.  If school is one of your top priorities, why do you study less than you play video games?  If you say relationships are important to you, why do you eat alone instead of calling a friend?
+I challenge you to reevaluate your priorities.  If school is one of your top priorities, why do you study less than you play video games?  If you say [relationships are](https://jshirk.com/blog/put-people-first/) important to you, why do you eat alone instead of calling a friend?
 
 **If you say Jesus is the most important thing in your life, why are you making him a spice in your life instead of the main ingredient?** What are you living for, and what are you doing to make that the number one thing in your life?

@@ -33,6 +33,6 @@ Dean runs [ultramarathons](http://en.wikipedia.org/wiki/Ultramarathon) (any dist
 > 
 > It hurts me just as bad as anyone else. I’ve just learned an essential insight: your legs can only carry you so far. Running great distances is mostly done with your head…and your heart.
 
-If you’re a runner looking for some extra motivation, or if you just want to push beyond the ordinary in your own life, pick up [Ultramarathon Man](http://www.amazon.com/gp/product/1585422789/ref=s9_simz_gw_s0_p14_i1?pf_rd_m=ATVPDKIKX0DER&pf_rd_s=center-2&pf_rd_r=1J4QDA3J0JKW4VW7X347&pf_rd_t=101&pf_rd_p=470938631&pf_rd_i=507846).
+If you’re a runner looking for some extra [motivation](https://jshirk.com/blog/fitness-friday-the-art-of-motivation/), or if you just want to push beyond the ordinary in your own life, pick up [Ultramarathon Man](http://www.amazon.com/gp/product/1585422789/ref=s9_simz_gw_s0_p14_i1?pf_rd_m=ATVPDKIKX0DER&pf_rd_s=center-2&pf_rd_r=1J4QDA3J0JKW4VW7X347&pf_rd_t=101&pf_rd_p=470938631&pf_rd_i=507846).
 
 > If you’re not pushing yourself beyond the comfort zone, if you’re not constantly demanding more from yourself—expanding and learning as you go—you’re choosing a numb existence. You’re denying yourself an extraordinary trip.

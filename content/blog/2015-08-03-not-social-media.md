@@ -12,7 +12,7 @@ This list is more for me than it is for you.
 
 I’m a chronic checker of email and social media, and though these things can be beneficial, they can also be an absolutely ridiculous waste of time.
 
-So I came up with a list of things I can do instead of checking my email or Twitter or Facebook. I hope it’ll be helpful.
+So I came up with a [list of things](https://jshirk.com/blog/fix-long-lists/) I can do instead of checking my email or Twitter or Facebook. I hope it’ll be helpful.
 
 ![A cup of coffee dusted with cocoa beside a white iPhone.](/images/34ACZSYTOF.jpeg) 
 

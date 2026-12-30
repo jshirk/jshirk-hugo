@@ -113,7 +113,7 @@ _Truth: Budgeting increases marital communication and practically eliminates the
 
 That's called living in denial. If you are just throwing things you want on a credit card all willy-nilly, you are wrecking your financial future, and, if you can't pay the bills, you're a cheat.
 
-Part of putting on your big-boy pants means participating in delayed gratification. You save for things you want, make wise choices, and then you get to enjoy the fruit of your restraint.
+Part of putting on your big-boy pants means participating in [delayed gratification](https://jshirk.com/blog/delayed-gratification/). You save for things you want, make wise choices, and then you get to enjoy the fruit of your restraint.
 
 _Truth: Budgeting allows you to do the things you want at the cost of sacrifice in the short-term for long-term benefits._
 

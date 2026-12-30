@@ -27,7 +27,7 @@ Other things are a lot less critical, but are (sometimes) worth discussing. Can 
   4. Read only eBooks?
   5. Use credit cards instead of Dave Ramsey’s envelope system?
 
-I’ve obviously chosen rather fluffy topics instead of something like drinking alcohol, wearing head coverings, or whatever the flame-war-du-jour is on often-non-essential Christian arguments, which I undoubtedly still engage in when it isn’t always wise. Feel free to substitute these questions with anything that is generally unmentioned in the Bible or something that isn’t completely clear in scripture but faithful Christians are found on both sides of the topic.
+I’ve obviously chosen rather fluffy topics instead of something like drinking alcohol, wearing head coverings, or whatever the flame-war-du-jour is on often-non-essential Christian [arguments](https://jshirk.com/blog/3-arguments/), which I undoubtedly still engage in when it isn’t always wise. Feel free to substitute these questions with anything that is generally unmentioned in the Bible or something that isn’t completely clear in scripture but faithful Christians are found on both sides of the topic.
 
 In a theology class I recently took on Romans, the professor suggested three applications from Romans 14:1–23 in what I like to call, “How Not To Be A Pharisee.” <!--more-->
 

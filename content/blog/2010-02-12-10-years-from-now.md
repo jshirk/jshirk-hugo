@@ -26,7 +26,7 @@ I ask a lot of people what they want to do with their lives. Most of the people 
 
 Why suffer? What makes you think you aren't prepared to start a company right now (especially if you have an idea for one)?
 
-**We've been brainwashed into thinking corporate America is the only way, failing is the worst thing that can happen, and that if we wait to pursue our passions we'll be better off.** It's just not right.
+**We've been brainwashed into thinking corporate America is the only way, [failing](https://jshirk.com/blog/the-success-in-failure/) is the worst thing that can happen, and that if we wait to pursue our passions we'll be better off.** It's just not right.
 
 If you have passion to help people, start a nonprofit. Scope out the Pepsi Refresh project to get a grant and make it happen.
 
@@ -40,4 +40,4 @@ In 10 years, it will be too late. You'll be tired. Burnt out. Worn down from the
 
 **Don't let the future be an excuse to settle for the status quo today.**
 
-If you want to do what you love, it has to be today. The future is in your hands and the world is ready for change. What's stopping you?
+If you want to [do what you love](https://jshirk.com/blog/do-what-you-love-forget-the-rest/), it has to be today. The future is in your hands and the world is ready for change. What's stopping you?

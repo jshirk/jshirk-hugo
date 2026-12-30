@@ -8,7 +8,7 @@ categories:
   - Technology
 
 ---
-Command + F is a helpful shortcut to remember; it allows you to search and find a word or phrase in a document. It works just about anywhere you can find text on a Mac. [footnote]For my Windows friends, that’s Control + F.[/footnote]
+Command + F is a helpful [shortcut](https://jshirk.com/blog/no-mouse-mac/) to remember; it allows you to search and find a word or phrase in a document. It works just about anywhere you can find text on a Mac. [footnote]For my Windows friends, that’s Control + F.[/footnote]
 
 ![“Command-F with Safari for iOS” in white lettering on black.](/images/Command-F.jpeg) 
 

@@ -28,7 +28,7 @@ Whatever it is, do it first. Wake up, hop out of bed, grab your cup of joe and d
   </p>
 </div>
 
-The frog is your worst task. That item on your to-do list that leaves a permanently bad taste in your mouth like you're four weeks into the Atkins diet. It's a pain. It's frustrating. It has to be done. So do it. _Right now._
+The frog is your worst task. That item on your [to-do list](https://jshirk.com/blog/11-to-dos-and-donts-of-making-lists/) that leaves a permanently bad taste in your mouth like you're four weeks into the Atkins diet. It's a pain. It's frustrating. It has to be done. So do it. _Right now._
 
 It's going to be difficult to be motivated, but it will be worse if you wait all day long, dreading it, losing focus because you can't stop thinking about it. You have to get it done, so why not get through it as soon as possible?
 
@@ -42,4 +42,4 @@ Here are the five best reasons to eat frogs for breakfast:
 
 4. **The feeling**. The feeling of victory after getting that frog out of the way is indescribable. A weight is lifted off of your shoulders. You're untouchable. Rainbows will surround you as you prance through a field of daisies. The sooner you get it done, the longer that feeling will last.
 
-5. **The taste**. Once you get into the habit of doing your worst task first, you're going to acquire a taste for it. You won't be able to imagine your days of procrastinating until the 11th hour or your mornings without that feeling of a frog sliding down your throat. Savor the taste of getting that frog down before anything else, and enjoy it for the rest of your waking hours.
+5. **The taste**. Once you get into the habit of doing your worst task first, you're going to acquire a taste for it. You won't be able to imagine your days of [procrastinating](https://jshirk.com/blog/procrastination-isnt-a-dirty-word/) until the 11th hour or your mornings without that feeling of a frog sliding down your throat. Savor the taste of getting that frog down before anything else, and enjoy it for the rest of your waking hours.

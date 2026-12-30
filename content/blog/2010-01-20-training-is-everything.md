@@ -17,7 +17,7 @@ tags:
   - "rock 'n roll"
 
 ---
-I made a huge mistake when I ran my marathon.
+I made a huge mistake when I [ran my marathon](https://jshirk.com/blog/indescribable/).
 
 Experienced marathoners warned me about it. They said I would have problems. I didn't listen; I figured they didn't know me well enough to give me their two cents.
 
@@ -39,8 +39,8 @@ Writers don't crank out first drafts that get published; they painstakingly edit
 
 All-star athletes (outside of [Allen Iverson](http://www.youtube.com/watch?v=eGDBR2L5kzI)) don't skip out on practicing their shots, spin moves, or swings and then go out and win a title.
 
-Everything you do, every single day, is training for something. Training to be more compassionate, training to be a better friend, training to become a better teacher or wife or student.
+Everything you do, every single day, is [training](https://jshirk.com/blog/training-success/) for something. Training to be more compassionate, training to be a better friend, training to become a better teacher or wife or student.
 
-**The more you train, the more success you will have.**
+**The more you train, the more [success](https://jshirk.com/blog/winning-formula/) you will have.**
 
 Don't lose sight of the goal at hand. Practice who you want to be today, and train what you want to achieve. You'll thank me when your day comes.

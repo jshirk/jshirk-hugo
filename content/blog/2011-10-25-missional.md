@@ -20,7 +20,7 @@ It seems backwards, but I'm an offender myself. **I'm a missionary who isn't mis
   ![A Newton’s cradle with one red ball swinging away from the silver ones.](/images/newnewton.jpeg)
 </p>
 
-Talking with college students about Jesus is my day job, and I've recently realized I have a tendency to leave my work on campus. I have a heart to reach Ohio University for Jesus, but I've managed to forget my duty to share my faith outside of my vocation.
+Talking with college students about Jesus is my day job, and I've recently realized I have a tendency to leave my work on campus. I have a heart to reach Ohio University for Jesus, but I've managed to forget my duty to [share my faith](https://jshirk.com/blog/answering-question/) outside of my vocation.
 
 All of my coworkers are Christians. Most of my friends still in Athens are Christians. I don't have classes to attend with non-Christians, and I've graduated beyond student organizations where many of my friends didn't know Jesus. I've allowed myself to become trapped inside a Christian bubble.
 

@@ -8,7 +8,7 @@ categories:
   - Methodology
 
 ---
-It's remarkable with what ease I'm able to conjure up lies when I'm in a situation of uncertainty. When I'm no longer in control, I generate untruths as fast as Jesus turned five loaves and two fish into enough food to feed 5,000.
+It's remarkable with what ease I'm able to conjure up lies when I'm in a situation of [uncertainty](https://jshirk.com/blog/peace-in-uncertainty/). When I'm no longer in control, I generate untruths as fast as Jesus turned five loaves and two fish into enough food to feed 5,000.
 
 Those lies normally stem from a single fact followed by a false assumption.
 
@@ -19,7 +19,7 @@ Those lies normally stem from a single fact followed by a false assumption.
 
 [![A foggy body of water with the far shore barely visible.](/images/foggy.jpeg)](https://jshirk.com/blog/believing-lies/)
 
-**We are fantastic storytellers when it comes to writing an unhappy ending in the midst of foggy circumstances**. Here's what I've found most of the time: he's not mad, it's not your lack of faith, you're not in trouble, and you are making an impact. The human mind is a terrible thing to let frolic in the swamp of falsified bad news. We quickly dive into the worst-case-scenario end of the pool, which is rarely (if ever) what's actually happening.
+**We are fantastic [storytellers](https://jshirk.com/blog/story/) when it comes to writing an unhappy ending in the midst of foggy circumstances**. Here's what I've found most of the time: he's not mad, it's not your lack of faith, you're not in trouble, and you are making an impact. The human mind is a terrible thing to let frolic in the swamp of falsified bad news. We quickly dive into the worst-case-scenario end of the pool, which is rarely (if ever) what's actually happening.
 
 How do we stop believing these lies? How do we stop overanalyzing limited data and turning it into a murder mystery instead of a chance for a good opportunity? There are five things you can do. <!--more-->
 

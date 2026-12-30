@@ -12,7 +12,7 @@ categories:
   - Methodology
 
 ---
-In my involvement with The Sales Centre (which has gotten a lot of action in my blog lately) I have the opportunity to meet with executives almost every week.
+In my involvement with The Sales Centre (which has gotten a lot of action in my blog lately) I have the opportunity to meet with [executives](https://jshirk.com/blog/executive-experience-dan-squiller/) almost every week.
 
 It’s a fantastic opportunity for me to learn from these executives, but my role, at the end of the day, is to tell them why investing in The Sales Centre is the best recruiting move they could possibly make. I, along with three other fantastic, motivated, dedicated students, essentially pitch the value of our organization to companies that fit well with our self-funded program.
 
@@ -46,4 +46,4 @@ What are the things in your life that you are committed to? How dedicated are yo
 
 I won’t claim that I’m dedicated to anything in my life if I’m not willing to sacrifice for it—first and foremost for my faith, and then my friends and family, and then my organizations.
 
-Going above and beyond to show your commitment to a cause is more than doing what’s expected. **It’s about running down the street in a two-piece suit for a cause.**
+Going [above and beyond](https://jshirk.com/blog/above-and-beyond/) to show your commitment to a cause is more than doing what’s expected. **It’s about running down the street in a two-piece suit for a cause.**

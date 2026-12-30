@@ -48,7 +48,7 @@ I feel like I can take on anything when she reminds me of the gifts God has give
 
 Her belief in me is so obvious, and she invests in me and my development by asking thoughtful questions, investing her personal money in helping me grow through books and resources, and going out of her way to help me thrive.
 
-I can encourage people better because of how she encourages me.
+I can [encourage people](https://jshirk.com/blog/encouragement-hot-seat/) better because of how she encourages me.
 
 ## Increased Compassion
 
@@ -66,7 +66,7 @@ I’m not a workaholic, but I could easily do something work-related every day o
 
 She does an amazing job of doing things that give her life–(like [baking](http://nikishirkman.com/home?category=Recipes), [hand lettering](http://nikishirkman.com/home?category=Typography), going on walks, reading a book) and that reminds me that I need to do things that give me life so I can be fully charged for the week ahead.
 
-She is so intentional about us resting well as a family to honor the Lord and to take care of ourselves, and I rest better because of her and whenever she’s around.
+She is so intentional about us [resting well](https://jshirk.com/blog/fitness-friday-the-need-to-breathe/) as a family to honor the Lord and to take care of ourselves, and I rest better because of her and whenever she’s around.
 
 ## Seeing the Other Side
 

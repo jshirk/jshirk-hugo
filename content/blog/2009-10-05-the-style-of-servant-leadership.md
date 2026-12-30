@@ -26,7 +26,7 @@ Jesus served those he led.  He wasn’t asking for his feet to be washed, but i
 
 Philippians 2:3 says, “Do nothing out of selfish ambition or vain conceit, but **in humility consider others better than yourselves.**”
 
-Servant leadership is all about humbly serving—considering those you are leading better than you.  **When you are willing to serve others, they will be willing to follow you.**
+Servant leadership is all about humbly serving—considering those you are leading better than you.  **When you are willing to [serve others](https://jshirk.com/blog/12-easy-things/), they will be willing to [follow you](https://jshirk.com/blog/fitness-friday-flex-your-followability/).**
 
 At times it’s easy to know when you’re succeeding as a leader, but sometimes we need to take a step back and see where we are.  Here are a handful of questions I think are critical to ask:
 
@@ -40,6 +40,6 @@ Who could replace you tomorrow?
 
 Max De Pree says in _[Leadership is an Art](https://www.amazon.com/dp/0385512465)_, “Being a leader means…having the opportunity to make a meaningful difference in the lives of those who permit leaders to lead.”
 
-**You can serve people without loving them, but you cannot love people without serving them.**
+**You can serve people without loving them, but you cannot [love people](https://jshirk.com/blog/radical-love/) without serving them.**
 
 Love the people you lead, and then serve them—you’ll be amazed at how much easier it is to lead people once you’re willing to put their needs above your own.

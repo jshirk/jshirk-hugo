@@ -55,7 +55,7 @@ Tim Keller discusses the issue of &#8220;selling low&#8221; or jumping off in th
 
 Relationships, just like life, consist of ups and downs. Nothing continues going up forever. The gravity of life, tough conversations, and burdens we bear cause relationships to dip downward, but that's no reason to jump off the ride.
 
-We can't simply cut our losses. The price we pay in ending a marriage is far too high. We lose a part of ourselves we can never get back. We destroy a covenant relationship that is designed to last as long as we live.
+We can't simply cut our losses. The price we pay in ending a [marriage](https://jshirk.com/blog/on-marriage-and-commitment/) is far too high. We lose a part of ourselves we can never get back. We destroy a covenant relationship that is designed to last as long as we live.
 
 If your marriage is barely holding on by a thread, that thread is enough to begin rebuilding. Don't jump.
 

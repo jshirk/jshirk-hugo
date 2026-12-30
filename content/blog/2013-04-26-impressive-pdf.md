@@ -24,7 +24,7 @@ At some point, everyone needs to make a PDF with pictures, lots of different tex
 
 ![A two-column newsletter page with a red header and small photos.](/images/newsletter-example.jpeg) 
 
-Our monthly letters contain only two rounded rectangles (one at the top and bottom with our information), three main text boxes (for our main story, a box for prayer requests, and a caption for our photos) and two to three photos. It's really that easy. Here's how you can make a slick 1-page PDF in 20 minutes flat.
+Our monthly letters contain only two rounded rectangles (one at the top and bottom with our information), three main text boxes (for our main story, a box for [prayer requests](https://jshirk.com/blog/organizing-prayers/), and a caption for our photos) and two to three photos. It's really that easy. Here's how you can make a slick 1-page PDF in 20 minutes flat.
 
 <!--more--> I've struggled to make Microsoft Word (and even Apple Pages) cooperate more times than I can count. I've tried to get text boxes up here, and words over there to no avail.
 

@@ -14,7 +14,7 @@ tags:
   - motivation
 
 ---
-Doing things you don't want to do (especially if they are good spiritual disciplines) can cause you (or others) to be labeled a pharisee.
+Doing things you don't want to do (especially if they are good spiritual disciplines) can cause you (or others) to be labeled a [pharisee](https://jshirk.com/blog/3-step-pharisee/).
 
 Going to church when you've had a long weekend and just need to relax.
 

@@ -26,7 +26,7 @@ This is most certainly a paraphrase because John took the liberty of rambling an
 
 ## **Defining a Calling**
 
-I completely believe we're all called to a specific purpose (and even further, from a Voice far away). We've all been blessed with different opportunities, different gifts, and different circumstances to follow our calling.
+I completely believe we're all called to a specific [purpose](https://jshirk.com/blog/washer-click/) (and even further, from a Voice far away). We've all been blessed with different opportunities, different gifts, and different circumstances to follow our calling.
 
 The world often tries to tell us what we were made to do&#8230;  
 &#8220;You're tall, you should play basketball.&#8221;  

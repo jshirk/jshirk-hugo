@@ -10,7 +10,7 @@ draft: false
 ---
 *My perspective on (nearly) a year of IF*
 
-Last June, I stepped on the scale and did a double take. The number doesn’t matter—but the wake-up call did. If I didn’t change my eating habits, I was barreling toward a future looking less like a healthy, functioning human and more like Jabba the Hutt.
+Last June, I stepped on the scale and did a double take. The number doesn’t matter—but the wake-up call did. If I didn’t change my [eating habits](https://jshirk.com/blog/build-habits/), I was barreling toward a future looking less like a healthy, functioning human and more like Jabba the Hutt.
 
 Weight management was the impetus for exploring Intermittent Fasting (IF), but the more I dug in, the more I was convinced that it wasn't just a way to lose weight, it was actually a different way to live to help support the way God designed our bodies.
 

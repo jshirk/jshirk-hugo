@@ -47,7 +47,7 @@ The good news is that you don’t have to use 2SV every time you sign in–only 
 
 A text message 2SV is simple–when you set up 2SV on your account, the service will ask for your cell phone number, you plop it in, get a text, and then punch in the 4- to 6-digit code they sent to you.
 
-That’s how it’ll work every time. I find this way a bit restricting because you **always** have to have your phone with you.[footnote]As opposed to being able to use another device, like an iPod or iPad[/footnote] If you travel abroad often or don’t always have cell phone service (for our backwoods blog readers), it can really cramp your style. You could also be charged for text message fees while abroad if you’re a globetrotter.
+That’s how it’ll work every time. I find this way a bit restricting because you **always** have to have your phone with you.[footnote]As opposed to being able to use another device, like an iPod or iPad[/footnote] If you [travel](https://jshirk.com/blog/air-travel-guide/) abroad often or don’t always have cell phone service (for our backwoods blog readers), it can really cramp your style. You could also be charged for text message fees while abroad if you’re a globetrotter.
 
 Not all country phone numbers are supported, so unless your Uncle is Sam, you may not even be able to enable this option. Also, if your phone is stolen, you’ll be forced to use your recovery code (more on that soon), so you have fewer options with this method. [footnote]Like a true 20-something, I detest this method because it doesn’t allow me to “keep my options open.”[/footnote]
 

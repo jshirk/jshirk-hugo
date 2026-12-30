@@ -26,7 +26,7 @@ Here are 3 quick ways to clean up the clutter in your Twitter and Facebook timel
 
 ![Twitter’s menu with “Turn off Retweets” highlighted.](/images/Turn-off-Retweets.jpeg) 
 
-This enables you to still follow people whose tweets you want to see, but to nix their retweets of other people. [footnote]PS I would never turn off my wife’s Retweets–and you shouldn't either.[/footnote]
+This enables you to still follow people whose tweets you want to see, but to nix their [retweets](https://jshirk.com/blog/like-ruins/) of other people. [footnote]PS I would never turn off my wife’s Retweets–and you shouldn't either.[/footnote]
 
 ### 2. Unfollow people individually on Facebook.
 

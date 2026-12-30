@@ -18,7 +18,7 @@ tags:
 ---
 There are two analogies that have helped students I work with understand how God reorients someone's life.
 
-To start, God must become our first priority. Before we meet God, our priorities are all out of line. We live for money, travel, massive homes, and then our spouse and maybe our children fall in line later.
+To start, God must become our first priority. Before we meet God, our [priorities](https://jshirk.com/blog/reevaluate-your-priorities/) are all out of line. We live for money, travel, massive homes, and then our spouse and maybe our children fall in line later.
 
 ![A numbered row of icons: money, the world, a home, a person, and people.](/images/me-first.jpeg) 
 

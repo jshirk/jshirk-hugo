@@ -8,7 +8,7 @@ categories:
   - Methodology
 
 ---
-Recently, some of my favorite apps got &#8220;upgrades.&#8221; First, Apple updated all of its iWork applications—Keynote for presentations, Pages for word processing and Numbers for spreadsheets.
+Recently, some of my favorite apps got &#8220;upgrades.&#8221; First, Apple updated all of its iWork applications—[Keynote](https://jshirk.com/blog/impressive-pdf/) for presentations, Pages for word processing and Numbers for spreadsheets.
 
 Apple added the ability to collaborate online via a web browser. As a result, to keep features consistent across all platforms, they removed features power users often relied on to make it accessible for more people on more platforms (as Seth Godin [noted](https://seths.blog/2013/10/when-free-collides-with-powerful/), ubiquity trumped power).
 

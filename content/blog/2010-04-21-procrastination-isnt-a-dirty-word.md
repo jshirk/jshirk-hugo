@@ -26,7 +26,7 @@ In the world of work, everyone chastises procrastinators. They're lazy. They wai
 
 I believe there's a negative connotation with the word, and I'm here to debunk it. **For me, procrastination is more or less more effective time management.** At the 11th hour, I don't have any choice but to make things happen. I can't tweet, browse Facebook, or read more blogs. I have to do the work. I don't stress about it, I just do it.
 
-I don't miss deadlines. If I say I'm going to do something, I do it. But, by all common definitions of the word, I'm a procrastinator.
+I don't miss deadlines. If I say I'm going to do something, I do it. But, by all common definitions of the word, I'm a [procrastinator](https://jshirk.com/blog/over-confidence/).
 
 Webster says this about procrastinating:
 

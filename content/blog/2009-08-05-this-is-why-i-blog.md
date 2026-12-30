@@ -22,7 +22,7 @@ I won’t pretend that my insight is going to be revolutionary. In fact, much of
 
 Everyone has an opinion about something; I’ve been blessed with opinions about everything.  You might not agree with everything I say—in fact, that’s what’s great about this whole experience—you don’t have to.  Blogs are our _personal_ soapboxes—our cyber sounding boards, if you will.  If I post something, even if no one reads it, it’s out there, and I’ve said my piece.  I certainly encourage and would love to foster discussion here.  This is going to be a learning experience for all of us.
 
-So before I get too far, allow me to explain the goals of this endeavor.
+So before I get too far, allow me to explain the [goals of this endeavor](https://jshirk.com/blog/5-years/).
 
   1. **Insight**—We all have different experiences, knowledge sets, and outlooks we can share with each other, and I’ve found I enjoy other people’s perspectives quite a bit.  I felt it was time I verbalize (or textualize, rather) what I’ve learned to help others.
   2. **Intrigue**—The whole blogging process is wild to me.  Who knew that we could all speak just as loudly as the [big boys](http://googleblog.blogspot.com/)?  I’m putting my words out there, and I’m curious to see what impact this tiny blip on the screen of the information superhighway will have on others.

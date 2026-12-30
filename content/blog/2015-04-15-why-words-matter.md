@@ -42,7 +42,7 @@ What we think about ourselves, about God, about others, it all takes words to ex
 
 ## Thoughts determine belief
 
-What we think about most frequently in many ways defines us. That’s a scary truth. What we mull over, wish for, dream about, and desire is a huge part of us, even if no other person knows what that thing is. The patterns of thought we replay in our minds, write in our journals, share with those near to us and far from us create a worldview of belief.
+What we think about most frequently in many ways defines us. That’s a scary truth. What we mull over, wish for, dream about, and desire is a huge part of us, even if no other person knows what that thing is. The patterns of thought we replay in our minds, write in our [journals](https://jshirk.com/blog/journaling/), share with those near to us and far from us create a worldview of belief.
 
 How we think can sometimes be succinctly summed up in a label. What takes a lot of words to explain is summarized. Slapping that well-defined, one-word label onto ourselves quickly tells us how to think. Conservative, progressive, liberal, fundamental, Buddhist, Muslim, Christian, green, hip, open, minimalist, vegan, heterosexual, homosexual, and so on. One word can sum up ideologies, worldviews, and beliefs.
 

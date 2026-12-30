@@ -16,7 +16,7 @@ tags:
   - team
 
 ---
-When I was leading a Bible Study for leaders in our movement at Ohio University, I wanted to spend time affirming the guys in my group and helping them encourage one another. Just before we started our Bible Study, I scrapped our plan for that evening and the Encouragement Hot Seat was born.
+When I was leading a [Bible Study](https://jshirk.com/blog/leading-with-vision/) for leaders in our movement at Ohio University, I wanted to spend time [affirming](https://jshirk.com/blog/why-words-matter/) the guys in my group and helping them [encourage one another](https://jshirk.com/blog/they-didnt-have-to-be-there/). Just before we started our Bible Study, I scrapped our plan for that evening and the Encouragement Hot Seat was born.
 
 Here's how it works. Everyone sits in a circle, and we randomly start with one member of the group. It's great if the group leader (or the one who has arranged for The Seat to happen) selects a person to start with and then sets the tone for the time.
 

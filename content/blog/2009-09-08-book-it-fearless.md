@@ -16,7 +16,7 @@ Max Lucado’s latest piece of outright artwork, _[Fearless](https://www.amazon.
 
 ![Max Lucado’s Fearless cover showing a figure on a pier.](/images/fearless-max-lucado.jpeg) 
 
-Lucado maneuvers you through the world of fear like a guide on a jungle safari—showing us how to hack away at the unjust emotion in front of us so that we can face each day without worry.
+Lucado maneuvers you through the world of fear like a guide on a jungle safari—showing us how to hack away at the unjust emotion in front of us so that we can face each day without [worry](https://jshirk.com/blog/worry-wont-work/).
 
 I can’t recommend this book highly enough.  I honestly feel like I’ve been missing out on so much by not picking up a Max Lucado book on the first day I learned how to read.  It challenged me to view fear in a whole new light—to approach it with confidence and courage.  Lucado’s insight, writing style, and sense of humor will keep the book glued to your hand (so don’t pick it up if you have to drive anywhere, or you don’t have about six straight hours to pound it out).
 

@@ -8,7 +8,7 @@ categories:
   - Methodology
 
 ---
-Sometimes I get stuck in trying to think through a problem. I feel like I've hit a wall and I'm not sure how to work around it.
+Sometimes I [get stuck](https://jshirk.com/blog/frustration-process/) in trying to think through a problem. I feel like I've hit a wall and I'm not sure how to work around it.
 
 I'm not the most experienced person to answer most of the questions I'm struggling to answer. But that person isn't always reachable (or worth bothering!).
 

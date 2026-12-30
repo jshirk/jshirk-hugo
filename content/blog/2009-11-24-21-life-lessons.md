@@ -30,7 +30,7 @@ I’m at a college that feels like home. I have a wonderful family I love, frien
 
 I’m certain I’ve learned more than this (at least I hope), and I’m confident I’ll leave out some important lessons, but I know the following have shaped who I am.<!--more-->
 
-  1. Don’t worry about anything that can’t worry about you.
+  1. [Don’t worry](https://jshirk.com/blog/worry-wont-work/) about anything that can’t worry about you.
   2. Love people.
   3. Optimism is the only outlook worth having.
   4. Manage your character and your reputation won’t be in danger.
@@ -39,11 +39,11 @@ I’m certain I’ve learned more than this (at least I hope), and I’m confide
   7. Perfection isn’t achievable, but you should live like it is.
   8. Give everyone a chance.
   9. Smile. A lot.
- 10. Find your passion and chase it.
+ 10. [Find your passion](https://jshirk.com/blog/8-questions-to-find-your-passion/) and chase it.
  11. Bodies aren’t meant to end up in the grave in good shape. Slide into the end of your life beaten, bruised and worn down after living a life that took everything out of you.
  12. Tomorrow isn’t guaranteed.
  13. Friends come into your life for seasons. Never underestimate the power a single person can have on your life, no matter how long they’re around.
- 14. Take risks. The status quo is average for a reason.
+ 14. [Take risks.](https://jshirk.com/blog/fools-never-start/) The status quo is average for a reason.
  15. Go to extremes to help people.
  16. Nothing says thank you like a handwritten card.
  17. Outside of people, nothing will have a profound impact on your life like a Book.

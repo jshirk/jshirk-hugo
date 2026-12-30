@@ -12,7 +12,7 @@ categories:
 
 I’ve never been a faithful journaler.
 
-For a season, I did a good job of writing down prayer requests, what I was learning, and the occasional event. That season was short-lived.
+For a season, I did a good job of writing down [prayer requests](https://jshirk.com/blog/organizing-prayers/), what I was learning, and the occasional event. That season was short-lived.
 
 &nbsp;
 
@@ -64,7 +64,7 @@ Journaling allows us to look back and remember laughing with our spouse, kind th
 
 Memories are meant to be cherished. Forgotten memories are impossible to relish.
 
-Everyone has something in their life to look back on and be grateful for. Journaling helps surface that gratitude more frequently.
+Everyone has something in their life to look back on and be grateful for. Journaling helps surface that [gratitude](https://jshirk.com/blog/blessed/) more frequently.
 
 * * *
 
@@ -80,7 +80,7 @@ Thinking about filling up a whole journal is daunting.
 
 But what if we started with just writing down a single line? That seems doable.
 
-We’re an ambitious bunch, and most people, when trying to form new habits, go way overboard.
+We’re an ambitious bunch, and most people, when trying to form [new habits](https://jshirk.com/blog/build-habits/), go way overboard.
 
 > You want to lose weight so you buy a gym pass, work out for 2 hours, and never go back again because you can’t walk right the next morning.
 
@@ -117,7 +117,7 @@ I’ve been using [Day One](http://dayoneapp.com) to record my daily responses t
 
 This little timer has helped me stay consistent and accountable to myself. Getting into the habit of keeping your journal at the same time each day makes faithfulness to your goal even easier.
 
-I hop into Day One, type my TextExpander snippet, which generates my four questions, and I take 60 seconds to fill out my mini-journal. That’s it. This is still a young habit for me, and I don’t want to overdo it. Four questions can improve my perspective and still give me something significant to look back on.
+I hop into Day One, type my [TextExpander](https://jshirk.com/blog/text-expander/) snippet, which generates my four questions, and I take 60 seconds to fill out my mini-journal. That’s it. This is still a young habit for me, and I don’t want to overdo it. Four questions can improve my perspective and still give me something significant to look back on.
 
 ### It Takes Organization
 

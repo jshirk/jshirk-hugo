@@ -51,7 +51,7 @@ So what do we do about this reality? To fix the problem, we need to find the pro
 
 Spend a week tracking how you spend your time. The more precise the better–I’d say if you can track what you do each half hour, that would be a great start, but getting down to fifteen-minute chunks is even better.
 
-This process is hard. I tracked my time for the aforementioned _Focus Course_. It’s a brutal process to precisely document your day, and I think the process can be skewed _because_ you’re tracking your time. I don’t want to write down that I just spent 30 aimless minutes scrolling through a news feed. That’s embarrassing. But it’s reality. So write it down.
+This process is hard. I tracked my time for the aforementioned _Focus Course_. It’s a brutal process to precisely document your day, and I think the process can be skewed _because_ you’re [tracking your time](https://jshirk.com/blog/quantified-life/). I don’t want to write down that I just spent 30 aimless minutes scrolling through a [news feed](https://jshirk.com/blog/quick-tip-social-cleanup/). That’s embarrassing. But it’s reality. So write it down.
 
 You could use a spreadsheet, a notepad, or another app–whatever is easiest for you.
 
@@ -94,7 +94,7 @@ Make sure you create some times of cushion or margin as you draw up an ideal sch
 
 ## Wrapping Up
 
-Years of bad habits won’t change overnight. But a little progress each day will make a huge difference at the end of a year. Compound interest is a force to be reckoned with.
+Years of [bad habits](https://jshirk.com/blog/build-habits/) won’t change overnight. But a little progress each day will make a huge difference at the end of a year. Compound interest is a force to be reckoned with.
 
 The process of budgeting your time is harder than budgeting your money.
 

@@ -63,9 +63,9 @@ Ok, so now we know what impatience looks like, but that's just the outward respo
 
 ## Finding the Root of Impatience
 
-**I've realized, for myself, that my impatience is actually rooted in pride&#8211;I believe I can solve problems more effectively than those who are creating the problems for me.**
+**I've realized, for myself, that my impatience is actually rooted in [pride](https://jshirk.com/blog/i-have-a-pride-issue/)&#8211;I believe I can solve problems more effectively than those who are creating the problems for me.**
 
-When someone does something the _wrong_ way (pretty much _any way_ other than how I would go about it), I get frustrated. My pride leads to impatience&#8211;pride leading to a lack of belief and faith.
+When someone does something the _wrong_ way (pretty much _any way_ other than how I would go about it), I get [frustrated](https://jshirk.com/blog/frustration-process/). My pride leads to impatience&#8211;pride leading to a lack of belief and faith.
 
 If I really [believed the best](https://jshirk.com/blog/believe-the-best/) about others, I would realize they are rational beings trying to make the best decision based on their experience and knowledge.
 
@@ -97,7 +97,7 @@ Isaiah 64:4b
 > no eye has seen a God besides you,  
 > _who acts for those who wait for him._
 
-Piper's final exhortation is to preach to ourselves.
+Piper's final exhortation is to [preach to ourselves](https://jshirk.com/blog/affirmations-as-jigs/).
 
 > Everybody should be a preacher. Stand outside yourself and look back at your soul and say,
 > 

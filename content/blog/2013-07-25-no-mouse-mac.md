@@ -14,7 +14,7 @@ tags:
   - time saver
 
 ---
-The mouse was a beautiful invention for the personal computer. But it's mostly unnecessary. I still use it quite often, but I'm trying to move more swiftly through the digital world, rocking the keyboard instead of the mouse. It's faster because you don't have to move your hands and waste time repositioning (wow, I'm a nerd).
+The mouse was a beautiful invention for the personal computer. But it's mostly unnecessary. I still use it quite often, but I'm trying to move more swiftly through the digital world, rocking the keyboard instead of the mouse. It's faster because you don't have to move your hands and [waste time](https://jshirk.com/blog/simplify-workflow/) repositioning (wow, I'm a nerd).
 
 _(Confession: I just used the mouse and now I'm kicking myself. I definitely haven't mastered this yet.)_
 

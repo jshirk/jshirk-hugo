@@ -21,13 +21,13 @@ What changed? Well for one, my level of effort. For the rest, these are my lesso
 
 ### 1. Replace a bad habit with a good habit
 
-Every morning I used to wake up, check Twitter, Facebook, email and my RSS feeds. I'd blink and an hour had gone by, and at that point I was definitely awake.
+Every morning I used to wake up, [check Twitter](https://jshirk.com/blog/not-social-media/), Facebook, email and my RSS feeds. I'd blink and an hour had gone by, and at that point I was definitely awake.
 
 I hated wasting time in the morning–which is definitely my most productive time of day.
 
 So I decided that I'd spend that half hour each day practicing guitar instead of milling through gobbledygook 140 characters at a time.
 
-If you're interested in habits, I recommend [The Power of Habit](http://www.amazon.com/gp/product/081298160X/ref=as_li_ss_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=081298160X&linkCode=as2&tag=thepoiofimp-20). The audiobook version is fantastic. <!--more-->
+If you're interested in [habits](https://jshirk.com/blog/build-habits/), I recommend [The Power of Habit](http://www.amazon.com/gp/product/081298160X/ref=as_li_ss_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=081298160X&linkCode=as2&tag=thepoiofimp-20). The audiobook version is fantastic. <!--more-->
 
 ### 2. Don't break the chain
 
@@ -77,7 +77,7 @@ A helpful book on the beginning stages of learning anything and how to maximize 
 
 ### 8. Pursue accountability and encouragement
 
-Every day Niki asks me if I played the guitar. She says she loves hearing me play (even though _I_ don't even love hearing me play). Knowing I've got someone rooting for me, and holding me accountable makes practicing that much easier.
+Every day Niki asks me if I played the guitar. She says she loves hearing me play (even though _I_ don't even love hearing me play). Knowing I've got someone rooting for me, and holding me [accountable](https://jshirk.com/blog/cant-change-alone/) makes practicing that much easier.
 
 ### 9. Learn for a reason
 

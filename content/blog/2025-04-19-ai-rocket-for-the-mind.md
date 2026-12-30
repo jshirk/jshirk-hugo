@@ -26,7 +26,7 @@ With a computer, your mind can move faster, but AI takes everything to light-spe
 
 All of this got me thinking: bikes are easy to learn to ride, but most of us aren’t ready to take control of a rocket. Is this where my analogy breaks down? 
 
-Not quite. Sure, anyone can captain a "rocket" now. In fact, a core feature of AI is that it allows you to iterate and make improvements at breakneck speed. You barely have to know what rockets do, let alone how they work, to take advantage of them now.
+Not quite. Sure, anyone can captain a "rocket" now. In fact, a core feature of AI is that it allows you to [iterate](https://jshirk.com/blog/iterating/) and make improvements at breakneck speed. You barely have to know what rockets do, let alone how they work, to take advantage of them now.
 
 But here's where things get messy. AI speeds up and improves what you toss into it. Thus, the old adage—"garbage in, garbage out"—is apt.
 

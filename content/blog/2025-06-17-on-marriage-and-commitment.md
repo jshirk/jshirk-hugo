@@ -9,15 +9,15 @@ categories:
   - Theology
 draft: false
 ---
-Today marks 14 years of marriage to the most wonderful woman I know—full of challenges and joys, sleepless nights and lots of chaos. Here are seven things that have helped us thrive and continue to grow through the ups and downs.
+Today marks 14 years of marriage to the most [wonderful woman](https://jshirk.com/blog/great-woman/) I know—full of challenges and joys, sleepless nights and lots of chaos. Here are seven things that have helped us thrive and continue to grow through the [ups and downs](https://jshirk.com/blog/roller-coaster/).
 
 ## **7 Marriage Lessons**
 
-1. **Pray together.** There are [studies](https://www.christianitytoday.com/2016/03/data-dont-lie-couples-that-pray-together-actually-do-stay-t) that say couples who pray together stay together. To me, the main idea is that people who are committed to Jesus are more likely to be committed to their marriage. Commitment seems to be a transitive property that bleeds into other areas of your life. Real faith really matters in all of your relationships.
+1. **[Pray together.](https://jshirk.com/blog/family-worship/)** There are [studies](https://www.christianitytoday.com/2016/03/data-dont-lie-couples-that-pray-together-actually-do-stay-t) that say couples who pray together stay together. To me, the main idea is that people who are [committed to Jesus](https://jshirk.com/blog/marrying-nonchristian/) are more likely to be committed to their marriage. Commitment seems to be a transitive property that bleeds into other areas of your life. Real faith really matters in all of your relationships.
     
 2. **You’re going to keep having the same fights.** What matters more than solving those issues is how you handle them in the heat of the moment, how you make the other person feel, and how you choose to move forward.
     
-3. **Start good habits early.** You’re never going to be less busy than you are when you first get married. For most people, that’s before you have kids, before your parents are in poor health, before your career advances.
+3. **[Start good habits early.](https://jshirk.com/blog/build-habits/)** You’re never going to be less busy than you are when you first get married. For most people, that’s before you have kids, before your parents are in poor health, before your career advances.
     
 4. **Don’t spend time with people who disparage their spouses.** “Bad company corrupts good character” (1 Corinthians 15:33). Stick with other people who are committed to their spouses.
     

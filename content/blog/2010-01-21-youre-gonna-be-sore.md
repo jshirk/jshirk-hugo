@@ -35,6 +35,6 @@ Any time you push yourself beyond your limits, stretch past what people say you 
 
 **The soreness is a reminder of your achievement.** When you stay up all night to finish the perfect paper, when you sacrifice your time, energy and lunch breaks to create a project that knocks the socks right off of your teacher or employer, the aftereffects will rage on long after you've run the race.
 
-When you chase a dream or pursue a passion, and give up everything for it, don't expect the road to be easy, and certainly don't expect the pain and the sacrifice to end once you finish.
+When you chase a dream or [pursue a passion](https://jshirk.com/blog/8-questions-to-find-your-passion/), and give up everything for it, don't expect the road to be easy, and certainly don't expect the pain and the sacrifice to end once you finish.
 
 **Embrace the soreness**. **Understand that great pain comes after great achievement.** Push yourself until you can't feel your legs, and give all you've got so that the next day, and the day after that, and the day after that&#8230;you'll still be feeling the reward of a job well done.

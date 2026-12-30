@@ -14,7 +14,7 @@ tags:
   - reminders
 
 ---
-We're all guided by what we value and what we prioritize. Unfortunately, we can be quick to forget what is most important to us and let our priorities get out of line.
+We're all guided by what we value and what we [prioritize](https://jshirk.com/blog/reevaluate-your-priorities/). Unfortunately, we can be quick to forget what is most important to us and let our priorities get out of line.
 
 A few weeks ago, I shared my [morning manifesto](https://jshirk.com/blog/morning-manifesto/)&#8211;12 points that I read over each morning to remind me of how I want to live my life.
 
@@ -60,7 +60,7 @@ I think this step could take the longest, because it's easy (for me) to get word
 
 I can make short, pithy sayings all I want, but if there isn't truth behind them, they mean nothing.
 
-It was important for me to have something I know is completely true&#8211;the Bible&#8211;backing up what I want to remind myself. On top of that, hopefully once I've read through my manifesto enough times, I'll have the Bible verses memorized. Bonus!
+It was important for me to have something I know is completely true&#8211;the Bible&#8211;backing up what I want to [remind myself](https://jshirk.com/blog/affirmations-as-jigs/). On top of that, hopefully once I've read through my manifesto enough times, I'll have the Bible verses memorized. Bonus!
 
 I think quotes would work well too, but scripture was the route I chose to go.
 
@@ -74,11 +74,11 @@ You could put it in your Bible, tape it to your bathroom mirror, put it on your 
 
 I've certainly fallen short in this area. I haven't read it every day, but I never regret taking an extra few minutes in the morning to set my heart for the day ahead. I need to grow in being more disciplined in this area. It's worth every second.
 
-To stay committed, keeping it short helps. Mine is 12 points and takes less than 4 minutes to read, but perhaps your manifesto will only be 6 points or maybe you'll have 20. The longer it grows, the more likely I am to forget things, so try to keep it as short as possible while still having all of your key priorities and reminders.
+To stay committed, keeping it short helps. Mine is 12 points and takes less than 4 minutes to read, but perhaps your manifesto will only be 6 points or maybe you'll have 20. The longer it grows, the more likely I am to [forget things](https://jshirk.com/blog/never-forget-again/), so try to keep it as short as possible while still having all of your key priorities and reminders.
 
 ### 7. Revise as you grow.
 
-For me, once Niki and I have children I'll certainly want to add something about my kids and being a dad into my manifesto. For the most part, very few things will change. My priorities today are the priorities I want for a lifetime.
+For me, once Niki and I have children I'll certainly want to add something about my kids and [being a dad](https://jshirk.com/blog/fathers-help/) into my manifesto. For the most part, very few things will change. My priorities today are the priorities I want for a lifetime.
 
 ## Question: Have you made your morning manifesto yet? Would you share it (or a link to it) in the comments?
 

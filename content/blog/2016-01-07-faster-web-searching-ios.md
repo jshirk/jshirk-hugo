@@ -8,7 +8,7 @@ categories:
   - Technology
 
 ---
-Maybe online privacy isn’t something you think about outside of keeping your credit cards and banking information out of the hands of hackers.
+Maybe online privacy isn’t something you think about outside of keeping your [credit cards](https://jshirk.com/blog/privacy-com-review/) and banking information out of the hands of hackers.
 
 iOS offers an option to change your search engine under Settings > Safari > Search Engine. There you can choose from:
 

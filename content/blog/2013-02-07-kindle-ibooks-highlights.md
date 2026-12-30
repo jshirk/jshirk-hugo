@@ -18,7 +18,7 @@ tags:
   - workflow
 
 ---
-I still prefer physical books to eBooks, but one thing I love about eBooks is having all of my notes and highlights already digitally documented.
+I still prefer physical books to eBooks, but one thing I love about eBooks is having all of my [notes and highlights](https://jshirk.com/blog/book-maximizing/) already digitally documented.
 
 Unfortunately, Amazon and Apple don't make saving your notes in a clean format simple. Since I'm a fanatic when it comes to organization and digital hygiene, this is not acceptable (more on how to fix that later).
 

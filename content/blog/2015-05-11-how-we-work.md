@@ -16,7 +16,7 @@ For most of us, our priorities are dictated by the most urgent crisis that needs
   * My boss needs a report by the end of the day.
   * My taxes are due tomorrow.
 
-For many of us who are knowledge workers,[footnote]That is to say, basically anyone who does anything other than physical, manual labor, but many of them likely experience this in some ways as well[/footnote] our email inboxes and message notifications often dictate our schedules, our priorities, and what we’re going to achieve for the day.
+For many of us who are knowledge workers,[footnote]That is to say, basically anyone who does anything other than physical, manual labor, but many of them likely experience this in some ways as well[/footnote] our email inboxes and message [notifications](https://jshirk.com/blog/living-for-notifications/) often dictate our schedules, our priorities, and what we’re going to achieve for the day.
 
 Stephen Covey broadly popularized an idea originally attributed to President Dwight Eisenhower. It’s a matrix of the urgent and the important.
 
@@ -74,11 +74,11 @@ Then bit by bit, start tackling them. Let the motivation for reaching your goals
 
 If you want to write a book, but you don’t write currently, I’m going to bet against you cranking out a novel anytime soon.
 
-If I spent 15 minutes less on social media each day, I could use that time to start writing a book.
+If I spent 15 minutes less on [social media](https://jshirk.com/blog/not-social-media/) each day, I could use that time to start writing a book.
 
 If I processed all of my email twice a day instead of answering it as it comes in, I could save a half hour and use that time for reading or ideation.
 
-**Identify your biggest time wasters and stop doing one of them this week, and replace that with a good habit that gets you closer to your goal.**
+**Identify your biggest time wasters and stop doing one of them this week, and replace that with a [good habit](https://jshirk.com/blog/build-habits/) that gets you closer to your goal.**
 
 When you feel the urge to check your email or Facebook (or whatever other thing you’re trying to change), do something that gets you closer to your goal.
 

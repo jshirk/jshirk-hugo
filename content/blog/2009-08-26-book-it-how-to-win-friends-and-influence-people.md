@@ -16,7 +16,7 @@ If I had a list of books that should be required reading for all human beings, _
   ![How to Win Friends and Influence People cover by Dale Carnegie.](/images/how_to_win_friends_and_influence_people.jpg)
 </p>
 
-Carnegie created the content for the book by giving talks in New York about public speaking.  The talks evolved into how to deal with people in different circumstances.  As Carnegie began providing more and more insight (and realized how little people really know about talking to one another) a publisher convinced him not everyone had time for a 14-week course on his valuable information.  So a stenographer took notes, and the book was born.
+Carnegie created the content for the book by giving talks in New York about public speaking.  The talks evolved into how to deal with people in different circumstances.  As Carnegie began providing more and more insight (and realized how little people really know about [talking to one another](https://jshirk.com/blog/how-to-talk-to-anyone/)) a publisher convinced him not everyone had time for a 14-week course on his valuable information.  So a stenographer took notes, and the book was born.
 
 You might be thinking, &#8220;I already have friends and I don’t necessarily care about influencing people&#8221; (even though you should).  But that’s just the title of the book&#8211;not the total scope.  It’s about handling people in all types of situations.  Do you know how to get the best outcome in any argument?  Or how about how to make just about anybody like you?  Carnegie does, and he lets you in on his secrets.
 

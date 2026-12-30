@@ -33,7 +33,7 @@ Luther’s Recipe for starting your day with prayer:&nbsp;<!--more-->
 
 ### 1. Choose a passage for meditation.
 
-I’m currently reading through the Bible in a year with the [M’Cheyne Bible Reading Plan](http://www.edginet.org/mcheyne/year_classic_single_letter.pdf), and I read from 4 different chapters of the Bible each day. That gives me plenty of material to choose a single verse or two to meditate on for the next day. This is the biggest key for me: have the next day’s passage written down, bookmarked, or highlighted so that when the morning begins, I’m ready to dig in.
+I’m currently [reading through the Bible](https://jshirk.com/blog/two-simple-resources-for-tracking-bible-reading/) in a year with the [M’Cheyne Bible Reading Plan](http://www.edginet.org/mcheyne/year_classic_single_letter.pdf), and I read from 4 different chapters of the Bible each day. That gives me plenty of material to choose a single verse or two to meditate on for the next day. This is the biggest key for me: have the next day’s passage written down, bookmarked, or highlighted so that when the morning begins, I’m ready to dig in.
 
 ### 2. Think of the instruction in the passage
 

@@ -32,7 +32,7 @@ Things we loved doing become tiring, dull and cumbersome.
   </h1>
   
   <p>
-    Whether you're a janitor or the CEO of a company, if you're moving boxes or flying planes or teaching kids or blogging or just being a student, what you do matters.
+    Whether you're a janitor or the [CEO of a company](https://jshirk.com/blog/7-reasons-youre-more-qualified/), if you're moving boxes or flying planes or teaching kids or blogging or just being a student, what you do matters.
   </p>
   
   <p>
@@ -53,7 +53,7 @@ Things we loved doing become tiring, dull and cumbersome.
   
   <ol>
     <li>
-      <strong>Direct. </strong>This is the most obvious indicator of making a difference. People are impacted from your work while you're with them. You  teach a lesson or give a talk and you can see people changed. You encourage someone or uplift them through what you're doing, and it makes a noticeable difference right away. Direct interaction is the easiest way to see your work make an impact.
+      <strong>Direct. </strong>This is the most obvious indicator of making a difference. People are impacted from your work while you're with them. You  teach a lesson or give a talk and you can see people changed. You [encourage someone](https://jshirk.com/blog/encouragement-hot-seat/) or uplift them through what you're doing, and it makes a noticeable difference right away. Direct interaction is the easiest way to see your work make an impact.
     </li>
     <li>
       <strong> Experiential. </strong>Your work gives someone an experience. Think of the engineer who designs a roller coaster or the director who makes a movie. They might not be there when it's happening, but they can know that their work will impact people down the line. <strong>Think what the finished product of your labor means to the end consumer.</strong>

@@ -66,7 +66,7 @@ The interface is great and you can track all of your goal-reaching habits in one
 
 #### [Day One](https://dayoneapp.com/) {#day-onehttpsitunesapplecomusappday-oneid422304217mt12at11l4unett}
 
-I’m not sure anyone else will ever care about my regular journal entries, but I have a seriously shoddy memory when it comes to remembering the minute details of life, so it’s helpful when I can reference things later. I’ve started using Day One, and I use a simple template for answering a few questions about how I’m doing (reflection), what I’ve got coming up (planning), and things I accomplished or need to take care of (action). [footnote]Thanks to [Nick Stapleton](http://www.twitter.com/NickStapleton) for passing along his template, which I’ve adapted.[/footnote]
+I’m not sure anyone else will ever care about my regular [journal](https://jshirk.com/blog/journaling/) entries, but I have a seriously shoddy memory when it comes to remembering the minute details of life, so it’s helpful when I can reference things later. I’ve started using Day One, and I use a simple template for answering a few questions about how I’m doing (reflection), what I’ve got coming up (planning), and things I accomplished or need to take care of (action). [footnote]Thanks to [Nick Stapleton](http://www.twitter.com/NickStapleton) for passing along his template, which I’ve adapted.[/footnote]
 
 Day One is a beautiful app, and it supports writing in Markdown, which makes formatting a breeze.
 

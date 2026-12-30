@@ -17,7 +17,7 @@ Two other friends had major changes this week, too—reminders that our lives ar
 
 We live on the edge of global instability. Uncertainty is everywhere.
 
-And I like certainty. I like to plan and prepare so everything turns out the way I imagined. It's probably because anxiety swells where certainty recedes.
+And I like certainty. I like to plan and prepare so everything turns out the way I imagined. It's probably because [anxiety](https://jshirk.com/blog/worry-wont-work/) swells where certainty recedes.
 
 But no amount of planning or preparing can give me peace in a world that is broken and unpredictable. I can control some inputs, but I can’t guarantee the outcomes. None of us can.
 
@@ -31,7 +31,7 @@ I need a peace that doesn’t dissipate at the slightest change.
 I have to keep re-learning that peace doesn’t come from:
 
 - how much money I have in the bank
-- my ability to control a situation
+- my ability to [control a situation](https://jshirk.com/blog/actual-constraints/)
 - how predictable my life is
 - if things are all going well
 - how organized I am

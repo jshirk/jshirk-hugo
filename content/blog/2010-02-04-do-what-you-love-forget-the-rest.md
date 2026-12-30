@@ -22,7 +22,7 @@ Now, if you don’t love what you’re doing, why don’t you change it?
   </p>
 </div>
 
-You’ve only got 24 hours to make things happen each day, so why waste your time doing something you’re not passionate about?
+You’ve only got [24 hours](https://jshirk.com/blog/using-time/) to make things happen each day, so why waste your time doing something you’re not passionate about?
 
 Is it because there’s an end in mind? If you hate school, do you suck it up because you think you need an education to get a “good” job (one that you might dislike even more than school, but that you go to because all the cool kids are doing it)? Or is it because someone told you the choice isn’t yours?
 

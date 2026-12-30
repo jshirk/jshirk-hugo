@@ -59,7 +59,7 @@ Anyone can retweet a post on Twitter. Few take the effort to add a sentence or t
 
 The author may appreciate you linking to their post, but in my experience it has very little effect on overall page views. In fact, my most retweeted post ever had fewer clicks than posts that had no retweets at all.
 
-Linking and liking don't help ideas spread: discussion does.  
+Linking and liking don't help [ideas](https://jshirk.com/blog/11-reasons-to-share-your-ideas/) spread: discussion does.  
 Spark something up.  
 Poke the fire.  
 Fan the flame.  

@@ -35,7 +35,7 @@ What does that mean? It means you think you'll be better equipped and more capab
 
 ### In other words: You think you're Peter Parker today but you're banking on a radioactive spider bite to turn you into a super-powered productivity machine before the deadline.
 
-It's not impossible that you'll be better equipped with more training, experience or know-how, but really, that's just a complete and total cop-out.
+It's not impossible that you'll be better equipped with more [training](https://jshirk.com/blog/training-success/), experience or know-how, but really, that's just a complete and total cop-out.
 
 Here's an example: Say your boss gives you a project to complete in one week. You have lots of other things to work on and you know you'll eventually get to the project. Maybe you even start out of the gates excited, but then you get to a tough spot and press pause. You tell yourself you'll find an extra burst of energy at the end, near the deadline (and some people do) to finish. But you don't get the boost you were hoping for. You may or may not finish the project, but either way, it's likely not as good as it could be.
 
@@ -51,7 +51,7 @@ I love the optimism, but the issue is doing the same thing we've done in the pas
 
 ### Second, we are procrastinators by nature.
 
-We choose to put hard things off until the very last minute. This leads to stress, anxiety and all-around madness. It's simpler to believe that it will be easier in the future.
+We choose to [put hard things off](https://jshirk.com/blog/five-reasons-to-eat-frogs-for-breakfast/) until the very last minute. This leads to stress, anxiety and all-around madness. It's simpler to believe that it will be easier in the future.
 
 ### Third, our future self is easier to rely on than our present self.
 

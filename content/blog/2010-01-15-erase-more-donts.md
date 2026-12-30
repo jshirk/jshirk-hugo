@@ -27,7 +27,7 @@ I'm anxious. I'm nervous. I'm worried ([against my own sound advice](https://jsh
   </p>
   
   <p>
-    I'm not letting my surgically repaired knee, my doubts, or my ridiculous fears keep me from the 26.2 miles from start to finish.
+    I'm not letting my surgically repaired knee, my doubts, or my ridiculous [fears](https://jshirk.com/blog/book-it-fearless/) keep me from the 26.2 miles from start to finish.
   </p>
 </div>
 
@@ -49,7 +49,7 @@ I'm anxious. I'm nervous. I'm worried ([against my own sound advice](https://jsh
   </div>
   
   <div>
-    Don't let the fleeting time you have on earth become saturated with the status quo.
+    Don't let the fleeting time you have on earth become saturated with the [status quo](https://jshirk.com/blog/its-time-to-start-smoking/).
   </div>
   
   <div>

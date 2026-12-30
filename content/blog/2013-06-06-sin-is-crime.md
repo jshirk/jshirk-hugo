@@ -17,7 +17,7 @@ tags:
 ---
 You'd be hard-pressed to find a guy who thinks he's a bad person.
 
-When I ask others how they would define a good person, the qualifications normally range from not being a murderer to never doing anything that hurts another person.
+When I ask others how they would [define a good person](https://jshirk.com/blog/3-step-pharisee/), the qualifications normally range from not being a murderer to never doing anything that hurts another person.
 
 **Most often, I hear a good person defined as someone who does more good things than bad things.**
 

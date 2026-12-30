@@ -28,7 +28,7 @@ Until I find another error. Rinse and repeat.
   </p>
 </div>
 
-That’s what’s great about something dynamic like a blog—you can change it whenever you need to fix something.
+That’s what’s great about something dynamic like a [blog](https://jshirk.com/blog/this-is-why-i-blog/)—you can change it whenever you need to fix something.
 
 Do you know what’s an even more dynamic piece of art that’s totally, 100 percent editable?
 

@@ -26,7 +26,7 @@ I'm reasonably obsessed with personality tests, measurements, data, information 
   ![A pencil resting on a fill-in-the-bubble answer sheet.](/images/evaluation-test.jpeg)
 </p>
 
-**I normally measure the success of my day by how many things I accomplished and how many things I left unfinished.** I never check off all the boxes on any given day because I'm constantly thinking of more things I need (or would like) to do. Instead of evaluating my day by the number of boxes checked and list items crossed off, I felt led to completely change my method of evaluation.
+**I normally measure the success of my day by how many things I accomplished and how many things I left [unfinished](https://jshirk.com/blog/unfinished-work/).** I never check off all the boxes on any given day because I'm constantly thinking of more things I need (or would like) to do. Instead of evaluating my day by the number of boxes checked and list items crossed off, I felt led to completely change my method of evaluation.
 
 At the end of each day, I've started to ask myself these two questions.<!--more-->
 
@@ -38,7 +38,7 @@ As I've shared before, [comparison][1] robs us of joy, but self-reflection and p
 
 Now, at the end of my day, I simply ask the two most important questions [those that Jesus summed up as the key to the entire law in [Mark 12:30-31](http://www.esvbible.org/Mark+12%3A30-31/)].
 
-**Love God and love others.**
+**Love God and [love others](https://jshirk.com/blog/radical-love/).**
 
 Here are a few sub-questions for each to dig deeper into evaluation.
 

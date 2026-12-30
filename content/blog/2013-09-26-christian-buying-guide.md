@@ -16,7 +16,7 @@ tags:
 ---
 I'm passionate about stewardship. I believe the Lord entrusts each of us with certain talents and treasures to be used for His Glory and His Kingdom.
 
-Niki and I often joke that after being disciples of Jesus, we are secondly disciples of Dave Ramsey. We both write often about budgeting. We love to give. But I still haven't perfected the balance of when to buy something and when to wait. Buying material things is very much a spiritual matter with lots of gray area.
+Niki and I often joke that after being disciples of Jesus, we are secondly disciples of Dave Ramsey. We both write often about [budgeting](https://jshirk.com/blog/three-step-budget/). We [love to give](https://jshirk.com/blog/living-within-your-means-part-ii/). But I still haven't perfected the balance of when to buy something and when to wait. Buying [material things](https://jshirk.com/blog/high-cost/) is very much a spiritual matter with lots of gray area.
 
 [![Coins spilling out of a broken pink piggy bank.](/images/piggy-bank.jpeg)](https://jshirk.com/blog/christian-buying-guide/)
 
@@ -78,7 +78,7 @@ I'm trying to pray that if the Lord wants me to give money away instead of spend
 
 ### Is this an impulse purchase?
 
-Don't just buy something major without thinking it through. That's a sure sign of impatience and immaturity. At the very least, sleep on purchases before pulling the trigger.
+Don't just buy something major without thinking it through. That's a sure sign of [impatience](https://jshirk.com/blog/what-impatience-is/) and immaturity. At the very least, sleep on purchases before pulling the trigger.
 
 ### Have I sought wise counsel?
 

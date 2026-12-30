@@ -18,7 +18,7 @@ He asked for insight about a certain way of following up with someone, so for ba
   ![A blue Spam truck with a picture of a Spam burger on the side.](/images/264285948_c54c55ec31.jpg)
 </p>
 
-_&#8220;Our company buys lists of email addresses and then we 'email blast' them and ask if they need help with social media&#8221;_
+_&#8220;Our company buys lists of email addresses and then we 'email blast' them and ask if they need help with [social media](https://jshirk.com/blog/its-not-about-you/)&#8221;_
 
 &#8220;Oh yeah, how successful is that?&#8221;
 

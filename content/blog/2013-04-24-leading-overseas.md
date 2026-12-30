@@ -62,7 +62,7 @@ For most of the year, I thought everything had to be all business. I was complet
 
 ## 7. Keep vision at the front.
 
-Remind yourself, your team and your students why you're doing what you're doing. **You can't over-hype your vision.**
+Remind yourself, your team and your students why you're doing what you're doing. **You can't over-hype your [vision](https://jshirk.com/blog/leading-with-vision/).**
 
 It's like driving from the Midwest to Disney World. If you think you're only on the highway to stop at dirty rest stops and eat at hole-in-the-wall diners, you're going to want to turn around before you reach the halfway point.
 
@@ -100,7 +100,7 @@ You need to find ways that don't work to find ways that _do_ work. As a quote at
 
 > ## “I have not failed. I've just found 10,000 ways that won't work.”
 
-I'm not sure when or where failure becomes the most horrifying thing on the planet (my guess is between Kindergarten and your Bachelor's Degree), but it should be celebrated in the context of learning. Few events sting or teach as swiftly as failure.
+I'm not sure when or where [failure](https://jshirk.com/blog/the-success-in-failure/) becomes the most horrifying thing on the planet (my guess is between Kindergarten and your Bachelor's Degree), but it should be celebrated in the context of learning. Few events sting or teach as swiftly as failure.
 
 Don't fail for the sake of failing, but fail for the sake of learning. Fail forward, as in, do what you think is best, and if it doesn't work, then you're well on your way to finding a solution.
 

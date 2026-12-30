@@ -56,7 +56,7 @@ I post 2-3 times per week on my blog, which takes about 1 to 3 hours per post to
 
 Time is the great equalizer, because you can't buy more of it, making time-based subscriptions the most limited of all recurring costs.
 
-It's a guarantee that 92+ hours of my week will be spent&nbsp;sleeping (52 hours) and working (40+ hours). Leaving me with 76 hours to spend on my time-based subscriptions. Investing time with my wife into our marriage, connecting with friends and family, working out, blogging, eating, reading, and relaxing all need to fit into those 76 hours, which seems pretty crazy to believe.
+It's a guarantee that 92+ hours of my week will be spent&nbsp;sleeping (52 hours) and working (40+ hours). Leaving me with 76 hours to spend on my time-based subscriptions. Investing time with my wife into our [marriage](https://jshirk.com/blog/on-marriage-and-commitment/), connecting with friends and family, working out, [blogging](https://jshirk.com/blog/this-is-why-i-blog/), eating, reading, and relaxing all need to fit into those 76 hours, which seems pretty crazy to believe.
 
 Considering [the average American spends 34 hours watching TV a week](http://www.nydailynews.com/entertainment/tv-movies/americans-spend-34-hours-week-watching-tv-nielsen-numbers-article-1.1162285), it's obvious we're awful at realizing the limited nature of our time and options. Subscriptions help.
 

@@ -34,7 +34,7 @@ Don't go buy a pack of Marlboros. This is a metaphor, my friends. Smoking is doi
 
 In this metaphor, we're under a few assumptions: figurative smoking doesn't kill you, it doesn't leave a bad taste in your mouth, you don't have to go outside to do it, and it costs you no money.
 
-Why don't you start doing something worth noticing? Stop letting hurdles, laziness, and the status quo be excuses for blending in.
+Why don't you start doing something worth noticing? Stop letting hurdles, laziness, and the status quo be [excuses](https://jshirk.com/blog/rationalization/) for blending in.
 
 I'm sorry if I've confused you. Maybe this metaphor isn't working for you. Let's take it a few steps further and clear the cloud (see what I did there?).
 
@@ -42,6 +42,6 @@ Here's how figurative smoking is exactly like literal smoking: **it's addicting.
 
 Second, **it creates a common bond**. The figurative smoking room is full of other great people. When you find this group of like-minded, difference-making individuals, you'll wonder how you ever made it without them.
 
-**People will notice.** When you start telling people at your job (or college) that a spot at the top of corporate America isn't your dream, or that you want to work for a non-profit, or that you're quitting cubicles to follow your passion, you're going to get everything from high-fives to critics harsher than Simon Cowell. **People who don't smoke don't like the way it smells.** Don't expect them to understand. Be cordial, and pray that someday they come visit you in the smoker's lounge.
+**People will notice.** When you start telling people at your job (or college) that a spot at the top of corporate America isn't your dream, or that you want to work for a non-profit, or that you're quitting cubicles to [follow your passion](https://jshirk.com/blog/8-questions-to-find-your-passion/), you're going to get everything from high-fives to critics harsher than Simon Cowell. **People who don't smoke don't like the way it smells.** Don't expect them to understand. Be cordial, and pray that someday they come visit you in the smoker's lounge.
 
 **So, when are you going to stop blending in and start smoking?**

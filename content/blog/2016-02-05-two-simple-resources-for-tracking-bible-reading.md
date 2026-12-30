@@ -62,4 +62,4 @@ Here’s what you need to make your own:
 Here’s a shot of the card sliding into the binding.
 
 &nbsp;[![A card with ribbons attached sliding into the binding of a Bible.](/images/img_1401.jpeg)](/images/img_1401.jpeg)&nbsp;\
-Anything I can do to reduce the friction of actually opening up my Bible is worth that effort.
+Anything I can do to reduce the [friction](https://jshirk.com/blog/using-friction/) of actually opening up my Bible is worth that effort.

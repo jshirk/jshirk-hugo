@@ -18,7 +18,7 @@ tags:
 ---
 If you think learning stops when your formal education ends, you're wrong. It's a lifelong process, especially if you want to have a meaningful life that makes an impact on the world.
 
-Over the last six months as we've lived abroad in Ljubljana, Slovenia, we've stumbled through a few hours of Slovene language class each week with a tutor. It's not our primary focus while we're here, but it's been helpful in understanding the world around us and connecting with students.
+Over the last six months as we've lived abroad in Ljubljana, Slovenia, we've stumbled through a few hours of [Slovene](https://jshirk.com/blog/language-learning-tech/) language class each week with a tutor. It's not our primary focus while we're here, but it's been helpful in understanding the world around us and connecting with students.
 
 Practically everyone in Ljubljana speaks English. Only 2 million people in the world speak Slovene, so it means the world to Slovenes when they discover we're actually attempting to learn the language. They're honored that we'd invest time to learn their language&#8211;especially since it's not essential to life here.
 
@@ -42,7 +42,7 @@ That's how I realized the first step to learning anything.
 
 **I know it's necessary, but it's hard for me to throw myself into the abyss of mistakes.** I prefer to do everything well. I want to have my t's crossed and i's dotted, and when I speak to someone in a grocery store, I don't want my sentences to sound like a toddler trying to explain astrophysics.
 
-Failing is a fear that isn't as tangible as spiders or heights. **It's difficult to discern a fear of failure.** You don't always know that failure is the scary monster under your bed (most often in the form of embarrassment) keeping you from learning and doing hard things.
+Failing is a fear that isn't as tangible as spiders or heights. **It's difficult to discern a fear of [failure](https://jshirk.com/blog/the-success-in-failure/).** You don't always know that failure is the scary monster under your bed (most often in the form of embarrassment) keeping you from learning and doing hard things.
 
 **Lately, I've tried to just chuck my inhibitions as I slam together whatever words and phrases I know to try to communicate.**
 
@@ -72,7 +72,7 @@ Once I reflected back on what I asked him, I realized &#8220;What?&#8221; was a 
 
 This doesn't just apply to language. It's the same for Calculus, coding and quantum physics. **You're going to have to sound out the letters, [create sites like this](http://t.co/hyEx8UFF6V), and forget to carry the one for a _long time_ before it all clicks.**
 
-Don't let the fear of failure keep you from learning. Don't let being a perfectionist (being fearful of making a mistake) or a procrastinator (believing the lie that _next time_ you'll know enough words to try to speak) keep you from learning.
+Don't let the fear of failure keep you from learning. Don't let being a perfectionist (being fearful of making a mistake) or a [procrastinator](https://jshirk.com/blog/procrastination-isnt-a-dirty-word/) (believing the lie that _next time_ you'll know enough words to try to speak) keep you from learning.
 
 ## **People who don't make mistakes don't learn.**
 

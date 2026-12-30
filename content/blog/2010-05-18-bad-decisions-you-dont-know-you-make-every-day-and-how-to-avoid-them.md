@@ -36,7 +36,7 @@ Alright, so how do we avoid these sunk cost decisions?
 
 **1. Don't look at the past.** What you have already spent is irrelevant. You've got to forget about it. Look at the future.  
  **2. Evaluate the value.** Is what you're going to spend on something less than or equal to the actual value? Pull the trigger. If not, walk away.  
- **3. Don't rationalize.** &#8220;But I already paid X dollars. I might as well pay the rest.&#8221; Nope. Doesn't matter. Is it worth more now? No? Move along, friend.  
+ **3. [Don't rationalize](https://jshirk.com/blog/rationalization/).** &#8220;But I already paid X dollars. I might as well pay the rest.&#8221; Nope. Doesn't matter. Is it worth more now? No? Move along, friend.  
  **4. It's not just money.** Time is a sunk cost too. Don't waste more time on something that isn't going to provide a return or add value.
 
 _Your thoughts: Do you struggle with sunk cost decisions? How do you walk away or put things in perspective? What else outside of time and money do you waste in these decisions?_

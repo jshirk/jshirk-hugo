@@ -71,7 +71,7 @@ Altogether it was a 40-day course, and I love the way the course was set up. Cha
 
 ## Extras and Improvements
 
-Beyond the daily modules, there are all kinds of assessments for finding what’s distracting you, if you’re addicted to notifications and checking your inbox, extra articles for going deeper in areas like personal integrity, daily habits, tips for how to use your Mac, how to overcome the fear of missing out (FOMO) and a whole lot more.
+Beyond the daily modules, there are all kinds of assessments for finding what’s distracting you, if you’re addicted to [notifications](https://jshirk.com/blog/living-for-notifications/) and checking your inbox, extra articles for going deeper in areas like personal integrity, daily habits, tips for how to use your Mac, how to overcome the fear of missing out (FOMO) and a whole lot more.
 
 Shawn continues to improve the course and invest in it heavily. Version two of the course added a video to every single day.
 

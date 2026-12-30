@@ -60,7 +60,7 @@ During my sophomore year, I truly placed my faith in God through a personal rela
 
 Each day I know that I serve a God that loves me and gives me life through the truth of the living water. I could spend the rest of this speech talking about my faith, but I think it's much better as a conversation than a monologue.
 
-As a result of following the Living Water, I've been compelled to help those who are in need. **To be completely honest, I'm ridiculously selfish.** I wish I could say I do things out of the kindness of my heart, but any good that's in me is a result of God working through me. With that being said, for my 22nd birthday on November 22nd, I've decided to sell my birthday to raise money to build wells in developing nations where people don't have clean water through an organization called charity: water&#8211;the third piece of water in my life.
+As a result of following the Living Water, I've been compelled to help those who are in need. **To be completely honest, I'm ridiculously selfish.** I wish I could say I do things out of the kindness of my heart, but any good that's in me is a result of God working through me. With that being said, for my 22nd birthday on November 22nd, I've decided to sell my birthday to [raise money](https://jshirk.com/blog/successful-online-fundraising/) to build wells in developing nations where people don't have clean water through an organization called charity: water&#8211;the third piece of water in my life.
 
 You already know how important water is to me. I couldn't go a single day without it, but there are people who are drinking dirty water every day that's killing them.
 

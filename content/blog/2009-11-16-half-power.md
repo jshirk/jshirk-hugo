@@ -42,7 +42,7 @@ How many papers, assignments and tests do we prepare for half-heartedly and haph
 
 How many days do we just put our lives on cruise control, not going out of our way to put full effort into anything we're doing?
 
-Why do we settle for half of our effort and believe the lie that we’re too busy to complete something with 100 percent energy?
+Why do we settle for half of our effort and [believe the lie](https://jshirk.com/blog/believing-lies/) that we’re too [busy](https://jshirk.com/blog/crazy-busy/) to complete something with 100 percent energy?
 
 I’m a big believer in the “anything worth doing is worth doing right” mentality. **Why even bother doing something if you’re not giving it your all?**
 The power outage was frustrating, but even more frustrating was my realization of how **I  often put half of my energy into a swing of the bat when life is throwing me a 90-mile-per-hour fastball**; every once in a while I might make contact, but more often than not I’m going to look like an idiot when I inevitably whiff.

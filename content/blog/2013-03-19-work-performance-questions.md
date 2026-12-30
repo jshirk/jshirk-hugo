@@ -33,7 +33,7 @@ Feedback is one of our greatest assets in life. Unfortunately, we don't always g
   7. Am I working on the right projects and/or with the right people? If not, what should I change?
   8. What is my greatest distraction at work? How can I eliminate it?
   9. Which of my peers seems to be performing better than me? What can I learn from her and how she works?
- 10. When am I most productive? What can I do to maximize that time?
+ 10. When am I [most productive](https://jshirk.com/blog/happy-place/)? What can I do to maximize that time?
  11. What is my greatest accomplishment from the last 6 months? Why was it so significant?
  12. If I had an assistant, what would I have him do to take things off of my plate?
  13. What are the three things I do better than anything else in my job?
@@ -46,7 +46,7 @@ Feedback is one of our greatest assets in life. Unfortunately, we don't always g
  20. What one resource would help me do my job better? How could I acquire it?
  21. Do I respect my boss? How can I show her more honor?
  22. How are people I'm leading doing? Personally? Professionally? Spiritually?
- 23. If someone watched me work all day, what bad habits would they notice?
+ 23. If someone watched me work all day, what [bad habits](https://jshirk.com/blog/build-habits/) would they notice?
  24. If someone asked what the main goal of my role is in one sentence, what would I tell them?
  25. Where is our team or company heading? How am I helping us get to that place?
  26. What are my three primary responsibilities? How can I accomplish them more effectively?

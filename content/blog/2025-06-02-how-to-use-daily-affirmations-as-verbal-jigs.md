@@ -40,9 +40,9 @@ And finally, he reminds us where transformation starts:
 
 What we think about, the voices we listen to, and the stories we tell ourselves all shape our actions.
 
-**Affirmations align our actions with our (ideal) identity.** 
+**Affirmations align our actions with our (ideal) [identity](https://jshirk.com/blog/only-identity/).** 
 
-Jesus modeled this. He lived perfectly from his identity as the beloved Son.
+[Jesus modeled this](https://jshirk.com/blog/how-jesus/). He lived perfectly from his identity as the beloved Son.
 
 He regularly withdrew to quiet places to hear his Father’s voice and stay rooted in his identity.
 

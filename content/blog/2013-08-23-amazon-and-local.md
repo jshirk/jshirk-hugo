@@ -19,7 +19,7 @@ tags:
 ---
 It's no secret I'm a fan of online shopping. I enjoy the privilege of actually holding, testing and seeing the products I'm purchasing, and I can't get that online. But what's normally lacking in a traditional store is the wealth of knowledge from experienced buyers. In other words, **I live for reviews.**
 
-I'm not an impulsive buyer. I read _dozens_ of reviews on Amazon before trying something (and I always start with the most negative review rated most helpful).
+I'm not an [impulsive buyer](https://jshirk.com/blog/christian-buying-guide/). I read _dozens_ of reviews on Amazon before trying something (and I always start with the most negative review rated most helpful).
 
 ![Amazon logo with the curved orange arrow under the name.](/images/amazon-logo.jpeg) 
 

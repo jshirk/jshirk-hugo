@@ -42,7 +42,7 @@ People lined the streets. Cheerleaders. Grandparents. Local celebrities. Average
   </p>
   
   <p>
-    What if we kept extra snacks in our car to hand out to homeless people to encourage them when we saw them? What if we told a stranger in class that they were going to do great on a test to boost their confidence? What if we told a coworker they were going to knock it out of the park with their presentation?
+    What if we kept extra snacks in our car to hand out to homeless people to encourage them when we saw them? What if we told a stranger in class that they were going to do great on a test to boost their confidence? What if we told a [coworker](https://jshirk.com/blog/encouragement-hot-seat/) they were going to knock it out of the park with their presentation?
   </p>
   
   <p>

@@ -37,9 +37,9 @@ The main seven diagnoses are:
 
 The greatest strength of the book is in the questions that are posed and the problems that lead to our busyness.
 
-While _Crazy Busy_ excels in diagnostics, it falls short in a lengthy list of practical applications. **DeYoung gives a simple solution to our busyness: sit at the feet of Jesus. Spend time in prayer and in His word. Connect with the Lord. That's it.**
+While _Crazy Busy_ excels in diagnostics, it falls short in a lengthy list of practical applications. **DeYoung gives a simple solution to our busyness: sit at the feet of Jesus. Spend time in [prayer](https://jshirk.com/blog/a-praying-life/) and in His word. Connect with the Lord. That's it.**
 
-[Others](http://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&ved=0CCsQFjAA&url=http%3A%2F%2Fwww.challies.com%2Fbook-reviews%2Fcrazy-busy&ei=7vBKUvz5JrH8yAGBmIDQBQ&usg=AFQjCNFk7upOWTuqOk54H6mJmo7SkaBGZA&bvm=bv.53371865,d.aWc) find fault with this conclusion to the book, but is the solution to a busy life adding lots of application points? **Will a 20-point checklist solve our dilemma of busyness?**
+[Others](http://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&ved=0CCsQFjAA&url=http%3A%2F%2Fwww.challies.com%2Fbook-reviews%2Fcrazy-busy&ei=7vBKUvz5JrH8yAGBmIDQBQ&usg=AFQjCNFk7upOWTuqOk54H6mJmo7SkaBGZA&bvm=bv.53371865,d.aWc) find fault with this conclusion to the book, but is the solution to a busy life adding lots of application points? **Will a 20-point [checklist](https://jshirk.com/blog/11-to-dos-and-donts-of-making-lists/) solve our dilemma of busyness?**
 
 I don't think so. And so, like a good doctor trying to cure the disease instead of simply eradicating the symptoms, DeYoung helps us by asking the right questions, getting to the root issue, and offering a simple solution: **we need more Jesus**.
 
@@ -51,7 +51,7 @@ More money, more problems. The constant upkeep of all of our stuff keeps us busy
 
 ### Busyness kills more Christians than bullets.
 
-It's certainly true in America. Busyness is a soul-strangler, and even if it doesn't kill us, it wears us down, causes us to sin, and helps us lose sight of Jesus.
+It's certainly true in America. [Busyness is a soul-strangler](https://jshirk.com/blog/fitness-friday-the-need-to-breathe/), and even if it doesn't kill us, it wears us down, causes us to [sin](https://jshirk.com/blog/sin-is-crime/), and helps us lose sight of Jesus.
 
 ### Busyness does not mean you are a faithful or fruitful Christian. It only means you are busy, just like everyone else.
 

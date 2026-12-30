@@ -11,9 +11,9 @@ categories:
 ---
 My phone is the first thing I grab when I wake up and the last thing I put down before going to bed. That is a problem.
 
-I love notifications. They are instant validation. It's easier to check Facebook or Twitter than it is to solicit feedback or invite actual human interaction.
+I love notifications. They are instant [validation](https://jshirk.com/blog/internet-validation/). It's easier to [check Facebook](https://jshirk.com/blog/not-social-media/) or Twitter than it is to solicit feedback or invite actual human interaction.
 
-Another like, favorite, retweet or comment.  
+Another [like, favorite, retweet](https://jshirk.com/blog/like-ruins/) or comment.  
 Someone else used my referral link!  
 A free set of razor blades or a book or extra space in Dropbox.
 
@@ -33,7 +33,7 @@ I'm especially prone to seeking the approval of others. **I like to be liked.** 
 
 ### 3. I'm uncomfortable with silence.
 
-Not even when I'm by myself. I have to be constantly busy and occupied (because it's a modern-day status symbol, and if we _can_ be entertained _why not_ be entertained?). Saying this stems from a constant desire to be productive is a bad argument, because silence is a huge opportunity to think, relax, reflect and grow.
+Not even when I'm by myself. I have to be constantly [busy](https://jshirk.com/blog/crazy-busy/) and occupied (because it's a modern-day status symbol, and if we _can_ be entertained _why not_ be entertained?). Saying this stems from a constant desire to be productive is a bad argument, because silence is a huge opportunity to think, relax, reflect and grow.
 
 ### 4. I thrive on competition.
 
@@ -47,7 +47,7 @@ How do we overcome this? How do we step out of a world of instant gratification 
 
 ### 1. Turn to Jesus.
 
-Find your identity and satisfaction in him. Know that he won the race on your behalf, that you have God's full approval through your faith in Christ and that no one can ever take that away from you.
+Find your [identity](https://jshirk.com/blog/only-identity/) and satisfaction in him. Know that he won the race on your behalf, that you have God's full approval through your faith in Christ and that no one can ever take that away from you.
 
 ### 2. Seek to be present.
 

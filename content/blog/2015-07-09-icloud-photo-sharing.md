@@ -9,9 +9,9 @@ categories:
 
 ---
 
-With a newborn, our picture count is skyrocketing. A little person that looks like you is an exciting subject to photograph.
+With a [newborn](https://jshirk.com/blog/fathers-help/), our [picture count](https://jshirk.com/blog/beginners-photography/) is skyrocketing. A little person that looks like you is an exciting subject to photograph.
 
-We want to share those pictures with our friends and family, but we don’t want to go overboard on social networks and we want to have a sense of privacy as well.
+We want to share those pictures with our friends and family, but we don’t want to go overboard on [social networks](https://jshirk.com/blog/christian-social-media/) and we want to have a sense of privacy as well.
 
 We’ve been using iCloud Photo Sharing, which is built into the iPhone and iPad operating systems, and it feels like the perfect solution for us.
 

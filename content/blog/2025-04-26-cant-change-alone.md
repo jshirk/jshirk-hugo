@@ -14,13 +14,13 @@ A young guy recently asked me, “What advice would you give someone trying to q
 
 I thought for a moment and said, "You have to invite people in. You've got to tell someone you trust, 'Hey, I want to quit smoking, and I want you to regularly ask me how it is going. I want you to hold me accountable and help me quit. You've got my permission to ask, and I'd like to ask for your permission to call when I'm tempted and need to talk with a friend.'"
 
-I'm not a smoker, but there have been plenty of bad habits in my life I've had to overcome. Recently, a friend pointed out my tendency to be either 10% or 110% involved in conversations—and I knew exactly what he meant but I hadn't realized it. I can either check out completely or be way too intense. It's not as obvious of a habit as smoking, but it leaves behind a similar stench for the people around me.
+I'm not a smoker, but there have been plenty of [bad habits](https://jshirk.com/blog/tiny-seeds/) in my life I've had to overcome. Recently, a friend pointed out my tendency to be either 10% or 110% involved in conversations—and I knew exactly what he meant but I hadn't realized it. I can either check out completely or be way too intense. It's not as obvious of a habit as smoking, but it leaves behind a similar stench for the people around me.
 
 There's nothing more time-tested than a friend at your side holding you up, cheering you on, and keeping you going.
 
 It's not just overcoming addiction or bad habits, though. **Any change is easier with friends.**
 
-When we want to develop a new running habit, having a friend waiting outside helps us get our shoes on.
+When we want to develop a [new running habit](https://jshirk.com/blog/build-habits/), having a friend waiting outside helps us get our shoes on.
 
 We're communal creatures. From the beginning, it was not good for man to be alone (Genesis 2:18)—even in a world without addiction.
 

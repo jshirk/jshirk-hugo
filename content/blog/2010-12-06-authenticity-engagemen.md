@@ -27,7 +27,7 @@ So how do you attract more followers (the real life kind, most importantly, but 
 </div>
 
 <p style="text-align: left;">
-  Don't be afraid of who you are. Whoever you are, wherever you're from, there are people who want to know the real you. Not everyone will give you a chance, and that's their loss. People crave authentic, engaging leaders.
+  Don't be afraid of who you are. Whoever you are, wherever you're from, there are people who want to know the real you. Not everyone will give you a chance, and that's their loss. People crave [authentic](https://jshirk.com/blog/authenticity/), engaging leaders.
 </p>
 
 ## The Two Keys

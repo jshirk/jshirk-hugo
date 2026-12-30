@@ -20,7 +20,7 @@ I appreciate your readership, but don't let me tell you what you can or can't do
 
 There are always alternatives. You could read this halfway through, reread it, pass it on to friends, or leave a comment. You can write your own post telling me why I'm wrong, or you could refuse to ever return to this site. But you have more than &#8220;this or that.&#8221;
 
-**Leaders refuse to answer to an ultimatum**; they have the ability to create more possibilities.
+**[Leaders refuse](https://jshirk.com/blog/the-style-of-servant-leadership/) to answer to an ultimatum**; they have the ability to create more possibilities.
 
 <div style="width: 220px" class="wp-caption aligncenter">
   ![A pencil resting on a multiple-choice answer sheet.](/images/492545_88044264.jpg)

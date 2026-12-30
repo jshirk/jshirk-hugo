@@ -33,7 +33,7 @@ Tell me my baby is adorable.
 
 Tell me my life is awesome.
 
-I hate that I don’t always share things to share joy or to be helpful, but instead to seek approval and find my sense of self-worth in likes and retweets and online praise.
+I hate that I don’t always share things to share joy or to be helpful, but instead to seek approval and find my sense of self-worth in [likes and retweets](https://jshirk.com/blog/like-ruins/) and online praise.
 
 I forget so easily that thumbs up and shares can’t satisfy me. No statistic can make me happier. No amount of kind comments will give me joy that only Jesus can bring.
 
@@ -41,7 +41,7 @@ I forget so easily that thumbs up and shares can’t satisfy me. No statistic ca
 
 Recently, I’ve been using Facebook and Twitter less often [footnote]Which is to say, still entirely too much[/footnote]. I still have an urge to open an app, check the notifications, and see who is mentioning or praising me.
 
-I once heard that checking Facebook is the modern-day equivalent of opening the refrigerator when you’re bored. Sometimes I check social media and forget why I went there in the first place. It’s like taking a bite of cold pizza from the fridge when you weren’t hungry to begin with.
+I once heard that checking Facebook is the modern-day equivalent of opening the refrigerator when you’re [bored](https://jshirk.com/blog/destroy-boredom/). Sometimes I check social media and forget why I went there in the first place. It’s like taking a bite of cold pizza from the fridge when you weren’t hungry to begin with.
 
 I don’t want to live for temporal status updates. I’m tired of unsatisfying nibbles at day-old deep dish.
 
@@ -50,11 +50,11 @@ I don’t want to live for temporal status updates. I’m tired of unsatisfying 
 
 At the same time, I want to celebrate with people, congratulate those I care about, and share in the joy of others.
 
-This is a tricky, fine line to walk. I’m grateful for people’s kind words. I’m thankful that people love me and my family and encourage our socks off regularly. But I don’t want those likes and comments to dictate my life or be the source of my joy, hope, or approval. I want to reserve that place for Jesus alone.
+This is a tricky, fine line to walk. I’m grateful for people’s [kind words](https://jshirk.com/blog/why-words-matter/). I’m thankful that people love me and my family and encourage our socks off regularly. But I don’t want those likes and comments to dictate my life or be the source of my joy, hope, or approval. I want to reserve that place for Jesus alone.
 
 * * *
 
-I don’t know your motives. I don’t know why you post the articles you do or share pictures of your vacation or your lunch or your baby or your baby eating lunch on vacation.
+I don’t know your [motives](https://jshirk.com/blog/the-best-intentions/). I don’t know why you post the articles you do or share pictures of your vacation or your lunch or your baby or your baby eating lunch on vacation.
 
 It’s totally possible that you have good intentions. Maybe you’ve never even considered why you post what you do.
 

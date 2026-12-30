@@ -24,7 +24,7 @@ I’ve been challenged by [Shawn Blanc’s](http://shawnblanc.net) _[The Focus C
 
 I often experience decision fatigue, and even making minor decisions the night before–like what I’ll wear the next day and what we’ll eat for breakfast–helps my morning start off more smoothly.
 
-Another assignment in _The Focus Course_ was to write down a significant thing I accomplished today and two things I’m grateful for. Those are two incredibly easy questions that orient my heart and mind in a good direction before the end of the day. I’ve also half-heartedly tried to start journaling in Day One more frequently, with, as you can imagine, weak results.
+Another assignment in _The [Focus Course](https://jshirk.com/blog/the-focus-course/)_ was to write down a significant thing I accomplished today and two things I’m grateful for. Those are two incredibly easy questions that orient my heart and mind in a good direction before the end of the day. I’ve also half-heartedly tried to start [journaling](https://jshirk.com/blog/journaling/) in Day One more frequently, with, as you can imagine, weak results.
 
 So, here’s the new evening routine I’m putting into effect: <!--more-->
 
@@ -38,7 +38,7 @@ So, here’s the new evening routine I’m putting into effect: <!--more-->
   2. What are two things you’re thankful for in your life right now?
   3. What is the one thing I could do tomorrow to make it a successful day?
 
-I type my shortcut (xend, as in end of day) and that populates into Day One. That creates less friction and means I’m more likely to respond. I get a reminder from Day One at 9:10pm, just after I set out my clothes, and I plop in my responses.
+I type my shortcut (xend, as in end of day) and that populates into Day One. That creates less [friction](https://jshirk.com/blog/using-friction/) and means I’m more likely to respond. I get a reminder from Day One at 9:10pm, just after I set out my clothes, and I plop in my responses.
 
 Two reminders, three steps. A simple enough routine that I’m hoping to build and expand on to help put my heart on a path of greater joy, gratitude, and purpose and to live my life with greater intentionality.
 

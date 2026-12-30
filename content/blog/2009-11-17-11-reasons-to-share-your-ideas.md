@@ -15,7 +15,7 @@ It seems more difficult than ever to come up with great new ideas because we thi
 <p style="text-align:center;">
 </p>
 
-Too many people today don’t share their ideas with others because of fear—fear they’ll be stolen, put into action, and end up embarrassed like Seth Green in _The Italian Job_ after his roommate stole the idea for Napster when he was napping in his dorm room.<!--more-->Here are 11 reasons why you should share your ideas (including one why no one will steal them).
+Too many people today don’t share their ideas with others because of [fear](https://jshirk.com/blog/book-it-fearless/)—fear they’ll be stolen, put into action, and end up embarrassed like Seth Green in _The Italian Job_ after his roommate stole the idea for Napster when he was napping in his dorm room.<!--more-->Here are 11 reasons why you should share your ideas (including one why no one will steal them).
 
   1. **Great Insight**—It’s incredible how much insight people have if you provide the framework for an idea. Toss out a skeleton and watch your friends and family throw meat on the bones of your brainchild.
   2. **Potential Partners**—Last weekend I shared an idea I had for a software program with an international graduate student in computer science that I just met. Not only did she have the ability to potentially build the program but she was specializing in the functionality of what my idea revolved around!

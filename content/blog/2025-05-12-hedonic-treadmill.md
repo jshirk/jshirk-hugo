@@ -13,7 +13,7 @@ You know that thing you think will satisfy you?
 
 Maybe it's something expensive but out of your reach. 
 
-A new car or phone or computer. A promotion at work. A spouse. A home. A child.
+A [new car](https://jshirk.com/blog/high-cost/) or phone or computer. A promotion at work. A spouse. A home. A child.
 
 None of those are bad things. Many of them are worth pursuing and planning for.
 
@@ -44,7 +44,7 @@ No one is going to pick a wheelchair over a sack of money. But one of them isn't
 
 ## What's the Deeper Longing?
 
-You know how sometimes we eat just because we're bored? We're not hungry, we're restless. Crunching on a bag of chips temporarily scratches our itch of boredom, but only until we shake the last few crumbs out.
+You know how sometimes we eat just because we're [bored](https://jshirk.com/blog/destroy-boredom/)? We're not hungry, we're restless. Crunching on a bag of chips temporarily scratches our itch of boredom, but only until we shake the last few crumbs out.
 
 We're constantly trying to satisfy our deepest longings, but we tend to reach for the low-hanging fruit instead of what will actually satisfy us. C.S. Lewis said something like this: If I find in myself desires which nothing in this world can satisfy, the only logical explanation is that I was made for another world.
 
@@ -69,12 +69,12 @@ The reason I love the term "hedonic treadmill" is because you have to keep movin
 
 **Next thing you know, your stuff is suffocating you, but you’re still pressing Add to Cart.**
 
-The hedonic treadmill isn't powered by regular electricity. It runs on unrealistic expectations, inevitable disappointments, and the evaporation of contentment in the little things. 
+The hedonic treadmill isn't powered by regular electricity. It runs on unrealistic expectations, inevitable disappointments, and the evaporation of [contentment](https://jshirk.com/blog/be-content-wherever-you-are/) in the little things. 
 
 I don't know exactly how to hop off this exhausting treadmill. But here are a few things I'm trying:
 
-- **Recording my gratitude.**  Melody Beattie said, "Gratitude turns what we have into enough.” The more grateful I am for what I have, the less likely I am to think I need something else to be satisfied. I write down the things I'm grateful for in my bullet journal and pause to thank God for those things.
-- **Before every purchase I make, I remind myself, "This won't fill that hole in my heart."** It's a simple exercise, but I need constant reminders. Waiting to make purchases at least 24 hours on non-essentials helps too.
+- **[Recording my gratitude](https://jshirk.com/blog/journaling/).**  Melody Beattie said, "Gratitude turns what we have into enough.” The more grateful I am for what I have, the less likely I am to think I need something else to be satisfied. I write down the things I'm grateful for in my bullet journal and pause to thank God for those things.
+- **[Before every purchase I make](https://jshirk.com/blog/christian-buying-guide/), I remind myself, "This won't fill that hole in my heart."** It's a simple exercise, but I need constant reminders. Waiting to make purchases at least 24 hours on non-essentials helps too.
 - **Focusing on relationships.** Our deepest longings that we hope physical goods will satisfy can only be met by relationships with family, friends, and God. 
 - **Going on walks.** The treadmill is inferior to something the Germans call *Going für a Walk*, in every way. And something happens in our bodies when we're out in nature, enjoying God's green earth. 
 

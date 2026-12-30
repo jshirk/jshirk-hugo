@@ -18,7 +18,7 @@ We live in a complex world, and our minds simply don’t have the capacity to ef
 
 So we make lists. Do this. Do that. Do this first. Do that last.
 
-**I’ve been thinking about _automating intentionality_. That is, reminding myself to remember things that matter, and then doing that thing at the right time.**
+**I’ve been thinking about _automating intentionality_. That is, reminding myself to [remember things](https://jshirk.com/blog/never-forget-again/) that matter, and then doing that thing at the right time.**
 
 When I do those things, people feel loved. I feel loved when people intentionally remember important things about me or recall a passing remark or comment I made. Remembering makes us look like good spouses, friends, and children. Remembering is nice.
 
@@ -28,7 +28,7 @@ In short, I don’t think so. The more I think about it, the better I feel about
 
 Being deliberate means doing something on purpose. Doing it deliberately. So I deliberately put a task on my to-do list to remember to actually do it. Because my feeble mind simply can’t hold all the things I need it to.
 
-**Important things are worth remembering.** And remembering helps us love people. So whether you tie a string around your finger, or put a task in OmniFocus to remind you in a week, or put a sticky note in your car, know that you’re not cheating. You’re being intentional.
+**Important things are worth remembering.** And remembering helps us love people. So whether you tie a string around your finger, or put a task in [OmniFocus](https://jshirk.com/blog/my-gtd/) to remind you in a week, or put a sticky note in your car, know that you’re not cheating. You’re being intentional.
 
 **Do whatever it takes to remember and be intentional.**
 

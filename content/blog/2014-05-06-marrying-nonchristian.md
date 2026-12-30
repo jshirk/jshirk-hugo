@@ -38,7 +38,7 @@ If you think all you'll be doing is disobeying God by marrying a non-Christian (
 
   5. Your spouse won't understand why you want to give money to the Lord via your church or missions.
 
-  6. Your spouse won't be a part of your family worship.
+  6. Your spouse won't be a part of your [family worship](https://jshirk.com/blog/family-worship/).
 
   7. Your spouse won't sing with you as you worship the Lord.
 

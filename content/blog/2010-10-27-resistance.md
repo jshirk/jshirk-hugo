@@ -43,8 +43,8 @@ It's the voice in the back of your head that all too often wins out.<!--more-->
 
 The one that reasons you out of doing meaningful work.  
 The one that keeps you from having a tough conversation.  
-The one that tells you that failure is imminent.  
-The one that tells you to check your post views to validate your work.
+The one that tells you that [failure](https://jshirk.com/blog/the-success-in-failure/) is imminent.  
+The one that tells you to check your post views to [validate](https://jshirk.com/blog/internet-validation/) your work.
 
 I was scared.
 

@@ -27,9 +27,9 @@ But we have to start with what we've got to move forward.
 
 You have to start something before you can perfect it. The amazing thing about life is that you get to keep improving as you go along (that's why we keep having kids—not to have better kids, but so I can be a better dad).
 
-It's hard to start something. It's not such a big deal to tweak something you're already doing. The steering wheel moves smoothly if you're in motion, but it's stuck if you aren't moving.
+It's hard to [start something](https://jshirk.com/blog/fools-never-start/). It's not such a big deal to tweak something you're already doing. The steering wheel moves smoothly if you're in motion, but it's stuck if you aren't moving.
 
-It's hard to start working out. It's easy to change what lifts you do.
+It's [hard to start working](https://jshirk.com/blog/resistance/) out. It's easy to change what lifts you do.
 
 It's hard to develop a new habit. It's not hard to add something small (what James Clear calls "habit stacking" in his fantastic book [Atomic Habits](https://www.amazon.com/dp/0735211299?tag=thepoiofimp-20])) to something you already do, like saying, "After I start the coffee maker, I will do 10 push-ups."
 
@@ -46,6 +46,6 @@ Want to get in shape? Start with a walk.
 
 You can't optimize a blank slate.
 
-Start with the smallest step toward it—a rough, ugly first draft. A *Monopoly*, if you will.
+Start with the smallest step toward it—a rough, ugly [first draft](https://jshirk.com/blog/always-be-willing-to-edit/). A *Monopoly*, if you will.
 
 Iteration only happens once you’ve started. So start.

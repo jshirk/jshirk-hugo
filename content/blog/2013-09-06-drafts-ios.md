@@ -33,7 +33,7 @@ Upon first inspection it seems to be a simple note-taking app. But underneath th
   * Searching my blog
   * Looking for products on Amazon
   * Finding a saved password in 1Password
-  * Jotting down a quick idea and saving it to my ideas list
+  * [Jotting down a quick idea](https://jshirk.com/blog/voice-memo-transcription/) and saving it to my ideas list
 
 In just the list above, it takes the place of using at least 11 different apps. And that's just scratching the surface. Here's why Drafts is awesome.<!--more-->
 
@@ -41,7 +41,7 @@ _(Note: This post is going to get a bit technical rather quickly, but I promise 
 
 ### 1. It opens ridiculously quickly.
 
-Apps with lots of stored information, like Evernote, can get a little bogged down on the iPhone and load slowly. Drafts opens super quickly so I can write whatever I need to quickly and get it out of my head and digitally written (David Allen would be so proud).
+Apps with lots of stored information, like Evernote, can get a little bogged down on the iPhone and load slowly. Drafts opens super quickly so I can write whatever I need to quickly and get it out of my head and digitally written ([David Allen](https://jshirk.com/blog/gtd/) would be so proud).
 
 ### 2. It connects with everything.
 

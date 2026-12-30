@@ -44,4 +44,4 @@ Apologize to a friend if your relationship has been damaged over something minor
 
  ****
 
-**Don’t let a quick fix turn into a huge regret.** Take the time today to resolve a nagging problem, something that is obscuring your view, so that you can clearly see what lies ahead.
+**Don’t let a [quick fix](https://jshirk.com/blog/diet-pil/) turn into a [huge regret](https://jshirk.com/blog/no-need-for-regrets/).** Take the time today to resolve a nagging problem, something that is obscuring your view, so that you can clearly see what lies ahead.

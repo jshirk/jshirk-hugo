@@ -40,7 +40,7 @@ This post has been percolating for a long time. I saw a Christian use social med
 
 ## Let’s Imagine
 
-Let’s imagine a scene. A Christian posts something–a picture, story, or video–of a person doing something foolish or looking less than stellar. And then other Christians laugh via comments and likes and favorites and retweets. It’s heartbreaking if we really think about it. **But we don’t stop to think about it.**
+Let’s imagine a scene. A Christian posts something–a picture, story, or video–of a person doing something foolish or looking less than stellar. And then other Christians laugh via comments and likes and favorites and [retweets](https://jshirk.com/blog/like-ruins/). It’s heartbreaking if we really think about it. **But we don’t stop to think about it.**
 
 Maybe that woman who did something weird was having a long day. Maybe that guy suffers from some disorder that makes him wonky. Maybe her kids are struggling or she just got fired. **The back story is rarely captured when we highlight other people’s lowlights.**
 

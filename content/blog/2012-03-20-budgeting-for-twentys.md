@@ -35,7 +35,7 @@ We use the envelope system, which means we take out cash at each paycheck and pu
 
 **I can’t even venture to guess how many fights this has eliminated in our marriage.** We review our budget each month and tweak things as necessary. We’re always on the same page, we know where every dollar is going, and we haven’t exceeded our income (but we’ve definitely had to move some things around). More than anything, **it’s allowed us to be faithful with what God has given us.**
 
-It’s freeing to know we’re allowed to go out to eat, to the movies, [to buy an app](https://jshirk.com/blog/best-apps/) we really want, or to have money set aside to be in our friends’ weddings. When you have a budget, your money is earmarked for certain things, and **it brings freedom and moderation to your life.**
+It’s freeing to know we’re allowed to go out to eat, to the movies, [to buy an app](https://jshirk.com/blog/best-apps/) we really want, or to have money set aside to be in our friends’ [weddings](https://jshirk.com/blog/wedding-toast/). When you have a budget, your money is earmarked for certain things, and **it brings freedom and moderation to your life.**
 
 If you want to start using the Dave Ramsey system but can’t take the Financial Peace class, I suggest buying and reading [Financial Peace Revisited](http://www.amazon.com/gp/product/0670032085/ref=as_li_ss_tl?ie=UTF8&tag=thepoiofimp-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=0670032085) as soon as possible.
 

@@ -8,7 +8,7 @@ categories:
   - Methodology
 
 ---
-Four years ago I created a [charity: water campaign](http://mycharitywater.org/jshirk) for my birthday to raise money to build a well to provide clean water for people who didn’t have access to the most basic need in life.
+Four years ago I created a [charity: water campaign](http://mycharitywater.org/jshirk) for my birthday to [raise money](https://jshirk.com/blog/successful-online-fundraising/) to build a well to provide clean water for people who didn’t have access to the most basic need in life.
 
 &nbsp;
 

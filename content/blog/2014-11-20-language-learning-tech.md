@@ -50,7 +50,7 @@ On the Mac the system also creates different letters if you hold down the option
 
 ![Mac accent menu showing alternate characters above the letter S.](/images/Letter-S-Pop-Up.jpeg) 
 
-I never use the French c with a goatee (ç), the German little l 3 (ß) or Omega (Ω). So, I set TextExpander to automatically replace the Option + C or S or Z letters to replace with č, š, and ž, or in the capital variety when I hold Shift + Option + C or S or Z.
+I never use the French c with a goatee (ç), the German little l 3 (ß) or Omega (Ω). So, I set [TextExpander](https://jshirk.com/blog/text-expander/) to automatically replace the Option + C or S or Z letters to replace with č, š, and ž, or in the capital variety when I hold Shift + Option + C or S or Z.
 
 To do that, just create a new snippet in TextExpander, place the character you want to type in your target language in the Content box and the default Option + Letter character in the Abbreviation box.
 

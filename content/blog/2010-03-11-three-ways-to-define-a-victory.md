@@ -10,11 +10,11 @@ categories:
   - Methodology
 
 ---
-**They say winning isn’t everything. I completely disagree.**
+**They say [winning](https://jshirk.com/blog/winning-formula/) isn’t everything. I completely disagree.**
 
 If you aren’t winning, then you’re losing. And from my experience and deep amount of research: No one likes to lose.
 
-Can you learn from it? Sure. But a “loss” isn’t always a loss&#8211;many times it's just a situation needing to be redefined.
+Can you learn from it? Sure. But a “loss” isn’t always a [loss](https://jshirk.com/blog/the-success-in-failure/)&#8211;many times it's just a situation needing to be redefined.
 
 So let’s clearly define a victory to clear up the confusion of losing.
 

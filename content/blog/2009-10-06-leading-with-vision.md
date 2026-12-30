@@ -28,9 +28,9 @@ Once you answer those questions, you can start making decisions to find out how 
 
 If you're not sure of where you want to be (or could be or should be) ask those around you. In fact, even if you know where _you_ want to be, ask your followers.
 
-**Never be afraid to ask those you lead where they want to go.** Often, their dreams and ambitions are even larger than yours (but just as obtainable).
+**Never be afraid to ask those you lead where they want to go.** Often, their [dreams](https://jshirk.com/blog/10-years-from-now/) and ambitions are even larger than yours (but just as obtainable).
 
-If you want to run a marathon in 6 months, start by running a mile this week.
+If you want to [run a marathon](https://jshirk.com/blog/fitness-friday-youve-gotta-start-somewhere/) in 6 months, start by running a mile this week.
 
 **If you want to change the world, start by setting your vision.**
 

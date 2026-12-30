@@ -39,7 +39,7 @@ To make meetings interesting you need two things: drama and structure.
 
 ## **1. Drama**
 
-When you're making a big decision, bring out all of the dirty laundry. Bust out the conflict, make your points and opinions clear, and then make a decision as a group. Don't hold back, don't let bitterness undermine future effectiveness. Be a conflict miner&#8211;force some disagreement. Temporary unpopularity is better than long-term contempt.
+When you're making a big decision, bring out all of the dirty laundry. Bust out the [conflict](https://jshirk.com/blog/small-problems-now-big-problems-later/), make your points and opinions clear, and then make a decision as a group. Don't hold back, don't let bitterness undermine future effectiveness. Be a conflict miner&#8211;force some disagreement. Temporary unpopularity is better than long-term contempt.
 
 However, once all has been said and the decision has been made, the entire team needs to get behind it. You voiced your concerns, all sides were heard, the best decision with all that was said is made. Get behind the choice, even if it wasn't necessarily yours. Don't let the discussion end without making your points.
 

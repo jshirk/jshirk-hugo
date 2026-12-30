@@ -18,7 +18,7 @@ Enter an online shopper’s best friend: [Privacy.com](https://app.privacy.com/j
 
 {{< figure src="/images/privacy-com-review-website-screenshot.jpeg" alt="Privacy.com review website screenshot" >}}
 
-[Privacy](https://app.privacy.com/join/QVUJP) connects to your checking account and allows you, via a website or app, to create unique credit card numbers for each merchant you use. You can set cards for recurring or one-time use and you can attach weekly, monthly, yearly, or per-charge dollar limits to them as well. Setting limits can keep you from breaking your Amazon.com budget. It also prevents companies from jacking up the price of your subscription without you noticing. (I’m looking at you, cable companies / internet providers.) You can only use each card with one merchant. Privacy locks cards to one store or website to keep someone from using your card somewhere else.
+[Privacy](https://app.privacy.com/join/QVUJP) connects to your checking account and allows you, via a website or app, to create unique credit card numbers for each merchant you use. You can set cards for recurring or one-time use and you can attach weekly, monthly, yearly, or per-charge dollar limits to them as well. Setting limits can keep you from breaking your Amazon.com budget. It also prevents companies from jacking up the price of your [subscription](https://jshirk.com/blog/subscription-limitation/) without you noticing. (I’m looking at you, cable companies / internet providers.) You can only use each card with one merchant. Privacy locks cards to one store or website to keep someone from using your card somewhere else.
 
 ## When to Use Privacy
 
@@ -27,7 +27,7 @@ Maybe this sounds neat but you’re not quite sure how you’d use it. Let me sh
   * **Websites I’ve never used before and inherently don’t trust.** Using [Privacy](https://app.privacy.com/join/QVUJP) significantly lowers my risk, especially if I use a one-time-use burner card that can only be charged a single time.
   * **Websites that make it difficult to cancel your subscription.** I’m looking at you, Beachbody.com. Let it be known that your ridiculous “phone-in-72-hours-before-your-plan-expires” policy to cancel an online video subscription is anathema. You’re the worst.
   * **Places where I have to give my number over the phone.** If you are calling a florist or spa to buy a gift for someone and have to give out a credit card number over the phone, no worries that the flower lady will do something suspicious with your card. (No offense, flower lady.)
-  * **Websites with trial subscriptions I might forget to cancel.** Hi, Spotify!
+  * **Websites with trial subscriptions I might [forget to](https://jshirk.com/blog/never-forget-again/) cancel.** Hi, Spotify!
 
 Recently we ordered a stroller adapter online and later got a notification that it was on backorder. In the meantime, I found the adapter somewhere else and ordered it so that it would arrive sooner. The original website wouldn’t let me log in to cancel the order (!), so I just shut down the [Privacy](https://app.privacy.com/join/QVUJP) card for that account. I got an email that my payment didn’t process and just ignored it. I knew Privacy had my back.
 

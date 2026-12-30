@@ -20,7 +20,7 @@ tags:
   - typing
 
 ---
-**Finger fatigue.** It's what you develop after answering a crap ton (more than a normal ton, for those of you who aren't up on your international measurements) of emails after the holidays. Well, prepare your fingers to do a little happy dance of relief after this delightful world of text expansion is revealed to you.
+**Finger fatigue.** It's what you develop after answering a crap ton (more than a normal ton, for those of you who aren't up on your international measurements) of [emails](https://jshirk.com/blog/email-filters/) after the holidays. Well, prepare your fingers to do a little happy dance of relief after this delightful world of text expansion is revealed to you.
 
 There are certain things that you write frequently that are just a pain to keep typing out on your computer or smartphone. Things I'm always typing: my email for website logins, my address, bill payment information\*, certain phrases at the end of emails i.e. &#8220;If you have any questions, please let me know&#8221;, etc.
 

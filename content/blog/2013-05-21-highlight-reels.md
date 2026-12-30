@@ -31,11 +31,11 @@ Someone has a cuter baby than us. A bigger house. A nicer car. A better job. A m
 
 Comparison robs us of all joy. It says, _&#8220;What I have isn't enough.&#8221;_ It's a lie, a snare, a trap. It's one I fall into incredibly often, and I'm a comparer by nature. It's a nasty sin I'm trying (by the grace of God) to root out.
 
-It creates an awful cycle of pride and despair as we say, &#8220;At least I'm not like him,&#8221; and &#8220;If only I could be like her.&#8221; It's a destructive rhythm that will never fulfill us and can only eat away at our hearts like battery acid.
+It creates an awful cycle of [pride](https://jshirk.com/blog/i-have-a-pride-issue/) and despair as we say, &#8220;At least I'm not like him,&#8221; and &#8220;If only I could be like her.&#8221; It's a destructive rhythm that will never fulfill us and can only eat away at our hearts like battery acid.
 
 ## The only two people we should compare ourselves to are Jesus and our past selves. Jesus humbles us and our past selves serve to encourage us.<!--more-->
 
-Looking to the founder and perfecter of our faith, we have no choice but to be humbled. We aren't perfect. Jesus is perfect. We aren't sinless. Jesus is. We can't go a day without screwing up. Jesus lived his whole life perfectly (without so much as a humblebrag). This comparison gives us hope because we don't have to perform&#8211;Jesus already did for our sakes.
+Looking to the founder and perfecter of our faith, we have no choice but to be humbled. We aren't perfect. Jesus is perfect. We aren't sinless. Jesus is. We can't go a day without screwing up. Jesus lived his whole life perfectly (without so much as a humblebrag). This [comparison](https://jshirk.com/blog/dont-compare-to-anyone-her/) gives us hope because we don't have to perform&#8211;Jesus already did for our sakes.
 
 And on the other end: we can look at ourselves a month, a year, or a decade back, and see how we've grown and changed.
 
@@ -47,7 +47,7 @@ With those two eligible comparisons explained, let's rewind and figure out how t
 
 ## How did we get here?
 
-I think, initially, the goal of social media was simply leveraging a new tool (the Internet) to continue what we already had (relationships) in a new venue.
+I think, initially, the goal of [social media](https://jshirk.com/blog/christian-social-media/) was simply leveraging a new tool (the Internet) to continue what we already had (relationships) in a new venue.
 
 We're still figuring out best practices and discovering the most effective way to use the tools we've been given.
 
@@ -71,7 +71,7 @@ This doesn't mean you have to take ugly pictures and post them on Instagram. It 
 
 Hopping online to brag, belittle, one-up or stir up jealousy or envy are all bad reasons to use the tools. Use discernment. Be wise.
 
-**4. Stop using certain networks altogether.** If you're sick of seeing meals you can't afford from your friends, stop using Instagram. If you can't take political bantering, skip Facebook. If you don't know how to use hashtags, please, please, stop using Twitter.
+**4. Stop using certain networks altogether.** If you're sick of seeing meals you can't afford from your friends, stop using Instagram. If you can't take [political bantering](https://jshirk.com/blog/christian-patriotism/), skip Facebook. If you don't know how to use hashtags, please, please, stop using Twitter.
 
 ## Final Thoughts
 

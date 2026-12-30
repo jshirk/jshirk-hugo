@@ -21,7 +21,7 @@ tags:
 ---
 A life well lived can be summed up in one sentence.
 
-Abraham Lincoln isn't known for all of his failures (often grossly exaggerated but present nonetheless)–his failed businesses, battling depression and unsuccessful attempts at a few other political offices. **He's known for abolishing slavery and reuniting the United States of America.** One sentence about a man who changed the world.
+Abraham Lincoln isn't known for all of his failures (often grossly exaggerated but present nonetheless)–his failed businesses, battling depression and unsuccessful attempts at a few other political offices. **He's known for abolishing [slavery](https://jshirk.com/blog/global-problems/) and reuniting the United States of America.** One sentence about a man who changed the world.
 
 His decisions were unpopular with a hefty chunk of his constituents, but we look back on him as one of the greatest presidents (and men) our country has ever been graced with.
 
@@ -61,6 +61,6 @@ Here are a few questions I'm asking myself to try to figure out what my holy amb
 
 **It's easier to craft a sentence about your life when you look backwards.** It's easier to retrace your steps when you don't know where you're going than it is to plot out your path.
 
-Unfortunately, if you wait too long, your sentence will be a run-on and void of clarity. It's a balancing act between forging ahead toward your holy ambition, the desire and calling God has placed on your life, taking opportunities as they come to you, and saying no to the things that are keeping your life from being summed up in one sentence.
+Unfortunately, if you wait too long, your sentence will be a run-on and void of clarity. It's a balancing act between forging ahead toward your holy ambition, the desire and [calling](https://jshirk.com/blog/follow-your-calling-john-mayers-greatest-advice/) God has placed on your life, taking opportunities as they come to you, and [saying no](https://jshirk.com/blog/when-to-say-no/) to the things that are keeping your life from being summed up in one sentence.
 
 ## Question: What's your one sentence? What do you want your holy ambition to be?

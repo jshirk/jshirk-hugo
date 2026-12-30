@@ -63,7 +63,7 @@ Limited free trials I understand and support. Taste and see and decide if it's w
 
 The problem with the freemium model is that most people will never pay to upgrade. I suppose I'm a part of the 1% now because I recently snagged an Evernote Premium account (bundled with an Evernote Moleskine). I'm normally pro-paid but anti-subscription, because I don't want to _keep_ paying for something indefinitely and then be out of luck (or music, in the case of Spotify, et al.) when I cancel my subscription.
 
-I'd rather pay for a service and have _all_ the features, and have the company focus on building an even _better_ product instead of trying to upsell me as a free user. It's a hassle, the customer support is non-existent for free users, and development lags because there are 99 freeloaders for every one paid user. I don't even mind paying for upgrades when version 2.0 releases, especially if there is enough of an improvement in the software to make it worth paying for again.
+I'd rather pay for a service and have _all_ the features, and have the company focus on building an even _better_ product instead of trying to upsell me as a free user. It's a hassle, the customer support is non-existent for free users, and development lags because there are 99 freeloaders for every one paid user. I don't even mind [paying for upgrades](https://jshirk.com/blog/software-lessons/) when version 2.0 releases, especially if there is enough of an improvement in the software to make it worth paying for again.
 
 ## 5. Ads annoy the socks off me
 

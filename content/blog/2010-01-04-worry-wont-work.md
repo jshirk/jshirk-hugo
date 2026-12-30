@@ -12,7 +12,7 @@ categories:
   - Methodology
 
 ---
-Today, you have a boatload of things to accomplish. Projects to finish, errands to run, resolutions you (already) have to get back on track.
+Today, you have a boatload of things to accomplish. Projects to finish, errands to run, [resolutions](https://jshirk.com/blog/resolutions/) you (already) have to get back on track.
 
 **You have two options.** First, you can worry.
 
@@ -30,7 +30,7 @@ You might as well chalk the first full week of the New Year up as a loss if your
 
 The second option? **Take action. <span style="font-weight: normal;"></span>**
 
-The day hasn’t even started yet—what are you worrying for? **Decide what has to be completed today and make moves to ensure completion**. If you have long-term goals (like running a marathon), get your butt out of bed, get to the gym, and don’t stop ’til you get enough.
+The day hasn’t even started yet—what are you worrying for? **Decide what has to be completed today and make moves to ensure completion**. If you have long-term goals (like [running a marathon](https://jshirk.com/blog/fitness-friday-the-art-of-motivation/)), get your butt out of bed, get to the gym, and don’t stop ’til you get enough.
 
 What’s the sense in worrying about running? Just do it.
 

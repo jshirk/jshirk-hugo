@@ -32,7 +32,7 @@ Instead of answering specific questions, I'd rather share ways to prepare to an
 
 ### 1. Read the Bible
 
-If we believe the Bible is the only completely inerrant book ever written, it would probably be a good idea to get familiar with it. The more I read the Bible, the more answers I find to questions, and the more confident I am that it is the true Word of God.
+If we believe the Bible is the only completely inerrant book ever written, it would probably be a good idea to get familiar with it. The more I [read the Bible](https://jshirk.com/blog/two-simple-resources-for-tracking-bible-reading/), the more answers I find to questions, and the more confident I am that it is the true Word of God.
 
 As Hebrews 4:12 says,
 

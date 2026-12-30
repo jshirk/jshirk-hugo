@@ -12,7 +12,7 @@ Occasionally, someone asks me for a bit of advice on starting a blog. I’m alwa
 
 Choosing how and where you’ll host your blog online seems like the most important thing when you’re starting out.
 
-**The reality is, actually writing and consistently posting, no matter where you do it, is far and away the most critical aspect.**
+**The reality is, [actually writing and consistently posting](https://jshirk.com/blog/gump/), no matter where you do it, is far and away the most critical aspect.**
 
 ![An open laptop displaying a line graph.](/images/JVSII4KCCK.jpeg) 
 

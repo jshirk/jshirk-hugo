@@ -33,7 +33,7 @@ With those disclaimers out of the way, here's where I turn and how I work when i
 
 [This plugin](https://chrome.google.com/webstore/detail/priceblink/aoiidodopnnhiflaflbfeblnojefhigh) automatically tells you if there's a better deal on another site online when you're shopping anywhere. You can also set up automatic alerts for purchases. When PriceBlink finds a certain item for a price below what you've chosen, you'll get an email with a link of where to purchase it. This is awesome for items you buy regularly (like razor blades and whey protein [_flexing_] for me).
 
-**Sign up for store newsletters but don't let them clog your inbox.**
+**Sign up for store newsletters but don't let them [clog your inbox](https://jshirk.com/blog/email-filters/).**
 
 I hate getting a ton of deal emails that I have to sift through. So, I use Gmail filters to automatically archive those newsletters, put them all under a &#8220;Newsletters&#8221; label, and leave them unread until I have time to get through them. This means I can still get good deals without sacrificing productivity and I just look when I have time. More details on what filters I use exactly are coming in a post soon.
 

@@ -43,7 +43,7 @@ This year I've studied HTML and CSS web coding, and it's been a blast. [I took 
 
 ## **Follow resource kings and queens on Twitter**
 
-Social networks can be a total waste of time or a tool for learning and connecting. If you carefully craft a curated list of people and organizations to follow, you can use Twitter to learn more than you'd imagine. Here's [how I use Twitter](https://jshirk.com/blog/getting-the-most-out-of-twitter/) to find the best resources and people to follow.
+Social networks can be a total waste of time or a tool for learning and connecting. If you carefully craft a [curated list](https://jshirk.com/blog/amazing-content/) of people and organizations to follow, you can use Twitter to learn more than you'd imagine. Here's [how I use Twitter](https://jshirk.com/blog/getting-the-most-out-of-twitter/) to find the best resources and people to follow.
 
 ## **Save articles to Instapaper**
 
@@ -53,7 +53,7 @@ If you aren't using a Twitter client that allows you to long-click links to save
 
 ## **Learn a new language**
 
-You may trade boredom for sheer frustration here, but learning a new language is a great way to escape the cobwebs of lethargy. My favorite language learning blog is The Everyday Language Learner, where Aaron Myers gives you tips, resources and activities for learning any language. This site has been especially helpful in my journey of learning Slovenian.
+You may trade boredom for sheer frustration here, but [learning a new language](https://jshirk.com/blog/language-learning-tech/) is a great way to escape the cobwebs of lethargy. My favorite language learning blog is The Everyday Language Learner, where Aaron Myers gives you tips, resources and activities for learning any language. This site has been especially helpful in my journey of learning Slovenian.
 
 ## **Curate a reading list**
 
@@ -75,7 +75,7 @@ The solution is to start a list you can turn to when you feel boredom creeping u
 
 ## **Keep a journal**
 
-Nearly every morning I spend time writing how I'm feeling, what's going on in life, what I'm praying about&#8211;as a way to connect with God but also to reflect on my life at that moment. Start a journal, and after you've been at it for a while, review your old entries and prepare to be blown away at how much you've grown and all that you've learned in a short period of time.
+Nearly every morning I spend time writing how I'm feeling, what's going on in life, what I'm praying about&#8211;as a way to connect with God but also to reflect on my life at that moment. Start a [journal](https://jshirk.com/blog/journaling/), and after you've been at it for a while, review your old entries and prepare to be blown away at how much you've grown and all that you've learned in a short period of time.
 
 ## **Create a list of yearly goals**
 

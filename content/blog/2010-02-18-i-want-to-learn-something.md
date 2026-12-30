@@ -24,7 +24,7 @@ He's totally right, but it doesn't stop with tweets.
   </div>
   
   <p>
-    Shouldn't every interaction you have with someone be about learning something? When you meet someone for coffee, run into an old friend, or read a blog post, it's all about learning.
+    Shouldn't every interaction you have with someone be about learning something? When you meet someone for [coffee](https://jshirk.com/blog/invest-in-people/), run into an old friend, or read a blog post, it's all about learning.
   </p>
   
   <p>

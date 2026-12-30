@@ -8,9 +8,9 @@ categories:
   - Methodology
 
 ---
-I’ve always enjoyed photography, but I’ve never considered myself a photographer. I can’t pull off toting around a massive DSLR and snapping pictures of people without feeling creepy.
+I’ve always enjoyed photography, but I’ve never considered myself a photographer. I can’t pull off toting around a massive DSLR and [snapping pictures](https://jshirk.com/blog/icloud-photo-sharing/) of people without feeling creepy.
 
-We recently picked up a camera to document the forthcoming life of our in-utero baby, and it was time for me to learn the basics so I could actually use this thing. Here’s to moving beyond the automatic modes into the deep end of higher-quality photography.
+We recently picked up a camera to document the forthcoming life of our [in-utero baby](https://jshirk.com/blog/fathers-help/), and it was time for me to learn the basics so I could actually use this thing. Here’s to moving beyond the automatic modes into the deep end of higher-quality photography.
 
 As I begin, I should note that I feel as qualified to write about these things as Leonard DiCaprio was to assume the role of a doctor in _Catch Me If You Can_–I’m not sure I can do much other than say, “I concur,” with what I’ve read in other places. I’m going to distill what I’ve picked up and try to make it clearer without being wrong.
 

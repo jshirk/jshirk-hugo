@@ -32,7 +32,7 @@ Please don’t misinterpret any of this: I don’t force anything on any of my f
 
 My endeavor to bring others into that sliver of figurative overlap isn’t concocted from any secret formula; I let my actions (and respectful, intentional conversations) generate curiosity and provide enrichment in an effort to pull others in like a gravitational force to be reckoned with.  I’m continuously working towards living a life that draws people in because they see the love, joy, and fulfillment that comes from the center.
 
- **If you believe strongly in the way you live your life, how can you do anything but encourage those around you to join in your efforts to change the world?** Will everyone see eye to eye with you?  Certainly not.  Please don’t think this is my blessing to ostracize those who disagree with you.  Instead of writing those people off, engage them.  Let your actions speak for your views, instead of letting your words and hypocrisy send a mixed message.  As Ralph Waldo Emerson said:
+ **If you believe strongly in the way you live your life, how can you do anything but encourage those around you to join in your efforts to change the world?** Will everyone see eye to eye with you?  Certainly not.  Please don’t think this is my blessing to ostracize those who disagree with you.  Instead of writing those people off, engage them.  Let your actions speak for your views, instead of letting your words and [hypocrisy](https://jshirk.com/blog/washing-the-outside/) send a mixed message.  As Ralph Waldo Emerson said:
 
 > _What you do_ _**speaks so loudly** that I cannot hear what you say._
 

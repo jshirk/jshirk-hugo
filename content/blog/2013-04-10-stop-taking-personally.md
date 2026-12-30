@@ -22,13 +22,13 @@ _get over_ myself and stop taking everything like it's a personal attack. It's 
 
 **It's difficult to lay down my right to be offended.** Everything someone says, does or thinks about me is automatically filtered through my thin skin and the worst is assumed, leading to disgust, bitterness and hurt beyond what is rational. **Most of the time, I'm just plain wrong in my initial assumptions and conclusions**.
 
-[Before we get too far, let me say this post isn't meant to excuse racism or sexism or any other -ism out there. Of course oppression should be fought against. We're evaluating taking things _personally_ at a (here it comes) _personal_ level. Attacks based not on your identity, but rather your personality.]
+[Before we get too far, let me say this post isn't meant to excuse racism or sexism or any other -ism out there. Of course oppression should be fought against. We're evaluating taking things _personally_ at a (here it comes) _personal_ level. Attacks based not on your [identity](https://jshirk.com/blog/only-identity/), but rather your personality.]
 
 <p style="text-align: center;">
   ![A red “Keep Calm and Get Over Yourself” poster.](/images/keep-calm-and-get-over-yourself.jpeg)
 </p>
 
-Some things roll off my back with ease&#8211;especially when an anonymous poster says something silly on my blog or when someone I don't know makes a harsh comment (like the time I was partially verbally assaulted at a Czech symphony performance by some teenage kid. Oye). When it comes to people I care about though, it seems like my heart beats outside my skin, completely exposed and easily targeted for unintentional attack. I know I need to [believe the best][1] about the people closest to me, but for some reason, I draw conclusions and make unfair inferences that totally miss the mark.
+Some things roll off my back with ease&#8211;especially when an [anonymous](https://jshirk.com/blog/anonymity/) poster says something silly on my blog or when someone I don't know makes a harsh comment (like the time I was partially verbally assaulted at a Czech symphony performance by some teenage kid. Oye). When it comes to people I care about though, it seems like my heart beats outside my skin, completely exposed and easily targeted for unintentional attack. I know I need to [believe the best][1] about the people closest to me, but for some reason, I draw conclusions and make unfair inferences that totally miss the mark.
 
 <!--more-->
 
@@ -64,7 +64,7 @@ If you didn't do what you said you'd do, if you failed in someone else's eyes, i
 
 King David is primarily known as a man after God's own heart&#8211;not a murderer or adulterer (although he most certainly killed a guy after he slept with his wife). That's because there is freedom in repentance&#8211;in realizing our mistakes, taking them to God and being made new. Thank _God_ for that freedom.
 
-**When you know your mistakes aren't who you are, you feel the freedom to accept feedback from others while remembering who you really are.**
+**When you know your mistakes aren't who you are, you feel the freedom to accept [feedback](https://jshirk.com/blog/fix-or-leave/) from others while remembering who you really are.**
 
 ## **6. Look to Jesus**
 

@@ -82,7 +82,7 @@ At this point, separate the wheat from the chaff of truth and lies. If it's a li
 
 Repent when you sin. Ask God for grace in the areas where you didn't sin but just made something a bigger deal than it was. **Connecting with the Lord always humbles me and puts me in my place.**
 
-When I kneel before the Creator, I can't help but realize how foolish I've been, believing lies and blowing something up that should never get under my skin.
+When I kneel before the Creator, I can't help but realize how foolish I've been, [believing lies](https://jshirk.com/blog/believing-lies/) and blowing something up that should never get under my skin.
 
 Thankfully, God is patient and bears with us. If you do nothing else in this process, complete this step.
 

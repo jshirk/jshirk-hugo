@@ -25,9 +25,9 @@ Unfortunately, we're rarely rewarded for being the best question _askers_&#8211;
 
 [![“Asking” and “Answering” on a blue background with a black chevron.](/images/ASKING-answering.jpeg)](https://jshirk.com/blog/asking-vs-answering/)
 
-Anyone with an internet connection can find the right answer. Few people can ask well-crafted questions that drive conversations, create genuine connections and get to the root of problems. We haven't been trained to be good question askers, and we as a society need to fix that. **No one likes a know-it-all. Everyone loves a listener.** I think question asking is a key to humility as well, because it shows you care what others think.
+Anyone with an internet connection can find the right answer. Few people can ask well-crafted questions that drive conversations, create genuine connections and get to the root of problems. We haven't been trained to be good question askers, and we as a society need to fix that. **No one likes a know-it-all. Everyone loves a listener.** I think question asking is a key to [humility](https://jshirk.com/blog/i-have-a-pride-issue/) as well, because it shows you care what others think.
 
-**Question asking is the easiest-to-develop yet most-undervalued skill in communication.** Asking great questions is the key to understanding people, gaining their trust, developing deep relationships and creating real friendships. It's an invaluable business skill as well, especially in sales.
+**Question asking is the easiest-to-develop yet most-undervalued skill in communication.** Asking great questions is the key to understanding people, gaining their trust, developing deep relationships and creating real friendships. It's an invaluable business skill as well, especially in [sales](https://jshirk.com/blog/the-future-of-sales-and-marketing-in-the-free-market-economy/).
 
 I'm not a question-asking expert, but I want to be. So, I've started observing how great question askers do what they do. I'm working on this process of asking better questions, and here are a few things I've noticed that the best question askers do.<!--more-->
 
@@ -45,7 +45,7 @@ Those are low-hanging fruit that easily get people talking about things they nat
 
 ### **2. Listen carefully.**
 
-Here's the most important tip. Don't think of your next question before the person you're talking with is finished speaking. Soak in what they are saying. Listen to _every_ word. Embrace the potential 2-second awkward silence after they finish their response. The more carefully you listen, the more you'll have to ask further about.
+Here's the most important tip. Don't think of your next question before the person you're talking with is finished speaking. Soak in what they are saying. Listen to _every_ word. Embrace the potential 2-second [awkward](https://jshirk.com/blog/awkwardness/) silence after they finish their response. The more carefully you listen, the more you'll have to ask further about.
 
 ### **3. Ask follow-ups.**
 

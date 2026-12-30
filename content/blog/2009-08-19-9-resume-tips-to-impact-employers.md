@@ -12,7 +12,7 @@ categories:
   - Methodology
 
 ---
-At some point in your life, you will realize you need a resume.  At that point, you will probably find yourself unusually irritable.  It’s a daunting task, and if you are starting from scratch, you probably think welfare sounds better than job hunting.  You realize you either have too much or too little to put on there.  If you already have a resume, you probably don’t feel like updating it because everything barely fits as it is or you can only stretch what you did so much to fill up the entire page.  I’ve been down both roads.
+At some point in your life, you will realize you need a resume.  At that point, you will probably find yourself unusually irritable.  It’s a daunting task, and if you are starting from scratch, you probably think welfare sounds better than [job hunting](https://jshirk.com/blog/the-bear/).  You realize you either have too much or too little to put on there.  If you already have a resume, you probably don’t feel like updating it because everything barely fits as it is or you can only stretch what you did so much to fill up the entire page.  I’ve been down both roads.
 
 <p style="text-align:center;">
   ![A magnifying glass resting on a printed resume.](/images/resume-writing-tips-resumedonkey.jpeg)

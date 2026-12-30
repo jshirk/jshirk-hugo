@@ -24,7 +24,7 @@ I wrote down the major events from each month. Before my calendar review, I forg
 
 ### 2. Reviewed my list of books read
 
-I keep a running list in Evernote, but I hadn’t updated it since June. I did the bulk of my reading in the first half of the year so most books were listed, but I was having a tough time remembering the more recent reads (yikes!). Fortunately, my wife has an amazing memory and helped me recall the books in the gaps. I read 16 fiction books this year, which is undoubtedly a record for that genre, but only 24 non-fiction books. I raced to finish book number 40 ([Walking with God Through Pain and Suffering by Timothy Keller](http://www.amazon.com/gp/product/0525952454/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=0525952454&linkCode=as2&tag=thepoiofimp-20&linkId=A6KWRJH7TCALZKOJ)) just before the year-end.
+I keep a running list in Evernote, but I hadn’t updated it since June. I did the bulk of my reading in the first half of the year so most books were listed, but I was having a tough time remembering the more recent reads (yikes!). Fortunately, my wife has an amazing memory and helped me recall the books in the gaps. I read 16 [fiction](https://jshirk.com/blog/why-fiction/) books this year, which is undoubtedly a record for that genre, but only 24 non-fiction books. I raced to finish book number 40 ([Walking with God Through Pain and Suffering by Timothy Keller](http://www.amazon.com/gp/product/0525952454/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=0525952454&linkCode=as2&tag=thepoiofimp-20&linkId=A6KWRJH7TCALZKOJ)) just before the year-end.
 
 ### 3. Answered these [20 questions](http://paulsohn.org/20-questions-to-help-you-reflect-the-past-year/) by Paul Sohn {#2-answered-these-20-questionshttppaulsohnorg20-questions-to-help-you-reflect-the-past-year-by-paul-sohn}
 
@@ -32,7 +32,7 @@ I did these before reviewing my calendar, which was a mistake, and I was in a gr
 
 ### 4. Reviewed our budget via [YNAB](https://jshirk.com/blog/ynab/). {#3-reviewed-our-budget-via-ynabhttpsjshirkcomblogynab}
 
-I listed the biggest purchases I made, that we made as a family, and my worst purchase (that would be a year-long [Focus@Will](https://www.google.si/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CCQQFjAA&url=https%3A%2F%2Fwww.focusatwill.com%2F&ei=UxakVImpA8nyarfzgrgN&usg=AFQjCNGUkb1HEp6XaygKqYzH9NPtU_FnqA&bvm=bv.82001339,d.d2s) subscription that I’ve used a measly 3 times).
+I listed the biggest purchases I made, that we made as a family, and my [worst purchase](https://jshirk.com/blog/bad-decisions-you-dont-know-you-make-every-day-and-how-to-avoid-them/) (that would be a year-long [Focus@Will](https://www.google.si/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CCQQFjAA&url=https%3A%2F%2Fwww.focusatwill.com%2F&ei=UxakVImpA8nyarfzgrgN&usg=AFQjCNGUkb1HEp6XaygKqYzH9NPtU_FnqA&bvm=bv.82001339,d.d2s) subscription that I’ve used a measly 3 times).
 
 ### 5. Listed the relationships I saw deepened and established in 2014.
 

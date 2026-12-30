@@ -30,7 +30,7 @@ _Do_
   2. **Set dates**. If you want to have the house repainted sometime this year, don't settle for rolling it mid-December. You've got to attach a date to things to make sure they get done before your list turns into a scroll.
   3. **Be reasonable.** You don't wear a cape, Superman (and if you do, you should probably stop). It's impossible to do all that you want in a single day. Set reasonable goals according to how much you already have on your plate.
   4. **Track your progress.** I highlight things once they are done on my to-do list. The more I see that I have accomplished, the more I want to take care of the rest of the items.
-  5. **Prioritize.** There are some things in life that you probably don't put on a to-do list (like calling your mom or taking a bath) but it doesn't mean you shouldn't do them. Understand the difference between priorities and tasks.
+  5. **Prioritize.** There are some things in life that you probably don't put on a to-do list (like calling your mom or taking a bath) but it doesn't mean you shouldn't do them. Understand the difference between [priorities](https://jshirk.com/blog/reevaluate-your-priorities/) and tasks.
   6. **Be flexible.** Don't lose sleep if you said you were going to write a blog post Tuesday, but you don't get to it until Wednesday. It's alright if you skipped out on it to help a friend, build a relationship, or get a little rest.
 <span style="font-style:italic;">Don't</span>
 

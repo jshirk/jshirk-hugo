@@ -17,7 +17,7 @@ tags:
 ---
 It's easy for me to think my way is the correct way (which is clearly linked to my [impatience](https://jshirk.com/blog/what-impatience-is/) and pride). Obviously, my way isn't always right, isn't the only right way, and isn't necessarily the best way.
 
-When you're leading, I think the best way to empower team members is to give them clear expectations about where you're heading and what you hope to achieve (vision) while also giving them the freedom to work how they feel best (flexibility).
+When you're leading, I think the best way to empower team members is to give them clear expectations about where you're heading and what you hope to achieve ([vision](https://jshirk.com/blog/leading-with-vision/)) while also giving them the freedom to work how they feel best (flexibility).
 
 Sometimes people do things in ways we don't think are best. That's when letting them stay flexible is hard. A sudden urge to micromanage boils up when they say things we don't agree with. Or if they act in ways we wouldn't act.
 
@@ -55,7 +55,7 @@ If someone is quirky, it's hard for me to tell them to turn that off. Maybe tone
 
 ### 6. Is it just me that doesn't like it?
 
-Sometimes I'm hypercritical and hypersensitive. I'm trying to mellow out. We as people are just awkward and weird sometimes. _That's ok._ It's part of being human.
+Sometimes I'm hypercritical and hypersensitive. I'm trying to mellow out. We as people are just [awkward](https://jshirk.com/blog/awkwardness/) and weird sometimes. _That's ok._ It's part of being human.
 
 If it's not just me that it's affecting, then I might take the opportunity to ask more questions and get a deeper understanding to decipher it and then decide if it's worth correcting.
 

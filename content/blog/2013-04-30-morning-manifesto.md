@@ -85,7 +85,7 @@ _For we do not wrestle against flesh and blood, but against the rulers, against 
 
 ## 7. You will die one day.
 
-Live like it. Love God, love people, do important things and stop wasting your time.
+Live like it. Love God, [love people](https://jshirk.com/blog/radical-love/), do important things and stop wasting your time.
 
 _Psalm 144:4_  
 _Man is like a breath; his days are like a passing shadow._
@@ -99,7 +99,7 @@ _For I consider that the sufferings of this present time are not worth comparing
 
 ## 9. People are broken.
 
-Don't yell at them, get frustrated with them, or do anything to hurt them. Love them. The enemy has blinded many of them. The others are your brothers and sisters.
+[Don't yell at them](https://jshirk.com/blog/what-impatience-is/), get frustrated with them, or do anything to hurt them. Love them. The enemy has blinded many of them. The others are your brothers and sisters.
 
 _II Corinthians 4:4_  
 _In their case the god of this world has blinded the minds of the unbelievers, to keep them from seeing the light of the gospel of the glory of Christ, who is the image of God._

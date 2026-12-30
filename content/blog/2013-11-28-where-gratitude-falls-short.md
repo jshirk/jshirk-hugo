@@ -18,11 +18,11 @@ We can't express gratitude in the future. We can express it for the past. And we
 
 <!--more-->
 
-Gratitude looking toward the future, Piper warns, can create a debtor's ethic that leads to legalism. I _must_ do this and I _must_ be grateful and I _must_ try harder because look at all God has done for me and I want to keep that gravy train of blessings flowing!
+Gratitude looking toward the future, Piper warns, can create a debtor's ethic that leads to [legalism](https://jshirk.com/blog/discipline-vs-legalism/). I _must_ do this and I _must_ be grateful and I _must_ try harder because look at all God has done for me and I want to keep that gravy train of blessings flowing!
 
 But it just won't work.
 
-Trying to express gratitude in the future is like trying to put an underpowered bulb in an Easy-Bake Oven—it seems like it should do the trick, but you end up with a nasty pile of brownie sludge disappointment at the end of the day, because you're not using the proper expression for the situation.
+Trying to express gratitude in the future is like trying to put an underpowered bulb in an Easy-Bake Oven—it seems like it should do the trick, but you end up with a nasty pile of brownie sludge disappointment at the [end of the day](https://jshirk.com/blog/daily-success/), because you're not using the proper expression for the situation.
 
 So, if gratitude doesn't propel us forward, what does?
 

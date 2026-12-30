@@ -19,7 +19,7 @@ tags:
   - waiting
 
 ---
-Delayed gratification isn’t something we excel at in America, and my generation is particularly bad at waiting. We want to live in the homes our parents saved up for decades to buy as soon as we graduate college. We want the latest Apple product, a big house, five cars, and we want it all right _now_.
+Delayed gratification isn’t something we excel at in America, and my generation is particularly bad at [waiting](https://jshirk.com/blog/what-impatience-is/). We want to live in the homes our parents saved up for decades to buy as soon as we graduate college. We want the latest [Apple product](https://jshirk.com/blog/rationalization/), a big house, five cars, and we want it all right _now_.
 
 I think the hard part of delayed gratification is (wait for it, brilliance coming in _3&#8230;2&#8230;1&#8230;_) that the whole gratification process is delayed, as in not instant, not right away, not right this moment.
 
@@ -41,6 +41,6 @@ The better treasures are the ones we’ll have forever, but they aren’t tangib
 
 **The joy of giving up current, fleeting pleasures and rust-prone treasures for ultimate, God-glorifying, crowns to lay at the foot of the throne of Christ in heaven is unimaginable.**
 
-But just close your eyes and try to imagine how beautiful that will be. Let that moment when you exalt the King of kings, the Lord of lords, the God of the universe with the treasures you saved up just for Him drive you to say no to the immediate and yes to the ultimate.
+But just close your eyes and try to imagine how beautiful that will be. Let that moment when you exalt the King of kings, the Lord of lords, the God of the universe with the treasures you saved up just for Him drive you to say no to the immediate and yes to [the ultimate](https://jshirk.com/blog/tax-story/).
 
 <p class="wp-caption-text">Image provided by stock.xchng</p>

@@ -8,9 +8,9 @@ categories:
   - Theology
 
 ---
-I’ve been enjoying Wayne Grudem’s [_Politics &#8211; According to the Bible_](http://www.amazon.com/Politics-According-Comprehensive-Understanding-Political-ebook/dp/B0042FZX3S/ref=sr_1_1?ie=UTF8&qid=1404221524&sr=8-1&keywords=Politics+-+According+to+the+Bible%3A+A+Comprehensive+Resource+for+Understanding+Modern+Political+Issues+in+Light+of+Scripture&tag=thepoiofimp-20) because I’m a generally unengaged and inactive political citizen in need of much reform. He discusses patriotism and how Christians should act in light of celebrating their nation–something I’ve wrestled with. Can I celebrate America while wanting to make disciples of _all nations_?
+I’ve been enjoying Wayne Grudem’s [_Politics &#8211; According to the Bible_](http://www.amazon.com/Politics-According-Comprehensive-Understanding-Political-ebook/dp/B0042FZX3S/ref=sr_1_1?ie=UTF8&qid=1404221524&sr=8-1&keywords=Politics+-+According+to+the+Bible%3A+A+Comprehensive+Resource+for+Understanding+Modern+Political+Issues+in+Light+of+Scripture&tag=thepoiofimp-20) because I’m a generally unengaged and inactive political citizen in need of much reform. He discusses patriotism and how Christians should act in light of celebrating their nation–something I’ve wrestled with. Can I celebrate America while wanting to make [disciples](https://jshirk.com/blog/missional/) of _all nations_?
 
-I love America. I think it’s one of the greatest nations on the planet. We enjoy many freedoms, our enterprising nature has done boatloads of good for the world, we created the iPhone and we have the amazing convenience of Amazon Prime–and that's just off the top of my head.
+I love America. I think it’s one of the greatest nations on the planet. We enjoy many freedoms, our enterprising nature has done boatloads of good for the world, we created the iPhone and we have the amazing convenience of [Amazon Prime](https://jshirk.com/blog/amazon-and-local/)–and that's just off the top of my head.
 
 [![A United States flag flying against a cloudy blue sky.](/images/American-Flag.jpeg)](https://jshirk.com/blog/christian-patriotism/)
 

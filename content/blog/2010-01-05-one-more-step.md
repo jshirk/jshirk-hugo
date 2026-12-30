@@ -32,7 +32,7 @@ But couldn’t he have done more for a loyal customer?
 
 I had already gone online, registered my computer, set up an appointment, described my problem, and waited for him to call. And when the call was finished, I was right back where I started.
 
-**What’s the point of offering a suggestion that forces me to jump through more hoops to solve the problem?** What if he had ordered a replacement battery from a reliable third-party he knew, or at least pointed me in that direction, emailed me the link, or connected me to one of their representatives? I would have been elated. Instead, he sent me into the search alone, and without any more direction than I started with.
+**What’s the point of offering a suggestion that forces me to jump through more hoops to [solve the problem](https://jshirk.com/blog/expert-hat/)?** What if he had ordered a replacement battery from a reliable third-party he knew, or at least pointed me in that direction, emailed me the link, or connected me to one of their representatives? I would have been elated. Instead, he sent me into the search alone, and without any more direction than I started with.
 
 **When you’re in the business (or lifestyle) of helping people, are you just making suggestions, or are you truly serving?**
 

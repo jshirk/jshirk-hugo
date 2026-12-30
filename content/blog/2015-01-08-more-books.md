@@ -8,7 +8,7 @@ categories:
   - Methodology
 
 ---
-For the last few years, I’ve tried to read a book per week. That didn’t quite happen in 2014, but I’ve found two keys to getting close to that goal.
+For the last few years, I’ve tried to [read a book](https://jshirk.com/blog/fitness-friday-mental-expansion/) per week. That didn’t quite happen in 2014, but I’ve found two keys to getting close to that goal.
 
 ![A hand holding an e-reader with a page of text open outdoors.](/images/Reading-on-Kindle1.jpeg) 
 
@@ -24,7 +24,7 @@ If you can:
 
 you can tackle a book in a single week. If you want to cheat a bit, start with shorter books to build up your pace and confidence.
 
-If you’re a slow reader, take heart! Other [smart people](http://www.desiringgod.org/blog/posts/one-advantage-of-reading-slowly) are slow readers. The more you read the faster you’ll get (to a certain extent), so don’t give up, and shoot for finishing a book every other week.
+If you’re a slow reader, take heart! Other [smart people](http://www.desiringgod.org/blog/posts/one-advantage-of-reading-slowly) are slow readers. The more you read the faster you’ll get (to a certain extent), so don’t [give up](https://jshirk.com/blog/one-more-step/), and shoot for finishing a book every other week.
 
 ### 2. Make a plan for what you’ll read.
 

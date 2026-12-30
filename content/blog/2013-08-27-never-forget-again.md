@@ -8,7 +8,7 @@ categories:
   - Methodology
 
 ---
-I don't have an uncanny memory. I try hard to remember names because it communicates love and respect so tangibly, but otherwise I can barely remember what day of the week it is.
+I don't have an uncanny memory. I try hard to [remember names](https://jshirk.com/blog/your-name/) because it communicates love and respect so tangibly, but otherwise I can barely remember what day of the week it is.
 
 <p style="text-align: center;">
   ![A black string tied in a bow around a finger.](/images/string-on-finger.jpeg)
@@ -26,7 +26,7 @@ This is the first step to not relying on your brain for _anything_. At all. If 
 
 ## 3. Set reminders everywhere.
 
-Use a calendar to remind you. Use emails to jog your memory. Set alarms, auto alerts and have text messages sent to you automatically (from services like [IFTTT](http://ifttt.com/)). Have a plane skywrite your to-do list if you have Scrooge McDuck piles of cash lying around and don't want to pay someone to do the things you're supposed to be remembering to do.
+Use a calendar to remind you. Use emails to jog your memory. Set alarms, auto alerts and have text messages sent to you automatically (from services like [IFTTT](http://ifttt.com/)). Have a plane skywrite your [to-do list](https://jshirk.com/blog/11-to-dos-and-donts-of-making-lists/) if you have Scrooge McDuck piles of cash lying around and don't want to pay someone to do the things you're supposed to be remembering to do.
 
 **Put multiple alerts on really important or irregular items.** Do everything you can to _not_ trust yourself. Will those services fail at some point? Probably. But they are far more reliable than your own memory. Also, Evernote recently added a reminders feature you should check out, but I haven't dug into it yet.
 
@@ -50,7 +50,7 @@ I don't forget to transfer money to our savings because it's automatic. All of o
 
 ## 7. Set an earlier deadline for yourself.
 
-If a project is due on the 10th, promise yourself that you'll be done by the 8th and treat that as a hard deadline. Something _always_ goes wrong when you're pressed for time, and it's not worth the stress of last-minute frantic work. So get things done early, turn them in slightly early (so your boss doesn't shorten your deadlines in the future because of your mad productivity) and enjoy the relief of being a champion at meeting deadlines.
+If a project is due on the 10th, promise yourself that you'll be done by the 8th and treat that as a hard deadline. Something _always_ goes wrong when you're pressed for time, and it's not worth the stress of last-minute frantic work. So get things done early, turn them in slightly early (so your boss doesn't shorten your deadlines in the future because of your mad [productivity](https://jshirk.com/blog/happy-place/)) and enjoy the relief of being a champion at meeting deadlines.
 
 ## 8. Make promises.
 

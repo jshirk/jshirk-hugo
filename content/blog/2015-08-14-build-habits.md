@@ -13,7 +13,7 @@ Of the things we do each day, the majority are things we’ve done before–hund
 
 Our subconscious is constantly processing things for us so we don’t have to think about how to brush our teeth or shower or the way to drive to work.
 
-Or how to be impatient with people who frustrate us or how to sit on the couch and watch Netflix instead of exercising or how to waste money on frivolous purchases.
+Or how to be [impatient](https://jshirk.com/blog/what-impatience-is/) with people who frustrate us or how to sit on the couch and watch Netflix instead of exercising or how to waste money on frivolous purchases.
 
 ![Hands holding a white tablet open to a calendar.](/images/4SGERWWL1U.jpeg) 
 
@@ -41,7 +41,7 @@ Leo Babauta [shared](http://zenhabits.net/levels/) what this looks like in the f
 
 The leveling up idea is a form of [habit creep](http://jamesclear.com/habit-creep), a perfect name for building on tiny habits coined by James Clear. By starting with something incredibly small, totally doable, and building from there, you increase your likelihood of building lasting habits.
 
-New Year’s Resolutions fail because we want to go from couch potato to marathon. We try to move from not-even-a-micro-blogger to a novelist in a single swoop.
+New Year’s [Resolutions](https://jshirk.com/blog/resolutions/) fail because we want to go from couch potato to marathon. We try to move from not-even-a-micro-blogger to a novelist in a single swoop.
 
 The leap is too great and our habits are dug too deeply.
 
@@ -71,7 +71,7 @@ If it’s writing, write just one sentence.
 
 Stronger relationships? Start by encouraging one person with one sentence.
 
-A deeper relationship with God? 2 minutes reading the Bible.
+A deeper relationship with God? 2 minutes [reading the Bible](https://jshirk.com/blog/two-simple-resources-for-tracking-bible-reading/).
 
 After a week, increase everything a tiny bit. Two laps. Two sentences. Four minutes. Don’t try to make a big leap.
 
@@ -103,4 +103,4 @@ Don’t try to become a superhero overnight.
 
 > Ambition is admirable but persistence pays off.
 
-A life lived with consistency and focus on the right priorities leads to a life of purpose. Habits help you get there.
+A life lived with [consistency](https://jshirk.com/blog/stop-home-runs/) and focus on the right priorities leads to a life of purpose. Habits help you get there.

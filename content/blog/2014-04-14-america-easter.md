@@ -52,7 +52,7 @@ All of history hinges on this celebration. It's the reason we split history in h
 
 **You don't get both halves of history named after you unless you claim to be God, correctly predict your death and then rise from that foretold death.**
 
-If you're not a Christian, I urge you to explore the claims of Jesus. History proves he lived. And if he is God, what he says will matter for eternity. I urge you to consider if you're sinful–not just that you do bad things, but that you are, in your nature, flawed and bad–and if that sin is punishable like all other crimes. Wrestle with the reality that the perfect, sinless Jesus paid the price for your sins so that you can be in a relationship with God through turning from your sin and placing your faith in Jesus.
+If you're not a Christian, I urge you to explore the claims of Jesus. History proves he lived. And if he is God, what he says will matter for eternity. I urge you to consider if you're sinful–not just that you do bad things, but that you are, in your nature, flawed and bad–and if that [sin](https://jshirk.com/blog/sin-is-crime/) is punishable like all other crimes. Wrestle with the reality that the perfect, sinless Jesus paid the price for your sins so that you can be in a relationship with God through turning from your sin and placing your faith in Jesus.
 
 And to Christians, celebrate Easter like it's more important than Christmas. It's true, there's no Easter without Christmas, but without Easter, Christmas doesn't matter.
 

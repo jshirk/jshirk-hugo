@@ -42,10 +42,10 @@ So the Methods in evangelism change. But it's not just the Methods that change, 
 
 Here are a few ways we can think about adapting our ministry to respond to the needs of those around us.
 
-  * **Were they hurt by a church they grew up in?** Respond by listening and asking questions about that hurt, instead of just extending an invitation to your local church.
+  * **Were they hurt by a church they grew up in?** Respond by listening and [asking questions](https://jshirk.com/blog/asking-vs-answering/) about that hurt, instead of just extending an invitation to your local church.
   * **Do they have a lot of questions?** Instead of just rattling off a canned presentation, interact with them and seek to understand their questions and provide them with answers as you're able.
   * **Have they never been to a church?** Then offer an invitation, and pick them up, and walk through the doors with them and sit with them and give them an overview of how things normally work to make them feel comfortable. Then introduce them to others in the church.
-  * **Does their culture resist outsiders?** Then become an insider by befriending them and joining their community to connect with them and then try to link them to the Master through the Message.
+  * **Does their culture resist outsiders?** Then become an [insider](https://jshirk.com/blog/side-door/) by befriending them and joining their community to connect with them and then try to link them to the Master through the Message.
   * **Do they have physical needs or just need a friend?** Then offer them help, and let them know why you're helping and what gives you a heart to serve.
 
 **We never change the Message.** But we have the tools, and the opportunity to adapt the ministry to respond to the needs.

@@ -34,7 +34,7 @@ If your goal is a home run, a base hit won't satisfy you. If you're just trying 
 
 ### You're going to get tired faster.
 
-Swinging for a home run every at bat is like trying to learn a language to fluency in one weekend–you can certainly try, but you're going to be disappointed when it doesn't pan out. Trying to cram everything into a small window of time is tough, exhausting and unsustainable. Small steps over a greater period of time are more likely to lead to success than great leaps in short bursts.
+Swinging for a home run every at bat is like trying to [learn a language](https://jshirk.com/blog/language-learning-tech/) to fluency in one weekend–you can certainly try, but you're going to be disappointed when it doesn't pan out. Trying to cram everything into a small window of time is tough, exhausting and unsustainable. Small steps over a greater period of time are more likely to lead to success than great leaps in short bursts.
 
 ### There is no opportunity for validation.
 
@@ -72,7 +72,7 @@ Know why you're trying to accomplish what you're doing. Have a clear picture in 
 
 Know what it means for you to get on base. Have clear goals that are S.M.A.R.T.
 
-  * **Specific.** What do you want to accomplish? Why? Who is involved? Where will the work happen? What other requirements and constraints are there?
+  * **Specific.** What do you want to accomplish? Why? Who is involved? Where will the work happen? What other requirements and [constraints](https://jshirk.com/blog/actual-constraints/) are there?
   * **Measurable**. Don't say &#8220;I want to grow my business.&#8221; Say, &#8220;I want to develop 100 new paying clients.&#8221; How much, how many and how will you know it's finished?
   * **Actionable.** Can you actually do something for this goal? Or is it vague and ambiguous? Go for &#8220;Make 50 phone calls every day&#8221; instead of &#8220;Help customers think warm thoughts about us.&#8221;
   * **Realistic**. Make your goals a stretch for you, but not so audacious that they're unachievable. Can this goal actually happen? Colonizing Mars by September 30 is probably a bit of a stretch.

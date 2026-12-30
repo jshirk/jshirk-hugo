@@ -22,7 +22,7 @@ Prayer appears to be the least effective thing we can do. I often think to myse
   ![“Organizing Your Prayers” over a photo of a person with folded hands.](/images/Screen-Shot-2013-01-13-at-11.57.36-AM.jpeg)
 </p>
 
-We pray to acknowledge our weakness. To ask for God’s strength and power to work through us. To move mountains. To move God. One hundred percent of our prayers are heard by God, and 100% are answered by Him as yes, no, or later.
+We pray to acknowledge our [weakness](https://jshirk.com/blog/tank/). To ask for God’s strength and power to work through us. To move mountains. To move God. One hundred percent of our prayers are heard by God, and 100% are answered by Him as yes, no, or later.
 
 **Jesus prayed to connect with the Father and to set an example. He makes it clear that it's important for us. Unfortunately, just knowing it’s important doesn’t make it happen.** 
 
@@ -36,7 +36,7 @@ Then I have a friends and family list. I put the names of my immediate family un
 
 My next category is ministry, with the men I work closest with under the every day category, as well as areas of ministry responsibility. I split other ministry contacts into each day, with around four people under each day of the week.
 
-I have a financial supporters’ box for people who have partnered with our ministry that we are praying for that week. I have a thanksgiving box where I praise God for how he’s blessed me, and a confession box for sin I want to regularly repent of and pray God strips from me. Finally, I have a general requests box where I write in prayers as I hear them from people throughout the week.
+I have a financial supporters’ box for people who have partnered with our ministry that we are praying for that week. I have a thanksgiving box where I praise God for how he’s blessed me, and a confession box for [sin](https://jshirk.com/blog/sin-is-crime/) I want to regularly repent of and pray God strips from me. Finally, I have a general requests box where I write in prayers as I hear them from people throughout the week.
 
 To be honest, I don’t use this guide as often as I should. It’s incredibly helpful and it gives me direction in my time spent praying to God.
 

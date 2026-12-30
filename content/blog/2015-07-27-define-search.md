@@ -8,7 +8,7 @@ categories:
   - Technology
 
 ---
-I’m always looking for faster and easier ways to do things.
+I’m always looking for [faster and easier ways](https://jshirk.com/blog/faster-web-searching-ios/) to do things.
 
 One of those things is searching the web for a person or term I come across but I’m not familiar with on iOS.
 

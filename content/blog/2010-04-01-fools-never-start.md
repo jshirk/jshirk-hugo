@@ -13,7 +13,7 @@ categories:
   
 We've all heard the cliche &#8220;Fools rush in (where angels fear to tread).&#8221;
 
-It seems like sound advice, but I feel all too often &#8220;Fools never start.&#8221; We calculate, analyze, triple check, and stew over. We hypothesize, procrastinate, dream and don't take action.
+It seems like sound advice, but I feel all too often &#8220;Fools never start.&#8221; We calculate, analyze, triple check, and stew over. We hypothesize, [procrastinate](https://jshirk.com/blog/over-confidence/), dream and don't take action.
 
 <div style="width: 510px" class="wp-caption aligncenter">
   ![A white banner with “Start” in red letters.](/images/4450543831_c27f73d0bf.jpg)
@@ -32,7 +32,7 @@ Fools never start&#8230;
 &#8230;risking it all and figuring out the details later when pursuing a passion.  
 &#8230;leading because they feel they are unqualified.  
 &#8230;expressing their ideas because they are afraid they'll be stolen.  
-&#8230;rejecting the status quo for what they know is better.  
+&#8230;rejecting the [status quo](https://jshirk.com/blog/its-time-to-start-smoking/) for what they know is better.  
 &#8230;taking steps to make change.  
 &#8230;accepting responsibility and refusing to blame others for circumstances.
 

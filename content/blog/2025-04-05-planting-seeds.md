@@ -18,7 +18,7 @@ Thinking about what seeds grow into made me stop and ask: What am I planting? Wh
 
 In a world where we buy food in cardboard boxes wrapped in plastic, a seed feels foreign or even outdated. But aside from meat, milk, and eggs, nearly everything we eat starts as a seed. It's hard to see how a grain seed turns into [ICEE cereal](https://www.google.com/search?tbm=isch\&q=icee+cereal) (yes, that’s real), but little seeds always produce a harvest—for better or worse. 
 
-In the same way, our most deeply ingrained habits, thought patterns, and beliefs come from seeds that we planted, nurtured, and harvested. 
+In the same way, our most deeply ingrained [habits](https://jshirk.com/blog/build-habits/), thought patterns, and beliefs come from seeds that we planted, nurtured, and harvested. 
 
 So let's connect the dots between the seeds we plant and the lives we lead. Because at the end of the day, **you don’t reap what you wish—you reap what you plant.**
 
@@ -48,7 +48,7 @@ I've been trying to identify the seed of patience, because I never seem to have 
 
 - intentional slowness
 - noticing without reacting
-- delayed gratification
+- [delayed gratification](https://jshirk.com/blog/delayed-gratification/)
 - self-control
 - non-reactivity
 - embracing the process by taking things one day at a time
@@ -97,7 +97,7 @@ Here’s a simple way to trace what’s growing in your life back to its seed:
 You can also work backward from the fruit you *want* to see:
 
 - **Choose the fruit.** What do you want more of? Joy? Peace? Focus? Faith?
-- **What blooms into that fruit?** Identify the daily or weekly habits, ways of thinking, or little actions that over time can bear that fruit. If you want more joy, start with gratitude. Peace? Start with prayer. Focus? Start with self-control or limiting distractions.
+- **What blooms into that fruit?** Identify the daily or weekly habits, ways of thinking, or little actions that over time can bear that fruit. If you want more joy, start with [gratitude](https://jshirk.com/blog/where-gratitude-falls-short/). Peace? Start with prayer. Focus? Start with self-control or limiting distractions.
 - **Plant deliberately.** Find the smallest seed you can start planting today to move toward the harvest you hope for.
 
 It takes time, prayer, and reflection—but a harvest is coming.
