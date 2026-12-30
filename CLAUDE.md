@@ -12,7 +12,10 @@ from `main`. Read `README.md` for build and deploy commands.
    Jordan has made a meaningful revision to the article and asked for it.
 3. **Jordan's writing is his.** Do not rewrite, "improve", or generate article text. Metadata
    (descriptions, alt text) may be drafted for his review, and the text must come from what the article says.
-4. **Never deploy without approval.** Work on a branch, open a PR, and let Jordan merge. Never push to `main`.
+4. **Deploy only on explicit instruction.** Work on a branch, open a PR, and verify its Netlify
+   preview. By default, leave the merge to Jordan. When Jordan explicitly requests deployment,
+   merge the requested PR on GitHub once checks pass and verify production on jshirk.com
+   without asking again. Never push directly to `main`.
 
 ## Theme
 
