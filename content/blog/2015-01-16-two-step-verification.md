@@ -21,6 +21,22 @@ I’ve written about the [need](https://jshirk.com/blog/1password/) for serious 
 
 2SV means hackers need more than your password to access your accounts when you sign in from an “unknown” device[footnote]An internet-connected device you haven’t logged into that service with before[/footnote]. With a strong password and 2SV, there’s a great chance dirtballs are going to give up on you and try to steal from an easier target.
 
+## Update: Try a Passkey First
+
+Since I first wrote this, signing in has gotten a lot easier and a lot safer. The upgrade is called a passkey.
+
+Your phone or computer saves a separate key for each account, and you unlock it the same way you unlock your device: with your face, your fingerprint, or your PIN. There's no password to type and no code to copy. It's also harder to fall for a trick, because a passkey only works on the real website. A fake login page gets nothing.
+
+Here's the order to go in now:
+
+  1. **Create a passkey** wherever a site offers one. Start with your email, because that's where all of your password resets go. Here's how to do it with [Google](https://support.google.com/accounts/answer/13548313) and on an [iPhone](https://support.apple.com/guide/iphone/use-passkeys-to-sign-in-to-websites-and-apps-iphf538ea8d0/ios). [Passkeys.directory](https://passkeys.directory/) keeps a list of sites that support them.
+  2. **Use a code generator** where there's no passkey yet.
+  3. **Use text messages** when that's the only option. It's still better than a password by itself.
+
+Only create a passkey on a device that belongs to you. And you still need to save your recovery codes. That part hasn't changed one bit.
+
+One thing below has changed, though. You can't open 1Password through Dropbox on someone else's computer anymore, so don't count on that to get you back in.
+
 ## Two Ways 2SV Works
 
 There are two main ways 2SV validates that you are who you say you are. It still starts with you entering your password, but then the service **either sends you 1. a text message with a new code every time you want to log in on a new device, or 2. enables you to use an app called a code generator to create time-sensitive codes for you to enter when you log in.**
