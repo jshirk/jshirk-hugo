@@ -20,8 +20,7 @@
   justify-content: space-between;
 }
 
-.home-split .site-button,
-.author-note .site-button {
+.home-split .site-button {
   border-radius: 2em;
 }
 
@@ -197,18 +196,14 @@
   margin-block: 0;
 }
 
-.home-weekly .weekly-band {
-  border-block-start-color: var(--rule);
-}
-
-.home-weekly .weekly-title {
-  font-size: clamp(1.75rem, 3.5vw, 2.625rem);
-}
-
-.home-weekly .weekly-kicker {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
+/* Only the homepage has room for a second column and a single-row form. */
+@media (min-width: 64rem) {
+  .home-weekly .weekly-title { font-size: 1.55rem; }
+  .home-weekly .weekly-band {
+    grid-template-columns: 1fr 1.1fr;
+    align-items: center;
+    gap: 2rem;
+  }
 }
 
 .home-weekly-icon {

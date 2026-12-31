@@ -45,7 +45,7 @@ air-travel-guide:
     - juice-up
 
 7-steps-weekly-schedule: {topic: focus, source: bold, count: 7}
-weekly-review: {topic: focus, source: h2, count: 3}
+weekly-review: {topic: focus, source: h2, count: 3, bullets: [4, 13, 3]}
 how-we-work: {topic: focus, source: h3, count: 4}
 using-time: {topic: focus, source: h3, count: 3}
 actual-constraints: {topic: focus, source: lead, count: 4}

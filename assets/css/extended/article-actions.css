@@ -136,11 +136,24 @@
 .article-questions.is-complete .question-count { background: var(--accent); color: var(--accent-ink); border-radius: 2rem; padding: .2rem .55rem; }
 .article-questions ol, .article-prompt ol { margin: 0; font-size: 1rem; line-height: 1.5; }
 .article-questions ol { list-style: none; padding: 0; }
-.article-questions li, .article-questions label, .article-questions li a {
+.article-questions ol > li, .article-questions label, .article-questions li a {
   display: flex;
   align-items: center;
 }
-.article-questions li { border-block-start: 1px solid var(--rule); }
+.article-questions ol > li { border-block-start: 1px solid var(--rule); }
+.article-questions li:has(> .sheet-bullets) { flex-wrap: wrap; }
+.article-questions label:has(~ .sheet-bullets) { font-weight: 600; }
+.sheet-bullets {
+  flex-basis: 100%;
+  margin: 0 0 1rem;
+  padding-inline-start: 3.25rem;
+  list-style: disc;
+  color: var(--secondary);
+  font-size: .9375rem;
+  text-wrap: pretty;
+}
+.sheet-bullets li + li { margin-block-start: .3rem; }
+.sheet-bullets li::marker { color: var(--accent); }
 .article-questions label {
   flex: 1;
   cursor: pointer;
@@ -273,6 +286,8 @@
   .print-questions .article-questions input { color: black; background: white; width: 12pt; height: 12pt; }
   .print-questions .article-questions ol { display: block; font-size: 11pt; }
   .print-questions .article-questions li { break-inside: avoid; }
+  .print-questions .sheet-bullets { margin-bottom: 5pt; padding-inline-start: 2.5rem; font-size: 10pt; line-height: 1.25; }
+  .print-questions .sheet-bullets li + li { margin-block-start: 2pt; }
   .print-questions .idea-picker li a { width: auto; height: auto; display: block; padding-block: 3pt; font-size: 10pt; }
   .print-questions .idea-picker ol { columns: 2; column-gap: 18pt; }
 }
