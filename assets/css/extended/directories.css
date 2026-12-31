@@ -159,3 +159,68 @@
 .practice-directory small { display: flex; align-items: center; gap: .4rem; color: var(--secondary); font-weight: 400; }
 .practice-directory small svg { width: 16px; }
 .post-content a.practice-browse { margin-bottom: 1.25rem; }
+
+/* Category and theme buttons (layouts/partials/browse.html). They match the homepage topic buttons. */
+.browse { margin-block-end: 22px; }
+.browse:has(+ .post-entry) { margin-block-end: 28px; }
+.browse-label {
+  margin-block-end: 10px;
+  color: var(--secondary);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+.browse ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.browse li { flex: auto; }
+.browse a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 4px 16px;
+  border: 1px solid var(--rule);
+  border-radius: 24px;
+  color: var(--accent);
+  font: 550 15px system-ui;
+  white-space: nowrap;
+}
+.browse-categories a { background: var(--paper-2); }
+.browse a:hover { border-color: var(--accent); }
+.browse a[aria-current] {
+  border-color: transparent;
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+.browse svg {
+  flex: none;
+  width: 19px;
+  height: 19px;
+  stroke-width: 1.65;
+  color: inherit;
+}
+.browse-count { font-weight: 450; font-variant-numeric: tabular-nums; }
+@media (max-width: 600px) {
+  .browse .browse-categories { display: grid; grid-template-columns: 1fr 1fr; }
+  .browse .browse-themes { display: grid; grid-template-columns: repeat(6, 1fr); }
+  .browse a { padding-inline: 6px; }
+  .browse-themes li { grid-column: span 2; }
+  .browse-themes li:nth-child(n + 4) { grid-column: span 3; }
+}
+/* Keep "Methodology 172" on one line on the narrowest phones. */
+@media (max-width: 380px) {
+  .browse a { gap: 5px; padding-inline: 4px; font-size: 14px; }
+  .browse svg { width: 17px; height: 17px; }
+}
+@media (max-width: 340px) {
+  .browse a { gap: 4px; padding-inline: 2px; font-size: 13px; }
+  .browse svg { width: 15px; height: 15px; }
+}
