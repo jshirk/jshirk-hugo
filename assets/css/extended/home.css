@@ -497,8 +497,9 @@ html:not(.dark) .home-weekly .weekly-band {
   margin-bottom: 16px;
 }
 #filters {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
   gap: 5px;
-  flex-wrap: wrap;
   margin-bottom: 12px;
 }
 #filters label {
@@ -561,11 +562,10 @@ html:not(.dark) .home-weekly .weekly-band {
 #discovery #recent ul {
   margin-top: -6px;
 }
-@media (max-width: 1020px) {
-  #filters {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-  }
+@media (max-width: 600px) {
+  #filters { grid-template-columns: repeat(6, 1fr); }
+  #filters label { grid-column: span 2; }
+  #filters label:nth-of-type(n + 7) { grid-column: span 3; }
 }
 @media (max-width: 800px) {
   #discovery {
@@ -720,6 +720,12 @@ html:not(.dark) .home-weekly .weekly-band {
   display: block;
 }
 #topics:has(#pick-people:checked) .choices-people {
+  display: block;
+}
+#topics:has(#pick-calling:checked) .choices-calling {
+  display: block;
+}
+#topics:has(#pick-learning:checked) .choices-learning {
   display: block;
 }
 

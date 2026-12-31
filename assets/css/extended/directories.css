@@ -180,6 +180,7 @@
   list-style: none;
 }
 .browse li { flex: auto; }
+.browse .browse-themes { display: grid; grid-template-columns: repeat(4, 1fr); }
 .browse a {
   display: flex;
   align-items: center;
@@ -213,7 +214,7 @@
   .browse .browse-themes { display: grid; grid-template-columns: repeat(6, 1fr); }
   .browse a { padding-inline: 6px; }
   .browse-themes li { grid-column: span 2; }
-  .browse-themes li:nth-child(n + 4) { grid-column: span 3; }
+  .browse-themes li:nth-child(n + 7) { grid-column: span 3; }
 }
 /* Keep "Methodology 172" on one line on the narrowest phones. */
 @media (max-width: 380px) {
