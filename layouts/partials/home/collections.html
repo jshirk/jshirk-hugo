@@ -1,5 +1,4 @@
-{{- $people := dict "label" "People" "id" "people" "articles" (slice (dict "slug" "helping-grievers") (dict "slug" "cant-change-alone") (dict "slug" "on-marriage-and-commitment")) }}
-{{- $groups := site.Data.collections | append $people }}
+{{- $groups := site.Data.collections }}
 <section id="topics">
   <h2>From the archive</h2>
   <div id="filters" role="radiogroup" aria-label="Choose a topic">

@@ -1,4 +1,4 @@
-# The five topics on the homepage, Start Here and /topics/<id>/.
+# The topics on the homepage, Start Here and /topics/<id>/.
 # `articles`: the three to read first, in order. `more`: further reading, topic pages only.
 - id: habits
   label: Habits
@@ -19,6 +19,10 @@
     - { slug: affirmations-as-jigs }
     - { slug: iterating }
     - { slug: cant-change-alone }
+    - { slug: intermittent-fasting }
+    - { slug: discipline-vs-legalism }
+    - { slug: stop-home-runs }
+    - { slug: resolutions }
 - id: focus
   label: Focus
   title: Work, Time & Focus
@@ -33,11 +37,17 @@
       description: Rich or poor, everyone gets 24 hours. Practical ways to start spending yours more wisely.
   more:
     - { slug: 7-steps-weekly-schedule }
+    - { slug: gtd }
+    - { slug: my-gtd }
     - { slug: weekly-review }
     - { slug: using-friction }
     - { slug: simplify-workflow }
     - { slug: unfinished-work }
     - { slug: over-confidence }
+    - { slug: whats-best-next }
+    - { slug: crazy-busy }
+    - { slug: daily-success }
+    - { slug: five-reasons-to-eat-frogs-for-breakfast }
 - id: faith
   label: Faith
   title: Faith in Ordinary Life
@@ -57,6 +67,10 @@
     - { slug: organizing-prayers }
     - { slug: family-worship }
     - { slug: fathers-help }
+    - { slug: a-praying-life }
+    - { slug: what-impatience-is }
+    - { slug: where-gratitude-falls-short }
+    - { slug: washing-the-outside }
 - id: money
   label: Money
   title: Money & Contentment
@@ -75,6 +89,10 @@
     - { slug: christian-buying-guide }
     - { slug: subscription-limitation }
     - { slug: high-cost }
+    - { slug: delayed-gratification }
+    - { slug: tax-story }
+    - { slug: living-within-your-means-part-i }
+    - { slug: living-within-your-means-part-ii }
 - id: tech
   label: Tech
   title: Tech & Tools
@@ -92,3 +110,52 @@
     - { slug: living-for-notifications }
     - { slug: pay-for-apps }
     - { slug: logos-bible-software-review }
+    - { slug: christian-social-media }
+    - { slug: like-ruins }
+- id: people
+  label: People
+  title: People & Relationships
+  description: How do I love the people around me well, especially when it’s hard?
+  quote: Say something. Show up. Don’t try to fix anything.
+  articles:
+    - slug: helping-grievers
+      description: "From our family’s own loss: what to say, what not to say, and why silence is not an option."
+    - slug: cant-change-alone
+      description: Any change is easier with friends. Why you have to invite people in, and how to be the friend you want to be.
+    - slug: on-marriage-and-commitment
+      description: Seven things that have helped us thrive through 14 years of marriage, from praying together to never letting divorce be an option.
+  more:
+    - { slug: believe-the-best }
+    - { slug: side-door }
+    - { slug: stop-taking-personally }
+    - { slug: highlight-reels }
+    - { slug: encouragement-hot-seat }
+    - { slug: asking-vs-answering }
+    - { slug: 12-easy-things }
+- id: calling
+  label: Calling
+  title: Calling & Purpose
+  description: What was I made for, and what do I do while I’m still figuring it out?
+  quote: Misplaced doesn’t mean useless.
+  articles:
+    - slug: washer-click
+      description: A mystery piece of plastic fell out of our washer. Finding where it belonged got me thinking about purpose.
+    - slug: one-sentence-life
+      description: A life well lived can be summed up in one sentence. I’m still trying to figure out mine.
+    - slug: work-matters
+      description: For the days (sometimes weeks, months, maybe even years) when it feels like the work you do doesn’t matter.
+- id: learning
+  label: Learning
+  title: Learning & Reading
+  description: What would I learn if I weren’t afraid of getting it wrong?
+  quote: I want to be John Mayer on the guitar without being able to play Twinkle, Twinkle Little Star.
+  articles:
+    - slug: guitar-and-learning
+      description: I’d tried to learn guitar a half-dozen times. What finally changed, and what it taught me about learning anything.
+    - slug: learn-anything
+      description: Learning Slovene taught me the first step is accepting that you’re going to completely screw up.
+    - slug: why-fiction
+      description: My case for reading books that aren’t real (but are still true).
+  more:
+    - { slug: book-maximizing }
+    - { slug: more-books }
