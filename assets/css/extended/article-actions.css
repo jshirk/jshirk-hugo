@@ -214,7 +214,18 @@
 .post-content:has(.review-disclosure) :is(td, th) { padding: .65rem clamp(.25rem, 2vw, 1rem); }
 .post-content:has(.review-disclosure) th { color: var(--accent); background: var(--paper-2); }
 @media (prefers-reduced-motion: no-preference) {
-  .article-questions input::after { transition: transform .16s ease-out; }
+  /* Press the paper on contact. Reveal the two strokes only on check. */
+  .article-questions input { transition: transform .15s ease-out; }
+  .article-questions label:active input { transform: scale(.88); transition: none; }
+  .article-questions input::after {
+    transform: translateY(-.07rem) rotate(-45deg);
+    clip-path: polygon(0 0, 0 0, 0 0);
+    transition: clip-path .15s ease-in;
+  }
+  .article-questions input:checked::after {
+    clip-path: polygon(0 0, 200% 0, 0 200%);
+    transition-timing-function: ease-out;
+  }
   .article-questions summary { transition: background-size .2s ease-out; }
   .sheet-plane { transition: left .35s ease-out; }
   /* The last piece snaps into place */
