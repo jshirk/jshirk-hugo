@@ -38,7 +38,7 @@
   {{ partial "home/collections.html" $bySlug }}
   <section id="recent">
     <h2>Recently published</h2>
-    <ul>{{ range first 4 (after 1 .articles) }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>
+    <ul>{{ range first 4 .articles }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>
   </section>
 </div>
 <div class="home-wrap">
