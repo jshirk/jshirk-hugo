@@ -554,6 +554,7 @@ html:not(.dark) .home-weekly .weekly-band {
 }
 .choices a:before {
   content: counter(item, decimal-leading-zero);
+  flex: none;
   font: italic 17px Georgia;
   color: var(--ink-2);
 }
