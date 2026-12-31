@@ -39,6 +39,11 @@
       {{- else }}
       <label><input type="checkbox" autocomplete="off"><span id="item-{{ .id }}">{{ .title }}</span></label>
       <a href="{{ $page.RelPermalink }}#{{ .id }}" aria-labelledby="item-{{ .id }}">{{ partial "article/icon.html" "down" }}</a>
+      {{- with index $.bullets .id }}
+      <ul class="sheet-bullets">
+        {{- range . }}<li>{{ . }}</li>{{ end }}
+      </ul>
+      {{- end }}
       {{- end }}
     </li>
     {{- end }}

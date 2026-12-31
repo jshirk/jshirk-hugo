@@ -60,28 +60,132 @@ if (band) {
         return ids.indexOf(id);
     }
 
+    const wrap = i => (i + pages.length) % pages.length;
+    const clamp = x => Math.max(-1, Math.min(1, x));
     function select(next) {
-        index = (next + pages.length) % pages.length;
-        pages.forEach((page, i) => page.setAttribute('aria-hidden', i !== index));
+        index = wrap(next);
+        pages.forEach((page, i) => {
+            page.inert = i !== index;
+            page.setAttribute('aria-hidden', i !== index);
+        });
         nav.querySelector('.counter').textContent = String(index + 1).padStart(2, '0') + ' / ' + pages.length;
     }
-    nav.firstElementChild.onclick = () => select(index - 1);
-    nav.lastElementChild.onclick = () => select(index + 1);
+    // Offset in page widths relative to the committed quote. Only the two
+    // visible pages move. The grid still sizes itself to the longest quote.
+    let offset = 0, frame, grip, neighbor;
+    const gutter = 36;
+    stack.style.setProperty('--seam', -gutter / 2 + 'px');
+    function place(page, x) {
+        page.style.transform = x ? `translateX(calc(${x * 100}% + ${x * gutter}px))` : '';
+        page.style.setProperty('--rule-length', x ? 1 - Math.abs(x) : '');
+    }
+
+    function draw(x) {
+        offset = x;
+        const side = Math.sign(x);
+        const next = x ? pages[wrap(index - side)] : null;
+        if (neighbor && neighbor !== next) {
+            neighbor.classList.remove('peeking');
+            place(neighbor, 0);
+        }
+        neighbor = next;
+        if (next) {
+            next.classList.add('peeking');
+            place(next, x - side);
+        }
+        place(pages[index], x);
+        stack.classList.toggle('sliding', !!x);
+    }
+
+    function settle() {
+        cancelAnimationFrame(frame);
+        if (!offset || !motion.matches) return draw(0);
+        const from = offset, start = performance.now();
+        const duration = 130 + 160 * Math.abs(from);
+        function tick(now) {
+            const remaining = Math.min(1, 1 - (now - start) / duration);
+            draw(remaining > 0 ? from * remaining ** 3 : 0);
+            if (remaining > 0) frame = requestAnimationFrame(tick);
+        }
+        frame = requestAnimationFrame(tick);
+    }
+
+    function turn(step) {
+        grip = null;
+        if (step) {
+            const focused = stack.contains(document.activeElement);
+            const start = offset + step;
+            draw(0);
+            select(index + step);
+            if (focused) pages[index].querySelector('a').focus({preventScroll: true});
+            if (motion.matches) draw(clamp(start));
+        }
+        settle();
+    }
+    nav.firstElementChild.onclick = () => turn(-1);
+    nav.lastElementChild.onclick = () => turn(1);
     band.addEventListener('keydown', event => {
         if (!['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
         event.preventDefault();
-        select(index + (event.key === 'ArrowRight' ? 1 : -1));
-        if (stack.contains(event.target)) pages[index].querySelector('a').focus({preventScroll: true});
+        turn(event.key === 'ArrowRight' ? 1 : -1);
     });
-    let start;
-    stack.addEventListener('touchstart', e => { start = e.touches.length === 1 ? e.touches[0] : null; }, { passive: true });
-    stack.addEventListener('touchend', e => {
-        if (!start) return;
-        const dx = e.changedTouches[0].clientX - start.clientX;
-        const dy = e.changedTouches[0].clientY - start.clientY;
-        if (Math.abs(dx) > Math.max(40, 1.5 * Math.abs(dy))) select(index + (dx < 0 ? 1 : -1));
-        start = null;
+
+    // Mouse readers can select the text. Grab the illustration with a mouse,
+    // or swipe anywhere on the quote with touch. Let the browser own scrolling.
+    stack.addEventListener('pointerdown', e => {
+        if (!e.isPrimary) return cancel();
+        if (e.button || grip || (e.pointerType === 'mouse' && !e.target.closest('.ornament'))) return;
+        grip = {id: e.pointerId, x: e.clientX, y: e.clientY, width: stack.clientWidth + gutter};
+        if (e.pointerType === 'mouse') stack.setPointerCapture(e.pointerId);
     });
+    function track(e) {
+        const dx = e.clientX - grip.x;
+        if (!grip.dragging) {
+            const dy = e.clientY - grip.y;
+            if (Math.max(Math.abs(dx), Math.abs(dy)) < 7) return;
+            if (Math.abs(dx) < 1.4 * Math.abs(dy)) return cancel();
+            cancelAnimationFrame(frame);
+            grip.dragging = true;
+            grip.origin = offset;
+            if (e.type === 'pointermove') stack.setPointerCapture(e.pointerId);
+        }
+        grip.travel = dx / grip.width;
+        if (motion.matches) draw(clamp(grip.origin + grip.travel));
+    }
+    stack.addEventListener('pointermove', e => {
+        if (grip?.id === e.pointerId) track(e);
+    });
+    stack.addEventListener('pointerup', e => {
+        if (grip?.id !== e.pointerId) return;
+        track(e);
+        if (!grip?.dragging) return cancel();
+        const x = motion.matches ? offset : grip.travel;
+        const threshold = Math.min(60 / grip.width, .16);
+        // Catching a page in flight shouldn't count as a second swipe.
+        const commit = Math.abs(x) >= threshold && (Math.abs(x) > .5 || x * grip.travel > 0);
+        turn(commit ? -Math.sign(x) : 0);
+    });
+    function cancel() {
+        if (grip?.dragging) settle();
+        grip = null;
+    }
+    for (const type of ['pointercancel', 'lostpointercapture']) {
+        stack.addEventListener(type, e => {
+            // Touch capture moves from the original child to the stack.
+            if (type === 'lostpointercapture' && e.target !== stack) return;
+            if (grip?.id === e.pointerId) cancel();
+        });
+    }
+    window.addEventListener('blur', cancel);
+    window.addEventListener('keydown', e => { if (e.key === 'Escape') cancel(); });
+    function stop() {
+        grip = null;
+        cancelAnimationFrame(frame);
+        draw(0);
+    }
+    motion.addEventListener('change', stop);
+    window.addEventListener('pagehide', stop);
+    window.addEventListener('resize', stop);
     select(opening());
     nav.hidden = false;
     window.addEventListener('pageshow', event => { if (event.persisted) select(opening()); });

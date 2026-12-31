@@ -14,8 +14,10 @@
       clearTimeout(timer);
       label.textContent = original;
       const text = items.map((item, i) => {
-        const line = item.textContent.trim();
-        return /^\d+\./.test(line) ? line : (i + 1) + '. ' + line;
+        const bullets = item.querySelectorAll('.sheet-bullets li');
+        const line = (bullets.length ? item.querySelector('label') : item).textContent.trim();
+        const title = /^\d+\./.test(line) ? line : (i + 1) + '. ' + line;
+        return [title, ...Array.from(bullets, li => '  • ' + li.textContent.trim())].join('\n');
       }).join('\n');
       try {
         await navigator.clipboard.writeText(text);

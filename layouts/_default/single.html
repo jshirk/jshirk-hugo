@@ -59,7 +59,7 @@
     {{- if $spec }}
       {{- $sheet := partial "article/extract.html" (dict "spec" $spec "html" $content "url" .RelPermalink) }}
       {{- $content = $sheet.html }}
-      {{- partial "article/sheet.html" (dict "page" . "spec" $spec "items" $sheet.items) }}
+      {{- partial "article/sheet.html" (dict "page" . "spec" $spec "items" $sheet.items "bullets" $sheet.bullets) }}
     {{- end }}
     {{- if or $actions.review $actions.referrals }}
       {{- $content = partial "article/review.html" (dict "html" $content "referrals" $actions.referrals) }}

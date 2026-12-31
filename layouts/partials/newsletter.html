@@ -23,18 +23,18 @@
 <section class="weekly weekly-{{ $variant }}"{{ if eq $n 1 }} id="weekly"{{ end }} {{ if eq $variant "band" }}aria-labelledby="{{ $id }}-title"{{ else }}aria-label="Newsletter signup"{{ end }}>
   {{- if eq $variant "band" }}
   <div class="weekly-copy">
-    <p class="weekly-kicker">
+    <h2 class="weekly-title" id="{{ $id }}-title">
       {{- if $page.IsHome }}
       <span class="home-letter" data-home-letter>
-        {{ partial "letter.html" 38 }}
-        <span>The Useful Life newsletter</span>
+        {{ partial "letter.html" 32 }}
+        <span>{{ .title | default $kit.title }}</span>
       </span>
       {{- else }}
-      <span>The Useful Life newsletter</span>
+      {{ partial "letter.html" 32 }}
+      <span>{{ .title | default $kit.title }}</span>
       {{- end }}
-    </p>
-    <h2 class="weekly-title" id="{{ $id }}-title">{{ .title | default $kit.title }}</h2>
-    <p>{{ $kit.description }}{{ with $kit.archive_url }} <a class="weekly-archive" href="{{ . }}">{{ $kit.archive_text }}</a>{{ end }}</p>
+    </h2>
+    <p>{{ $kit.description }}</p>
   </div>
   {{- end }}
   <form class="weekly-form" action="https://app.kit.com/forms/{{ $kit.form }}/subscriptions" method="post"
@@ -46,7 +46,14 @@
              placeholder="you@example.com" required aria-describedby="{{ $id }}-fine">
       <button class="site-button" type="submit">Subscribe</button>
     </div>
-    <p class="weekly-fine" id="{{ $id }}-fine">Free. Unsubscribe in one click. No spam, ever.
-      {{- if eq $variant "band" }}{{ with site.Home.OutputFormats.Get "rss" }} Prefer a feed reader? Here’s the <a href="{{ .RelPermalink }}">RSS feed</a>.{{ end }}{{ end }}</p>
+    <div class="weekly-footer">
+      <p class="weekly-fine" id="{{ $id }}-fine">Free. Unsubscribe in one click. No spam, ever.</p>
+      {{- if eq $variant "band" }}
+      <div class="weekly-links">
+        {{- with $kit.archive_url }}<a href="{{ . }}">{{ $kit.archive_text }}</a>{{ end }}
+        {{- with site.Home.OutputFormats.Get "rss" }}<a href="{{ .RelPermalink }}">RSS feed</a>{{ end }}
+      </div>
+      {{- end }}
+    </div>
   </form>
 </section>

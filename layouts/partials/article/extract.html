@@ -37,6 +37,8 @@
 {{- if ne (len $blocks) $spec.count }}{{ errorf "%s needs %d items, found %d" .url $spec.count (len $blocks) }}{{ end -}}
 {{- $items := slice -}}
 {{- $result := $chunk -}}
+{{- /* Keep the optional supporting lists separate from the saved step IDs and titles. */ -}}
+{{- $bullets := dict -}}
 {{- range $index, $block := $blocks -}}
   {{- if not .title }}{{ errorf "Blank list item %d on %s" $index $.url }}{{ end -}}
   {{- $id := .id -}}
@@ -45,6 +47,17 @@
     {{- $linkable := replaceRE `^<(\w+)` (printf `<$1 id="%s"` $id) .raw -}}
     {{- $result = replace $result .raw $linkable 1 -}}
   {{- end -}}
+  {{- with $spec.bullets -}}
+    {{- $after := index (split $html $block.raw) 1 -}}
+    {{- $section := index (split $after (printf "<%s " $spec.source)) 0 -}}
+    {{- $list := findRE `(?s)<ul>.*?</ul>` $section 1 -}}
+    {{- $lines := slice -}}
+    {{- range findRESubmatch `(?s)<li>(.*?)</li>` (delimit $list "") -}}
+      {{- $lines = $lines | append (index . 1 | safeHTML) -}}
+    {{- end -}}
+    {{- if ne (len $lines) (index . $index) }}{{ errorf "Check the bullets for %s#%s" $.url $id }}{{ end -}}
+    {{- $bullets = merge $bullets (dict $id $lines) -}}
+  {{- end -}}
   {{- $items = $items | append (dict "id" $id "title" .title) -}}
 {{- end -}}
-{{- return (dict "items" $items "html" (replace $html $chunk $result 1 | safeHTML)) -}}
+{{- return (dict "items" $items "bullets" $bullets "html" (replace $html $chunk $result 1 | safeHTML)) -}}
