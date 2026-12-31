@@ -38,6 +38,9 @@
 {{- end }}
 
 {{- $paginator := .Paginate (union .RegularPages .Sections) }}
+{{- if or (eq . (site.GetPage "/blog")) (and (eq .Kind "term") (eq .Data.Plural "categories")) }}
+{{- partial "browse.html" (dict "page" . "paginator" $paginator) }}
+{{- end }}
 {{- partial "post-list.html" (dict "page" . "paginator" $paginator) }}
 
 {{- end }}{{/* end profileMode */}}

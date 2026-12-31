@@ -1,0 +1,25 @@
+{{- /* Category buttons for All Posts and the category pages. All Posts also gets the starter themes. */}}
+{{- $blog := site.GetPage "/blog" }}
+{{- $isBlog := eq .page $blog }}
+{{- $current := cond (gt .paginator.PageNumber 1) "true" "page" }}
+<nav class="browse" aria-labelledby="browse-categories">
+  <p class="browse-label" id="browse-categories">Browse by category</p>
+  <ul class="browse-categories">
+    <li><a href="{{ $blog.RelPermalink }}"{{ if $isBlog }} aria-current="{{ $current }}"{{ end }}>{{ partial "home/icon.html" "all" }}All <span class="browse-count">{{ len (where $blog.RegularPages "Params.retired" "ne" true) }}<span class="home-visually-hidden"> posts</span></span></a></li>
+    {{- range slice "theology" "technology" "methodology" }}
+      {{- with site.GetPage (printf "/categories/%s" .) }}
+    <li><a href="{{ .RelPermalink }}"{{ if eq . $.page }} aria-current="{{ $current }}"{{ end }}>{{ partial "home/icon.html" (lower .Title) }}{{ .Title }} <span class="browse-count">{{ len (where .RegularPages "Params.retired" "ne" true) }}<span class="home-visually-hidden"> posts</span></span></a></li>
+      {{- end }}
+    {{- end }}
+  </ul>
+</nav>
+{{- if $isBlog }}
+<nav class="browse" aria-labelledby="browse-themes">
+  <p class="browse-label" id="browse-themes">Get started</p>
+  <ul class="browse-themes">
+    {{- range site.Data.collections }}
+    <li><a href="{{ (site.GetPage (printf "/topics/%s" .id)).RelPermalink }}">{{ partial "home/icon.html" .id }}{{ .label }}</a></li>
+    {{- end }}
+  </ul>
+</nav>
+{{- end }}
