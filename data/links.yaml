@@ -1,6 +1,7 @@
 # /links/ follows this order. Add a name and url, with an optional note.
 # Use tool instead of url for an existing data/tools.yaml referral.
 # Social profiles come from config.yaml and the newsletter from newsletter.json.
+bio: I’m a husband, dad, and non-profit leader living in Ljubljana, Slovenia. I write about what I’m learning as I try to follow Jesus and live a useful life.
 reading:
   - name: Read the blog
     url: /archive/

@@ -9,7 +9,7 @@
   <header>
     <img src="{{ "images/jordan-shirkman.webp" | relURL }}" width="88" height="88" alt="">
     <h1>{{ site.Params.author }}</h1>
-    <p>{{ site.Data.author.note }}</p>
+    <p>{{ site.Data.links.bio }}</p>
     {{ partial "social_icons.html" (dict) }}
   </header>
   {{ partial "newsletter.html" (dict "page" . "variant" "inline" "heading" site.Data.newsletter.title) }}
