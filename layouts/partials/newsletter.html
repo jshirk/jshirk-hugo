@@ -21,6 +21,7 @@
 <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
 {{- end }}
 <section class="weekly weekly-{{ $variant }}"{{ if eq $n 1 }} id="weekly"{{ end }} {{ if eq $variant "band" }}aria-labelledby="{{ $id }}-title"{{ else }}aria-label="Newsletter signup"{{ end }}>
+  {{- with .heading }}<h2 class="weekly-title">{{ partial "letter.html" 32 }}<span>{{ . }}</span></h2>{{ end }}
   {{- if eq $variant "band" }}
   <div class="weekly-copy">
     <h2 class="weekly-title" id="{{ $id }}-title">

@@ -1,0 +1,40 @@
+.linkbook {
+  max-width: 34rem;
+  margin: 1rem auto 4rem;
+  overflow-wrap: anywhere;
+}
+.linkbook header { text-align: center; }
+.linkbook header img { display: block; margin-inline: auto; border-radius: 50%; outline: 1px solid var(--rule); outline-offset: 4px; }
+.linkbook h1 { font-size: clamp(1.65rem, 6vw, 2.2rem); margin: .55rem 0; }
+.linkbook p { color: var(--secondary); font-size: .94rem; line-height: 1.5; }
+.linkbook header p { max-width: 46ch; margin: auto; text-wrap: balance; }
+.linkbook .social-icons { display: flex; justify-content: center; margin: .45rem 0 1rem; }
+.linkbook .social-icons a { display: grid; place-items: center; width: 48px; height: 46px; padding: 0; }
+.linkbook .social-icons svg { width: 22px; height: 22px; }
+.linkbook .weekly { padding: 1.15rem; background: var(--entry); border-radius: 12px; margin: 0; }
+.linkbook .weekly-title { font-size: clamp(1rem, 4.4vw, 1.25rem); text-wrap: balance; }
+.linkbook .weekly-fine { font-size: .82rem; }
+.linkbook nav { margin-top: 2rem; }
+.linkbook nav h2 { font-size: 1.45rem; margin-bottom: .5rem; }
+.linkbook nav p { margin-bottom: .9rem; font-size: .875rem; }
+.linkbook nav a {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  min-height: 52px;
+  padding: .8rem .35rem;
+  border-bottom: 1px solid var(--rule);
+  font-size: 1rem;
+  font-weight: 650;
+}
+.linkbook nav svg { color: var(--accent); flex: none; }
+.linkbook nav svg:last-child { margin-left: auto; }
+.linkbook small { display: block; color: var(--secondary); font-size: .9rem; font-weight: 400; }
+.linkbook .linkbook-reading { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .75rem; }
+.linkbook-reading a { flex: 1 1 9rem; border: 1px solid var(--rule); border-radius: 8px; }
+.linkbook a:is(:hover, :focus-visible) { background: var(--entry); color: var(--accent); }
+.linkbook a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.linkbook .weekly-field input { flex-basis: 10rem; }
+.linkbook .weekly-title svg { flex: none; }
+.linkbook .linkbook-reading a svg:last-child { display: none; }
+.linkbook .linkbook-reading a { justify-content: center; padding-inline: .4rem; font-size: .91rem; }

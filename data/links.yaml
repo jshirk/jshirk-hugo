@@ -1,0 +1,42 @@
+# /links/ follows this order. Add a name and url, with an optional note.
+# Use tool instead of url for an existing data/tools.yaml referral.
+# Social profiles come from config.yaml and the newsletter from newsletter.json.
+bio: I’m a husband, dad, and non-profit leader living in Ljubljana, Slovenia. I write about what I’m learning as I try to follow Jesus and live a useful life.
+reading:
+  - name: Read the blog
+    url: /archive/
+    icon: list
+  - name: Reader favorites
+    url: /start-here/#reader-favorites
+    icon: book
+referrals:
+  - tool: YNAB
+    note: Give every dollar a job
+  - tool: Wispr Flow
+    note: Turn speech into polished text
+  - tool: Logos Bible Software
+    note: Study the Bible in depth
+  - tool: Charles Schwab Bank
+    note: U.S. banking for international travel
+  - tool: N26
+    note: Mobile banking in the Eurozone
+  - name: The Focus Course
+    url: https://thefocuscourse.com/course/?campaign=jshirk-links&ref=4
+    note: Plan your time and priorities
+  - name: Focus Club
+    url: https://thefocuscourse.com/accelerator/?ref=4#pricing
+    note: Coaching and accountability
+  - tool: Theo of Golden
+    note: A novel by Allen Levi
+more:
+  - name: Past newsletters
+    url: https://jshirk.kit.com
+  - name: Tools & Resources
+    url: /tools/
+    note: Why these made the list
+  - name: My bookshelf
+    url: /books/
+  - name: Follow on Goodreads
+    url: https://www.goodreads.com/user/show/17519772-jordan-shirkman
+  - name: About Jordan
+    url: /about/
