@@ -1,0 +1,39 @@
+{{ define "main" }}
+{{- $tools := dict }}
+{{- range site.Data.tools }}
+  {{- range where .tools "affiliate" true }}
+    {{- $tools = merge $tools (dict .name .url) }}
+  {{- end }}
+{{- end }}
+<div class="linkbook">
+  <header>
+    <img src="{{ "images/jordan-shirkman.webp" | relURL }}" width="88" height="88" alt="">
+    <h1>{{ site.Params.author }}</h1>
+    <p>{{ site.Data.author.note }}</p>
+    {{ partial "social_icons.html" (dict) }}
+  </header>
+  {{ partial "newsletter.html" (dict "page" . "variant" "inline" "heading" site.Data.newsletter.title) }}
+  {{- range $group := slice "reading" "referrals" "more" }}
+    {{- $paid := eq $group "referrals" }}
+    <nav class="linkbook-{{ $group }}" aria-label="{{ $group | title }}">
+      {{- if $paid }}
+      <h2>Referral links</h2>
+      <p>These links may earn me a commission or referral reward. As an Amazon Associate I earn from qualifying purchases.</p>
+      {{- else if eq $group "more" }}
+      <h2>More to explore</h2>
+      {{- end }}
+      {{- range index site.Data.links $group }}
+        {{- $name := .name | default .tool }}
+        {{- $url := .url }}
+        {{- with .tool }}{{ $url = index $tools . }}{{ end }}
+        {{- if not (and $name $url) }}{{ errorf "Missing name or URL in data/links.yaml: %v" . }}{{ end }}
+        <a href="{{ $url }}"{{ if $paid }} rel="sponsored"{{ end }}>
+          {{ with .icon }}{{ partial "article/icon.html" . }}{{ end }}
+          <span>{{ $name }}{{ with .note }}<small>{{ . }}</small>{{ end }}</span>
+          {{ partial "article/icon.html" (cond (hasPrefix $url "https://") "external" "arrow") }}
+        </a>
+      {{- end }}
+    </nav>
+  {{- end }}
+</div>
+{{ end }}
